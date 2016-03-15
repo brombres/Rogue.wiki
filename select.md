@@ -35,6 +35,12 @@ Rogue's more flexible alternative to the C-family *decision operator* (`c ? a : 
     return select{ list:list || others:Int32[] }
     return select{ list || Int32[] }
 
+    # Return the value of optional Int32 value x if it exists or else y
+    # The following two lines are equivalent
+    return select{ x.exists:x.value || y }
+    return select{ x || y }
+
     # Multiple conditions can apply to each value
     return select(ch){ ' ','\t':' ' || ch }
+
  
