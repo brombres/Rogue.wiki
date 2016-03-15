@@ -20,5 +20,6 @@ float                    | See [Real32](Primitives).
 [Logical](Primitives)    | A true/false value AKA "boolean".
 [Real32](Primitives)     | A 32-bit real number AKA "float".
 [Real64](Primitives)     | A 64-bit real number AKA "double".
+[[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b).
 [[String]]               | A built-in type.
 
