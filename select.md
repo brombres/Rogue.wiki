@@ -7,7 +7,7 @@ where
 
 Command             | Description
 --------------------|------------
-`conditional_value` | `condition:value`, `value:value`, or `value` (equivalent to `value:value` for most types and `value.exists:value.value` for optional types such as `Int32?`)
+`conditional_value` | `condition:value` or `value` (equivalent to `value:value` for most types and `value.exists:value.value` for optional types such as `Int32?`)
 `match_value`       | `matching_value:result_value` or `value` (equivalent to `value:value`)
 
 ## Description
