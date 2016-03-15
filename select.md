@@ -36,6 +36,5 @@ Rogue's more flexible alternative to the C-family *decision operator* (`c ? a : 
     return select{ list || Int32[] }
 
     # Multiple conditions can apply to each value
-    return select{ string,string.count>0:string || others:"N/A" }
     return select(ch){ ' ','\t':' ' || ch }
  
