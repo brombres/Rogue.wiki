@@ -1,10 +1,8 @@
 ## Rogue Language Documentation
-### [Under Construction]
 
 ### [[API]]
 
-### [[Primer]]
-
+[Below is Under Construction]
 ### [[Syntax Guide]]
 
 ### Index
