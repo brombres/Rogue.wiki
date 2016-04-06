@@ -1,7 +1,7 @@
 ## Rogue Language Documentation
 ### [Under Construction]
 
-### [API](https://github.com/MurphyMc/Rogue/wiki/StandardLibrary)
+### [[API]]
 
 ### [[Primer]]
 
