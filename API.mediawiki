@@ -186,6 +186,9 @@ method <tt>to-&gt;String</tt>
 === class AssertionError : Error ===
 method <tt>init( assertion:String )</tt>
 <br />
+=== class RequirementError : Error ===
+method <tt>init( requirement:String )</tt>
+<br />
 === class UnsupportedOperationError : Error ===
 method <tt>init</tt>
 <br />
@@ -236,7 +239,7 @@ global method <tt>absolute_filepath( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>character_reader( filepath:String )-&gt;UTF8Reader [macro]</tt>
 <br />
-global method <tt>character_writer( filepath:String )-&gt;UTF8Writer [macro]</tt>
+global method <tt>character_writer( filepath:String )-&gt;CharacterToUTF8ByteWriter [macro]</tt>
 <br />
 global method <tt>create_folder( filepath:String )-&gt;Logical</tt>
 <br />
@@ -276,7 +279,7 @@ method <tt>absolute_filepath-&gt;String [macro]</tt>
 <br />
 method <tt>character_reader-&gt;UTF8Reader [macro]</tt>
 <br />
-method <tt>character_writer-&gt;UTF8Writer [macro]</tt>
+method <tt>character_writer-&gt;CharacterToUTF8ByteWriter [macro]</tt>
 <br />
 method <tt>create_folder-&gt;Logical [macro]</tt>
 <br />
@@ -1090,13 +1093,13 @@ method <tt>to-&gt;String</tt>
 <br />
 == PrintWriter.rogue ==
 === class PrintWriter : Writer&lt;&lt;Character&gt;&gt;, PrintWriterAspect&lt;&lt;PrintWriter&gt;&gt; ===
-property <tt>output : Writer&lt;&lt;Character&gt;&gt;</tt>
+property <tt>output : Writer&lt;&lt;Byte&gt;&gt;</tt>
 <br />
-method <tt>init( output )</tt>
+method <tt>init( character_writer:Writer&lt;&lt;Character&gt;&gt; )</tt>
 <br />
 method <tt>flush-&gt;this</tt>
 <br />
-method <tt>write( characters:Character[] )-&gt;this</tt>
+method <tt>write( bytes:Byte[] )-&gt;this</tt>
 <br />
 === class PrintWriterAspect&lt;&lt;$WriterType&gt;&gt; [aspect] ===
 property <tt>printwriter_output_buffer = StringBuilder()</tt>
@@ -2055,7 +2058,7 @@ method <tt>seek( pos:Int32 )-&gt;this</tt>
 <br />
 method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
-=== class UTF8Writer : Writer&lt;&lt;Character&gt;&gt; ===
+=== class CharacterToUTF8ByteWriter : Writer&lt;&lt;Character&gt;&gt; ===
 property <tt>byte_writer : Writer&lt;&lt;Byte&gt;&gt;</tt>
 <br />
 method <tt>init( byte_writer )</tt>
@@ -2073,6 +2076,27 @@ method <tt>seek_end()-&gt;this</tt>
 method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
 method <tt>write( value:Character )-&gt;this</tt>
+<br />
+=== class UTF8ByteToCharacterWriter : Writer&lt;&lt;Byte&gt;&gt; ===
+property <tt>character_writer : Writer&lt;&lt;Character&gt;&gt;</tt>
+<br />
+property <tt>bytes = Byte[](4)</tt>
+<br />
+method <tt>init( character_writer )</tt>
+<br />
+method <tt>close-&gt;this</tt>
+<br />
+method <tt>flush-&gt;this</tt>
+<br />
+method <tt>reset-&gt;this</tt>
+<br />
+method <tt>seek( pos:Int32 )-&gt;this</tt>
+<br />
+method <tt>seek_end()-&gt;this</tt>
+<br />
+method <tt>skip( n:Int32 )-&gt;this</tt>
+<br />
+method <tt>write( value:Byte )-&gt;this</tt>
 <br />
 == Writer.rogue ==
 === class Writer&lt;&lt;$DataType&gt;&gt; [aspect] ===
