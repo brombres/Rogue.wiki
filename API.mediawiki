@@ -757,13 +757,15 @@ method <tt>to-&gt;Degrees [macro]</tt>
 === class Object [native] ===
 method <tt>init</tt>
 <br />
-method <tt>operator==( other:Object )-&gt;Logical</tt>
+method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>object_id-&gt;Int64</tt>
 <br />
-method <tt>hash_code-&gt;Int32</tt>
+method <tt>operator==( other:Object )-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>type_info-&gt;TypeInfo</tt>
 <br />
 === class Aspect [aspect] ===
 method <tt>operator==( other:Object )-&gt;Logical</tt>
@@ -1863,6 +1865,8 @@ global property <tt>executable_filepath    : String</tt>
 <br />
 global property <tt>environment            : SystemEnvironment</tt>
 <br />
+global property <tt>classes = Table&lt;&lt;String,TypeInfo&gt;&gt;()</tt>
+<br />
 global method <tt>init_class</tt>
 <br />
 global method <tt>exit( result_code:Int32 )</tt>
@@ -1872,6 +1876,8 @@ global method <tt>run( command:String )-&gt;Int32</tt>
 global method <tt>gc_threshold-&gt;Int32</tt>
 <br />
 global method <tt>set_gc_threshold( value:Int32 )</tt>
+<br />
+global method <tt>type_info( name:String )-&gt;TypeInfo</tt>
 <br />
 global method <tt>collect_garbage ( force=false:Logical )-&gt;Logical</tt>
 <br />
@@ -2035,6 +2041,16 @@ method <tt>is_expired-&gt;Logical</tt>
 method <tt>restart-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+== TypeInfo.rogue ==
+=== class TypeInfo [requisite] ===
+property <tt>index : Int32</tt>
+<br />
+property <tt>name  : String</tt>
+<br />
+method <tt>init( index, name ) [requisite]</tt>
+<br />
+method <tt>create_object-&gt;Object</tt>
 <br />
 == UTF8.rogue ==
 === class UTF8Reader : Reader&lt;&lt;Character&gt;&gt; ===
