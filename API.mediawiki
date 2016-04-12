@@ -18,16 +18,16 @@ method <tt>to-&gt;$DataType [special]</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == Console.rogue ==
-=== class Console : Writer&lt;&lt;Character&gt;&gt; [singleton] ===
+=== class Console : PrintWriterAspect&lt;&lt;Console,output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
-method <tt>print( characters:Character[] )</tt>
-<br />
-method <tt>print( value:String )</tt>
-<br />
-method <tt>print( value:StringBuilder )</tt>
+property <tt>output_buffer = StringBuilder()</tt>
 <br />
 method <tt>write( characters:Character[] )-&gt;this</tt>
+<br />
+method <tt>write( value:String )-&gt;this</tt>
+<br />
+method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
 method <tt>native_print( utf8:Byte[] ) [macro]</tt>
 <br />
@@ -372,10 +372,20 @@ method <tt>seek_end()-&gt;this</tt>
 method <tt>write( ch:Byte )-&gt;this</tt>
 <br />
 == Global.rogue ==
-=== class Global : PrintWriterAspect&lt;&lt;Global&gt;&gt; [requisite singleton] ===
-property <tt>standard_output      = Console</tt>
+=== class Global : PrintWriterAspect&lt;&lt;Global,global_output_buffer&gt;&gt; [requisite singleton] ===
+property <tt>standard_output = Console : PrintWriter</tt>
 <br />
-method <tt>write( utf8:Byte[] )-&gt;this</tt>
+property <tt>global_output_buffer      = StringBuilder()</tt>
+<br />
+property <tt>exit_functions = Function()[]</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>call_exit_functions [requisite]</tt>
+<br />
+method <tt>on_exit( fn:Function() )</tt>
+<br />
+method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
 == JSON.rogue ==
 === class JSON ===
@@ -1094,18 +1104,50 @@ method <tt>to-&gt;Object</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == PrintWriter.rogue ==
-=== class PrintWriter : Writer&lt;&lt;Character&gt;&gt;, PrintWriterAspect&lt;&lt;PrintWriter&gt;&gt; ===
-property <tt>output : Writer&lt;&lt;Byte&gt;&gt;</tt>
+=== class PrintWriter [aspect] ===
+method <tt>flush-&gt;PrintWriter                         [abstract]</tt>
 <br />
-method <tt>init( character_writer:Writer&lt;&lt;Character&gt;&gt; )</tt>
+method <tt>print( value:Byte )-&gt;PrintWriter           [abstract]</tt>
 <br />
-method <tt>flush-&gt;this</tt>
+method <tt>print( value:Character )-&gt;PrintWriter      [abstract]</tt>
 <br />
-method <tt>write( bytes:Byte[] )-&gt;this</tt>
+method <tt>print( value:Int32 )-&gt;PrintWriter          [abstract]</tt>
 <br />
-=== class PrintWriterAspect&lt;&lt;$WriterType&gt;&gt; [aspect] ===
-property <tt>printwriter_output_buffer = StringBuilder()</tt>
+method <tt>print( value:Logical )-&gt;PrintWriter        [abstract]</tt>
 <br />
+method <tt>print( value:Int64 )-&gt;PrintWriter          [abstract]</tt>
+<br />
+method <tt>print( value:Object )-&gt;PrintWriter         [abstract]</tt>
+<br />
+method <tt>print( value:Real64 )-&gt;PrintWriter         [abstract]</tt>
+<br />
+method <tt>print( value:Real32 )-&gt;PrintWriter         [abstract]</tt>
+<br />
+method <tt>print( value:String )-&gt;PrintWriter         [abstract]</tt>
+<br />
+method <tt>println-&gt;PrintWriter                       [abstract]</tt>
+<br />
+method <tt>println( value:Byte )-&gt;PrintWriter         [abstract]</tt>
+<br />
+method <tt>println( value:Character )-&gt;PrintWriter    [abstract]</tt>
+<br />
+method <tt>println( value:Int32 )-&gt;PrintWriter        [abstract]</tt>
+<br />
+method <tt>println( value:Logical )-&gt;PrintWriter      [abstract]</tt>
+<br />
+method <tt>println( value:Int64 )-&gt;PrintWriter        [abstract]</tt>
+<br />
+method <tt>println( value:Real64 )-&gt;PrintWriter       [abstract]</tt>
+<br />
+method <tt>println( value:Real32 )-&gt;PrintWriter       [abstract]</tt>
+<br />
+method <tt>println( value:Object )-&gt;PrintWriter       [abstract]</tt>
+<br />
+method <tt>println( value:String )-&gt;PrintWriter       [abstract]</tt>
+<br />
+method <tt>write( buffer:StringBuilder )-&gt;PrintWriter [abstract]</tt>
+<br />
+=== class PrintWriterAspect&lt;&lt;$WriterType,$buffer&gt;&gt; : PrintWriter [aspect] ===
 method <tt>flush-&gt;$WriterType</tt>
 <br />
 method <tt>print( value:Byte )-&gt;$WriterType</tt>
@@ -1146,7 +1188,7 @@ method <tt>println( value:Object )-&gt;$WriterType</tt>
 <br />
 method <tt>println( value:String )-&gt;$WriterType</tt>
 <br />
-method <tt>write( characters:Character[] )-&gt;$WriterType</tt>
+method <tt>write( buffer:StringBuilder )-&gt;$WriterType [abstract]</tt>
 <br />
 == Properties.rogue ==
 === class PropertyValue ===
@@ -1176,6 +1218,8 @@ method <tt>add( other:PropertyValue[] )-&gt;PropertyValue</tt>
 <br />
 method <tt>clear-&gt;PropertyValue</tt>
 <br />
+method <tt>contains( key:String )-&gt;Logical</tt>
+<br />
 method <tt>count-&gt;Int32</tt>
 <br />
 method <tt>first-&gt;PropertyValue</tt>
@@ -1184,11 +1228,11 @@ method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
 <br />
 method <tt>get( key:String )-&gt;PropertyValue</tt>
 <br />
-method <tt>get_integer( index:Int32 )-&gt;Int32</tt>
+method <tt>get_int32( index:Int32 )-&gt;Int32</tt>
 <br />
 method <tt>get_logical( index:Int32 )-&gt;Logical</tt>
 <br />
-method <tt>get_real( index:Int32 )-&gt;Real64</tt>
+method <tt>get_real64( index:Int32 )-&gt;Real64</tt>
 <br />
 method <tt>get_object( index:Int32 )-&gt;Object</tt>
 <br />
@@ -1198,13 +1242,13 @@ method <tt>get_list( index:Int32 )-&gt;PropertyList</tt>
 <br />
 method <tt>get_table( index:Int32 )-&gt;PropertyTable</tt>
 <br />
-method <tt>get_integer( key:String )-&gt;Int32</tt>
+method <tt>get_int32( key:String )-&gt;Int32</tt>
 <br />
 method <tt>get_list( key:String )-&gt;PropertyList</tt>
 <br />
 method <tt>get_logical( key:String )-&gt;Logical</tt>
 <br />
-method <tt>get_real( key:String )-&gt;Real64</tt>
+method <tt>get_real64( key:String )-&gt;Real64</tt>
 <br />
 method <tt>get_object( key:String )-&gt;Object</tt>
 <br />
@@ -1215,6 +1259,22 @@ method <tt>get_table( key:String )-&gt;PropertyTable</tt>
 method <tt>is_collection-&gt;Logical</tt>
 <br />
 method <tt>is_complex-&gt;Logical</tt>
+<br />
+method <tt>is_int32-&gt;Logical</tt>
+<br />
+method <tt>is_list-&gt;Logical</tt>
+<br />
+method <tt>is_logical-&gt;Logical</tt>
+<br />
+method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>is_object-&gt;Logical</tt>
+<br />
+method <tt>is_real64-&gt;Logical</tt>
+<br />
+method <tt>is_string-&gt;Logical</tt>
+<br />
+method <tt>is_table-&gt;Logical</tt>
 <br />
 method <tt>last-&gt;PropertyValue</tt>
 <br />
@@ -1265,6 +1325,10 @@ method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
 === class Int32Property( value:Int32 ) : PropertyValue ===
+method <tt>is_int32-&gt;Logical</tt>
+<br />
+method <tt>is_number-&gt;Logical</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1276,6 +1340,8 @@ global property <tt>true_value  = LogicalProperty( true )</tt>
 <br />
 global property <tt>false_value = LogicalProperty( false )</tt>
 <br />
+method <tt>is_logical-&gt;Logical</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;Logical</tt>
@@ -1285,6 +1351,10 @@ method <tt>to-&gt;String</tt>
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
 === class Real64Property( value:Real64 ) : PropertyValue ===
+method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>is_real64-&gt;Logical</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;Real64</tt>
@@ -1294,6 +1364,8 @@ method <tt>to-&gt;String</tt>
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
 === class ObjectProperty( value:Object ) : PropertyValue ===
+method <tt>is_object-&gt;Logical</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1302,6 +1374,8 @@ method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBu
 <br />
 === class StringProperty( value:String ) : PropertyValue ===
 global property <tt>empty_string = StringProperty( "" )</tt>
+<br />
+method <tt>is_string-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;Character</tt>
 <br />
@@ -1342,6 +1416,8 @@ method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
+method <tt>is_list-&gt;Logical</tt>
+<br />
 method <tt>last-&gt;PropertyValue</tt>
 <br />
 method <tt>remove( value:PropertyValue )-&gt;PropertyValue</tt>
@@ -1371,6 +1447,8 @@ method <tt>init( values )</tt>
 <br />
 method <tt>clear-&gt;this</tt>
 <br />
+method <tt>contains( key:String )-&gt;Logical</tt>
+<br />
 method <tt>count-&gt;Int32</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
@@ -1379,13 +1457,15 @@ method <tt>get( key:String )-&gt;PropertyValue</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
+method <tt>is_table-&gt;Logical</tt>
+<br />
 method <tt>keys-&gt;String[] [macro]</tt>
 <br />
 method <tt>remove( key:String )-&gt;PropertyValue</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;PropertyValue</tt>
 <br />
-method <tt>set( key:String, new_value:PropertyValue )-&gt;PropertyValue</tt>
+method <tt>set( key:String, new_value:PropertyValue )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -1547,9 +1627,13 @@ method <tt>to-&gt;String</tt>
 === class String ===
 global method <tt>create( utf8:Byte[] )-&gt;String [macro]</tt>
 <br />
+global method <tt>create( utf8:Byte[], i1:Int32, count:Int32 )-&gt;String [macro]</tt>
+<br />
 global method <tt>create( characters:Character[] )-&gt;String [macro]</tt>
 <br />
 global method <tt>create( characters:StringBuilder )-&gt;String</tt>
+<br />
+global method <tt>create( characters:StringBuilder, i1:Int32, count:Int32 )-&gt;String</tt>
 <br />
 method <tt>after( index:Int32 )-&gt;String</tt>
 <br />
@@ -1778,6 +1862,8 @@ method <tt>capacity-&gt;Int32 [macro]</tt>
 method <tt>clear-&gt;this [requisite]</tt>
 <br />
 method <tt>consolidated-&gt;String</tt>
+<br />
+method <tt>contains( ch:Character )-&gt;Logical</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Character</tt>
 <br />
@@ -2038,6 +2124,8 @@ method <tt>elapsed-&gt;Real64</tt>
 <br />
 method <tt>is_expired-&gt;Logical</tt>
 <br />
+method <tt>remaining-&gt;Real64</tt>
+<br />
 method <tt>restart-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -2132,7 +2220,7 @@ method <tt>seek_end()-&gt;this</tt>
 <br />
 method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
-method <tt>write( value:$DataType )-&gt;this</tt>
+method <tt>write( value:$DataType )-&gt;this [abstract]</tt>
 <br />
 method <tt>write( list:$DataType[] )-&gt;this</tt>
 <br />
