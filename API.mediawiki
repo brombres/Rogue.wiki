@@ -456,6 +456,8 @@ method <tt>init( initial_capacity:Int32, initial_value:$DataType )</tt>
 <br />
 method <tt>apply( fn:Function($DataType) )-&gt;this</tt>
 <br />
+method <tt>applying( fn:Function($DataType) )-&gt;$DataType[]</tt>
+<br />
 method <tt>clone-&gt;$DataType[]</tt>
 <br />
 method <tt>add( value:$DataType )-&gt;$DataType[]</tt>
@@ -463,8 +465,6 @@ method <tt>add( value:$DataType )-&gt;$DataType[]</tt>
 method <tt>add( other:$DataType[] )-&gt;$DataType[]</tt>
 <br />
 method <tt>capacity-&gt;Int32</tt>
-<br />
-method <tt>choose( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>clear-&gt;$DataType[]</tt>
 <br />
@@ -488,6 +488,8 @@ method <tt>discard_from( index:Int32 )</tt>
 <br />
 method <tt>filter( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
 <br />
+method <tt>filtered( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+<br />
 method <tt>get( index:Int32 )-&gt;$DataType [macro]</tt>
 <br />
 method <tt>heapsort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
@@ -504,7 +506,11 @@ method <tt>locate( value:$DataType )-&gt;Int32?</tt>
 <br />
 method <tt>locate_last( value:$DataType )-&gt;Int32?</tt>
 <br />
+method <tt>mapped&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )-&gt;$ToType[]</tt>
+<br />
 method <tt>modify( fn:Function($DataType)-&gt;$DataType )-&gt;this</tt>
+<br />
+method <tt>modified( fn:Function($DataType)-&gt;$DataType )-&gt;$DataType[]</tt>
 <br />
 method <tt>permutation( n:Int64, output_list=null:$DataType[] )-&gt;$DataType[]</tt>
 <br />
@@ -518,9 +524,13 @@ method <tt>reader-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>rebuilder-&gt;ListRebuilder&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
+method <tt>reduced&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;$ToType )-&gt;$ToType</tt>
+<br />
 method <tt>reserve( additional_count:Int32 )-&gt;$DataType[]</tt>
 <br />
 method <tt>remove( value:$DataType )-&gt;$DataType</tt>
+<br />
+method <tt>remove( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;$DataType</tt>
 <br />
@@ -540,7 +550,9 @@ method <tt>shuffle-&gt;this</tt>
 <br />
 method <tt>shuffled-&gt;$DataType[]</tt>
 <br />
-method <tt>sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
+method <tt>sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>sorted( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>swap( i1:Int32, i2:Int32 )-&gt;this</tt>
 <br />
@@ -589,12 +601,6 @@ method <tt>seek_end()-&gt;this</tt>
 method <tt>write( value:$DataType )-&gt;this</tt>
 <br />
 method <tt>joined( separator="\n":String )-&gt;String</tt>
-<br />
-=== class ListMap&lt;&lt;$FromType,$ToType&gt;&gt; ===
-global method <tt>convert( list:$FromType[], map_fn:Function($FromType)-&gt;$ToType )-&gt;$ToType[]</tt>
-<br />
-=== class ListReduce&lt;&lt;$FromType,$ToType&gt;&gt; ===
-global method <tt>convert( list:$FromType[], reduce_fn:Function(Int32,$FromType,$ToType)-&gt;$ToType )-&gt;$ToType</tt>
 <br />
 === class ListRebuilder&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list        : $DataType[]</tt>
