@@ -387,6 +387,48 @@ method <tt>on_exit( fn:Function() )</tt>
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
+== Introspection.rogue ==
+=== class CompoundIntrospection [aspect] ===
+method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
+<br />
+method <tt>get_property&lt;&lt;Object&gt;&gt;( name:String )-&gt;Object</tt>
+<br />
+method <tt>get_property&lt;&lt;String&gt;&gt;( name:String )-&gt;String</tt>
+<br />
+method <tt>get_property&lt;&lt;Real64&gt;&gt;( name:String )-&gt;Real64</tt>
+<br />
+method <tt>get_property&lt;&lt;Real32&gt;&gt;( name:String )-&gt;Real32</tt>
+<br />
+method <tt>get_property&lt;&lt;Int64&gt;&gt;( name:String )-&gt;Int64</tt>
+<br />
+method <tt>get_property&lt;&lt;Int32&gt;&gt;( name:String )-&gt;Int32</tt>
+<br />
+method <tt>get_property&lt;&lt;Character&gt;&gt;( name:String )-&gt;Character</tt>
+<br />
+method <tt>get_property&lt;&lt;Byte&gt;&gt;( name:String )-&gt;Byte</tt>
+<br />
+method <tt>get_property&lt;&lt;Logical&gt;&gt;( name:String )-&gt;Logical</tt>
+<br />
+method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Object&gt;&gt;( name:String, value:Object )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;String&gt;&gt;( name:String, value:String )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Real64&gt;&gt;( name:String, value:Real64 )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Real32&gt;&gt;( name:String, value:Real32 )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Int64&gt;&gt;( name:String, value:Int64 )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Int32&gt;&gt;( name:String, value:Int32 )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Character&gt;&gt;( name:String, value:Character )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Byte&gt;&gt;( name:String, value:Byte )-&gt;this</tt>
+<br />
+method <tt>set_property&lt;&lt;Logical&gt;&gt;( name:String, value:Logical )-&gt;this</tt>
+<br />
 == JSON.rogue ==
 === class JSON ===
 global property <tt>buffer = StringBuilder()</tt>
@@ -803,25 +845,25 @@ method <tt>object_id-&gt;Int64</tt>
 <br />
 method <tt>operator==( other:Object )-&gt;Logical</tt>
 <br />
-method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )</tt>
+method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Object&gt;&gt;( name:String, value:Object )</tt>
+method <tt>set_property&lt;&lt;Object&gt;&gt;( name:String, value:Object )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;String&gt;&gt;( name:String, value:String )</tt>
+method <tt>set_property&lt;&lt;String&gt;&gt;( name:String, value:String )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Real64&gt;&gt;( name:String, value:Real64 )</tt>
+method <tt>set_property&lt;&lt;Real64&gt;&gt;( name:String, value:Real64 )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Real32&gt;&gt;( name:String, value:Real32 )</tt>
+method <tt>set_property&lt;&lt;Real32&gt;&gt;( name:String, value:Real32 )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Int64&gt;&gt;( name:String, value:Int64 )</tt>
+method <tt>set_property&lt;&lt;Int64&gt;&gt;( name:String, value:Int64 )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Int32&gt;&gt;( name:String, value:Int32 )</tt>
+method <tt>set_property&lt;&lt;Int32&gt;&gt;( name:String, value:Int32 )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Character&gt;&gt;( name:String, value:Character )</tt>
+method <tt>set_property&lt;&lt;Character&gt;&gt;( name:String, value:Character )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Byte&gt;&gt;( name:String, value:Byte )</tt>
+method <tt>set_property&lt;&lt;Byte&gt;&gt;( name:String, value:Byte )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Logical&gt;&gt;( name:String, value:Logical )</tt>
+method <tt>set_property&lt;&lt;Logical&gt;&gt;( name:String, value:Logical )-&gt;this</tt>
 <br />
 method <tt>type_info-&gt;TypeInfo</tt>
 <br />
