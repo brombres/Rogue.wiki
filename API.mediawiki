@@ -391,43 +391,11 @@ method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 === class CompoundIntrospection [aspect] ===
 method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
 <br />
-method <tt>get_property&lt;&lt;Object&gt;&gt;( name:String )-&gt;Object</tt>
+method <tt>property_count-&gt;Int32</tt>
 <br />
-method <tt>get_property&lt;&lt;String&gt;&gt;( name:String )-&gt;String</tt>
-<br />
-method <tt>get_property&lt;&lt;Real64&gt;&gt;( name:String )-&gt;Real64</tt>
-<br />
-method <tt>get_property&lt;&lt;Real32&gt;&gt;( name:String )-&gt;Real32</tt>
-<br />
-method <tt>get_property&lt;&lt;Int64&gt;&gt;( name:String )-&gt;Int64</tt>
-<br />
-method <tt>get_property&lt;&lt;Int32&gt;&gt;( name:String )-&gt;Int32</tt>
-<br />
-method <tt>get_property&lt;&lt;Character&gt;&gt;( name:String )-&gt;Character</tt>
-<br />
-method <tt>get_property&lt;&lt;Byte&gt;&gt;( name:String )-&gt;Byte</tt>
-<br />
-method <tt>get_property&lt;&lt;Logical&gt;&gt;( name:String )-&gt;Logical</tt>
+method <tt>property_name( index:Int32 )-&gt;String</tt>
 <br />
 method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Object&gt;&gt;( name:String, value:Object )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;String&gt;&gt;( name:String, value:String )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Real64&gt;&gt;( name:String, value:Real64 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Real32&gt;&gt;( name:String, value:Real32 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Int64&gt;&gt;( name:String, value:Int64 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Int32&gt;&gt;( name:String, value:Int32 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Character&gt;&gt;( name:String, value:Character )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Byte&gt;&gt;( name:String, value:Byte )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Logical&gt;&gt;( name:String, value:Logical )-&gt;this</tt>
 <br />
 == JSON.rogue ==
 === class JSON ===
@@ -821,53 +789,19 @@ method <tt>to-&gt;String</tt>
 <br />
 method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
 <br />
-method <tt>get_property&lt;&lt;Object&gt;&gt;( name:String )-&gt;Object</tt>
-<br />
-method <tt>get_property&lt;&lt;String&gt;&gt;( name:String )-&gt;String</tt>
-<br />
-method <tt>get_property&lt;&lt;Real64&gt;&gt;( name:String )-&gt;Real64</tt>
-<br />
-method <tt>get_property&lt;&lt;Real32&gt;&gt;( name:String )-&gt;Real32</tt>
-<br />
-method <tt>get_property&lt;&lt;Int64&gt;&gt;( name:String )-&gt;Int64</tt>
-<br />
-method <tt>get_property&lt;&lt;Int32&gt;&gt;( name:String )-&gt;Int32</tt>
-<br />
-method <tt>get_property&lt;&lt;Character&gt;&gt;( name:String )-&gt;Character</tt>
-<br />
-method <tt>get_property&lt;&lt;Byte&gt;&gt;( name:String )-&gt;Byte</tt>
-<br />
-method <tt>get_property&lt;&lt;Logical&gt;&gt;( name:String )-&gt;Logical</tt>
-<br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>object_id-&gt;Int64</tt>
 <br />
 method <tt>operator==( other:Object )-&gt;Logical</tt>
 <br />
+method <tt>property_count-&gt;Int32</tt>
+<br />
+method <tt>property_name( index:Int32 )-&gt;String</tt>
+<br />
 method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
 <br />
-method <tt>set_property&lt;&lt;Object&gt;&gt;( name:String, value:Object )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;String&gt;&gt;( name:String, value:String )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Real64&gt;&gt;( name:String, value:Real64 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Real32&gt;&gt;( name:String, value:Real32 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Int64&gt;&gt;( name:String, value:Int64 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Int32&gt;&gt;( name:String, value:Int32 )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Character&gt;&gt;( name:String, value:Character )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Byte&gt;&gt;( name:String, value:Byte )-&gt;this</tt>
-<br />
-method <tt>set_property&lt;&lt;Logical&gt;&gt;( name:String, value:Logical )-&gt;this</tt>
-<br />
 method <tt>type_info-&gt;TypeInfo</tt>
-<br />
-method <tt>type_properties-&gt;PropertyInfo[]</tt>
 <br />
 === class Aspect [aspect] ===
 method <tt>operator==( other:Object )-&gt;Logical</tt>
@@ -1567,18 +1501,6 @@ global method <tt>load( file:File )-&gt;PropertyTable</tt>
 <br />
 global method <tt>parse( json:String )-&gt;PropertyTable</tt>
 <br />
-== PropertyInfo.rogue ==
-=== class PropertyInfo ===
-property <tt>property_name      : String</tt>
-<br />
-property <tt>property_type_name : String</tt>
-<br />
-method <tt>init( property_name, property_type_name )</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>property_type_info-&gt;TypeInfo</tt>
-<br />
 == Random.rogue ==
 === class Random [singleton] ===
 global method <tt>next_state( state:Int64 )-&gt;Int64 [macro]</tt>
@@ -1647,6 +1569,26 @@ method <tt>reset-&gt;this</tt>
 method <tt>seek( pos:Int32 )-&gt;this</tt>
 <br />
 method <tt>skip( n:Int32 )-&gt;this</tt>
+<br />
+== Runtime.rogue ==
+=== class Runtime [requisite] ===
+global property <tt>type_info_lookup = Table&lt;&lt;String,TypeInfo&gt;&gt;()</tt>
+<br />
+global method <tt>init_class</tt>
+<br />
+global method <tt>gc_threshold-&gt;Int32</tt>
+<br />
+global method <tt>literal_string( string_index:Int32 )-&gt;String</tt>
+<br />
+global method <tt>literal_string_count-&gt;Int32</tt>
+<br />
+global method <tt>set_gc_threshold( value:Int32 )</tt>
+<br />
+global method <tt>type_info( name:String )-&gt;TypeInfo</tt>
+<br />
+global method <tt>type_info( type_index:Int32 )-&gt;TypeInfo</tt>
+<br />
+global method <tt>collect_garbage ( force=false:Logical )-&gt;Logical</tt>
 <br />
 == Set.rogue ==
 === class Set&lt;&lt;$T&gt;&gt; ===
@@ -2055,21 +1997,9 @@ global property <tt>executable_filepath    : String</tt>
 <br />
 global property <tt>environment            : SystemEnvironment</tt>
 <br />
-global property <tt>classes = Table&lt;&lt;String,TypeInfo&gt;&gt;()</tt>
-<br />
-global method <tt>init_class</tt>
-<br />
 global method <tt>exit( result_code:Int32 )</tt>
 <br />
 global method <tt>run( command:String )-&gt;Int32</tt>
-<br />
-global method <tt>gc_threshold-&gt;Int32</tt>
-<br />
-global method <tt>set_gc_threshold( value:Int32 )</tt>
-<br />
-global method <tt>type_info( name:String )-&gt;TypeInfo</tt>
-<br />
-global method <tt>collect_garbage ( force=false:Logical )-&gt;Logical</tt>
 <br />
 global method <tt>time-&gt;Real64</tt>
 <br />
@@ -2236,13 +2166,27 @@ method <tt>to-&gt;String</tt>
 <br />
 == TypeInfo.rogue ==
 === class TypeInfo [requisite] ===
-property <tt>index : Int32</tt>
+property <tt>index             : Int32</tt>
 <br />
-property <tt>name  : String</tt>
+property <tt>name              : String</tt>
+<br />
+property <tt>global_properties = PropertyInfo[]</tt>
+<br />
+property <tt>properties        = PropertyInfo[]</tt>
 <br />
 method <tt>init( index, name ) [requisite]</tt>
 <br />
+method <tt>add_global_property_info( global_property_name_index:Int32, global_property_type_index:Int32 ) [requisite]</tt>
+<br />
+method <tt>add_property_info( property_name_index:Int32, property_type_index:Int32 ) [requisite]</tt>
+<br />
 method <tt>create_object-&gt;Object</tt>
+<br />
+method <tt>get_global_property&lt;&lt;$PropertyType&gt;&gt;( property_name:String )-&gt;$PropertyType</tt>
+<br />
+method <tt>global_property_count-&gt;Int32</tt>
+<br />
+method <tt>global_property_name( global_property_index:Int32 )-&gt;String</tt>
 <br />
 method <tt>is_aspect-&gt;Logical</tt>
 <br />
@@ -2255,6 +2199,23 @@ method <tt>is_direct-&gt;Logical</tt>
 method <tt>is_primitive-&gt;Logical</tt>
 <br />
 method <tt>is_reference-&gt;Logical</tt>
+<br />
+method <tt>set_global_property&lt;&lt;$PropertyType&gt;&gt;( property_name:String, value:$PropertyType )-&gt;this</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+=== class PropertyInfo ===
+property <tt>property_name_index : Int32</tt>
+<br />
+property <tt>property_type_index : Int32</tt>
+<br />
+method <tt>init( property_name_index, property_type_index )</tt>
+<br />
+method <tt>property_name-&gt;String</tt>
+<br />
+method <tt>property_type_info-&gt;TypeInfo</tt>
+<br />
+method <tt>to-&gt;String</tt>
 <br />
 == UTF8.rogue ==
 === class UTF8Reader : Reader&lt;&lt;Character&gt;&gt; ===
