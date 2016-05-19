@@ -12,7 +12,7 @@ Command             | Description
 
 ## Description
 
-Rogue's more flexible alternative to the C-family *decision operator* (`c ? a : b`), `select` selects one of multiple expression to evaluate to.  It lets you specify any number of condition-value pairs and has an optional designated expression to perform matches with.  In some ways it is similar to an inline `which` control statement.
+Rogue's more flexible alternative to the C-family *decision operator* (`c ? a : b`), `select` selects one of multiple expressions to evaluate to.  It lets you specify any number of condition-value pairs and has an optional designated expression to perform matches with.  In some ways it is similar to an inline `which` control statement.
 
 ## Examples
 
