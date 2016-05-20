@@ -140,6 +140,44 @@ method <tt>clear-&gt;BufferedDataWriter</tt>
 <br />
 method <tt>write( list:Byte[] )-&gt;this</tt>
 <br />
+== Date.rogue ==
+=== class Date ===
+property <tt>timestamp : Real64</tt>
+<br />
+property <tt>year, month, day, hour, minute, second, millisecond : Int32</tt>
+<br />
+property <tt>is_relative : Logical</tt>
+<br />
+global method <tt>hms( hours:Int32, minutes:Int32, seconds:Int32, ms=0:Int32 )-&gt;Date</tt>
+<br />
+global method <tt>now-&gt;Date</tt>
+<br />
+global method <tt>ymd( year:Int32, month:Int32, day:Int32 )-&gt;Date</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>init( timestamp, is_relative=false )</tt>
+<br />
+method <tt>init( year, month, day, hour=0, minute=0, second=0, millisecond=0 )</tt>
+<br />
+method <tt>hour12-&gt;Int32</tt>
+<br />
+method <tt>is_am-&gt;Logical</tt>
+<br />
+method <tt>is_pm-&gt;Logical</tt>
+<br />
+method <tt>operator+( other:Date )-&gt;Date</tt>
+<br />
+method <tt>operator-( other:Date )-&gt;Date</tt>
+<br />
+method <tt>operator&lt;( other:Date )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Date )-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_string( &amp;ymd, &amp;hms, &amp;ms )-&gt;String</tt>
+<br />
 == Event.rogue ==
 === class Event ===
 property <tt>type : String</tt>
@@ -200,7 +238,7 @@ method <tt>init( index:Int32, limit:Int32 )</tt>
 === class IOError : Error; ===
 == File.rogue ==
 === class FileOptions( flags=0:Int32 ) [compound] ===
-method <tt>absolute-&gt;FileOptions [macro]</tt>
+method <tt>absolute_filepaths-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>ignore_hidden-&gt;FileOptions [macro]</tt>
 <br />
@@ -215,8 +253,6 @@ method <tt>including_folders-&gt;Logical</tt>
 method <tt>files-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>folders-&gt;FileOptions [macro]</tt>
-<br />
-method <tt>is_absolute-&gt;Logical [macro]</tt>
 <br />
 method <tt>is_limited-&gt;Logical [macro]</tt>
 <br />
@@ -234,6 +270,8 @@ method <tt>showing_hidden-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>shows_hidden-&gt;Logical [macro]</tt>
 <br />
+method <tt>uses_absolute_filepaths-&gt;Logical [macro]</tt>
+<br />
 === class File ===
 global method <tt>absolute_filepath( filepath:String )-&gt;String</tt>
 <br />
@@ -243,6 +281,10 @@ global method <tt>character_writer( filepath:String )-&gt;CharacterToUTF8ByteWri
 <br />
 global method <tt>create_folder( filepath:String )-&gt;Logical</tt>
 <br />
+global method <tt>ends_with_separator( filepath:String )-&gt;Logical</tt>
+<br />
+global method <tt>ensure_ends_with_separator( filepath:String )-&gt;String</tt>
+<br />
 global method <tt>exists( filepath:String )-&gt;Logical</tt>
 <br />
 global method <tt>extension( filepath:String )-&gt;String</tt>
@@ -251,7 +293,11 @@ global method <tt>filename( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>is_folder( filepath:String )-&gt;Logical [requisite]</tt>
 <br />
-global method <tt>listing( folder:String, options=FileOptions():FileOptions, filepath="":String, result=String[]:String[] )-&gt;String[]</tt>
+global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute_filepaths )-&gt;String[]</tt>
+<br />
+global method <tt>listing( folder:String, options:FileOptions )-&gt;String[]</tt>
+<br />
+global method <tt>listing( folder:String, options:FileOptions, filepath:String, result:String[] )-&gt;String[]</tt>
 <br />
 global method <tt>load_as_bytes( filepath:String )-&gt;Byte[]</tt>
 <br />
@@ -269,6 +315,8 @@ global method <tt>save( filepath:String, data:String )-&gt;Logical</tt>
 <br />
 global method <tt>size( filepath:String )-&gt;Int32</tt>
 <br />
+global method <tt>timestamp( filepath:String )-&gt;Real64</tt>
+<br />
 global method <tt>writer( filepath:String )-&gt;FileWriter</tt>
 <br />
 property <tt>filepath : String</tt>
@@ -283,6 +331,10 @@ method <tt>character_writer-&gt;CharacterToUTF8ByteWriter [macro]</tt>
 <br />
 method <tt>create_folder-&gt;Logical [macro]</tt>
 <br />
+method <tt>ends_with_separator-&gt;Logical</tt>
+<br />
+method <tt>ensure_ends_with_separator-&gt;this</tt>
+<br />
 method <tt>exists-&gt;Logical [macro]</tt>
 <br />
 method <tt>extension-&gt;String [macro]</tt>
@@ -291,7 +343,9 @@ method <tt>filename-&gt;String</tt>
 <br />
 method <tt>is_folder-&gt;Logical [macro]</tt>
 <br />
-method <tt>listing-&gt;String[] [macro]</tt>
+method <tt>listing( &amp;ignore_hidden, &amp;recursive, &amp;absolute_filepaths )-&gt;String[] [macro]</tt>
+<br />
+method <tt>listing( options:FileOptions )-&gt;String[] [macro]</tt>
 <br />
 method <tt>load_as_bytes-&gt;Byte[] [macro]</tt>
 <br />
@@ -421,8 +475,13 @@ global method <tt>parse_hex_quad( reader:ParseReader )-&gt;Character</tt>
 <br />
 global method <tt>parse_identifier( reader:ParseReader )-&gt;String</tt>
 <br />
+global method <tt>next_is_identifier( reader:ParseReader )-&gt;Logical</tt>
+<br />
 global method <tt>parse_number( reader:ParseReader )-&gt;PropertyValue</tt>
 <br />
+global method <tt>consume_spaces_and_eols( reader:ParseReader )-&gt;ParseReader</tt>
+<br />
+=== class JSONParseError( message ) : Error; ===
 == LineReader.rogue ==
 === class LineReader : Reader&lt;&lt;String&gt;&gt; ===
 property <tt>source : Reader&lt;&lt;Character&gt;&gt;</tt>
@@ -840,6 +899,8 @@ method <tt>consume( text:String )-&gt;Logical</tt>
 <br />
 method <tt>consume_id( text:String )-&gt;Logical</tt>
 <br />
+method <tt>consume_eols-&gt;Logical</tt>
+<br />
 method <tt>consume_spaces-&gt;Logical</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
@@ -901,6 +962,10 @@ method <tt>is_not_a_number-&gt;Logical</tt>
 <br />
 method <tt>is_number-&gt;Logical</tt>
 <br />
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -944,6 +1009,10 @@ method <tt>is_not_a_number-&gt;Logical</tt>
 <br />
 method <tt>is_number-&gt;Logical</tt>
 <br />
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to_power_of_2-&gt;Real32</tt>
@@ -975,7 +1044,11 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
 method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuilder )-&gt;StringBuilder</tt>
+<br />
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>to-&gt;Object</tt>
 <br />
@@ -1016,6 +1089,10 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
 method <tt>to-&gt;Int64 [macro]</tt>
 <br />
 method <tt>to-&gt;Object</tt>
@@ -1055,11 +1132,15 @@ method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>is_alphanumeric-&gt;Logical</tt>
 <br />
-method <tt>is_identifier-&gt;Logical</tt>
+method <tt>is_identifier( &amp;start, &amp;allow_dollar )-&gt;Logical</tt>
 <br />
 method <tt>is_letter-&gt;Logical</tt>
 <br />
 method <tt>is_number( base=10:Int32 )-&gt;Logical</tt>
+<br />
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>to-&gt;Object</tt>
 <br />
@@ -1093,6 +1174,10 @@ method <tt>clamped( low:Byte, high:Byte )-&gt;Byte</tt>
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
+<br />
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>signed-&gt;Int32</tt>
 <br />
@@ -1244,9 +1329,15 @@ method <tt>add( other:PropertyValue[] )-&gt;PropertyValue</tt>
 <br />
 method <tt>clear-&gt;PropertyValue</tt>
 <br />
+method <tt>clone-&gt;PropertyValue</tt>
+<br />
 method <tt>contains( key:String )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>ensure_list( key:String )-&gt;PropertyList</tt>
+<br />
+method <tt>ensure_table( key:String )-&gt;PropertyTable</tt>
 <br />
 method <tt>first-&gt;PropertyValue</tt>
 <br />
@@ -1304,6 +1395,32 @@ method <tt>is_table-&gt;Logical</tt>
 <br />
 method <tt>last-&gt;PropertyValue</tt>
 <br />
+method <tt>operator-()-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator-( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator/( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator%( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator-( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator/( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator%( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:String )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:String )-&gt;PropertyValue</tt>
+<br />
 method <tt>remove( value:PropertyValue )-&gt;PropertyValue</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;PropertyValue</tt>
@@ -1355,6 +1472,32 @@ method <tt>is_int32-&gt;Logical</tt>
 <br />
 method <tt>is_number-&gt;Logical</tt>
 <br />
+method <tt>operator-()-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator-( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator/( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator%( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator-( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator/( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator%( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:String )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:String )-&gt;PropertyValue</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1381,6 +1524,32 @@ method <tt>is_number-&gt;Logical</tt>
 <br />
 method <tt>is_real64-&gt;Logical</tt>
 <br />
+method <tt>operator-()-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator-( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator/( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator%( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator-( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator/( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator%( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:String )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:String )-&gt;PropertyValue</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;Real64</tt>
@@ -1402,6 +1571,14 @@ method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBu
 global property <tt>empty_string = StringProperty( "" )</tt>
 <br />
 method <tt>is_string-&gt;Logical</tt>
+<br />
+method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
+<br />
+method <tt>operator+( other:String )-&gt;PropertyValue</tt>
 <br />
 method <tt>to-&gt;Character</tt>
 <br />
@@ -1454,7 +1631,7 @@ method <tt>remove_first-&gt;PropertyValue</tt>
 <br />
 method <tt>remove_last-&gt;PropertyValue</tt>
 <br />
-method <tt>set( index:Int32, new_value:PropertyValue )-&gt;PropertyValue</tt>
+method <tt>set( index:Int32, new_value:PropertyValue )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -1473,9 +1650,15 @@ method <tt>init( values )</tt>
 <br />
 method <tt>clear-&gt;this</tt>
 <br />
+method <tt>clone-&gt;PropertyTable</tt>
+<br />
 method <tt>contains( key:String )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>ensure_list( key:String )-&gt;PropertyList</tt>
+<br />
+method <tt>ensure_table( key:String )-&gt;PropertyTable</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
 <br />
@@ -1743,7 +1926,7 @@ method <tt>from_last( st:String )-&gt;String</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Character [macro]</tt>
 <br />
-method <tt>hash_code-&gt;Int32 [macro]</tt>
+method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>indented( spaces:Int32 )-&gt;String</tt>
 <br />
@@ -1751,7 +1934,7 @@ method <tt>is_ascii-&gt;Logical [macro]</tt>
 <br />
 method <tt>last-&gt;Character</tt>
 <br />
-method <tt>left_justified( spaces:Int32 )-&gt;String</tt>
+method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>leftmost( n:Int32 )-&gt;String</tt>
 <br />
@@ -1803,7 +1986,7 @@ method <tt>replacing( look_for:String, replace_with:String )-&gt;String</tt>
 <br />
 method <tt>reversed-&gt;String</tt>
 <br />
-method <tt>right_justified( spaces:Int32 )-&gt;String</tt>
+method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>rightmost( n:Int32 )-&gt;String</tt>
 <br />
@@ -2141,9 +2324,13 @@ method <tt>update-&gt;Logical [requisite]</tt>
 === class Stopwatch ===
 property <tt>start_time = System.time: Real64</tt>
 <br />
+method <tt>add( delta_time:Real64 )-&gt;this</tt>
+<br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
 method <tt>restart-&gt;this</tt>
+<br />
+method <tt>subtract( delta_time:Real64 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -2154,6 +2341,8 @@ property <tt>start_time = System.time : Real64</tt>
 <br />
 method <tt>init( duration )</tt>
 <br />
+method <tt>add( delta_time:Real64 )-&gt;this</tt>
+<br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
 method <tt>is_expired-&gt;Logical</tt>
@@ -2161,6 +2350,8 @@ method <tt>is_expired-&gt;Logical</tt>
 method <tt>remaining-&gt;Real64</tt>
 <br />
 method <tt>restart-&gt;this</tt>
+<br />
+method <tt>subtract( delta_time:Real64 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -2181,6 +2372,8 @@ method <tt>add_global_property_info( global_property_name_index:Int32, global_pr
 method <tt>add_property_info( property_name_index:Int32, property_type_index:Int32 ) [requisite]</tt>
 <br />
 method <tt>create_object-&gt;Object</tt>
+<br />
+method <tt>create_object&lt;&lt;$AsType&gt;&gt;-&gt;$AsType</tt>
 <br />
 method <tt>get_global_property&lt;&lt;$PropertyType&gt;&gt;( property_name:String )-&gt;$PropertyType</tt>
 <br />
@@ -2278,6 +2471,23 @@ method <tt>seek_end()-&gt;this</tt>
 method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
 method <tt>write( value:Byte )-&gt;this</tt>
+<br />
+== WeakReference.rogue ==
+=== class WeakReference [requisite] ===
+property <tt>next_weak_reference : WeakReference</tt>
+<br />
+property <tt>native "RogueObject* value;"</tt>
+<br />
+method <tt>init( _value:Object )</tt>
+<br />
+method <tt>clean_up</tt>
+<br />
+method <tt>set_value( new_value:Object )-&gt;this</tt>
+<br />
+method <tt>value-&gt;Object</tt>
+<br />
+=== class WeakReference&lt;&lt;$DataType&gt;&gt; : WeakReference ===
+method <tt>value-&gt;$DataType</tt>
 <br />
 == Writer.rogue ==
 === class Writer&lt;&lt;$DataType&gt;&gt; [aspect] ===
