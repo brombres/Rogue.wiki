@@ -455,17 +455,17 @@ method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$Proper
 === class JSON ===
 global property <tt>buffer = StringBuilder()</tt>
 <br />
-global method <tt>parse( json:String )-&gt;PropertyValue</tt>
+global method <tt>parse( json:String )-&gt;Value</tt>
 <br />
-global method <tt>parse_list( json:String )-&gt;PropertyList</tt>
+global method <tt>parse_list( json:String )-&gt;ValueList</tt>
 <br />
-global method <tt>parse_table( json:String )-&gt;PropertyTable</tt>
+global method <tt>parse_table( json:String )-&gt;ValueTable</tt>
 <br />
-global method <tt>parse_value( reader:ParseReader )-&gt;PropertyValue</tt>
+global method <tt>parse_value( reader:ParseReader )-&gt;Value</tt>
 <br />
-global method <tt>parse_table( reader:ParseReader )-&gt;PropertyTable</tt>
+global method <tt>parse_table( reader:ParseReader )-&gt;ValueTable</tt>
 <br />
-global method <tt>parse_list( reader:ParseReader )-&gt;PropertyList</tt>
+global method <tt>parse_list( reader:ParseReader )-&gt;ValueList</tt>
 <br />
 global method <tt>parse_string( reader:ParseReader )-&gt;String</tt>
 <br />
@@ -477,7 +477,7 @@ global method <tt>parse_identifier( reader:ParseReader )-&gt;String</tt>
 <br />
 global method <tt>next_is_identifier( reader:ParseReader )-&gt;Logical</tt>
 <br />
-global method <tt>parse_number( reader:ParseReader )-&gt;PropertyValue</tt>
+global method <tt>parse_number( reader:ParseReader )-&gt;Value</tt>
 <br />
 global method <tt>consume_spaces_and_eols( reader:ParseReader )-&gt;ParseReader</tt>
 <br />
@@ -1301,389 +1301,6 @@ method <tt>println( value:String )-&gt;$WriterType</tt>
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;$WriterType [abstract]</tt>
 <br />
-== Properties.rogue ==
-=== class PropertyValue ===
-global method <tt>create( value:Int32 )-&gt;PropertyValue</tt>
-<br />
-global method <tt>create( value:Logical )-&gt;PropertyValue</tt>
-<br />
-global method <tt>create( value:Real64 )-&gt;PropertyValue</tt>
-<br />
-global method <tt>create( value:Object )-&gt;PropertyValue</tt>
-<br />
-global method <tt>create( value:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>add( value:Int32 )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>add( value:Logical )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>add( value:Real64 )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>add( value:Object )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>add( value:String )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>add( value:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>add( other:PropertyValue[] )-&gt;PropertyValue</tt>
-<br />
-method <tt>clear-&gt;PropertyValue</tt>
-<br />
-method <tt>clone-&gt;PropertyValue</tt>
-<br />
-method <tt>contains( key:String )-&gt;Logical</tt>
-<br />
-method <tt>count-&gt;Int32</tt>
-<br />
-method <tt>ensure_list( key:String )-&gt;PropertyList</tt>
-<br />
-method <tt>ensure_table( key:String )-&gt;PropertyTable</tt>
-<br />
-method <tt>first-&gt;PropertyValue</tt>
-<br />
-method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
-<br />
-method <tt>get( key:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>get_int32( index:Int32 )-&gt;Int32</tt>
-<br />
-method <tt>get_logical( index:Int32 )-&gt;Logical</tt>
-<br />
-method <tt>get_real64( index:Int32 )-&gt;Real64</tt>
-<br />
-method <tt>get_object( index:Int32 )-&gt;Object</tt>
-<br />
-method <tt>get_string( index:Int32 )-&gt;String</tt>
-<br />
-method <tt>get_list( index:Int32 )-&gt;PropertyList</tt>
-<br />
-method <tt>get_table( index:Int32 )-&gt;PropertyTable</tt>
-<br />
-method <tt>get_int32( key:String )-&gt;Int32</tt>
-<br />
-method <tt>get_list( key:String )-&gt;PropertyList</tt>
-<br />
-method <tt>get_logical( key:String )-&gt;Logical</tt>
-<br />
-method <tt>get_real64( key:String )-&gt;Real64</tt>
-<br />
-method <tt>get_object( key:String )-&gt;Object</tt>
-<br />
-method <tt>get_string( key:String )-&gt;String</tt>
-<br />
-method <tt>get_table( key:String )-&gt;PropertyTable</tt>
-<br />
-method <tt>is_collection-&gt;Logical</tt>
-<br />
-method <tt>is_complex-&gt;Logical</tt>
-<br />
-method <tt>is_int32-&gt;Logical</tt>
-<br />
-method <tt>is_list-&gt;Logical</tt>
-<br />
-method <tt>is_logical-&gt;Logical</tt>
-<br />
-method <tt>is_number-&gt;Logical</tt>
-<br />
-method <tt>is_object-&gt;Logical</tt>
-<br />
-method <tt>is_real64-&gt;Logical</tt>
-<br />
-method <tt>is_string-&gt;Logical</tt>
-<br />
-method <tt>is_table-&gt;Logical</tt>
-<br />
-method <tt>last-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-()-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator/( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator%( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator/( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator%( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>remove( value:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_at( index:Int32 )-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_first-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_last-&gt;PropertyValue</tt>
-<br />
-method <tt>save( file:File, formatted=false:Logical )-&gt;Logical</tt>
-<br />
-method <tt>set( index:Int32, value:Int32 )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( index:Int32, value:Logical )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( index:Int32, value:Real64 )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( index:Int32, value:Object )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( index:Int32, value:String )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( index:Int32, value:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>set( key:String, value:Int32 )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( key:String, value:Logical )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( key:String, value:Real64 )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( key:String, value:Object )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( key:String, value:String )-&gt;PropertyValue [macro]</tt>
-<br />
-method <tt>set( key:String, value:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>to-&gt;Int32</tt>
-<br />
-method <tt>to-&gt;Logical</tt>
-<br />
-method <tt>to-&gt;Real64</tt>
-<br />
-method <tt>to-&gt;Object</tt>
-<br />
-method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class Int32Property( value:Int32 ) : PropertyValue ===
-method <tt>is_int32-&gt;Logical</tt>
-<br />
-method <tt>is_number-&gt;Logical</tt>
-<br />
-method <tt>operator-()-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator/( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator%( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator/( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator%( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>to-&gt;Int32</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class LogicalProperty( value:Logical ) : PropertyValue ===
-global property <tt>true_value  = LogicalProperty( true )</tt>
-<br />
-global property <tt>false_value = LogicalProperty( false )</tt>
-<br />
-method <tt>is_logical-&gt;Logical</tt>
-<br />
-method <tt>to-&gt;Int32</tt>
-<br />
-method <tt>to-&gt;Logical</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class Real64Property( value:Real64 ) : PropertyValue ===
-method <tt>is_number-&gt;Logical</tt>
-<br />
-method <tt>is_real64-&gt;Logical</tt>
-<br />
-method <tt>operator-()-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator/( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator%( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator-( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator/( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator%( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>to-&gt;Int32</tt>
-<br />
-method <tt>to-&gt;Real64</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class ObjectProperty( value:Object ) : PropertyValue ===
-method <tt>is_object-&gt;Logical</tt>
-<br />
-method <tt>to-&gt;Object</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class StringProperty( value:String ) : PropertyValue ===
-global property <tt>empty_string = StringProperty( "" )</tt>
-<br />
-method <tt>is_string-&gt;Logical</tt>
-<br />
-method <tt>operator+( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator*( other:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:Real64 )-&gt;PropertyValue</tt>
-<br />
-method <tt>operator+( other:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>to-&gt;Character</tt>
-<br />
-method <tt>to-&gt;Int32</tt>
-<br />
-method <tt>to-&gt;Logical</tt>
-<br />
-method <tt>to-&gt;Real64</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-global method <tt>to_json( value:String, buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class PropertyList : PropertyValue ===
-property <tt>values : PropertyValue[]</tt>
-<br />
-method <tt>init</tt>
-<br />
-method <tt>init( initial_capacity:Int32 )</tt>
-<br />
-method <tt>init( values )</tt>
-<br />
-method <tt>clone-&gt;PropertyList</tt>
-<br />
-method <tt>add( value:PropertyValue )-&gt;PropertyList</tt>
-<br />
-method <tt>add( other:PropertyValue[] )-&gt;PropertyList</tt>
-<br />
-method <tt>clear-&gt;PropertyList</tt>
-<br />
-method <tt>count-&gt;Int32</tt>
-<br />
-method <tt>first-&gt;PropertyValue</tt>
-<br />
-method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
-<br />
-method <tt>is_collection-&gt;Logical</tt>
-<br />
-method <tt>is_list-&gt;Logical</tt>
-<br />
-method <tt>last-&gt;PropertyValue</tt>
-<br />
-method <tt>remove( value:PropertyValue )-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_at( index:Int32 )-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_first-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_last-&gt;PropertyValue</tt>
-<br />
-method <tt>set( index:Int32, new_value:PropertyValue )-&gt;this</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-global method <tt>load( file:File )-&gt;PropertyList</tt>
-<br />
-global method <tt>parse( json:String )-&gt;PropertyList</tt>
-<br />
-=== class PropertyTable : PropertyValue ===
-property <tt>values    : Table&lt;&lt;String,PropertyValue&gt;&gt;</tt>
-<br />
-method <tt>init</tt>
-<br />
-method <tt>init( values )</tt>
-<br />
-method <tt>clear-&gt;this</tt>
-<br />
-method <tt>clone-&gt;PropertyTable</tt>
-<br />
-method <tt>contains( key:String )-&gt;Logical</tt>
-<br />
-method <tt>count-&gt;Int32</tt>
-<br />
-method <tt>ensure_list( key:String )-&gt;PropertyList</tt>
-<br />
-method <tt>ensure_table( key:String )-&gt;PropertyTable</tt>
-<br />
-method <tt>get( index:Int32 )-&gt;PropertyValue</tt>
-<br />
-method <tt>get( key:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>is_collection-&gt;Logical</tt>
-<br />
-method <tt>is_table-&gt;Logical</tt>
-<br />
-method <tt>keys-&gt;String[] [macro]</tt>
-<br />
-method <tt>remove( key:String )-&gt;PropertyValue</tt>
-<br />
-method <tt>remove_at( index:Int32 )-&gt;PropertyValue</tt>
-<br />
-method <tt>set( key:String, new_value:PropertyValue )-&gt;this</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-global method <tt>load( file:File )-&gt;PropertyTable</tt>
-<br />
-global method <tt>parse( json:String )-&gt;PropertyTable</tt>
-<br />
 == Random.rogue ==
 === class Random [singleton] ===
 global method <tt>next_state( state:Int64 )-&gt;Int64 [macro]</tt>
@@ -2471,6 +2088,389 @@ method <tt>seek_end()-&gt;this</tt>
 method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
 method <tt>write( value:Byte )-&gt;this</tt>
+<br />
+== Value.rogue ==
+=== class Value ===
+global method <tt>create( value:Int32 )-&gt;Value</tt>
+<br />
+global method <tt>create( value:Logical )-&gt;Value</tt>
+<br />
+global method <tt>create( value:Real64 )-&gt;Value</tt>
+<br />
+global method <tt>create( value:Object )-&gt;Value</tt>
+<br />
+global method <tt>create( value:String )-&gt;Value</tt>
+<br />
+method <tt>add( value:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>add( value:Logical )-&gt;this [macro]</tt>
+<br />
+method <tt>add( value:Real64 )-&gt;this [macro]</tt>
+<br />
+method <tt>add( value:Object )-&gt;this [macro]</tt>
+<br />
+method <tt>add( value:String )-&gt;this [macro]</tt>
+<br />
+method <tt>add( value:Value )-&gt;this</tt>
+<br />
+method <tt>add( other:Value[] )-&gt;this</tt>
+<br />
+method <tt>clear-&gt;this</tt>
+<br />
+method <tt>clone-&gt;Value</tt>
+<br />
+method <tt>contains( key:String )-&gt;Logical</tt>
+<br />
+method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>ensure_list( key:String )-&gt;ValueList</tt>
+<br />
+method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
+<br />
+method <tt>first-&gt;Value</tt>
+<br />
+method <tt>get( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>get( key:String )-&gt;Value</tt>
+<br />
+method <tt>get_int32( index:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>get_logical( index:Int32 )-&gt;Logical</tt>
+<br />
+method <tt>get_real64( index:Int32 )-&gt;Real64</tt>
+<br />
+method <tt>get_object( index:Int32 )-&gt;Object</tt>
+<br />
+method <tt>get_string( index:Int32 )-&gt;String</tt>
+<br />
+method <tt>get_list( index:Int32 )-&gt;ValueList</tt>
+<br />
+method <tt>get_table( index:Int32 )-&gt;ValueTable</tt>
+<br />
+method <tt>get_int32( key:String )-&gt;Int32</tt>
+<br />
+method <tt>get_list( key:String )-&gt;ValueList</tt>
+<br />
+method <tt>get_logical( key:String )-&gt;Logical</tt>
+<br />
+method <tt>get_real64( key:String )-&gt;Real64</tt>
+<br />
+method <tt>get_object( key:String )-&gt;Object</tt>
+<br />
+method <tt>get_string( key:String )-&gt;String</tt>
+<br />
+method <tt>get_table( key:String )-&gt;ValueTable</tt>
+<br />
+method <tt>is_collection-&gt;Logical</tt>
+<br />
+method <tt>is_complex-&gt;Logical</tt>
+<br />
+method <tt>is_int32-&gt;Logical</tt>
+<br />
+method <tt>is_list-&gt;Logical</tt>
+<br />
+method <tt>is_logical-&gt;Logical</tt>
+<br />
+method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>is_object-&gt;Logical</tt>
+<br />
+method <tt>is_real64-&gt;Logical</tt>
+<br />
+method <tt>is_string-&gt;Logical</tt>
+<br />
+method <tt>is_table-&gt;Logical</tt>
+<br />
+method <tt>last-&gt;Value</tt>
+<br />
+method <tt>operator-()-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator-( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator/( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator%( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator-( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator/( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator%( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:String )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:String )-&gt;Value</tt>
+<br />
+method <tt>remove( value:Value )-&gt;Value</tt>
+<br />
+method <tt>remove_at( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>remove_first-&gt;Value</tt>
+<br />
+method <tt>remove_last-&gt;Value</tt>
+<br />
+method <tt>save( file:File, formatted=false:Logical )-&gt;Logical</tt>
+<br />
+method <tt>set( index:Int32, value:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>set( index:Int32, value:Logical )-&gt;this [macro]</tt>
+<br />
+method <tt>set( index:Int32, value:Real64 )-&gt;this [macro]</tt>
+<br />
+method <tt>set( index:Int32, value:Object )-&gt;this [macro]</tt>
+<br />
+method <tt>set( index:Int32, value:String )-&gt;this [macro]</tt>
+<br />
+method <tt>set( index:Int32, value:Value )-&gt;this</tt>
+<br />
+method <tt>set( key:String, value:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>set( key:String, value:Logical )-&gt;this [macro]</tt>
+<br />
+method <tt>set( key:String, value:Real64 )-&gt;this [macro]</tt>
+<br />
+method <tt>set( key:String, value:Object )-&gt;this [macro]</tt>
+<br />
+method <tt>set( key:String, value:String )-&gt;this [macro]</tt>
+<br />
+method <tt>set( key:String, value:Value )-&gt;this</tt>
+<br />
+method <tt>to-&gt;Int32</tt>
+<br />
+method <tt>to-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;Real64</tt>
+<br />
+method <tt>to-&gt;Object</tt>
+<br />
+method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class Int32Value( value:Int32 ) : Value ===
+method <tt>is_int32-&gt;Logical</tt>
+<br />
+method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>operator-()-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator-( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator/( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator%( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator-( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator/( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator%( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:String )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:String )-&gt;Value</tt>
+<br />
+method <tt>to-&gt;Int32</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class LogicalValue( value:Logical ) : Value ===
+global property <tt>true_value  = LogicalValue( true )</tt>
+<br />
+global property <tt>false_value = LogicalValue( false )</tt>
+<br />
+method <tt>is_logical-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;Int32</tt>
+<br />
+method <tt>to-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class Real64Value( value:Real64 ) : Value ===
+method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>is_real64-&gt;Logical</tt>
+<br />
+method <tt>operator-()-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator-( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator/( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator%( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator-( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator/( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator%( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:String )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:String )-&gt;Value</tt>
+<br />
+method <tt>to-&gt;Int32</tt>
+<br />
+method <tt>to-&gt;Real64</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class ObjectValue( value:Object ) : Value ===
+method <tt>is_object-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;Object</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class StringValue( value:String ) : Value ===
+global property <tt>empty_string = StringValue( "" )</tt>
+<br />
+method <tt>is_string-&gt;Logical</tt>
+<br />
+method <tt>operator+( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator*( other:Value )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:Real64 )-&gt;Value</tt>
+<br />
+method <tt>operator+( other:String )-&gt;Value</tt>
+<br />
+method <tt>to-&gt;Character</tt>
+<br />
+method <tt>to-&gt;Int32</tt>
+<br />
+method <tt>to-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;Real64</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+global method <tt>to_json( value:String, buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class ValueList : Value ===
+property <tt>values : Value[]</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>init( initial_capacity:Int32 )</tt>
+<br />
+method <tt>init( values )</tt>
+<br />
+method <tt>clone-&gt;ValueList</tt>
+<br />
+method <tt>add( value:Value )-&gt;this</tt>
+<br />
+method <tt>add( other:Value[] )-&gt;this</tt>
+<br />
+method <tt>clear-&gt;ValueList</tt>
+<br />
+method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>first-&gt;Value</tt>
+<br />
+method <tt>get( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>is_collection-&gt;Logical</tt>
+<br />
+method <tt>is_list-&gt;Logical</tt>
+<br />
+method <tt>last-&gt;Value</tt>
+<br />
+method <tt>remove( value:Value )-&gt;Value</tt>
+<br />
+method <tt>remove_at( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>remove_first-&gt;Value</tt>
+<br />
+method <tt>remove_last-&gt;Value</tt>
+<br />
+method <tt>set( index:Int32, new_value:Value )-&gt;Value</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+global method <tt>load( file:File )-&gt;ValueList</tt>
+<br />
+global method <tt>parse( json:String )-&gt;ValueList</tt>
+<br />
+=== class ValueTable : Value ===
+property <tt>values    : Table&lt;&lt;String,Value&gt;&gt;</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>init( values )</tt>
+<br />
+method <tt>clear-&gt;this</tt>
+<br />
+method <tt>clone-&gt;ValueTable</tt>
+<br />
+method <tt>contains( key:String )-&gt;Logical</tt>
+<br />
+method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>ensure_list( key:String )-&gt;ValueList</tt>
+<br />
+method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
+<br />
+method <tt>get( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>get( key:String )-&gt;Value</tt>
+<br />
+method <tt>is_collection-&gt;Logical</tt>
+<br />
+method <tt>is_table-&gt;Logical</tt>
+<br />
+method <tt>keys-&gt;String[] [macro]</tt>
+<br />
+method <tt>remove( key:String )-&gt;Value</tt>
+<br />
+method <tt>remove_at( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>set( key:String, new_value:Value )-&gt;this</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+global method <tt>load( file:File )-&gt;ValueTable</tt>
+<br />
+global method <tt>parse( json:String )-&gt;ValueTable</tt>
 <br />
 == WeakReference.rogue ==
 === class WeakReference [requisite] ===
