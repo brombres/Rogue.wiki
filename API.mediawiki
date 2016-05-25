@@ -141,24 +141,26 @@ method <tt>clear-&gt;BufferedDataWriter</tt>
 method <tt>write( list:Byte[] )-&gt;this</tt>
 <br />
 == Date.rogue ==
-=== class Date ===
-property <tt>timestamp : Real64</tt>
-<br />
-property <tt>year, month, day, hour, minute, second, millisecond : Int32</tt>
-<br />
-property <tt>is_relative : Logical</tt>
-<br />
-global method <tt>hms( hours:Int32, minutes:Int32, seconds:Int32, ms=0:Int32 )-&gt;Date</tt>
+=== class Date( timestamp=System.time:Real64 ) [compound] ===
+global method <tt>create( year:Int32, month:Int32, day:Int32, hour=0:Int32, minute=0:Int32, second=0:Int32, millisecond=0:Int32 )-&gt;Date</tt>
 <br />
 global method <tt>now-&gt;Date</tt>
 <br />
 global method <tt>ymd( year:Int32, month:Int32, day:Int32 )-&gt;Date</tt>
 <br />
-method <tt>init</tt>
+method <tt>year-&gt;Int32</tt>
 <br />
-method <tt>init( timestamp, is_relative=false )</tt>
+method <tt>day-&gt;Int32</tt>
 <br />
-method <tt>init( year, month, day, hour=0, minute=0, second=0, millisecond=0 )</tt>
+method <tt>hour-&gt;Int32</tt>
+<br />
+method <tt>millisecond-&gt;Int32</tt>
+<br />
+method <tt>minute-&gt;Int32</tt>
+<br />
+method <tt>month-&gt;Int32</tt>
+<br />
+method <tt>second-&gt;Int32</tt>
 <br />
 method <tt>hour12-&gt;Int32</tt>
 <br />
@@ -166,9 +168,11 @@ method <tt>is_am-&gt;Logical</tt>
 <br />
 method <tt>is_pm-&gt;Logical</tt>
 <br />
-method <tt>operator+( other:Date )-&gt;Date</tt>
+method <tt>operator+( other:TimeInterval )-&gt;Date</tt>
 <br />
-method <tt>operator-( other:Date )-&gt;Date</tt>
+method <tt>operator-( other:TimeInterval )-&gt;Date</tt>
+<br />
+method <tt>operator-( other:Date )-&gt;TimeInterval</tt>
 <br />
 method <tt>operator&lt;( other:Date )-&gt;Logical</tt>
 <br />
@@ -177,6 +181,29 @@ method <tt>operator==( other:Date )-&gt;Logical</tt>
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_string( &amp;ymd, &amp;hms, &amp;ms )-&gt;String</tt>
+<br />
+=== class TimeInterval( total_seconds:Real64 ) [compound] ===
+global method <tt>create( days=0:Int32, hours=0:Int32, minutes=0:Int32, seconds=0:Int32, milliseconds=0:Int32 )-&gt;TimeInterval</tt>
+<br />
+global method <tt>hms( hours:Int32, minutes:Int32, seconds:Int32, ms=0:Int32 )-&gt;TimeInterval</tt>
+<br />
+method <tt>days-&gt;Int32 [macro]</tt>
+<br />
+method <tt>hours-&gt;Int32 [macro]</tt>
+<br />
+method <tt>is_negative-&gt;Logical [macro]</tt>
+<br />
+method <tt>minutes-&gt;Int32 [macro]</tt>
+<br />
+method <tt>seconds-&gt;Int32 [macro]</tt>
+<br />
+method <tt>milliseconds-&gt;Int32 [macro]</tt>
+<br />
+method <tt>operator&lt;( other:TimeInterval )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:TimeInterval )-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;String</tt>
 <br />
 == Event.rogue ==
 === class Event ===
@@ -555,9 +582,9 @@ method <tt>discard( i1:Int32, n=1:Int32 )</tt>
 <br />
 method <tt>discard_from( index:Int32 )</tt>
 <br />
-method <tt>filter( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
+method <tt>filter( fn:Function($DataType)-&gt;Logical )-&gt;this [macro]</tt>
 <br />
-method <tt>filtered( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>filtered( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[] [macro]</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;$DataType [macro]</tt>
 <br />
@@ -568,6 +595,10 @@ method <tt>insert( value:$DataType, before_index=0:Int32 )-&gt;this</tt>
 method <tt>insert( other:$DataType[], before_index=0:Int32 )-&gt;this</tt>
 <br />
 method <tt>insertion_sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
+<br />
+method <tt>keep( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>keeping( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>last-&gt;$DataType</tt>
 <br />
@@ -942,15 +973,19 @@ global method <tt>create( value:Logical )-&gt;Real64</tt>
 <br />
 method <tt>abs-&gt;Real64</tt>
 <br />
-method <tt>integer_bits-&gt;Int64</tt>
-<br />
-method <tt>clamped( low:Real64, high:Real64 )-&gt;Real64</tt>
+method <tt>clamped( &amp;low=null:Real64?, &amp;high=null:Real64? )-&gt;Real64</tt>
 <br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
+method <tt>floor-&gt;Real64</tt>
+<br />
+method <tt>format( decimal_digits=null:Int32? )-&gt;String</tt>
+<br />
 method <tt>hash_code-&gt;Int32</tt>
+<br />
+method <tt>integer_bits-&gt;Int64</tt>
 <br />
 method <tt>is_finite-&gt;Logical</tt>
 <br />
@@ -963,6 +998,10 @@ method <tt>is_not_a_number-&gt;Logical</tt>
 method <tt>is_number-&gt;Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>or_larger( other:Real64 )-&gt;Real64</tt>
+<br />
+method <tt>or_smaller( other:Real64 )-&gt;Real64</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -991,13 +1030,17 @@ global method <tt>create( value:Logical )-&gt;Real32</tt>
 <br />
 method <tt>abs-&gt;Real32</tt>
 <br />
-method <tt>integer_bits-&gt;Int32</tt>
-<br />
-method <tt>clamped( low:Real32, high:Real32 )-&gt;Real32</tt>
+method <tt>clamped( &amp;low=null:Real32?, &amp;high=null:Real32? )-&gt;Real32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
+<br />
+method <tt>floor-&gt;Real32</tt>
+<br />
+method <tt>format( decimal_digits=null:Int32? )-&gt;String</tt>
+<br />
+method <tt>integer_bits-&gt;Int32</tt>
 <br />
 method <tt>is_finite-&gt;Logical</tt>
 <br />
@@ -1010,6 +1053,10 @@ method <tt>is_not_a_number-&gt;Logical</tt>
 method <tt>is_number-&gt;Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>or_larger( other:Real32 )-&gt;Real32</tt>
+<br />
+method <tt>or_smaller( other:Real32 )-&gt;Real32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1038,13 +1085,17 @@ method <tt>abs-&gt;Int64</tt>
 <br />
 method <tt>real_bits-&gt;Real64</tt>
 <br />
-method <tt>clamped( low:Int64, high:Int64 )-&gt;Int64</tt>
+method <tt>clamped( &amp;low=null:Int64?, &amp;high=null:Int64? )-&gt;Int64</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>or_larger( other:Int64 )-&gt;Int64</tt>
+<br />
+method <tt>or_smaller( other:Int64 )-&gt;Int64</tt>
 <br />
 method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuilder )-&gt;StringBuilder</tt>
 <br />
@@ -1083,13 +1134,17 @@ method <tt>abs-&gt;Int32</tt>
 <br />
 method <tt>real_bits-&gt;Real32</tt>
 <br />
-method <tt>clamped( low:Int32, high:Int32 )-&gt;Int32</tt>
+method <tt>clamped( &amp;low=null:Int32?, &amp;high=null:Int32? )-&gt;Int32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>or_larger( other:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>or_smaller( other:Int32 )-&gt;Int32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1124,7 +1179,7 @@ global method <tt>create( value:Byte )-&gt;Character</tt>
 <br />
 global method <tt>create( value:Logical )-&gt;Character</tt>
 <br />
-method <tt>clamped( low:Character, high:Character )-&gt;Character</tt>
+method <tt>clamped( &amp;low=null:Character?, &amp;high=null:Character? )-&gt;Character</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
@@ -1139,6 +1194,10 @@ method <tt>is_letter-&gt;Logical</tt>
 method <tt>is_number( base=10:Int32 )-&gt;Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>or_larger( other:Character )-&gt;Character</tt>
+<br />
+method <tt>or_smaller( other:Character )-&gt;Character</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1169,13 +1228,17 @@ global method <tt>create( value:Byte )-&gt;Byte</tt>
 <br />
 global method <tt>create( value:Logical )-&gt;Byte</tt>
 <br />
-method <tt>clamped( low:Byte, high:Byte )-&gt;Byte</tt>
+method <tt>clamped( &amp;low=null:Byte?, &amp;high=null:Byte? )-&gt;Byte</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>or_larger( other:Byte )-&gt;Byte</tt>
+<br />
+method <tt>or_smaller( other:Byte )-&gt;Byte</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1937,7 +2000,7 @@ method <tt>await_all( tasks:Task[] ) [task]</tt>
 <br />
 method <tt>update-&gt;Logical [requisite]</tt>
 <br />
-== Time.rogue ==
+== Timing.rogue ==
 === class Stopwatch ===
 property <tt>start_time = System.time: Real64</tt>
 <br />
@@ -2133,33 +2196,33 @@ method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
-method <tt>get_int32( index:Int32 )-&gt;Int32</tt>
+method <tt>int32( index:Int32 )-&gt;Int32</tt>
 <br />
-method <tt>get_logical( index:Int32 )-&gt;Logical</tt>
+method <tt>logical( index:Int32 )-&gt;Logical</tt>
 <br />
-method <tt>get_real64( index:Int32 )-&gt;Real64</tt>
+method <tt>real64( index:Int32 )-&gt;Real64</tt>
 <br />
-method <tt>get_object( index:Int32 )-&gt;Object</tt>
+method <tt>object( index:Int32 )-&gt;Object</tt>
 <br />
-method <tt>get_string( index:Int32 )-&gt;String</tt>
+method <tt>string( index:Int32 )-&gt;String</tt>
 <br />
-method <tt>get_list( index:Int32 )-&gt;ValueList</tt>
+method <tt>list( index:Int32 )-&gt;ValueList</tt>
 <br />
-method <tt>get_table( index:Int32 )-&gt;ValueTable</tt>
+method <tt>table( index:Int32 )-&gt;ValueTable</tt>
 <br />
-method <tt>get_int32( key:String )-&gt;Int32</tt>
+method <tt>int32( key:String )-&gt;Int32</tt>
 <br />
-method <tt>get_list( key:String )-&gt;ValueList</tt>
+method <tt>list( key:String )-&gt;ValueList</tt>
 <br />
-method <tt>get_logical( key:String )-&gt;Logical</tt>
+method <tt>logical( key:String )-&gt;Logical</tt>
 <br />
-method <tt>get_real64( key:String )-&gt;Real64</tt>
+method <tt>real64( key:String )-&gt;Real64</tt>
 <br />
-method <tt>get_object( key:String )-&gt;Object</tt>
+method <tt>object( key:String )-&gt;Object</tt>
 <br />
-method <tt>get_string( key:String )-&gt;String</tt>
+method <tt>string( key:String )-&gt;String</tt>
 <br />
-method <tt>get_table( key:String )-&gt;ValueTable</tt>
+method <tt>table( key:String )-&gt;ValueTable</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
