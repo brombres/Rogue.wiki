@@ -180,7 +180,7 @@ method <tt>operator==( other:Date )-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_string( &amp;ymd, &amp;hms, &amp;ms )-&gt;String</tt>
+method <tt>to-&gt;String( &amp;ymd, &amp;hms, &amp;ms, &amp;format=24:Int32 )</tt>
 <br />
 === class TimeInterval( total_seconds:Real64 ) [compound] ===
 global method <tt>create( days=0:Int32, hours=0:Int32, minutes=0:Int32, seconds=0:Int32, milliseconds=0:Int32 )-&gt;TimeInterval</tt>
@@ -554,15 +554,15 @@ method <tt>apply( fn:Function($DataType) )-&gt;this</tt>
 <br />
 method <tt>applying( fn:Function($DataType) )-&gt;$DataType[]</tt>
 <br />
-method <tt>clone-&gt;$DataType[]</tt>
+method <tt>cloned-&gt;$DataType[]</tt>
 <br />
-method <tt>add( value:$DataType )-&gt;$DataType[]</tt>
+method <tt>add( value:$DataType )-&gt;this</tt>
 <br />
-method <tt>add( other:$DataType[] )-&gt;$DataType[]</tt>
+method <tt>add( other:$DataType[] )-&gt;this</tt>
 <br />
 method <tt>capacity-&gt;Int32</tt>
 <br />
-method <tt>clear-&gt;$DataType[]</tt>
+method <tt>clear-&gt;this</tt>
 <br />
 method <tt>contains( value:$DataType )-&gt;Logical [macro]</tt>
 <br />
@@ -579,6 +579,8 @@ method <tt>from( i1:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 method <tt>from( i1:Int32, i2:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>discard( i1:Int32, n=1:Int32 )</tt>
+<br />
+method <tt>discard( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
 <br />
 method <tt>discard_from( index:Int32 )</tt>
 <br />
@@ -654,6 +656,10 @@ method <tt>sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this
 <br />
 method <tt>sorted( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
+method <tt>subset( i1:Int32 )-&gt;$DataType[]</tt>
+<br />
+method <tt>subset( i1:Int32, n:Int32 )-&gt;$DataType[]</tt>
+<br />
 method <tt>swap( i1:Int32, i2:Int32 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -725,7 +731,7 @@ method <tt>write( value:$DataType )-&gt;this</tt>
 === class ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt; : Table&lt;&lt;$KeyType,$ValueType[]&gt;&gt; ===
 method <tt>add( other:ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt; )-&gt;ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
-method <tt>clone-&gt;ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+method <tt>cloned-&gt;ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>contains( key:$KeyType )-&gt;Logical</tt>
 <br />
@@ -1009,7 +1015,7 @@ method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_power_of_2-&gt;Real64</tt>
+method <tt>to_power_of_two-&gt;Real64</tt>
 <br />
 method <tt>whole_digit_count-&gt;Int32</tt>
 <br />
@@ -1062,7 +1068,7 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>to-&gt;Object</tt>
 <br />
-method <tt>to_power_of_2-&gt;Real32</tt>
+method <tt>to_power_of_two-&gt;Real32</tt>
 <br />
 method <tt>whole_digit_count-&gt;Int32</tt>
 <br />
@@ -1105,6 +1111,8 @@ method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
+method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
+<br />
 method <tt>to_digit-&gt;Character [macro]</tt>
 <br />
 method <tt>to_binary_string( digits=64:Int32 )-&gt;String</tt>
@@ -1113,7 +1121,7 @@ method <tt>to_hex_string( digits=16:Int32 )-&gt;String</tt>
 <br />
 method <tt>to_octal_string( digits=22:Int32 )-&gt;String</tt>
 <br />
-method <tt>to_power_of_2-&gt;Int64</tt>
+method <tt>to_power_of_two-&gt;Int64</tt>
 <br />
 === class Int32 [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Int32</tt>
@@ -1154,6 +1162,8 @@ method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
+method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
+<br />
 method <tt>to_digit-&gt;Character</tt>
 <br />
 method <tt>to_binary_string( digits=32:Int32 )-&gt;String</tt>
@@ -1162,7 +1172,7 @@ method <tt>to_hex_string( digits=8:Int32 )-&gt;String</tt>
 <br />
 method <tt>to_octal_string( digits=11:Int32 )-&gt;String</tt>
 <br />
-method <tt>to_power_of_2-&gt;Int32</tt>
+method <tt>to_power_of_two-&gt;Int32</tt>
 <br />
 === class Character [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Character</tt>
@@ -1204,6 +1214,8 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
 <br />
 method <tt>to_binary_string( digits=16:Int32 )-&gt;String</tt>
 <br />
@@ -1247,6 +1259,8 @@ method <tt>signed-&gt;Int32</tt>
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
 <br />
 method <tt>to_binary_string( digits=8:Int32 )-&gt;String</tt>
 <br />
@@ -1491,7 +1505,7 @@ method <tt>remove (v : $T)</tt>
 <br />
 method <tt>remove_all (v : Set&lt;&lt;$T&gt;&gt;) -&gt; this</tt>
 <br />
-method <tt>clone -&gt; Set&lt;&lt;$T&gt;&gt;</tt>
+method <tt>cloned -&gt; Set&lt;&lt;$T&gt;&gt;</tt>
 <br />
 method <tt>count -&gt; Int32</tt>
 <br />
@@ -1702,7 +1716,7 @@ method <tt>to_uppercase-&gt;String</tt>
 <br />
 method <tt>to_utf8-&gt;Byte[] [macro]</tt>
 <br />
-method <tt>trimmed-&gt;String</tt>
+method <tt>trimmed( &amp;left=0:Int32, &amp;right=0:Int32 )-&gt;String</tt>
 <br />
 method <tt>up_to_first( ch:Character )-&gt;String</tt>
 <br />
@@ -1893,7 +1907,7 @@ method <tt>at( index:Int32 )-&gt;$ValueType</tt>
 <br />
 method <tt>clear</tt>
 <br />
-method <tt>clone-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+method <tt>cloned-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>contains( key:$KeyType )-&gt;Logical</tt>
 <br />
@@ -2180,7 +2194,7 @@ method <tt>add( other:Value[] )-&gt;this</tt>
 <br />
 method <tt>clear-&gt;this</tt>
 <br />
-method <tt>clone-&gt;Value</tt>
+method <tt>cloned-&gt;Value</tt>
 <br />
 method <tt>contains( key:String )-&gt;Logical</tt>
 <br />
@@ -2219,6 +2233,10 @@ method <tt>logical( key:String )-&gt;Logical</tt>
 method <tt>real64( key:String )-&gt;Real64</tt>
 <br />
 method <tt>object( key:String )-&gt;Object</tt>
+<br />
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>string( key:String )-&gt;String</tt>
 <br />
@@ -2273,6 +2291,8 @@ method <tt>operator+( other:String )-&gt;Value</tt>
 method <tt>operator*( other:String )-&gt;Value</tt>
 <br />
 method <tt>remove( value:Value )-&gt;Value</tt>
+<br />
+method <tt>remove( key:String )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -2454,7 +2474,7 @@ method <tt>init( initial_capacity:Int32 )</tt>
 <br />
 method <tt>init( values )</tt>
 <br />
-method <tt>clone-&gt;ValueList</tt>
+method <tt>cloned-&gt;ValueList</tt>
 <br />
 method <tt>add( value:Value )-&gt;this</tt>
 <br />
@@ -2484,6 +2504,10 @@ method <tt>remove_last-&gt;Value</tt>
 <br />
 method <tt>set( index:Int32, new_value:Value )-&gt;Value</tt>
 <br />
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;ValueList</tt>
+<br />
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
@@ -2501,7 +2525,7 @@ method <tt>init( values )</tt>
 <br />
 method <tt>clear-&gt;this</tt>
 <br />
-method <tt>clone-&gt;ValueTable</tt>
+method <tt>cloned-&gt;ValueTable</tt>
 <br />
 method <tt>contains( key:String )-&gt;Logical</tt>
 <br />
