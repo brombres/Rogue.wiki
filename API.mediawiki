@@ -18,7 +18,7 @@ method <tt>to-&gt;$DataType [special]</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == Console.rogue ==
-=== class Console : PrintWriterAspect&lt;&lt;Console,output_buffer&gt;&gt; [singleton] ===
+=== class Console : PrintWriterAspect&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
 property <tt>output_buffer = StringBuilder()</tt>
@@ -183,9 +183,9 @@ method <tt>to-&gt;String</tt>
 method <tt>to-&gt;String( &amp;ymd, &amp;hms, &amp;ms, &amp;format=24:Int32 )</tt>
 <br />
 === class TimeInterval( total_seconds:Real64 ) [compound] ===
-global method <tt>create( days=0:Int32, hours=0:Int32, minutes=0:Int32, seconds=0:Int32, milliseconds=0:Int32 )-&gt;TimeInterval</tt>
+global method <tt>create( flag=true:Logical, days=0:Real64, hours=0:Real64, minutes=0:Real64, seconds=0:Real64, milliseconds=0:Real64 )-&gt;TimeInterval</tt>
 <br />
-global method <tt>hms( hours:Int32, minutes:Int32, seconds:Int32, ms=0:Int32 )-&gt;TimeInterval</tt>
+global method <tt>hms( hours:Real64, minutes:Real64, seconds:Real64, ms=0:Real64 )-&gt;TimeInterval</tt>
 <br />
 method <tt>days-&gt;Int32 [macro]</tt>
 <br />
@@ -265,17 +265,19 @@ method <tt>init( index:Int32, limit:Int32 )</tt>
 === class IOError : Error; ===
 == File.rogue ==
 === class FileOptions( flags=0:Int32 ) [compound] ===
-method <tt>absolute_filepaths-&gt;FileOptions [macro]</tt>
+method <tt>absolute-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>ignore_hidden-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>ignoring_hidden-&gt;Logical [macro]</tt>
 <br />
-method <tt>including_both-&gt;Logical</tt>
+method <tt>is_files_and_folders-&gt;Logical</tt>
 <br />
-method <tt>including_files-&gt;Logical</tt>
+method <tt>is_files-&gt;Logical</tt>
 <br />
-method <tt>including_folders-&gt;Logical</tt>
+method <tt>is_folders-&gt;Logical</tt>
+<br />
+method <tt>is_absolute-&gt;Logical [macro]</tt>
 <br />
 method <tt>files-&gt;FileOptions [macro]</tt>
 <br />
@@ -296,8 +298,6 @@ method <tt>recursive-&gt;FileOptions [macro]</tt>
 method <tt>showing_hidden-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>shows_hidden-&gt;Logical [macro]</tt>
-<br />
-method <tt>uses_absolute_filepaths-&gt;Logical [macro]</tt>
 <br />
 === class File ===
 global method <tt>absolute_filepath( filepath:String )-&gt;String</tt>
@@ -320,7 +320,7 @@ global method <tt>filename( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>is_folder( filepath:String )-&gt;Logical [requisite]</tt>
 <br />
-global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute_filepaths )-&gt;String[]</tt>
+global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute )-&gt;String[]</tt>
 <br />
 global method <tt>listing( folder:String, options:FileOptions )-&gt;String[]</tt>
 <br />
@@ -358,7 +358,7 @@ method <tt>character_writer-&gt;CharacterToUTF8ByteWriter [macro]</tt>
 <br />
 method <tt>create_folder-&gt;Logical [macro]</tt>
 <br />
-method <tt>ends_with_separator-&gt;Logical</tt>
+method <tt>ends_with_separator-&gt;Logical [macro]</tt>
 <br />
 method <tt>ensure_ends_with_separator-&gt;this</tt>
 <br />
@@ -370,7 +370,7 @@ method <tt>filename-&gt;String</tt>
 <br />
 method <tt>is_folder-&gt;Logical [macro]</tt>
 <br />
-method <tt>listing( &amp;ignore_hidden, &amp;recursive, &amp;absolute_filepaths )-&gt;String[] [macro]</tt>
+method <tt>listing( &amp;ignore_hidden, &amp;recursive, &amp;absolute )-&gt;String[] [macro]</tt>
 <br />
 method <tt>listing( options:FileOptions )-&gt;String[] [macro]</tt>
 <br />
@@ -453,7 +453,7 @@ method <tt>seek_end()-&gt;this</tt>
 method <tt>write( ch:Byte )-&gt;this</tt>
 <br />
 == Global.rogue ==
-=== class Global : PrintWriterAspect&lt;&lt;Global,global_output_buffer&gt;&gt; [requisite singleton] ===
+=== class Global : PrintWriterAspect&lt;&lt;global_output_buffer&gt;&gt; [requisite singleton] ===
 property <tt>standard_output = Console : PrintWriter</tt>
 <br />
 property <tt>global_output_buffer      = StringBuilder()</tt>
@@ -578,11 +578,11 @@ method <tt>from( i1:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>from( i1:Int32, i2:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
-method <tt>discard( i1:Int32, n=1:Int32 )</tt>
+method <tt>discard( i1:Int32, n=1:Int32 )-&gt;this</tt>
 <br />
 method <tt>discard( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
 <br />
-method <tt>discard_from( index:Int32 )</tt>
+method <tt>discard_from( index:Int32 )-&gt;this</tt>
 <br />
 method <tt>filter( fn:Function($DataType)-&gt;Logical )-&gt;this [macro]</tt>
 <br />
@@ -981,6 +981,8 @@ method <tt>abs-&gt;Real64</tt>
 <br />
 method <tt>clamped( &amp;low=null:Real64?, &amp;high=null:Real64? )-&gt;Real64</tt>
 <br />
+method <tt>clamped( &amp;low=null:Int32?, &amp;high=null:Int32? )-&gt;Real64</tt>
+<br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
@@ -1038,6 +1040,8 @@ method <tt>abs-&gt;Real32</tt>
 <br />
 method <tt>clamped( &amp;low=null:Real32?, &amp;high=null:Real32? )-&gt;Real32</tt>
 <br />
+method <tt>clamped( &amp;low=null:Int32?, &amp;high=null:Int32? )-&gt;Real32</tt>
+<br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
@@ -1067,6 +1071,8 @@ method <tt>or_smaller( other:Real32 )-&gt;Real32</tt>
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>to-&gt;Object</tt>
+<br />
+method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_power_of_two-&gt;Real32</tt>
 <br />
@@ -1293,90 +1299,98 @@ method <tt>to-&gt;String</tt>
 <br />
 == PrintWriter.rogue ==
 === class PrintWriter [aspect] ===
-method <tt>flush-&gt;PrintWriter                         [abstract]</tt>
+method <tt>flush-&gt;this                                         [abstract]</tt>
 <br />
-method <tt>print( value:Byte )-&gt;PrintWriter           [abstract]</tt>
+method <tt>print( value:Byte )-&gt;this                           [abstract]</tt>
 <br />
-method <tt>print( value:Character )-&gt;PrintWriter      [abstract]</tt>
+method <tt>print( value:Character )-&gt;this                      [abstract]</tt>
 <br />
-method <tt>print( value:Int32 )-&gt;PrintWriter          [abstract]</tt>
+method <tt>print( value:Int32 )-&gt;this                          [abstract]</tt>
 <br />
-method <tt>print( value:Logical )-&gt;PrintWriter        [abstract]</tt>
+method <tt>print( value:Logical )-&gt;this                        [abstract]</tt>
 <br />
-method <tt>print( value:Int64 )-&gt;PrintWriter          [abstract]</tt>
+method <tt>print( value:Int64 )-&gt;this                          [abstract]</tt>
 <br />
-method <tt>print( value:Object )-&gt;PrintWriter         [abstract]</tt>
+method <tt>print( value:Object )-&gt;this                         [abstract]</tt>
 <br />
-method <tt>print( value:Real64 )-&gt;PrintWriter         [abstract]</tt>
+method <tt>print( value:Real64 )-&gt;this                         [abstract]</tt>
 <br />
-method <tt>print( value:Real32 )-&gt;PrintWriter         [abstract]</tt>
+method <tt>print( value:Real64, decimal_places:Int32 )-&gt;this   [abstract]</tt>
 <br />
-method <tt>print( value:String )-&gt;PrintWriter         [abstract]</tt>
+method <tt>print( value:Real32 )-&gt;this                         [abstract]</tt>
 <br />
-method <tt>println-&gt;PrintWriter                       [abstract]</tt>
+method <tt>print( value:String )-&gt;this                         [abstract]</tt>
 <br />
-method <tt>println( value:Byte )-&gt;PrintWriter         [abstract]</tt>
+method <tt>println-&gt;this                                       [abstract]</tt>
 <br />
-method <tt>println( value:Character )-&gt;PrintWriter    [abstract]</tt>
+method <tt>println( value:Byte )-&gt;this                         [abstract]</tt>
 <br />
-method <tt>println( value:Int32 )-&gt;PrintWriter        [abstract]</tt>
+method <tt>println( value:Character )-&gt;this                    [abstract]</tt>
 <br />
-method <tt>println( value:Logical )-&gt;PrintWriter      [abstract]</tt>
+method <tt>println( value:Int32 )-&gt;this                        [abstract]</tt>
 <br />
-method <tt>println( value:Int64 )-&gt;PrintWriter        [abstract]</tt>
+method <tt>println( value:Logical )-&gt;this                      [abstract]</tt>
 <br />
-method <tt>println( value:Real64 )-&gt;PrintWriter       [abstract]</tt>
+method <tt>println( value:Int64 )-&gt;this                        [abstract]</tt>
 <br />
-method <tt>println( value:Real32 )-&gt;PrintWriter       [abstract]</tt>
+method <tt>println( value:Real64 )-&gt;this                       [abstract]</tt>
 <br />
-method <tt>println( value:Object )-&gt;PrintWriter       [abstract]</tt>
+method <tt>println( value:Real64, decimal_places:Int32 )-&gt;this [abstract]</tt>
 <br />
-method <tt>println( value:String )-&gt;PrintWriter       [abstract]</tt>
+method <tt>println( value:Real32 )-&gt;this                       [abstract]</tt>
 <br />
-method <tt>write( buffer:StringBuilder )-&gt;PrintWriter [abstract]</tt>
+method <tt>println( value:Object )-&gt;this                       [abstract]</tt>
 <br />
-=== class PrintWriterAspect&lt;&lt;$WriterType,$buffer&gt;&gt; : PrintWriter [aspect] ===
-method <tt>flush-&gt;$WriterType</tt>
+method <tt>println( value:String )-&gt;this                       [abstract]</tt>
 <br />
-method <tt>print( value:Byte )-&gt;$WriterType</tt>
+method <tt>write( buffer:StringBuilder )-&gt;this                 [abstract]</tt>
 <br />
-method <tt>print( value:Character )-&gt;$WriterType</tt>
+=== class PrintWriterAspect&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
+method <tt>flush-&gt;this</tt>
 <br />
-method <tt>print( value:Int32 )-&gt;$WriterType</tt>
+method <tt>print( value:Byte )-&gt;this</tt>
 <br />
-method <tt>print( value:Logical )-&gt;$WriterType</tt>
+method <tt>print( value:Character )-&gt;this</tt>
 <br />
-method <tt>print( value:Int64 )-&gt;$WriterType</tt>
+method <tt>print( value:Int32 )-&gt;this</tt>
 <br />
-method <tt>print( value:Object )-&gt;$WriterType</tt>
+method <tt>print( value:Logical )-&gt;this</tt>
 <br />
-method <tt>print( value:Real64 )-&gt;$WriterType</tt>
+method <tt>print( value:Int64 )-&gt;this</tt>
 <br />
-method <tt>print( value:Real32 )-&gt;$WriterType</tt>
+method <tt>print( value:Real64, decimal_places:Int32 )-&gt;this</tt>
 <br />
-method <tt>print( value:String )-&gt;$WriterType</tt>
+method <tt>print( value:Object )-&gt;this</tt>
 <br />
-method <tt>println-&gt;$WriterType</tt>
+method <tt>print( value:Real64 )-&gt;this</tt>
 <br />
-method <tt>println( value:Byte )-&gt;$WriterType</tt>
+method <tt>print( value:Real32 )-&gt;this</tt>
 <br />
-method <tt>println( value:Character )-&gt;$WriterType</tt>
+method <tt>print( value:String )-&gt;this</tt>
 <br />
-method <tt>println( value:Int32 )-&gt;$WriterType</tt>
+method <tt>println-&gt;this</tt>
 <br />
-method <tt>println( value:Logical )-&gt;$WriterType</tt>
+method <tt>println( value:Byte )-&gt;this</tt>
 <br />
-method <tt>println( value:Int64 )-&gt;$WriterType</tt>
+method <tt>println( value:Character )-&gt;this</tt>
 <br />
-method <tt>println( value:Real64 )-&gt;$WriterType</tt>
+method <tt>println( value:Int32 )-&gt;this</tt>
 <br />
-method <tt>println( value:Real32 )-&gt;$WriterType</tt>
+method <tt>println( value:Logical )-&gt;this</tt>
 <br />
-method <tt>println( value:Object )-&gt;$WriterType</tt>
+method <tt>println( value:Int64 )-&gt;this</tt>
 <br />
-method <tt>println( value:String )-&gt;$WriterType</tt>
+method <tt>println( value:Real64 )-&gt;this</tt>
 <br />
-method <tt>write( buffer:StringBuilder )-&gt;$WriterType [abstract]</tt>
+method <tt>println( value:Real64, decimal_places:Int32 )-&gt;this</tt>
+<br />
+method <tt>println( value:Real32 )-&gt;this</tt>
+<br />
+method <tt>println( value:Object )-&gt;this</tt>
+<br />
+method <tt>println( value:String )-&gt;this</tt>
+<br />
+method <tt>write( buffer:StringBuilder )-&gt;this [abstract]</tt>
 <br />
 == Random.rogue ==
 === class Random [singleton] ===
@@ -2018,15 +2032,25 @@ method <tt>update-&gt;Logical [requisite]</tt>
 === class Stopwatch ===
 property <tt>start_time = System.time: Real64</tt>
 <br />
-method <tt>add( delta_time:Real64 )-&gt;this</tt>
-<br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
 method <tt>restart-&gt;this</tt>
 <br />
-method <tt>subtract( delta_time:Real64 )-&gt;this</tt>
+method <tt>operator+( delta_time:Real64 )-&gt;this</tt>
+<br />
+method <tt>operator-( delta_time:Real64 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+global property <tt>stopwatches : StringTable&lt;&lt;Stopwatch&gt;&gt;</tt>
+<br />
+global method <tt>finish( key:String )</tt>
+<br />
+global method <tt>get( key:String )-&gt;Stopwatch</tt>
+<br />
+global method <tt>remove( key:String )-&gt;Stopwatch</tt>
+<br />
+global method <tt>start( key:String )-&gt;Stopwatch</tt>
 <br />
 === class Timer ===
 property <tt>duration                 : Real64</tt>
@@ -2035,17 +2059,17 @@ property <tt>start_time = System.time : Real64</tt>
 <br />
 method <tt>init( duration )</tt>
 <br />
-method <tt>add( delta_time:Real64 )-&gt;this</tt>
-<br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
 method <tt>is_expired-&gt;Logical</tt>
 <br />
+method <tt>operator+( delta_time:Real64 )-&gt;this</tt>
+<br />
+method <tt>operator-( delta_time:Real64 )-&gt;this</tt>
+<br />
 method <tt>remaining-&gt;Real64</tt>
 <br />
 method <tt>restart-&gt;this</tt>
-<br />
-method <tt>subtract( delta_time:Real64 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
