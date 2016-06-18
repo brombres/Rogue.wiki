@@ -388,6 +388,8 @@ method <tt>save( data:String )-&gt;Logical [macro]</tt>
 <br />
 method <tt>size-&gt;Int32 [macro]</tt>
 <br />
+method <tt>timestamp-&gt;Real64 [macro]</tt>
+<br />
 method <tt>writer-&gt;FileWriter [macro]</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -490,9 +492,9 @@ global method <tt>parse_table( json:String )-&gt;ValueTable</tt>
 <br />
 global method <tt>parse_value( reader:ParseReader )-&gt;Value</tt>
 <br />
-global method <tt>parse_table( reader:ParseReader )-&gt;ValueTable</tt>
+global method <tt>parse_table( reader:ParseReader )-&gt;Value</tt>
 <br />
-global method <tt>parse_list( reader:ParseReader )-&gt;ValueList</tt>
+global method <tt>parse_list( reader:ParseReader )-&gt;Value</tt>
 <br />
 global method <tt>parse_string( reader:ParseReader )-&gt;String</tt>
 <br />
@@ -2122,9 +2124,9 @@ property <tt>property_type_index : Int32</tt>
 <br />
 method <tt>init( property_name_index, property_type_index )</tt>
 <br />
-method <tt>property_name-&gt;String</tt>
+method <tt>name-&gt;String</tt>
 <br />
-method <tt>property_type_info-&gt;TypeInfo</tt>
+method <tt>type-&gt;TypeInfo</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -2202,6 +2204,8 @@ global method <tt>create( value:Object )-&gt;Value</tt>
 <br />
 global method <tt>create( value:String )-&gt;Value</tt>
 <br />
+global method <tt>operator?( value:Value )-&gt;Logical</tt>
+<br />
 method <tt>add( value:Int32 )-&gt;this [macro]</tt>
 <br />
 method <tt>add( value:Logical )-&gt;this [macro]</tt>
@@ -2220,7 +2224,9 @@ method <tt>clear-&gt;this</tt>
 <br />
 method <tt>cloned-&gt;Value</tt>
 <br />
-method <tt>contains( key:String )-&gt;Logical</tt>
+method <tt>contains( table_key_or_list_value:String )-&gt;Logical</tt>
+<br />
+method <tt>contains( table_key_or_list_value:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
@@ -2235,6 +2241,30 @@ method <tt>get( index:Int32 )-&gt;Value</tt>
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
 method <tt>int32( index:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>is_collection-&gt;Logical</tt>
+<br />
+method <tt>is_complex-&gt;Logical</tt>
+<br />
+method <tt>is_int32-&gt;Logical</tt>
+<br />
+method <tt>is_list-&gt;Logical</tt>
+<br />
+method <tt>is_logical-&gt;Logical</tt>
+<br />
+method <tt>is_null-&gt;Logical</tt>
+<br />
+method <tt>is_non_null-&gt;Logical</tt>
+<br />
+method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>is_object-&gt;Logical</tt>
+<br />
+method <tt>is_real64-&gt;Logical</tt>
+<br />
+method <tt>is_string-&gt;Logical</tt>
+<br />
+method <tt>is_table-&gt;Logical</tt>
 <br />
 method <tt>logical( index:Int32 )-&gt;Logical</tt>
 <br />
@@ -2258,6 +2288,8 @@ method <tt>real64( key:String )-&gt;Real64</tt>
 <br />
 method <tt>object( key:String )-&gt;Object</tt>
 <br />
+method <tt>object&lt;&lt;$OfType&gt;&gt;( key_or_index:Value )-&gt;$OfType</tt>
+<br />
 method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
 <br />
 method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;Value</tt>
@@ -2266,27 +2298,11 @@ method <tt>string( key:String )-&gt;String</tt>
 <br />
 method <tt>table( key:String )-&gt;ValueTable</tt>
 <br />
-method <tt>is_collection-&gt;Logical</tt>
-<br />
-method <tt>is_complex-&gt;Logical</tt>
-<br />
-method <tt>is_int32-&gt;Logical</tt>
-<br />
-method <tt>is_list-&gt;Logical</tt>
-<br />
-method <tt>is_logical-&gt;Logical</tt>
-<br />
-method <tt>is_number-&gt;Logical</tt>
-<br />
-method <tt>is_object-&gt;Logical</tt>
-<br />
-method <tt>is_real64-&gt;Logical</tt>
-<br />
-method <tt>is_string-&gt;Logical</tt>
-<br />
-method <tt>is_table-&gt;Logical</tt>
-<br />
 method <tt>last-&gt;Value</tt>
+<br />
+method <tt>operator==( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
 <br />
 method <tt>operator-()-&gt;Value</tt>
 <br />
@@ -2362,10 +2378,29 @@ method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
+=== class NullValue : Value [singleton] ===
+method <tt>is_non_null-&gt;Logical</tt>
+<br />
+method <tt>is_null-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>to-&gt;Int32</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
 === class Int32Value( value:Int32 ) : Value ===
 method <tt>is_int32-&gt;Logical</tt>
 <br />
 method <tt>is_number-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
 <br />
 method <tt>operator-()-&gt;Value</tt>
 <br />
@@ -2419,6 +2454,10 @@ method <tt>is_number-&gt;Logical</tt>
 <br />
 method <tt>is_real64-&gt;Logical</tt>
 <br />
+method <tt>operator==( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
+<br />
 method <tt>operator-()-&gt;Value</tt>
 <br />
 method <tt>operator+( other:Value )-&gt;Value</tt>
@@ -2467,6 +2506,10 @@ global property <tt>empty_string = StringValue( "" )</tt>
 <br />
 method <tt>is_string-&gt;Logical</tt>
 <br />
+method <tt>operator==( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
+<br />
 method <tt>operator+( other:Value )-&gt;Value</tt>
 <br />
 method <tt>operator*( other:Value )-&gt;Value</tt>
@@ -2505,6 +2548,10 @@ method <tt>add( value:Value )-&gt;this</tt>
 method <tt>add( other:Value[] )-&gt;this</tt>
 <br />
 method <tt>clear-&gt;ValueList</tt>
+<br />
+method <tt>contains( value:String )-&gt;Logical</tt>
+<br />
+method <tt>contains( value:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
@@ -2552,6 +2599,8 @@ method <tt>clear-&gt;this</tt>
 method <tt>cloned-&gt;ValueTable</tt>
 <br />
 method <tt>contains( key:String )-&gt;Logical</tt>
+<br />
+method <tt>contains( key:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
