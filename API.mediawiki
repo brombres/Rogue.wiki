@@ -2240,8 +2240,6 @@ method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
-method <tt>int32( index:Int32 )-&gt;Int32</tt>
-<br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
 method <tt>is_complex-&gt;Logical</tt>
@@ -2265,38 +2263,6 @@ method <tt>is_real64-&gt;Logical</tt>
 method <tt>is_string-&gt;Logical</tt>
 <br />
 method <tt>is_table-&gt;Logical</tt>
-<br />
-method <tt>logical( index:Int32 )-&gt;Logical</tt>
-<br />
-method <tt>real64( index:Int32 )-&gt;Real64</tt>
-<br />
-method <tt>object( index:Int32 )-&gt;Object</tt>
-<br />
-method <tt>string( index:Int32 )-&gt;String</tt>
-<br />
-method <tt>list( index:Int32 )-&gt;ValueList</tt>
-<br />
-method <tt>table( index:Int32 )-&gt;ValueTable</tt>
-<br />
-method <tt>int32( key:String )-&gt;Int32</tt>
-<br />
-method <tt>list( key:String )-&gt;ValueList</tt>
-<br />
-method <tt>logical( key:String )-&gt;Logical</tt>
-<br />
-method <tt>real64( key:String )-&gt;Real64</tt>
-<br />
-method <tt>object( key:String )-&gt;Object</tt>
-<br />
-method <tt>object&lt;&lt;$OfType&gt;&gt;( key_or_index:Value )-&gt;$OfType</tt>
-<br />
-method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
-<br />
-method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;Value</tt>
-<br />
-method <tt>string( key:String )-&gt;String</tt>
-<br />
-method <tt>table( key:String )-&gt;ValueTable</tt>
 <br />
 method <tt>last-&gt;Value</tt>
 <br />
@@ -2366,6 +2332,10 @@ method <tt>set( key:String, value:String )-&gt;this [macro]</tt>
 <br />
 method <tt>set( key:String, value:Value )-&gt;this</tt>
 <br />
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;Value</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;Logical</tt>
@@ -2373,6 +2343,12 @@ method <tt>to-&gt;Logical</tt>
 method <tt>to-&gt;Real64</tt>
 <br />
 method <tt>to-&gt;Object</tt>
+<br />
+method <tt>to-&gt;ValueList</tt>
+<br />
+method <tt>to-&gt;ValueTable</tt>
+<br />
+method <tt>to&lt;&lt;$AsType&gt;&gt;()-&gt;$AsType [macro]</tt>
 <br />
 method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
 <br />
