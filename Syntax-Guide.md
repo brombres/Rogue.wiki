@@ -1,6 +1,11 @@
 ### Preprocessor
 - [[Comments]]
-- [[Directives]]
+- Directives
+    - [[$define]]
+    - [[$if/$elseIf/$else/$endIf]]
+    - [[$include]]
+    - [[$includeNativeHeader]]
+    - [[$includeNativeCode]]
 
 ### Data Types
 -  [[Primitives]], [[Objects]], and [[Built-In Types]]
