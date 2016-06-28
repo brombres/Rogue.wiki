@@ -11,6 +11,7 @@
 
 ### Type Definitions
 - Classes
+    - [[DEPENDENCIES]]
     - [[ENUMERATE]]
     - [[DEFINITIONS]]
     - [[SETTINGS]]
@@ -19,6 +20,12 @@
     - [[METHODS]]
 - [[Inline Initializers]]
 - [[Getters and Setters]]
+- [[Dependency-Level Statements]]
+    - [[includeNativeCode]]
+    - [[includeNativeHeader]]
+    - [[nativeCode]]
+    - [[nativeHeader]]
+    - [[requisite]]
 
 ### Statements
 - Control Structures
