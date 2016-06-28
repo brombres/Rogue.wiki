@@ -1,9 +1,13 @@
-### [[Data Types]]
+### Preprocessor
+- [[Comments]]
+- [[Directives]]
+
+### Data Types
 -  [[Primitives]], [[Objects]], and [[Built-In Types]]
 -  [[Literal Values]]
 
-### [[Type Definitions]]
-- [[Classes]]
+### Type Definitions
+- Classes
     - [[ENUMERATE]]
     - [[DEFINITIONS]]
     - [[SETTINGS]]
@@ -13,9 +17,9 @@
 - [[Inline Initializers]]
 - [[Getters and Setters]]
 
-### [[Statements]]
-- [[Control Structures]]
-    - [[Conditionals]]
+### Statements
+- Control Structures
+    - Conditionals
         - [[contingent]]
         - [[select]]
 
