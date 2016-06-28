@@ -17,7 +17,7 @@ There are four different ways to write literal strings:
 **See also:** [[Formatted Strings]]
 
 ## Literal Reals
-    2.54, 0.0, -3e10, 3.2E-2, pi
+    2.54, 0.0, -3e10, 3.2E-2, pi, infinity, NaN
 
 ## Literal Integers
     -5, 0, 22
