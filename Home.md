@@ -3,7 +3,7 @@
 ### [[API]]
 
 [Below is Under Construction]
-### [[Syntax Guide]]
+### [[Language Reference]]
 
 ### Index
 Term                     | Description
