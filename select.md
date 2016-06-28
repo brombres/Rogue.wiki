@@ -1,14 +1,14 @@
 ## Syntax
 
-    select{ conditional_value || conditional_value ... || [others:]default_value }
-    select( expression ) { match_value || match_value ... || [others:]default_value }
+    select{ <conditional value> || <conditional value> ... || [others:]<default value> }
+    select( <expression> ) { <match value> || <match value> ... || [others:]<default value> }
 
 where
 
 Command             | Description
 --------------------|------------
-`conditional_value` | `condition:value` or `value` (equivalent to `value:value` for most types and `value.exists:value.value` for optional types such as `Int32?`)
-`match_value`       | `matching_value:result_value` or `value` (equivalent to `value:value`)
+`<conditional value>` | `<condition>:<value>` or `<value>` (equivalent to `<value>:<value>` for most types and `<value>.exists:<value>.value` for optional types such as `Int32?`)
+`<match value>`       | `<matching value>:<result value>` or `<value>` (equivalent to `<value>:<value>`)
 
 ## Description
 
