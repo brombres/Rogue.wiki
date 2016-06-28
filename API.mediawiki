@@ -18,10 +18,20 @@ method <tt>to-&gt;$DataType [special]</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == Console.rogue ==
-=== class Console : PrintWriterAspect&lt;&lt;output_buffer&gt;&gt; [singleton] ===
+=== class Console : Reader&lt;&lt;Byte&gt;&gt;, PrintWriterAspect&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
-property <tt>output_buffer = StringBuilder()</tt>
+property <tt>output_buffer   = StringBuilder()</tt>
+<br />
+property <tt>input_buffer    = StringBuilder()</tt>
+<br />
+property <tt>next_input_byte : Int32?</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>read-&gt;Byte</tt>
+<br />
+method <tt>read_line-&gt;String</tt>
 <br />
 method <tt>write( characters:Character[] )-&gt;this</tt>
 <br />
@@ -1881,6 +1891,8 @@ method <tt>scan_work_bytes-&gt;Real64</tt>
 method <tt>set( index:Int32, ch:Character )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>write( byte:Byte )-&gt;this</tt>
 <br />
 == System.rogue ==
 === class System [requisite] ===
