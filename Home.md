@@ -11,11 +11,11 @@ Term                     | Description
 boolean                  | See [Logical](Primitives)
 [Byte](Primitives)       | A single unsigned byte primitive
 [Character](Primitives)  | A 32-bit Unicode character
- [[[$define]|$define]]    | A preprocessor directive similar to `#define` in C/C++
+[[$define]]             | A preprocessor directive similar to `#define` in C/C++
 double                   | See [Real64](Primitives)
 float                    | See [Real32](Primitives)
- [[[$if/$elseIf/$else/$endIf]|$if/$elseIf/$else/$endIf]] | A preprocessor control structure used for conditional compilation
- [[[$include]|$include]]  | A preprocessor directive used to compile additional source files
+[[$if/$elseIf/$else/$endIf]] | A preprocessor control structure used for conditional compilation
+[[$include]]             | A preprocessor directive used to compile additional source files
 [Int32](Primitives)      | A 32-bit signed integer AKA "int"
 [Int64](Primitives)      | A 64-bit signed integer AKA "long"
 [Logical](Primitives)    | A true/false value AKA "boolean"
