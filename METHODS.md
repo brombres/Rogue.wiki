@@ -1,4 +1,4 @@
-### Syntax
+## Syntax
     method method_name
       # A "nil method" with no parameters and no return value.
       # Empty parens "()" are optional.
