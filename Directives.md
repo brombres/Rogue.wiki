@@ -2,6 +2,6 @@ Directives are evaluated as source code is being tokenized.  Their meaning and e
 
 Rogue's three directives are:
 
-- [[[$define]|$define]]
-- [[[$if/$elseIf/$else/$endIf]|$if/$elseIf/$else/$endIf]]
-- [[[$include]|$include]]
+- [[$define]]
+- [[$if/$elseIf/$else/$endIf]]
+- [[$include]]
