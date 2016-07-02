@@ -1,4 +1,4 @@
-Directives are evaluated as source code is being tokenized.  Their meaning and execution is independent of any regular statements and structural syntax such as class definitions, although their execution often affects the regular code that is then parsed and compiled.
+Directives are evaluated as source code is being tokenized.  Their meaning and execution is independent of any regular statements and structural syntax (such as class definitions), although their execution often affects the regular code that is then parsed and compiled.
 
 Rogue's three directives are:
 
