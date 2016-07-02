@@ -1,4 +1,4 @@
-**Syntax**
+##Syntax
 
     contingent
       # any mix of statements along with:
@@ -11,7 +11,7 @@
       # statements
     endContingent
 
-**Example**
+##Example
 
     # Print prime numbers between 1 and 100
     forEach (n in 1..100)
