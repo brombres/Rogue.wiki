@@ -1,9 +1,9 @@
 ### Preprocessor
 - [[Comments]]
 - [[Directives]]
-    - [[[$define]|$define]]
-    - [[[$if/$elseIf/$else/$endIf]|$if/$elseIf/$else/$endIf]]
-    - [[[$include]|$include]]
+    - [[$define]]
+    - [[$if/$elseIf/$else/$endIf]]
+    - [[$include]]
 
 ### Data Types
 -  [[Primitives]], [[Objects]], and [[Built-In Types]]
