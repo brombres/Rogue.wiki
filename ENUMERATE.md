@@ -1,11 +1,11 @@
-### Description
+## Description
 An "ENUMERATE" section of a type definition assigns sequential integers to each listed identifier starting at zero.  The sequence of assigned integers may be explicitly reset by assigning a literal value.
 
-### Syntax
+## Syntax
     ENUMERATE
       name [[=] value]
 
-### Example
+## Example
     class HexNumber
       ENUMERATE
         ZERO
@@ -19,5 +19,5 @@ An "ENUMERATE" section of a type definition assigns sequential integers to each 
     println HexNumber.A     # 10
     println HexNumber.B     # 11
 
-### Notes
+## Notes
 The ENUMERATE section uses the [[DEFINITIONS]] system internally.
