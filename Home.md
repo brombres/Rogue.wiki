@@ -1,11 +1,14 @@
-## Rogue Language Documentation
+# Rogue Language Documentation
 
-### [[API]]
+## API
+The [Application Programming Interface](API) is currently a comprehensive but uncommented list of classes and methods in the Rogue Standard Library.
 
-[Below is Under Construction]
-### [[Language Reference]]
+## Language Reference (Under Construction)
+The Rogue [[Language Reference]] is a syntax guide listing Rogue's various keywords and operators.
 
-### Index
+## Index (Under Construction)
+This index provides a quick way to find more information on a keyword or operator.
+
 Term                     | Description
 -------------------------|------------------------------------------
 boolean                  | See [Logical](Primitives)
