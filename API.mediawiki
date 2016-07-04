@@ -636,7 +636,7 @@ method <tt>random-&gt;$DataType</tt>
 <br />
 method <tt>reader-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
-method <tt>rebuilder-&gt;ListRebuilder&lt;&lt;$DataType&gt;&gt;</tt>
+method <tt>rebuilder-&gt;ListRewriter&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>reduced&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;$ToType )-&gt;$ToType</tt>
 <br />
@@ -655,6 +655,8 @@ method <tt>remove_last-&gt;$DataType</tt>
 method <tt>reverse-&gt;this</tt>
 <br />
 method <tt>reverse( i1:Int32, i2:Int32 )-&gt;this</tt>
+<br />
+method <tt>rewriter-&gt;ListRewriter&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>set( index:Int32, new_value:$DataType ) [macro]</tt>
 <br />
@@ -720,7 +722,7 @@ method <tt>write( value:$DataType )-&gt;this</tt>
 <br />
 method <tt>joined( separator="\n":String )-&gt;String</tt>
 <br />
-=== class ListRebuilder&lt;&lt;$DataType&gt;&gt; ===
+=== class ListRewriter&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list        : $DataType[]</tt>
 <br />
 property <tt>read_index  : Int32</tt>
@@ -838,6 +840,14 @@ method <tt>operator%( other:Degrees )-&gt;Degrees [macro]</tt>
 <br />
 method <tt>operator^( other:Degrees )-&gt;Degrees [macro]</tt>
 <br />
+method <tt>operator==( other_value:Real64 )-&gt;Logical [macro]</tt>
+<br />
+method <tt>operator&lt;( other_value:Real64 )-&gt;Logical [macro]</tt>
+<br />
+method <tt>operator==( other:Degrees )-&gt;Logical [macro]</tt>
+<br />
+method <tt>operator&lt;( other:Degrees )-&gt;Logical [macro]</tt>
+<br />
 method <tt>sin-&gt;Real64 [macro]</tt>
 <br />
 method <tt>tan-&gt;Real64 [macro]</tt>
@@ -878,6 +888,14 @@ method <tt>operator/( other:Radians )-&gt;Radians [macro]</tt>
 method <tt>operator%( other:Radians )-&gt;Radians [macro]</tt>
 <br />
 method <tt>operator^( other:Radians )-&gt;Radians [macro]</tt>
+<br />
+method <tt>operator==( other_value:Real64 )-&gt;Logical [macro]</tt>
+<br />
+method <tt>operator&lt;( other_value:Real64 )-&gt;Logical [macro]</tt>
+<br />
+method <tt>operator==( other:Radians )-&gt;Logical [macro]</tt>
+<br />
+method <tt>operator&lt;( other:Radians )-&gt;Logical [macro]</tt>
 <br />
 method <tt>sin-&gt;Real64 [macro]</tt>
 <br />
@@ -921,6 +939,66 @@ method <tt>to-&gt;String</tt>
 global method <tt>create-&gt;$DataType?</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Real32?</tt>
+<br />
+method <tt>to-&gt;Int64?</tt>
+<br />
+method <tt>to-&gt;Int32?</tt>
+<br />
+method <tt>to-&gt;Character?</tt>
+<br />
+method <tt>to-&gt;Byte?</tt>
+<br />
+method <tt>to-&gt;Real64?</tt>
+<br />
+method <tt>to-&gt;Int64?</tt>
+<br />
+method <tt>to-&gt;Int32?</tt>
+<br />
+method <tt>to-&gt;Character?</tt>
+<br />
+method <tt>to-&gt;Byte?</tt>
+<br />
+method <tt>to-&gt;Real64?</tt>
+<br />
+method <tt>to-&gt;Real32?</tt>
+<br />
+method <tt>to-&gt;Int32?</tt>
+<br />
+method <tt>to-&gt;Character?</tt>
+<br />
+method <tt>to-&gt;Byte?</tt>
+<br />
+method <tt>to-&gt;Real64?</tt>
+<br />
+method <tt>to-&gt;Real32?</tt>
+<br />
+method <tt>to-&gt;Int64?</tt>
+<br />
+method <tt>to-&gt;Character?</tt>
+<br />
+method <tt>to-&gt;Byte?</tt>
+<br />
+method <tt>to-&gt;Real64?</tt>
+<br />
+method <tt>to-&gt;Real32?</tt>
+<br />
+method <tt>to-&gt;Int64?</tt>
+<br />
+method <tt>to-&gt;Int32?</tt>
+<br />
+method <tt>to-&gt;Byte?</tt>
+<br />
+method <tt>to-&gt;Real64?</tt>
+<br />
+method <tt>to-&gt;Real32?</tt>
+<br />
+method <tt>to-&gt;Int64?</tt>
+<br />
+method <tt>to-&gt;Int32?</tt>
+<br />
+method <tt>to-&gt;Character?</tt>
 <br />
 == ParseReader.rogue ==
 === class ParseReader : Reader&lt;&lt;Character&gt;&gt; ===
@@ -993,8 +1071,6 @@ method <tt>abs-&gt;Real64</tt>
 <br />
 method <tt>clamped( &amp;low=null:Real64?, &amp;high=null:Real64? )-&gt;Real64</tt>
 <br />
-method <tt>clamped( &amp;low=null:Int32?, &amp;high=null:Int32? )-&gt;Real64</tt>
-<br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
@@ -1051,8 +1127,6 @@ global method <tt>create( value:Logical )-&gt;Real32</tt>
 method <tt>abs-&gt;Real32</tt>
 <br />
 method <tt>clamped( &amp;low=null:Real32?, &amp;high=null:Real32? )-&gt;Real32</tt>
-<br />
-method <tt>clamped( &amp;low=null:Int32?, &amp;high=null:Int32? )-&gt;Real32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
