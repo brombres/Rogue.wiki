@@ -18,7 +18,7 @@
     - [[ROUTINES]]
     - [[PROPERTIES]]
     - [[METHODS]]
-- [[Inline Initializers]]
+- [[Parameter Properties]]
 - [[Getters and Setters]]
 - [[Dependency-Level Statements]]
     - [[includeNativeCode]]
