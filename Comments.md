@@ -1,5 +1,7 @@
 ## Syntax
 
-    # <single line comment>
+    # Single line comment
 
-    #{ <multi line comment> }#
+    #{ Multi-line
+    comment> }#
+
