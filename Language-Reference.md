@@ -20,6 +20,7 @@
     - [[METHODS]]
 - [[Parameter Properties]]
 - [[Getters and Setters]]
+- [[Extended Instances]]
 - [[Dependency-Level Statements]]
     - [[includeNativeCode]]
     - [[includeNativeHeader]]
