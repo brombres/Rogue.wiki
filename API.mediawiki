@@ -255,7 +255,11 @@ property <tt>stack_trace = StackTrace(1)</tt>
 <br />
 method <tt>init( message )</tt>
 <br />
+method <tt>init</tt>
+<br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>format-&gt;String</tt>
 <br />
 === class Error : Exception; ===
 === class AssertionError : Error ===
@@ -1265,6 +1269,10 @@ method <tt>to_hex_string( digits=8:Int32 )-&gt;String</tt>
 method <tt>to_octal_string( digits=11:Int32 )-&gt;String</tt>
 <br />
 method <tt>to_power_of_two-&gt;Int32</tt>
+<br />
+method <tt>maximum-&gt;Int32 [macro]</tt>
+<br />
+method <tt>minimum-&gt;Int32 [macro]</tt>
 <br />
 === class Character [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Character</tt>
