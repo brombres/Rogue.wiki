@@ -215,38 +215,6 @@ method <tt>operator==( other:TimeInterval )-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-== Event.rogue ==
-=== class Event ===
-property <tt>type : String</tt>
-<br />
-property <tt>id   : Int32</tt>
-<br />
-method <tt>init( type, id=EventManager.create_event_id )</tt>
-<br />
-=== class EventManager [singleton] ===
-property <tt>event_id_counter = 0</tt>
-<br />
-method <tt>create_event_id-&gt;Int32</tt>
-<br />
-method <tt>dispatch_events</tt>
-<br />
-=== class SystemEventQueue ===
-global method <tt>begin_reading</tt>
-<br />
-global method <tt>has_another-&gt;Logical</tt>
-<br />
-global method <tt>read_byte-&gt;Byte</tt>
-<br />
-global method <tt>read_character-&gt;Character</tt>
-<br />
-global method <tt>read_integer-&gt;Int32</tt>
-<br />
-global method <tt>read_logical-&gt;Logical</tt>
-<br />
-global method <tt>read_real-&gt;Real64</tt>
-<br />
-global method <tt>read_string-&gt;String</tt>
-<br />
 == Exception.rogue ==
 === class Exception [requisite] ===
 property <tt>message     : String</tt>
@@ -909,6 +877,7 @@ method <tt>to-&gt;String</tt>
 <br />
 method <tt>to-&gt;Degrees [macro]</tt>
 <br />
+== NativeCode.rogue ==
 == Object.rogue ==
 === class Object [native] ===
 method <tt>init_object</tt>
