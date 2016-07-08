@@ -1,15 +1,15 @@
-### Preprocessor
+## Preprocessor
 - [[Comments]]
 - [[Directives]]
     - [[$define]]
     - [[$if/$elseIf/$else/$endIf]]
     - [[$include]]
 
-### Data Types
+## Data Types
 -  [[Primitives]], [[Objects]], and [[Built-In Types]]
 -  [[Literal Values]]
 
-### Type Definitions
+## Type Definitions
 - Classes
     - [[DEPENDENCIES]]
     - [[ENUMERATE]]
@@ -28,7 +28,11 @@
     - [[nativeHeader]]
     - [[requisite]]
 
-### Statements
+## Methods
+- [[Named Arguments]]
+- [[Flag Parameters]]
+
+## Statements
 - Control Structures
     - Conditionals
         - [[contingent]]
