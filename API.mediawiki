@@ -1669,6 +1669,8 @@ method <tt>byte_count-&gt;Int32 [macro]</tt>
 <br />
 method <tt>capitalized-&gt;String</tt>
 <br />
+method <tt>clipped( &amp;left=0:Int32, &amp;right=0:Int32 )-&gt;String</tt>
+<br />
 method <tt>consolidated-&gt;String</tt>
 <br />
 method <tt>contains( ch:Character )-&gt;Logical</tt>
@@ -1793,7 +1795,7 @@ method <tt>to_uppercase-&gt;String</tt>
 <br />
 method <tt>to_utf8-&gt;Byte[] [macro]</tt>
 <br />
-method <tt>trimmed( &amp;left=0:Int32, &amp;right=0:Int32 )-&gt;String</tt>
+method <tt>trimmed-&gt;String</tt>
 <br />
 method <tt>up_to_first( ch:Character )-&gt;String</tt>
 <br />
