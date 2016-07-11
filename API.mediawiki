@@ -221,13 +221,13 @@ property <tt>message     : String</tt>
 <br />
 property <tt>stack_trace = StackTrace(1)</tt>
 <br />
-method <tt>init( message )</tt>
+method <tt>init( message ) [requisite]</tt>
 <br />
-method <tt>init</tt>
+method <tt>init [requisite]</tt>
 <br />
-method <tt>to-&gt;String</tt>
+method <tt>to-&gt;String [requisite]</tt>
 <br />
-method <tt>format-&gt;String</tt>
+method <tt>format-&gt;String [requisite]</tt>
 <br />
 === class Error : Exception; ===
 === class AssertionError : Error ===
@@ -1585,6 +1585,8 @@ method <tt>remove_all (v : Set&lt;&lt;$T&gt;&gt;) -&gt; this</tt>
 method <tt>cloned -&gt; Set&lt;&lt;$T&gt;&gt;</tt>
 <br />
 method <tt>count -&gt; Int32</tt>
+<br />
+method <tt>is_empty -&gt; Logical</tt>
 <br />
 method <tt>as_array -&gt; $T[]</tt>
 <br />
