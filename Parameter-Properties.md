@@ -26,7 +26,7 @@
     
 
 ### Description
-A class definition can have a **parameter properties** immediately following the class name.  The parameter properties are a list of inherited property names (without type declarations) and new property names (with type declarations).  This syntax implicitly creates an `init()` method with listed property arguments.
+A class definition can have a **parameter properties** immediately following the class name.  The parameter properties are a list of inherited property names (without type declarations) and new property names (with type declarations).  This syntax implicitly creates an `init()` method with the same signature that automatically stores its parameters in the corresponding properties.
 
 ### Notes
 1.  Additional `PROPERTIES` and overloaded `init()` methods can be defined normally.
