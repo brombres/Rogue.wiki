@@ -1044,15 +1044,19 @@ global method <tt>create( value:Logical )-&gt;Real64</tt>
 <br />
 method <tt>abs-&gt;Real64</tt>
 <br />
+method <tt>ceiling-&gt;Real64 [macro]</tt>
+<br />
 method <tt>clamped( &amp;low=null:Real64?, &amp;high=null:Real64? )-&gt;Real64</tt>
 <br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
-method <tt>floor-&gt;Real64</tt>
+method <tt>floor-&gt;Real64 [macro]</tt>
 <br />
 method <tt>format( decimal_digits=null:Int32? )-&gt;String</tt>
+<br />
+method <tt>fractional_part-&gt;Real64</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
@@ -1084,6 +1088,8 @@ method <tt>to_power_of_two-&gt;Real64</tt>
 <br />
 method <tt>whole_digit_count-&gt;Int32</tt>
 <br />
+method <tt>whole_part-&gt;Real64</tt>
+<br />
 === class Real32 [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Real32</tt>
 <br />
@@ -1101,15 +1107,19 @@ global method <tt>create( value:Logical )-&gt;Real32</tt>
 <br />
 method <tt>abs-&gt;Real32</tt>
 <br />
+method <tt>ceiling-&gt;Real32 [macro]</tt>
+<br />
 method <tt>clamped( &amp;low=null:Real32?, &amp;high=null:Real32? )-&gt;Real32</tt>
 <br />
 method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>decimal_digit_count-&gt;Int32</tt>
 <br />
-method <tt>floor-&gt;Real32</tt>
+method <tt>floor-&gt;Real32 [macro]</tt>
 <br />
 method <tt>format( decimal_digits=null:Int32? )-&gt;String</tt>
+<br />
+method <tt>fractional_part-&gt;Real32</tt>
 <br />
 method <tt>integer_bits-&gt;Int32</tt>
 <br />
@@ -1138,6 +1148,8 @@ method <tt>to-&gt;String</tt>
 method <tt>to_power_of_two-&gt;Real32</tt>
 <br />
 method <tt>whole_digit_count-&gt;Int32</tt>
+<br />
+method <tt>whole_part-&gt;Real32</tt>
 <br />
 === class Int64 [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Int64</tt>
@@ -2263,8 +2275,6 @@ method <tt>write( value:Byte )-&gt;this</tt>
 <br />
 == Value.rogue ==
 === class Value ===
-global method <tt>create( value:Int32 )-&gt;Value</tt>
-<br />
 global method <tt>create( value:Logical )-&gt;Value</tt>
 <br />
 global method <tt>create( value:Real64 )-&gt;Value</tt>
@@ -2431,47 +2441,6 @@ method <tt>is_null-&gt;Logical</tt>
 method <tt>operator==( other:Value )-&gt;Logical</tt>
 <br />
 method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
-<br />
-method <tt>to-&gt;Int32</tt>
-<br />
-method <tt>to-&gt;String</tt>
-<br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
-<br />
-=== class Int32Value( value:Int32 ) : Value ===
-method <tt>is_int32-&gt;Logical</tt>
-<br />
-method <tt>is_number-&gt;Logical</tt>
-<br />
-method <tt>operator==( other:Value )-&gt;Logical</tt>
-<br />
-method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
-<br />
-method <tt>operator-()-&gt;Value</tt>
-<br />
-method <tt>operator+( other:Value )-&gt;Value</tt>
-<br />
-method <tt>operator-( other:Value )-&gt;Value</tt>
-<br />
-method <tt>operator*( other:Value )-&gt;Value</tt>
-<br />
-method <tt>operator/( other:Value )-&gt;Value</tt>
-<br />
-method <tt>operator%( other:Value )-&gt;Value</tt>
-<br />
-method <tt>operator+( other:Real64 )-&gt;Value</tt>
-<br />
-method <tt>operator-( other:Real64 )-&gt;Value</tt>
-<br />
-method <tt>operator*( other:Real64 )-&gt;Value</tt>
-<br />
-method <tt>operator/( other:Real64 )-&gt;Value</tt>
-<br />
-method <tt>operator%( other:Real64 )-&gt;Value</tt>
-<br />
-method <tt>operator+( other:String )-&gt;Value</tt>
-<br />
-method <tt>operator*( other:String )-&gt;Value</tt>
 <br />
 method <tt>to-&gt;Int32</tt>
 <br />
