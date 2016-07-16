@@ -29,6 +29,8 @@ property <tt>next_input_byte : Int32?</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
+method <tt>peek-&gt;Byte</tt>
+<br />
 method <tt>read-&gt;Byte</tt>
 <br />
 method <tt>read_line-&gt;String</tt>
