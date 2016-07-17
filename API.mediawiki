@@ -227,6 +227,8 @@ method <tt>init( message ) [requisite]</tt>
 <br />
 method <tt>init [requisite]</tt>
 <br />
+method <tt>display [requisite]</tt>
+<br />
 method <tt>to-&gt;String [requisite]</tt>
 <br />
 method <tt>format-&gt;String [requisite]</tt>
@@ -1080,6 +1082,8 @@ method <tt>or_smaller( other:Real64 )-&gt;Real64</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
+method <tt>sign-&gt;Real64</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1141,6 +1145,8 @@ method <tt>or_smaller( other:Real32 )-&gt;Real32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
+method <tt>sign-&gt;Real32</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1185,6 +1191,8 @@ method <tt>or_smaller( other:Int64 )-&gt;Int64</tt>
 method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuilder )-&gt;StringBuilder</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>sign-&gt;Int64</tt>
 <br />
 method <tt>to-&gt;Object</tt>
 <br />
@@ -1256,6 +1264,8 @@ method <tt>to_power_of_two-&gt;Int32</tt>
 method <tt>maximum-&gt;Int32 [macro]</tt>
 <br />
 method <tt>minimum-&gt;Int32 [macro]</tt>
+<br />
+method <tt>sign-&gt;Int32</tt>
 <br />
 === class Character [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Character</tt>
@@ -1609,6 +1619,9 @@ method <tt>to -&gt; String</tt>
 method <tt>print_to( buffer:StringBuilder ) -&gt; StringBuilder</tt>
 <br />
 == Sort.rogue ==
+=== class BubbleSort&lt;&lt;$DataType&gt;&gt; ===
+global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+<br />
 === class InsertionSort&lt;&lt;$DataType&gt;&gt; ===
 global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
