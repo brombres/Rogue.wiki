@@ -554,6 +554,8 @@ method <tt>clear-&gt;this</tt>
 <br />
 method <tt>contains( value:$DataType )-&gt;Logical [macro]</tt>
 <br />
+method <tt>count( fn:Function($DataType)-&gt;Logical )-&gt;Int32</tt>
+<br />
 method <tt>ensure_capacity( desired_capacity:Int32 )-&gt;this</tt>
 <br />
 method <tt>expand_to_count( minimum_count:Int32 )-&gt;this</tt>
