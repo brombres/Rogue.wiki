@@ -18,7 +18,7 @@ method <tt>to-&gt;$DataType [special]</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == Console.rogue ==
-=== class Console : Reader&lt;&lt;Byte&gt;&gt;, PrintWriterAspect&lt;&lt;output_buffer&gt;&gt; [singleton] ===
+=== class Console : Reader&lt;&lt;Byte&gt;&gt;, PrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
 property <tt>output_buffer   = StringBuilder()</tt>
@@ -326,6 +326,8 @@ global method <tt>save( filepath:String, data:Byte[] )-&gt;Logical</tt>
 <br />
 global method <tt>save( filepath:String, data:String )-&gt;Logical</tt>
 <br />
+global method <tt>save( filepath:String, data:StringBuilder )-&gt;Logical</tt>
+<br />
 global method <tt>size( filepath:String )-&gt;Int32</tt>
 <br />
 global method <tt>timestamp( filepath:String )-&gt;Real64</tt>
@@ -372,6 +374,8 @@ method <tt>save( data:Byte[] )-&gt;Logical [macro]</tt>
 <br />
 method <tt>save( data:String )-&gt;Logical [macro]</tt>
 <br />
+method <tt>save( data:StringBuilder )-&gt;Logical [macro]</tt>
+<br />
 method <tt>size-&gt;Int32 [macro]</tt>
 <br />
 method <tt>timestamp-&gt;Real64 [macro]</tt>
@@ -394,6 +398,8 @@ property <tt>buffer          = Byte[](1024)</tt>
 property <tt>native "FILE* fp;"</tt>
 <br />
 method <tt>init( _filepath:String )</tt>
+<br />
+method <tt>clean_up</tt>
 <br />
 method <tt>close-&gt;this</tt>
 <br />
@@ -424,6 +430,8 @@ property <tt>native "FILE* fp;"</tt>
 <br />
 method <tt>init( _filepath:String )</tt>
 <br />
+method <tt>clean_up</tt>
+<br />
 method <tt>close-&gt;this</tt>
 <br />
 method <tt>flush-&gt;this</tt>
@@ -440,8 +448,14 @@ method <tt>seek_end()-&gt;this</tt>
 <br />
 method <tt>write( ch:Byte )-&gt;this</tt>
 <br />
+method <tt>write( bytes:Byte[] )-&gt;this</tt>
+<br />
+method <tt>write( data:String )-&gt;this</tt>
+<br />
+method <tt>write( builder:StringBuilder )-&gt;this</tt>
+<br />
 == Global.rogue ==
-=== class Global : PrintWriterAspect&lt;&lt;global_output_buffer&gt;&gt; [requisite singleton] ===
+=== class Global : PrintWriter&lt;&lt;global_output_buffer&gt;&gt; [requisite singleton] ===
 property <tt>standard_output = Console : PrintWriter</tt>
 <br />
 property <tt>global_output_buffer      = StringBuilder()</tt>
@@ -1388,6 +1402,8 @@ method <tt>to-&gt;String</tt>
 <br />
 == PrintWriter.rogue ==
 === class PrintWriter [aspect] ===
+global method <tt>create( writer:Writer&lt;&lt;Byte&gt;&gt; )-&gt;PrintWriter</tt>
+<br />
 method <tt>flush-&gt;this                                         [abstract]</tt>
 <br />
 method <tt>print( value:Byte )-&gt;this                           [abstract]</tt>
@@ -1434,7 +1450,7 @@ method <tt>println( value:String )-&gt;this                       [abstract]</tt
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;this                 [abstract]</tt>
 <br />
-=== class PrintWriterAspect&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
+=== class PrintWriter&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
 method <tt>flush-&gt;this</tt>
 <br />
 method <tt>print( value:Byte )-&gt;this</tt>
@@ -1480,6 +1496,15 @@ method <tt>println( value:Object )-&gt;this</tt>
 method <tt>println( value:String )-&gt;this</tt>
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;this [abstract]</tt>
+<br />
+=== class PrintWriterAdapter : PrintWriter&lt;&lt;buffer&gt;&gt; ===
+property <tt>output : Writer&lt;&lt;Byte&gt;&gt;</tt>
+<br />
+property <tt>buffer = StringBuilder()</tt>
+<br />
+method <tt>init( output )</tt>
+<br />
+method <tt>write( _buffer:StringBuilder )-&gt;this</tt>
 <br />
 == Random.rogue ==
 === class Random [singleton] ===
