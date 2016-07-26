@@ -25,6 +25,7 @@ Operator        | Description
 `[...]`         | Element access - example: `list[index])` is shorthand for `list.get(index)` or `.set(index,value)`
 `//`            | Literal string identifier element access - `table//key` is shorthand for `table["key"]`
 `->`            | Conversion operation - `x->Type` converts between primitive types or calls the``to->Type` method of `x` if `x` is an object
+`=>`            | Expression callback - see **Object Construction Operators** below.
 `as`            | Reinterpretation - `x as String` produces a String reference to object `x` or `null` if `x` is not an instance of a String
 `-`             | Negate (unary)
 `not`           | Logical Not (unary)
@@ -58,7 +59,7 @@ Operator        | Description
 `..<`           | `low..<limit [step s]` creates a `RangeUpToLessThan` object or iteration
 `downTo`        | `high downTo low [step -s]` creates a `RangeDownTo` object or iteration
 
-## Object Instantiation Operators
+## Object Construction Operators
 Syntax           | Description
 -----------------|-------------
 TypeName(args)   | Constructor call - calls the global (AKA static) create method `TypeName.create(args)->TypeName` if it exists, otherwise creates a new `TypeName` object and calls its initializer method `init(args)` which implicitly returns the object
