@@ -33,8 +33,8 @@
 - [[Flag Parameters]]
 
 ## Statements
+- [[Operators]]
 - Control Structures
     - Conditionals
         - [[contingent]]
         - [[select]]
-
