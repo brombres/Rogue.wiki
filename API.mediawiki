@@ -2194,6 +2194,8 @@ method <tt>remaining-&gt;Real64</tt>
 <br />
 method <tt>restart-&gt;this</tt>
 <br />
+method <tt>restart( duration )-&gt;this</tt>
+<br />
 method <tt>to-&gt;String</tt>
 <br />
 == TypeInfo.rogue ==
