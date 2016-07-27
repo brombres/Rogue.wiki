@@ -14,8 +14,8 @@
     - [[DEPENDENCIES]]
     - [[ENUMERATE]]
     - [[DEFINITIONS]]
-    - [[SETTINGS]]
-    - [[ROUTINES]]
+    - [[GLOBAL PROPERTIES]]
+    - [[GLOBAL METHODS]]
     - [[PROPERTIES]]
     - [[METHODS]]
 - [[Parameter Properties]]
@@ -29,8 +29,10 @@
     - [[requisite]]
 
 ## Methods
+- [[Routines]]
 - [[Named Arguments]]
 - [[Flag Parameters]]
+
 
 ## Statements
 - [[Operators]]
