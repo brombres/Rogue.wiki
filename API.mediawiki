@@ -2389,7 +2389,43 @@ method <tt>last-&gt;Value</tt>
 <br />
 method <tt>operator==( other:Value )-&gt;Logical</tt>
 <br />
+method <tt>operator==( other:Byte )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Character )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Int64 )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Int32 )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Logical )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Real64 )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Real32 )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:Object )-&gt;Logical</tt>
+<br />
+method <tt>operator==( other:String )-&gt;Logical</tt>
+<br />
 method <tt>operator&lt;( other:Value )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Byte )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Character )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Int64 )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Int32 )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Logical )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Real64 )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Real32 )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:Object )-&gt;Logical</tt>
+<br />
+method <tt>operator&lt;( other:String )-&gt;Logical</tt>
 <br />
 method <tt>operator-()-&gt;Value</tt>
 <br />
