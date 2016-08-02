@@ -471,14 +471,44 @@ method <tt>on_exit( fn:Function() )</tt>
 method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
 == Introspection.rogue ==
-=== class CompoundIntrospection [aspect] ===
+=== class Introspector ===
+property <tt>address : Int64</tt>
+<br />
+property <tt>info    : TypeInfo</tt>
+<br />
+method <tt>init( object:Object )</tt>
+<br />
+method <tt>init( address, info )</tt>
+<br />
+method <tt>get( name:String )-&gt;Value</tt>
+<br />
+method <tt>set( name:String, new_value:Value )-&gt;this</tt>
+<br />
+method <tt>set( new_value:Value )-&gt;this</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
+<br />
+=== class ValueTypeIntrospector&lt;&lt;$ValueType&gt;&gt; : Introspector ===
+property <tt>context : $ValueType</tt>
+<br />
+method <tt>init( context )</tt>
+<br />
+method <tt>to-&gt;Value</tt>
+<br />
+=== class CompoundIntrospection&lt;&lt;$ValueType&gt;&gt; [aspect] ===
 method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
+<br />
+method <tt>introspector-&gt;Introspector</tt>
 <br />
 method <tt>property_count-&gt;Int32</tt>
 <br />
 method <tt>property_name( index:Int32 )-&gt;String</tt>
 <br />
 method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 == JSON.rogue ==
 === class JSON ===
@@ -669,6 +699,10 @@ method <tt>subset( i1:Int32, n:Int32 )-&gt;$DataType[]</tt>
 method <tt>swap( i1:Int32, i2:Int32 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
+<br />
+method <tt>to-&gt;ValueList</tt>
 <br />
 method <tt>to_array-&gt;Array&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
@@ -904,11 +938,13 @@ method <tt>init_object</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>to-&gt;String</tt>
+method <tt>get_property( name:String )-&gt;Value</tt>
 <br />
 method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
+<br />
+method <tt>introspector-&gt;Introspector</tt>
 <br />
 method <tt>object_id-&gt;Int64</tt>
 <br />
@@ -918,14 +954,21 @@ method <tt>property_count-&gt;Int32</tt>
 <br />
 method <tt>property_name( index:Int32 )-&gt;String</tt>
 <br />
+method <tt>set_properties( value:Value )-&gt;this</tt>
+<br />
 method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
 <br />
-method <tt>type_info-&gt;TypeInfo</tt>
-<br />
-=== class Aspect [aspect] ===
-method <tt>operator==( other:Object )-&gt;Logical</tt>
+method <tt>set_property( name:String, value:Value )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
+<br />
+method <tt>to-&gt;ValueList</tt>
+<br />
+method <tt>to-&gt;ValueTable</tt>
+<br />
+method <tt>type_info-&gt;TypeInfo</tt>
 <br />
 == Optional.rogue ==
 === class Optional&lt;&lt;$DataType&gt;&gt;( value:$DataType, exists=true:Logical ) [compound] ===
@@ -1080,6 +1123,8 @@ method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>integer_bits-&gt;Int64</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>is_finite-&gt;Logical</tt>
 <br />
 method <tt>is_infinite-&gt;Logical</tt>
@@ -1103,6 +1148,8 @@ method <tt>sign-&gt;Real64</tt>
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to_power_of_two-&gt;Real64</tt>
 <br />
@@ -1143,6 +1190,8 @@ method <tt>fractional_part-&gt;Real32</tt>
 <br />
 method <tt>integer_bits-&gt;Int32</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>is_finite-&gt;Logical</tt>
 <br />
 method <tt>is_infinite-&gt;Logical</tt>
@@ -1166,6 +1215,8 @@ method <tt>sign-&gt;Real32</tt>
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to_power_of_two-&gt;Real32</tt>
 <br />
@@ -1198,6 +1249,8 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>or_larger( other:Int64 )-&gt;Int64</tt>
@@ -1215,6 +1268,8 @@ method <tt>to-&gt;Object</tt>
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to_digit-&gt;Character [macro]</tt>
 <br />
@@ -1251,6 +1306,8 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>or_larger( other:Int32 )-&gt;Int32</tt>
@@ -1266,6 +1323,8 @@ method <tt>to-&gt;Object</tt>
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to_digit-&gt;Character</tt>
 <br />
@@ -1304,6 +1363,8 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>is_alphanumeric-&gt;Logical</tt>
 <br />
 method <tt>is_identifier( &amp;start, &amp;allow_dollar )-&gt;Logical</tt>
@@ -1323,6 +1384,8 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
 <br />
@@ -1355,6 +1418,8 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>or_larger( other:Byte )-&gt;Byte</tt>
@@ -1370,6 +1435,8 @@ method <tt>to-&gt;Object</tt>
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to-&gt;String( &amp;digits=0, &amp;hex, &amp;octal, &amp;binary )</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to_binary_string( digits=8:Int32 )-&gt;String</tt>
 <br />
@@ -1396,9 +1463,13 @@ method <tt>digit_count-&gt;Int32</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
+method <tt>introspector-&gt;Introspector</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 == PrintWriter.rogue ==
 === class PrintWriter [aspect] ===
@@ -1845,6 +1916,8 @@ method <tt>to-&gt;Real64 [macro]</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
+method <tt>to-&gt;Value</tt>
+<br />
 method <tt>to_lowercase-&gt;String</tt>
 <br />
 method <tt>to_uppercase-&gt;String</tt>
@@ -2060,6 +2133,10 @@ method <tt>set( key:$KeyType, value:$ValueType )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
+method <tt>to-&gt;Value</tt>
+<br />
+method <tt>to-&gt;ValueTable</tt>
+<br />
 method <tt>print_to( buffer:StringBuilder )-&gt;StringBuilder</tt>
 <br />
 method <tt>values-&gt;$ValueType[]</tt>
@@ -2224,6 +2301,8 @@ method <tt>global_property_count-&gt;Int32</tt>
 <br />
 method <tt>global_property_name( global_property_index:Int32 )-&gt;String</tt>
 <br />
+method <tt>global_property_info( property_name:String )-&gt;PropertyInfo</tt>
+<br />
 method <tt>is_aspect-&gt;Logical</tt>
 <br />
 method <tt>is_class-&gt;Logical</tt>
@@ -2236,16 +2315,20 @@ method <tt>is_primitive-&gt;Logical</tt>
 <br />
 method <tt>is_reference-&gt;Logical</tt>
 <br />
+method <tt>property_info( property_name:String )-&gt;PropertyInfo</tt>
+<br />
 method <tt>set_global_property&lt;&lt;$PropertyType&gt;&gt;( property_name:String, value:$PropertyType )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
 === class PropertyInfo ===
+property <tt>index               : Int32</tt>
+<br />
 property <tt>property_name_index : Int32</tt>
 <br />
 property <tt>property_type_index : Int32</tt>
 <br />
-method <tt>init( property_name_index, property_type_index )</tt>
+method <tt>init( index, property_name_index, property_type_index )</tt>
 <br />
 method <tt>name-&gt;String</tt>
 <br />
@@ -2493,13 +2576,23 @@ method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt
 <br />
 method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;Value</tt>
 <br />
+method <tt>to-&gt;Byte</tt>
+<br />
+method <tt>to-&gt;Character</tt>
+<br />
+method <tt>to-&gt;Int64</tt>
+<br />
 method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;Real64</tt>
 <br />
+method <tt>to-&gt;Real32</tt>
+<br />
 method <tt>to-&gt;Object</tt>
+<br />
+method <tt>to-&gt;Value</tt>
 <br />
 method <tt>to-&gt;ValueList</tt>
 <br />
