@@ -27,8 +27,8 @@ Operator        | Description
 `->`            | Conversion operation - `x->Type` converts between primitive types or calls the``to->Type` method of `x` if `x` is an object
 `=>`            | Expression callback - see **Object Construction Operators** below.
 `as`            | Reinterpretation - `x as String` produces a String reference to object `x` or `null` if `x` is not an instance of a String
-`?`             | Logicalize (postfix unary) - converts preceding term into Logical `true` or `false`.
-`isReference`   | Returns `true` when type of preceding term is a class or aspect but not a primitive or compound.
+`?`             | Logicalize (postfix unary) - converts preceding term into Logical `true` or `false`
+`isReference`   | Returns `true` when type of preceding term is a class or aspect but not a primitive or compound; useful in templates
 `-`             | Negate (unary)
 `not`           | Logical Not (unary)
 `!`             | Bitwise Complement (bit flip)
