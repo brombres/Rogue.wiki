@@ -472,13 +472,15 @@ method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
 == Introspection.rogue ==
 === class Introspector ===
+property <tt>context : Object</tt>
+<br />
 property <tt>address : Int64</tt>
 <br />
 property <tt>info    : TypeInfo</tt>
 <br />
-method <tt>init( object:Object )</tt>
+method <tt>init( context )</tt>
 <br />
-method <tt>init( address, info )</tt>
+method <tt>init( context, address, info )</tt>
 <br />
 method <tt>get( name:String )-&gt;Value</tt>
 <br />
@@ -491,9 +493,9 @@ method <tt>to-&gt;String</tt>
 method <tt>to-&gt;Value</tt>
 <br />
 === class ValueTypeIntrospector&lt;&lt;$ValueType&gt;&gt; : Introspector ===
-property <tt>context : $ValueType</tt>
+property <tt>value_context : $ValueType</tt>
 <br />
-method <tt>init( context )</tt>
+method <tt>init( value_context )</tt>
 <br />
 method <tt>to-&gt;Value</tt>
 <br />
@@ -2618,6 +2620,9 @@ method <tt>to-&gt;Int32</tt>
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+=== class NullResult : NullValue [singleton] ===
+method <tt>to-&gt;String</tt>
 <br />
 === class LogicalValue( value:Logical ) : Value ===
 global property <tt>true_value  = LogicalValue( true )</tt>
