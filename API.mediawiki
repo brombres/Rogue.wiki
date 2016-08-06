@@ -21,11 +21,17 @@ method <tt>to-&gt;String</tt>
 === class Console : Reader&lt;&lt;Byte&gt;&gt;, PrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
-property <tt>output_buffer   = StringBuilder()</tt>
+property <tt>output_buffer     = StringBuilder()</tt>
 <br />
-property <tt>input_buffer    = StringBuilder()</tt>
+property <tt>input_buffer      = StringBuilder()</tt>
 <br />
-property <tt>next_input_byte : Int32?</tt>
+property <tt>next_input_byte   : Int32?</tt>
+<br />
+property <tt>io_handler        : ConsoleIOHandler</tt>
+<br />
+property <tt>native "termios original_terminal_settings;"</tt>
+<br />
+method <tt>init</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
@@ -35,19 +41,48 @@ method <tt>read-&gt;Byte</tt>
 <br />
 method <tt>read_line-&gt;String</tt>
 <br />
-method <tt>write( characters:Character[] )-&gt;this</tt>
-<br />
 method <tt>write( value:String )-&gt;this</tt>
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
-method <tt>native_print( utf8:Byte[] ) [macro]</tt>
+=== class ConsoleIOHandler [abstract] ===
+method <tt>has_another-&gt;Logical                      [abstract]</tt>
 <br />
-method <tt>native_print( characters:Character[] ) [macro]</tt>
+method <tt>peek-&gt;Byte                                [abstract]</tt>
 <br />
-method <tt>native_print( value:String ) [macro]</tt>
+method <tt>read-&gt;Byte                                [abstract]</tt>
 <br />
-method <tt>native_print( value:StringBuilder ) [macro]</tt>
+method <tt>write( value:String )                     [abstract]</tt>
+<br />
+method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 ) [abstract]</tt>
+<br />
+=== class BlockingConsoleIOHandler : ConsoleIOHandler ===
+property <tt>next_input_byte   : Int32?</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;Byte</tt>
+<br />
+method <tt>read-&gt;Byte</tt>
+<br />
+method <tt>write( value:String )</tt>
+<br />
+method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
+<br />
+=== class ImmediateConsoleIOHandler : ConsoleIOHandler ===
+property <tt>next_input_byte   : Int32?</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;Byte</tt>
+<br />
+method <tt>read-&gt;Byte</tt>
+<br />
+method <tt>write( value:String )</tt>
+<br />
+method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
 <br />
 == DataIO.rogue ==
 === class DataReader : Reader&lt;&lt;Byte&gt;&gt; ===
@@ -218,20 +253,20 @@ method <tt>operator==( other:TimeInterval )-&gt;Logical</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == Exception.rogue ==
-=== class Exception [requisite] ===
+=== class Exception [essential] ===
 property <tt>message     : String</tt>
 <br />
 property <tt>stack_trace = StackTrace(1)</tt>
 <br />
-method <tt>init( message ) [requisite]</tt>
+method <tt>init( message ) [essential]</tt>
 <br />
-method <tt>init [requisite]</tt>
+method <tt>init [essential]</tt>
 <br />
-method <tt>display [requisite]</tt>
+method <tt>display [essential]</tt>
 <br />
-method <tt>to-&gt;String [requisite]</tt>
+method <tt>to-&gt;String [essential]</tt>
 <br />
-method <tt>format-&gt;String [requisite]</tt>
+method <tt>format-&gt;String [essential]</tt>
 <br />
 === class Error : Exception; ===
 === class AssertionError : Error ===
@@ -304,7 +339,7 @@ global method <tt>extension( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>filename( filepath:String )-&gt;String</tt>
 <br />
-global method <tt>is_folder( filepath:String )-&gt;Logical [requisite]</tt>
+global method <tt>is_folder( filepath:String )-&gt;Logical [essential]</tt>
 <br />
 global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute )-&gt;String[]</tt>
 <br />
@@ -333,6 +368,8 @@ global method <tt>size( filepath:String )-&gt;Int32</tt>
 global method <tt>timestamp( filepath:String )-&gt;Real64</tt>
 <br />
 global method <tt>writer( filepath:String )-&gt;FileWriter</tt>
+<br />
+global method <tt>append_writer( filepath:String )-&gt;FileWriter</tt>
 <br />
 property <tt>filepath : String</tt>
 <br />
@@ -382,6 +419,8 @@ method <tt>timestamp-&gt;Real64 [macro]</tt>
 <br />
 method <tt>writer-&gt;FileWriter [macro]</tt>
 <br />
+method <tt>append_writer-&gt;FileWriter [macro]</tt>
+<br />
 method <tt>to-&gt;String</tt>
 <br />
 === class FileReader : Reader&lt;&lt;Byte&gt;&gt; ===
@@ -428,7 +467,7 @@ property <tt>buffer   = Byte[](1024)</tt>
 <br />
 property <tt>native "FILE* fp;"</tt>
 <br />
-method <tt>init( _filepath:String )</tt>
+method <tt>init( _filepath:String, append=false:Logical )</tt>
 <br />
 method <tt>clean_up</tt>
 <br />
@@ -438,7 +477,7 @@ method <tt>flush-&gt;this</tt>
 <br />
 method <tt>fp-&gt;Int32 [macro]</tt>
 <br />
-method <tt>open( filepath )-&gt;Logical</tt>
+method <tt>open( filepath, append=false:Logical )-&gt;Logical</tt>
 <br />
 method <tt>reset-&gt;this</tt>
 <br />
@@ -455,16 +494,16 @@ method <tt>write( data:String )-&gt;this</tt>
 method <tt>write( builder:StringBuilder )-&gt;this</tt>
 <br />
 == Global.rogue ==
-=== class Global : PrintWriter&lt;&lt;global_output_buffer&gt;&gt; [requisite singleton] ===
+=== class Global : PrintWriter&lt;&lt;global_output_buffer&gt;&gt; [essential singleton] ===
 property <tt>standard_output = Console : PrintWriter</tt>
 <br />
 property <tt>global_output_buffer      = StringBuilder()</tt>
 <br />
-property <tt>exit_functions = Function()[]</tt>
+property <tt>exit_functions : Function()[]</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>call_exit_functions [requisite]</tt>
+method <tt>call_exit_functions [essential]</tt>
 <br />
 method <tt>on_exit( fn:Function() )</tt>
 <br />
@@ -596,6 +635,8 @@ method <tt>add( other:$DataType[] )-&gt;this</tt>
 <br />
 method <tt>capacity-&gt;Int32</tt>
 <br />
+method <tt>is_empty-&gt;Logical</tt>
+<br />
 method <tt>clear-&gt;this</tt>
 <br />
 method <tt>contains( value:$DataType )-&gt;Logical [macro]</tt>
@@ -710,6 +751,12 @@ method <tt>to_array-&gt;Array&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>writer-&gt;ListWriter&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
+method <tt>_get_element( index:Int32 )-&gt;$DataType [essential]</tt>
+<br />
+method <tt>_set_element( index:Int32, new_value:$DataType ) [essential]</tt>
+<br />
+method <tt>_get_base_address()-&gt;PointerInt [essential]</tt>
+<br />
 === class ListReader&lt;&lt;$DataType&gt;&gt; : Reader&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list       : $DataType[]</tt>
 <br />
@@ -819,9 +866,13 @@ global method <tt>abs( n:Int32 )-&gt;Int32</tt>
 <br />
 global method <tt>max( a:Int32, b:Int32 )-&gt;Int32</tt>
 <br />
+global method <tt>max( a:Int64, b:Int64 )-&gt;Int64</tt>
+<br />
 global method <tt>max( a:Real64, b:Real64 )-&gt;Real64</tt>
 <br />
 global method <tt>min( a:Int32, b:Int32 )-&gt;Int32</tt>
+<br />
+global method <tt>min( a:Int64, b:Int64 )-&gt;Int64</tt>
 <br />
 global method <tt>min( a:Real64, b:Real64 )-&gt;Real64</tt>
 <br />
@@ -1649,7 +1700,7 @@ method <tt>seek( pos:Int32 )-&gt;this</tt>
 method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
 == Runtime.rogue ==
-=== class Runtime [requisite] ===
+=== class Runtime [essential] ===
 global property <tt>type_info_lookup = Table&lt;&lt;String,TypeInfo&gt;&gt;()</tt>
 <br />
 global method <tt>init_class</tt>
@@ -1734,18 +1785,18 @@ global method <tt>sort( list:$DataType[], compare_fn:Function($DataType,$DataTyp
 global method <tt>sort( data:Array&lt;&lt;$DataType&gt;&gt;, compare_fn:Function($DataType,$DataType)-&gt;Logical, i1:Int32, i2:Int32 )</tt>
 <br />
 == StackTrace.rogue ==
-=== class StackTrace [requisite] ===
+=== class StackTrace [essential] ===
 property <tt>entries      : String[]</tt>
 <br />
 property <tt>count        : Int32</tt>
 <br />
 property <tt>is_formatted : Logical</tt>
 <br />
-method <tt>init( omit_count=0:Int32 ) [requisite]</tt>
+method <tt>init( omit_count=0:Int32 ) [essential]</tt>
 <br />
 method <tt>format</tt>
 <br />
-method <tt>print [requisite]</tt>
+method <tt>print [essential]</tt>
 <br />
 method <tt>print( buffer:StringBuilder )-&gt;StringBuilder</tt>
 <br />
@@ -1969,7 +2020,7 @@ method <tt>get( st:String )-&gt;String</tt>
 method <tt>get( buffer:StringBuilder )-&gt;String</tt>
 <br />
 == StringBuilder.rogue ==
-=== class StringBuilder [requisite] ===
+=== class StringBuilder [essential] ===
 global property <tt>work_bytes = Byte[]</tt>
 <br />
 property <tt>utf8          : Byte[]</tt>
@@ -1984,7 +2035,7 @@ property <tt>cursor_index  : Int32  # in characters</tt>
 <br />
 property <tt>at_newline = true</tt>
 <br />
-method <tt>init [requisite]</tt>
+method <tt>init [essential]</tt>
 <br />
 method <tt>init( initial_capacity:Int32 )</tt>
 <br />
@@ -1992,7 +2043,7 @@ method <tt>init( initial_content:String )</tt>
 <br />
 method <tt>capacity-&gt;Int32 [macro]</tt>
 <br />
-method <tt>clear-&gt;this [requisite]</tt>
+method <tt>clear-&gt;this [essential]</tt>
 <br />
 method <tt>consolidated-&gt;String</tt>
 <br />
@@ -2066,7 +2117,7 @@ method <tt>println( value:Object )-&gt;this</tt>
 <br />
 method <tt>println( value:String )-&gt;this</tt>
 <br />
-method <tt>reserve( additional_bytes:Int32 )-&gt;this [requisite]</tt>
+method <tt>reserve( additional_bytes:Int32 )-&gt;this [essential]</tt>
 <br />
 method <tt>round_off_work_bytes</tt>
 <br />
@@ -2079,7 +2130,7 @@ method <tt>to-&gt;String</tt>
 method <tt>write( byte:Byte )-&gt;this</tt>
 <br />
 == System.rogue ==
-=== class System [requisite] ===
+=== class System [essential] ===
 global property <tt>command_line_arguments = String[]</tt>
 <br />
 global property <tt>executable_filepath    : String</tt>
@@ -2124,6 +2175,8 @@ method <tt>cloned-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 method <tt>contains( key:$KeyType )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>is_empty-&gt;Logical</tt>
 <br />
 method <tt>find( key:$KeyType )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
@@ -2228,7 +2281,7 @@ method <tt>add( task:Task )-&gt;TaskManager</tt>
 <br />
 method <tt>await_all( tasks:Task[] ) [task]</tt>
 <br />
-method <tt>update-&gt;Logical [requisite]</tt>
+method <tt>update-&gt;Logical [essential]</tt>
 <br />
 == Timing.rogue ==
 === class Stopwatch ===
@@ -2278,7 +2331,7 @@ method <tt>restart( duration )-&gt;this</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == TypeInfo.rogue ==
-=== class TypeInfo [requisite] ===
+=== class TypeInfo [essential] ===
 property <tt>index             : Int32</tt>
 <br />
 property <tt>name              : String</tt>
@@ -2287,11 +2340,11 @@ property <tt>global_properties = PropertyInfo[]</tt>
 <br />
 property <tt>properties        = PropertyInfo[]</tt>
 <br />
-method <tt>init( index, name ) [requisite]</tt>
+method <tt>init( index, name ) [essential]</tt>
 <br />
-method <tt>add_global_property_info( global_property_name_index:Int32, global_property_type_index:Int32 ) [requisite]</tt>
+method <tt>add_global_property_info( global_property_name_index:Int32, global_property_type_index:Int32 ) [essential]</tt>
 <br />
-method <tt>add_property_info( property_name_index:Int32, property_type_index:Int32 ) [requisite]</tt>
+method <tt>add_property_info( property_name_index:Int32, property_type_index:Int32 ) [essential]</tt>
 <br />
 method <tt>create_object-&gt;Object</tt>
 <br />
@@ -2442,9 +2495,13 @@ method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
 <br />
 method <tt>first-&gt;Value</tt>
 <br />
+method <tt>first( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
+<br />
+method <tt>get( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -2470,7 +2527,13 @@ method <tt>is_string-&gt;Logical</tt>
 <br />
 method <tt>is_table-&gt;Logical</tt>
 <br />
+method <tt>keys-&gt;String[]</tt>
+<br />
+method <tt>keys( match_fn:Function(Value)-&gt;Logical )-&gt;String[]</tt>
+<br />
 method <tt>last-&gt;Value</tt>
+<br />
+method <tt>last( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>operator==( other:Value )-&gt;Logical</tt>
 <br />
@@ -2542,6 +2605,8 @@ method <tt>remove( value:Value )-&gt;Value</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
 <br />
+method <tt>remove( remove_if:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>remove_first-&gt;Value</tt>
@@ -2606,6 +2671,8 @@ method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
+method <tt>_get_element( index:Int32 )-&gt;Value [essential]</tt>
+<br />
 === class NullValue : Value [singleton] ===
 method <tt>is_non_null-&gt;Logical</tt>
 <br />
@@ -2621,7 +2688,7 @@ method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
-=== class NullResult : NullValue [singleton] ===
+=== class UndefinedValue : NullValue [singleton] ===
 method <tt>to-&gt;String</tt>
 <br />
 === class LogicalValue( value:Logical ) : Value ===
@@ -2694,6 +2761,10 @@ method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBu
 === class StringValue( value:String ) : Value ===
 global property <tt>empty_string = StringValue( "" )</tt>
 <br />
+method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>get( index:Int32 )-&gt;Value</tt>
+<br />
 method <tt>is_string-&gt;Logical</tt>
 <br />
 method <tt>operator==( other:Value )-&gt;Logical</tt>
@@ -2747,7 +2818,11 @@ method <tt>count-&gt;Int32</tt>
 <br />
 method <tt>first-&gt;Value</tt>
 <br />
+method <tt>first( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
+<br />
+method <tt>get( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -2755,7 +2830,11 @@ method <tt>is_list-&gt;Logical</tt>
 <br />
 method <tt>last-&gt;Value</tt>
 <br />
+method <tt>last( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
 method <tt>remove( value:Value )-&gt;Value</tt>
+<br />
+method <tt>remove( remove_if:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -2772,6 +2851,8 @@ method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;ValueL
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+method <tt>_get_element( index:Int32 )-&gt;Value [essential]</tt>
 <br />
 global method <tt>load( file:File )-&gt;ValueList</tt>
 <br />
@@ -2798,17 +2879,27 @@ method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
 method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
 <br />
+method <tt>first( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
+<br />
+method <tt>get( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
 method <tt>is_table-&gt;Logical</tt>
 <br />
-method <tt>keys-&gt;String[] [macro]</tt>
+method <tt>keys-&gt;String[]</tt>
+<br />
+method <tt>keys( match_fn:Function(Value)-&gt;Logical )-&gt;String[]</tt>
+<br />
+method <tt>last( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
+<br />
+method <tt>remove( remove_if:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -2818,12 +2909,16 @@ method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
+method <tt>_get_element( index:Int32 )-&gt;Value [essential]</tt>
+<br />
+method <tt>_get_element( key:String )-&gt;Value [essential]</tt>
+<br />
 global method <tt>load( file:File )-&gt;ValueTable</tt>
 <br />
 global method <tt>parse( json:String )-&gt;ValueTable</tt>
 <br />
 == WeakReference.rogue ==
-=== class WeakReference [requisite] ===
+=== class WeakReference [essential] ===
 property <tt>next_weak_reference : WeakReference</tt>
 <br />
 property <tt>native "RogueObject* value;"</tt>
