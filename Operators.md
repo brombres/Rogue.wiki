@@ -50,6 +50,7 @@ Operator        | Description
 `>`             | Greater Than
 `<=`            | Less Than or Equal
 `>=`            | Greater Than or Equal
+`<>`            | Compare - for `a <> b`, returns `-1/0/1` if `a </==/> b`.
 `is`            | `a is b` is true when references `a` and `b` refer to the same object
 `is not`        | `a is not b` is true when references `a` and `b` do not refer to the same object
 `instanceOf`    | `a instanceOf SomeType` is true if the class of `a` is or inherits from `SomeType`
