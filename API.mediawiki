@@ -9,6 +9,8 @@ method <tt>element_size-&gt;Int32 [macro]</tt>
 method <tt>set( i1:Int32, other:NativeArray, other_i1=0:Int32, copy_count=-1:Int32 )-&gt;NativeArray [macro]</tt>
 <br />
 === class Array&lt;&lt;$DataType&gt;&gt; : NativeArray [native] ===
+method <tt>cloned-&gt;Array&lt;&lt;$DataType&gt;&gt;</tt>
+<br />
 method <tt>get( index:Int32 )-&gt;$DataType [macro]</tt>
 <br />
 == Boxed.rogue ==
@@ -33,13 +35,25 @@ property <tt>native "termios original_terminal_settings;"</tt>
 <br />
 method <tt>init</tt>
 <br />
+method <tt>clear</tt>
+<br />
+method <tt>clear_to_eol</tt>
+<br />
 method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>move_cursor( dx:Int32, dy:Int32 )</tt>
 <br />
 method <tt>peek-&gt;Byte</tt>
 <br />
 method <tt>read-&gt;Byte</tt>
 <br />
 method <tt>read_line-&gt;String</tt>
+<br />
+method <tt>restore_cursor_position</tt>
+<br />
+method <tt>save_cursor_position</tt>
+<br />
+method <tt>set_cursor( x:Int32, y:Int32 )</tt>
 <br />
 method <tt>write( value:String )-&gt;this</tt>
 <br />
@@ -329,6 +343,8 @@ global method <tt>character_writer( filepath:String )-&gt;CharacterToUTF8ByteWri
 <br />
 global method <tt>create_folder( filepath:String )-&gt;Logical</tt>
 <br />
+global method <tt>delete( filepath:String )-&gt;Logical</tt>
+<br />
 global method <tt>ends_with_separator( filepath:String )-&gt;Logical</tt>
 <br />
 global method <tt>ensure_ends_with_separator( filepath:String )-&gt;String</tt>
@@ -386,6 +402,8 @@ method <tt>create_folder-&gt;Logical [macro]</tt>
 method <tt>ends_with_separator-&gt;Logical [macro]</tt>
 <br />
 method <tt>ensure_ends_with_separator-&gt;this</tt>
+<br />
+method <tt>delete-&gt;Logical [macro]</tt>
 <br />
 method <tt>exists-&gt;Logical [macro]</tt>
 <br />
@@ -555,6 +573,8 @@ method <tt>to-&gt;Value</tt>
 === class JSON ===
 global property <tt>buffer = StringBuilder()</tt>
 <br />
+global method <tt>load( file:File )-&gt;Value</tt>
+<br />
 global method <tt>parse( json:String )-&gt;Value</tt>
 <br />
 global method <tt>parse_list( json:String )-&gt;ValueList</tt>
@@ -579,7 +599,9 @@ global method <tt>next_is_identifier( reader:ParseReader )-&gt;Logical</tt>
 <br />
 global method <tt>parse_number( reader:ParseReader )-&gt;Value</tt>
 <br />
-global method <tt>consume_spaces_and_eols( reader:ParseReader )-&gt;ParseReader</tt>
+global method <tt>save( value:Value, file:File, &amp;formatted )-&gt;Logical</tt>
+<br />
+global method <tt>_consume_spaces_and_eols( reader:ParseReader )-&gt;ParseReader</tt>
 <br />
 === class JSONParseError( message ) : Error; ===
 == LineReader.rogue ==
@@ -635,13 +657,13 @@ method <tt>add( other:$DataType[] )-&gt;this</tt>
 <br />
 method <tt>capacity-&gt;Int32</tt>
 <br />
-method <tt>is_empty-&gt;Logical</tt>
-<br />
 method <tt>clear-&gt;this</tt>
 <br />
 method <tt>contains( value:$DataType )-&gt;Logical [macro]</tt>
 <br />
-method <tt>count( fn:Function($DataType)-&gt;Logical )-&gt;Int32</tt>
+method <tt>contains( query:Function($DataType)-&gt;Logical )-&gt;Logical</tt>
+<br />
+method <tt>count( query:Function($DataType)-&gt;Logical )-&gt;Int32</tt>
 <br />
 method <tt>ensure_capacity( desired_capacity:Int32 )-&gt;this</tt>
 <br />
@@ -651,21 +673,25 @@ method <tt>expand_to_include( index:Int32 )-&gt;this</tt>
 <br />
 method <tt>first-&gt;$DataType [macro]</tt>
 <br />
+method <tt>first( query:Function($DataType)-&gt;Logical )-&gt;$DataType?</tt>
+<br />
 method <tt>from( i1:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>from( i1:Int32, i2:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>discard( i1:Int32, n=1:Int32 )-&gt;this</tt>
 <br />
-method <tt>discard( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
+method <tt>discard( discard_if:Function($DataType)-&gt;Logical )-&gt;this</tt>
 <br />
 method <tt>discard_from( index:Int32 )-&gt;this</tt>
 <br />
-method <tt>filter( fn:Function($DataType)-&gt;Logical )-&gt;this [macro]</tt>
+method <tt>filter( keep_if:Function($DataType)-&gt;Logical )-&gt;this [macro]</tt>
 <br />
-method <tt>filtered( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[] [macro]</tt>
+method <tt>filtered( keep_if:Function($DataType)-&gt;Logical )-&gt;$DataType[] [macro]</tt>
 <br />
-method <tt>get( index:Int32 )-&gt;$DataType [macro]</tt>
+method <tt>get( index:Int32 )-&gt;$DataType</tt>
+<br />
+method <tt>get( query:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>heapsort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
 <br />
@@ -675,13 +701,19 @@ method <tt>insert( other:$DataType[], before_index=0:Int32 )-&gt;this</tt>
 <br />
 method <tt>insertion_sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
 <br />
-method <tt>keep( fn:Function($DataType)-&gt;Logical )-&gt;this</tt>
+method <tt>is_empty-&gt;Logical</tt>
 <br />
-method <tt>keeping( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>keep( keep_if:Function($DataType)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>keeping( keep_if:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>last-&gt;$DataType</tt>
 <br />
+method <tt>last( query:Function($DataType)-&gt;Logical )-&gt;$DataType?</tt>
+<br />
 method <tt>locate( value:$DataType )-&gt;Int32?</tt>
+<br />
+method <tt>locate( query:Function($DataType)-&gt;Logical )-&gt;Int32[]</tt>
 <br />
 method <tt>locate_last( value:$DataType )-&gt;Int32?</tt>
 <br />
@@ -705,17 +737,19 @@ method <tt>rebuilder-&gt;ListRewriter&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>reduced&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;$ToType )-&gt;$ToType</tt>
 <br />
-method <tt>reserve( additional_count:Int32 )-&gt;$DataType[]</tt>
+method <tt>reserve( additional_elements:Int32 )-&gt;$DataType[]</tt>
 <br />
 method <tt>remove( value:$DataType )-&gt;$DataType</tt>
 <br />
-method <tt>remove( fn:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>remove( query:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;$DataType</tt>
 <br />
 method <tt>remove_first-&gt;$DataType [macro]</tt>
 <br />
 method <tt>remove_last-&gt;$DataType</tt>
+<br />
+method <tt>rest( result_list=null:$DataType[] )-&gt;$DataType[]</tt>
 <br />
 method <tt>reverse-&gt;this</tt>
 <br />
@@ -1815,6 +1849,34 @@ global method <tt>create( characters:StringBuilder )-&gt;String</tt>
 <br />
 global method <tt>create( characters:StringBuilder, i1:Int32, count:Int32 )-&gt;String</tt>
 <br />
+global method <tt>operator==( a:String, b:String )-&gt;Logical</tt>
+<br />
+global method <tt>operator==( a:String, b:StringBuilder )-&gt;Logical</tt>
+<br />
+global method <tt>operator&lt;&gt;( a:String, b:String )-&gt;Int32</tt>
+<br />
+global method <tt>operator+( st:String, value:Byte )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Character )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Int32 )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Logical )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Int64 )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Object )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Real64 )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:Real32 )-&gt;String</tt>
+<br />
+global method <tt>operator+( st:String, value:String )-&gt;String</tt>
+<br />
+global method <tt>operator*( st:String, value:Int32 )-&gt;String</tt>
+<br />
+global method <tt>operator*( count:Int32, string:String )-&gt;String</tt>
+<br />
 method <tt>after( index:Int32 )-&gt;String</tt>
 <br />
 method <tt>after_any( ch:Character )-&gt;String</tt>
@@ -1891,6 +1953,8 @@ method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>leftmost( n:Int32 )-&gt;String</tt>
 <br />
+method <tt>leftmost_common_substring_count( other:String )-&gt;Int32</tt>
+<br />
 method <tt>locate( ch:Character, optional_i1=null:Int32? )-&gt;Int32?</tt>
 <br />
 method <tt>locate( other:String, optional_i1=null:Int32? )-&gt;Int32?</tt>
@@ -1943,6 +2007,8 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>rightmost( n:Int32 )-&gt;String</tt>
 <br />
+method <tt>rightmost_common_substring_count( other:String )-&gt;Int32</tt>
+<br />
 method <tt>split( separator:Character )-&gt;String[]</tt>
 <br />
 method <tt>split( separator:String )-&gt;String[]</tt>
@@ -1990,8 +2056,6 @@ method <tt>up_to_last( st:String )-&gt;String</tt>
 method <tt>word_wrapped( width:Int32, allow_break_after=null:String )-&gt;String[]</tt>
 <br />
 method <tt>word_wrapped( width:Int32, buffer:StringBuilder, allow_break_after=null:String )-&gt;StringBuilder</tt>
-<br />
-global method <tt>operator*( integer:Int32, string:String  )-&gt;String [macro]</tt>
 <br />
 === class StringReader : Reader&lt;&lt;Character&gt;&gt; ===
 property <tt>position   : Int32</tt>
@@ -2152,15 +2216,181 @@ method <tt>set( name:String, value:String )</tt>
 <br />
 == Table.rogue ==
 === class Table&lt;&lt;$KeyType,$ValueType&gt;&gt; ===
+property <tt>count           : Int32</tt>
+<br />
+property <tt>bin_mask        : Int32</tt>
+<br />
+property <tt>cur_entry_index : Int32</tt>
+<br />
+property <tt>bins            : Array&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</tt>
+<br />
+property <tt>first_entry     : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>last_entry      : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>cur_entry       : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>sort_function   : Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>init( bin_count:Int32 )</tt>
+<br />
+method <tt>init( other:Table&lt;&lt;$KeyType,$ValueType&gt;&gt; )</tt>
+<br />
+method <tt>add( other:Table&lt;&lt;$KeyType,$ValueType&gt;&gt; )-&gt;this</tt>
+<br />
+method <tt>at( index:Int32 )-&gt;$ValueType</tt>
+<br />
+method <tt>clear</tt>
+<br />
+method <tt>cloned-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>contains( key:$KeyType )-&gt;Logical</tt>
+<br />
+method <tt>contains( query:Function($ValueType)-&gt;Logical )-&gt;Logical</tt>
+<br />
+method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+<br />
+method <tt>entries( list=null:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[] )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</tt>
+<br />
+method <tt>is_empty-&gt;Logical</tt>
+<br />
+method <tt>find( key:$KeyType )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>first-&gt;$ValueType</tt>
+<br />
+method <tt>first( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType?</tt>
+<br />
+method <tt>get( key:$KeyType )-&gt;$ValueType</tt>
+<br />
+method <tt>get( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+<br />
+method <tt>keys( list=null:$KeyType[] )-&gt;$KeyType[]</tt>
+<br />
+method <tt>locate( query:Function($ValueType)-&gt;Logical )-&gt;$KeyType[]</tt>
+<br />
+method <tt>print_to( buffer:StringBuilder )-&gt;StringBuilder</tt>
+<br />
+method <tt>remove( key:$KeyType )-&gt;$ValueType</tt>
+<br />
+method <tt>remove( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+<br />
+method <tt>remove( entry:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>set( key:$KeyType, value:$ValueType )-&gt;this</tt>
+<br />
+method <tt>set-sort_function( @sort_function )-&gt;this</tt>
+<br />
+method <tt>sort( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>sorted( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical ) ...</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+method <tt>to-&gt;Value</tt>
+<br />
+method <tt>to-&gt;ValueTable</tt>
+<br />
+method <tt>values( list=null:$ValueType[] )-&gt;$ValueType[]</tt>
+<br />
+method <tt>reader-&gt;TableReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>key_reader-&gt;TableKeyReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>value_reader-&gt;TableValueReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>_adjust_entry_order( entry:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; )</tt>
+<br />
+method <tt>_place_entry_in_order( entry:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; )</tt>
+<br />
+method <tt>_unlink( entry:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; )</tt>
+<br />
+method <tt>_grow</tt>
+<br />
+=== class TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ===
+property <tt>key               : $KeyType</tt>
+<br />
+property <tt>value             : $ValueType</tt>
+<br />
+property <tt>adjacent_entry    : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;  # next entry in bin - same hash code after masking</tt>
+<br />
+property <tt>next_entry        : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;  # next entry in order - could be totally different hash</tt>
+<br />
+property <tt>previous_entry    : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;  # previous entry in order</tt>
+<br />
+property <tt>hash              : Int32</tt>
+<br />
+method <tt>init( _key:$KeyType, _value:$ValueType, _hash:Int32 )</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+=== class TableReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt; ===
+property <tt>table     : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>cur_entry : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>init (table)</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>read-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+=== class TableKeyReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;$KeyType&gt;&gt; ===
+property <tt>table     : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>cur_entry : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>init (table)</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;$KeyType</tt>
+<br />
+method <tt>read-&gt;$KeyType</tt>
+<br />
+=== class TableValueReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;$ValueType&gt;&gt; ===
+property <tt>table     : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>cur_entry : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>init (table)</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;$ValueType</tt>
+<br />
+method <tt>read-&gt;$ValueType</tt>
+<br />
+=== class StringTable&lt;&lt;$ValueType&gt;&gt; : Table&lt;&lt;String,$ValueType&gt;&gt; ===
+method <tt>contains( key:StringBuilder )-&gt;Logical</tt>
+<br />
+method <tt>find( key:StringBuilder )-&gt;TableEntry&lt;&lt;String,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>find_key( key:StringBuilder )-&gt;String</tt>
+<br />
+method <tt>get( key:StringBuilder )-&gt;$ValueType</tt>
+<br />
+method <tt>remove( key:StringBuilder )-&gt;$ValueType</tt>
+<br />
+method <tt>set( key:StringBuilder, value:$ValueType )-&gt;this</tt>
+<br />
+=== class Table&lt;&lt;$KeyType,$ValueType&gt;&gt; ===
 property <tt>bin_mask : Int32</tt>
 <br />
-property <tt>bins     : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</tt>
+property <tt>bins     : Array&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</tt>
+<br />
+property <tt>count    : Int32</tt>
 <br />
 property <tt>keys     : $KeyType[]</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>init( bin_count:Int32 )</tt>
+method <tt>init( unordered:Logical )</tt>
+<br />
+method <tt>init( bin_count:Int32, &amp;unordered )</tt>
 <br />
 method <tt>init( other:Table&lt;&lt;$KeyType,$ValueType&gt;&gt; )</tt>
 <br />
@@ -2174,13 +2404,25 @@ method <tt>cloned-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>contains( key:$KeyType )-&gt;Logical</tt>
 <br />
-method <tt>count-&gt;Int32</tt>
+method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
 <br />
 method <tt>is_empty-&gt;Logical</tt>
 <br />
 method <tt>find( key:$KeyType )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
+method <tt>first-&gt;$ValueType</tt>
+<br />
+method <tt>first( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType?</tt>
+<br />
 method <tt>get( key:$KeyType )-&gt;$ValueType</tt>
+<br />
+method <tt>get( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+<br />
+method <tt>keys-&gt;$KeyType[]</tt>
+<br />
+method <tt>locate( query:Function($ValueType)-&gt;Logical )-&gt;$KeyType[]</tt>
+<br />
+method <tt>remove( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
 <br />
 method <tt>remove( key:$KeyType )-&gt;$ValueType</tt>
 <br />
@@ -2196,13 +2438,15 @@ method <tt>print_to( buffer:StringBuilder )-&gt;StringBuilder</tt>
 <br />
 method <tt>values-&gt;$ValueType[]</tt>
 <br />
-method <tt>item_reader-&gt;TableReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
-<br />
-method <tt>value_reader-&gt;TableValueReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+method <tt>entry_reader-&gt;TableEntryReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>key_reader-&gt;TableKeyReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
-=== class TableReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt; ===
+method <tt>value_reader-&gt;TableValueReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>_grow</tt>
+<br />
+=== class TableEntryReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt; ===
 property <tt>table : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>init (table)</tt>
@@ -2228,6 +2472,49 @@ method <tt>read-&gt;$KeyType</tt>
 property <tt>table : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>init (table)</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;$ValueType</tt>
+<br />
+method <tt>read-&gt;$ValueType</tt>
+<br />
+=== class TableUnsortedEntryReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : TableEntryReader&lt;&lt;$KeyType,$ValueType&gt;&gt; ===
+property <tt>table      : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>cur_bindex = -1</tt>
+<br />
+property <tt>cur_entry  : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>init (table)</tt>
+<br />
+method <tt>advance</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>read-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+=== class TableUnsortedKeyReader&lt;&lt;$KeyType, $ValueType&gt;&gt; : TableKeyReader&lt;&lt;$KeyType,$ValueType&gt;&gt; ===
+property <tt>table        : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>entry_reader : TableUnsortedEntryReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>init( table )</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;$KeyType</tt>
+<br />
+method <tt>read-&gt;$KeyType</tt>
+<br />
+=== class TableUnsortedValueReader&lt;&lt;$KeyType, $ValueType&gt;&gt; : TableValueReader&lt;&lt;$KeyType,$ValueType&gt;&gt; ===
+property <tt>table        : Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+property <tt>entry_reader : TableUnsortedEntryReader&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
+<br />
+method <tt>init( table )</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
@@ -2463,6 +2750,12 @@ global method <tt>create( value:Object )-&gt;Value</tt>
 <br />
 global method <tt>create( value:String )-&gt;Value</tt>
 <br />
+global method <tt>create( value:Value )-&gt;Value</tt>
+<br />
+global method <tt>load( file:File )-&gt;Value</tt>
+<br />
+global method <tt>parse( json:String )-&gt;Value</tt>
+<br />
 global method <tt>operator?( value:Value )-&gt;Logical</tt>
 <br />
 method <tt>add( value:Int32 )-&gt;this [macro]</tt>
@@ -2479,6 +2772,8 @@ method <tt>add( value:Value )-&gt;this</tt>
 <br />
 method <tt>add( other:Value[] )-&gt;this</tt>
 <br />
+method <tt>add_all( other:Value )-&gt;this</tt>
+<br />
 method <tt>clear-&gt;this</tt>
 <br />
 method <tt>cloned-&gt;Value</tt>
@@ -2487,7 +2782,11 @@ method <tt>contains( table_key_or_list_value:String )-&gt;Logical</tt>
 <br />
 method <tt>contains( table_key_or_list_value:Value )-&gt;Logical</tt>
 <br />
+method <tt>contains( query:Function(Value)-&gt;Logical )-&gt;Logical</tt>
+<br />
 method <tt>count-&gt;Int32</tt>
+<br />
+method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
 <br />
 method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
@@ -2495,13 +2794,13 @@ method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
 <br />
 method <tt>first-&gt;Value</tt>
 <br />
-method <tt>first( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>first( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
-method <tt>get( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>get( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -2529,11 +2828,13 @@ method <tt>is_table-&gt;Logical</tt>
 <br />
 method <tt>keys-&gt;String[]</tt>
 <br />
-method <tt>keys( match_fn:Function(Value)-&gt;Logical )-&gt;String[]</tt>
-<br />
 method <tt>last-&gt;Value</tt>
 <br />
-method <tt>last( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>last( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
+method <tt>locate( value:Value )-&gt;Value</tt>
+<br />
+method <tt>locate( query:Function(Value)-&gt;Logical )-&gt;Value[]</tt>
 <br />
 method <tt>operator==( other:Value )-&gt;Logical</tt>
 <br />
@@ -2605,13 +2906,17 @@ method <tt>remove( value:Value )-&gt;Value</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
 <br />
-method <tt>remove( remove_if:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>remove( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>remove_first-&gt;Value</tt>
 <br />
 method <tt>remove_last-&gt;Value</tt>
+<br />
+method <tt>reserve( additional_elements:Int32 )-&gt;this</tt>
+<br />
+method <tt>rest( result_list=null:Value )-&gt;Value</tt>
 <br />
 method <tt>save( file:File, formatted=false:Logical )-&gt;Logical</tt>
 <br />
@@ -2670,6 +2975,8 @@ method <tt>to&lt;&lt;$AsType&gt;&gt;()-&gt;$AsType [macro]</tt>
 method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+method <tt>values( list=null:Value )-&gt;Value</tt>
 <br />
 method <tt>_get_element( index:Int32 )-&gt;Value [essential]</tt>
 <br />
@@ -2794,13 +3101,13 @@ method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBu
 global method <tt>to_json( value:String, buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
 === class ValueList : Value ===
-property <tt>values : Value[]</tt>
+property <tt>data : Value[]</tt>
 <br />
 method <tt>init</tt>
 <br />
 method <tt>init( initial_capacity:Int32 )</tt>
 <br />
-method <tt>init( values )</tt>
+method <tt>init( data )</tt>
 <br />
 method <tt>cloned-&gt;ValueList</tt>
 <br />
@@ -2816,13 +3123,15 @@ method <tt>contains( value:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
+method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+<br />
 method <tt>first-&gt;Value</tt>
 <br />
-method <tt>first( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>first( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
-method <tt>get( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>get( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -2830,11 +3139,15 @@ method <tt>is_list-&gt;Logical</tt>
 <br />
 method <tt>last-&gt;Value</tt>
 <br />
-method <tt>last( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>last( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+<br />
+method <tt>locate( value:Value )-&gt;Value</tt>
+<br />
+method <tt>locate( query:Function(Value)-&gt;Logical )-&gt;Value[]</tt>
 <br />
 method <tt>remove( value:Value )-&gt;Value</tt>
 <br />
-method <tt>remove( remove_if:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>remove( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -2842,11 +3155,15 @@ method <tt>remove_first-&gt;Value</tt>
 <br />
 method <tt>remove_last-&gt;Value</tt>
 <br />
+method <tt>reserve( additional_elements:Int32 )-&gt;this</tt>
+<br />
 method <tt>set( index:Int32, new_value:Value )-&gt;Value</tt>
 <br />
 method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
 <br />
 method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;ValueList</tt>
+<br />
+method <tt>to-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -2859,11 +3176,11 @@ global method <tt>load( file:File )-&gt;ValueList</tt>
 global method <tt>parse( json:String )-&gt;ValueList</tt>
 <br />
 === class ValueTable : Value ===
-property <tt>values    : Table&lt;&lt;String,Value&gt;&gt;</tt>
+property <tt>data    : Table&lt;&lt;String,Value&gt;&gt;</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>init( values )</tt>
+method <tt>init( data )</tt>
 <br />
 method <tt>clear-&gt;this</tt>
 <br />
@@ -2875,17 +3192,19 @@ method <tt>contains( key:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
+method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+<br />
 method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
 method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
 <br />
-method <tt>first( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>first( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
-method <tt>get( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>get( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -2893,21 +3212,31 @@ method <tt>is_table-&gt;Logical</tt>
 <br />
 method <tt>keys-&gt;String[]</tt>
 <br />
-method <tt>keys( match_fn:Function(Value)-&gt;Logical )-&gt;String[]</tt>
+method <tt>last( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
-method <tt>last( match_fn:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>locate( value:Value )-&gt;Value</tt>
+<br />
+method <tt>locate( query:Function(Value)-&gt;Logical )-&gt;Value[]</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
 <br />
-method <tt>remove( remove_if:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>remove( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
+method <tt>set( index:Int32, value:Value )-&gt;this</tt>
+<br />
 method <tt>set( key:String, new_value:Value )-&gt;this</tt>
+<br />
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+<br />
+method <tt>to-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+<br />
+method <tt>values( list=null:Value )-&gt;Value</tt>
 <br />
 method <tt>_get_element( index:Int32 )-&gt;Value [essential]</tt>
 <br />
