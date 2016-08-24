@@ -2826,6 +2826,8 @@ method <tt>is_string-&gt;Logical</tt>
 <br />
 method <tt>is_table-&gt;Logical</tt>
 <br />
+method <tt>is_undefined-&gt;Logical</tt>
+<br />
 method <tt>keys-&gt;String[]</tt>
 <br />
 method <tt>last-&gt;Value</tt>
@@ -2996,6 +2998,8 @@ method <tt>to-&gt;String</tt>
 method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
 <br />
 === class UndefinedValue : NullValue [singleton] ===
+method <tt>is_undefined-&gt;Logical</tt>
+<br />
 method <tt>to-&gt;String</tt>
 <br />
 === class LogicalValue( value:Logical ) : Value ===
