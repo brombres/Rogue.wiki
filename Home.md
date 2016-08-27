@@ -14,14 +14,18 @@ Term                     | Description
 boolean                  | See [Logical](Primitives)
 [Byte](Primitives)       | A single unsigned byte primitive
 [Character](Primitives)  | A signed 32-bit integer representing a Unicode character
+[Constructor](Constructors) | A call that creates or obtains an object
+[create()](Object Creators) | An object creator method
 [[$define]]             | A preprocessor directive similar to `#define` in C/C++
 double                   | See [Real64](Primitives)
 float                    | See [Real32](Primitives)
-[[$if/$elseIf/$else/$endIf]] | A preprocessor control structure used for conditional compilation
+[$if/$elseIf/$else/$endIf](Conditional Compilation Directives) | Conditional compilation directives
 [[$include]]             | A preprocessor directive used to compile additional source files
+[Initializer](Initializers) | Automatically called on a new object when its signature matches the constructor args
 [Int32](Primitives)      | A 32-bit signed integer AKA "int"
 [Int64](Primitives)      | A 64-bit signed integer AKA "long"
 [Logical](Primitives)    | A true/false value AKA "boolean"
+[Object Creator](Object Creators) | A constructor used to create or obtain an object
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
