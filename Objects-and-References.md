@@ -1,4 +1,4 @@
-[Jump to Test](#Test)
+[Jump to Test](#test)
 ## Syntax
 
     PROPERTIES/GLOBAL PROPERTIES
