@@ -3,5 +3,5 @@ Directives are evaluated as source code is being tokenized.  Their meaning and e
 Rogue's three directives are:
 
 - [[$define]]
-- [[$if/$elseIf/$else/$endIf]]
+- [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
 - [[$include]]
