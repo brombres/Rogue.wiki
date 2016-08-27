@@ -5,7 +5,7 @@
 - [[Comments]]
 - [[Directives]]
     - [[$define]]
-    - [[$if/$elseIf/$else/$endIf]]
+    - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
     - [[$include]]
 
 ## Data Types
