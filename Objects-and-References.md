@@ -29,3 +29,4 @@ Objects are pass-by-reference data types with mechanisms and behaviors similar t
 -  Rogue [aspects](Aspects) are similar to Java interfaces and allow a group of unrelated classes to all conform to a certain API, where any object of a class type that incorporates a given aspect is polymorphically compatible with references of the aspect type.
 
 ## Test
+Test text.
