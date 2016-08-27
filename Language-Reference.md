@@ -9,7 +9,11 @@
     - [[$include]]
 
 ## Data Types
--  [[Primitives]], [[Objects]], and [[Built-In Types]]
+-  [[Primitives]]
+-  [[Objects]]
+-  [[Aspects]]
+-  [[Compounds]]
+-  [[Built-In Types]]
 -  [[Literal Values]]
 
 ## Type Definitions
