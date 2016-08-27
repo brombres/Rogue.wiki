@@ -21,3 +21,4 @@ Objects are pass-by-reference data types with mechanisms and behaviors similar t
 
 -  Properties and local variables having an object type are object *references*.
 -  Object references can be `null` or reference a new or existing object.
+-  A object type name followed by parens is a [constructor](Constructors).  While Rogue constructors generally create new objects of the specified type and call an [initializer](Initializers) method, they can also be written to return existing, cached objects or extended-type objects using a global [object creator](Object Creators) method.
