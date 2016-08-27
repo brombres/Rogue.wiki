@@ -14,7 +14,8 @@ Term                     | Description
 boolean                  | See [Logical](Primitives)
 [Byte](Primitives)       | A single unsigned byte primitive
 [Character](Primitives)  | A signed 32-bit integer representing a Unicode character
-[Constructor](Constructors) | A call that creates or obtains an object
+[Constructor](Constructors)      | Initializers and object creators are two forms of constructor methods
+[Constructor Call](Constructors) | The call that creates or obtains an object 
 [create()](Object Creators) | An object creator method
 [[$define]]             | A preprocessor directive similar to `#define` in C/C++
 double                   | See [Real64](Primitives)
