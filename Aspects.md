@@ -1,8 +1,8 @@
 ## Syntax
 
-  class AspectName : BaseAspect1, ... [aspect]
-    ... # Properties, methods with code, etc.
-  endClass
+    class AspectName : BaseAspect1, ... [aspect]
+      ... # Properties, methods with code, etc.
+    endClass
 
 
 ## Description
