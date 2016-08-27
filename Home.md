@@ -14,6 +14,7 @@ Term                     | Description
 boolean                  | See [Logical](Primitives)
 [Byte](Primitives)       | A single unsigned byte primitive
 [Character](Primitives)  | A signed 32-bit integer representing a Unicode character
+[[Comments]]             | `# Single Line` and `#{ Multi Line }#` comments
 [Constructor](Constructors)      | Initializers and object creators are two forms of constructor methods
 [Constructor Call](Constructors) | The call that creates or obtains an object 
 [create()](Object Creators) | An object creator method
