@@ -1,13 +1,13 @@
 ## Syntax
 
     PROPERTIES/GLOBAL PROPERTIES
-      ref : ObjectType        # null reference to an object of ObjectType
-      ref = ObjectType(...)   # refers to a newly created object, implicitly typed
-      ref = ObjectType(...) : ObjectType  # new object, explicitly typed
+      ref : ClassName        # null reference to an object of type ClassName
+      ref = ClassName(...)   # refers to a newly created object, implicitly typed
+      ref = ClassName(...) : ClassName  # new object, explicitly typed
       ...
-      local ref : ObjectType
-      local ref = ObjectType(...)
-      local ref = ObjectType(...) : ObjectType
+      local ref : ClassName
+      local ref = ClassName(...)
+      local ref = ClassName(...) : ClassName
       ...
       if (ref is null) ...      # test for null reference
       if (ref is not null) ...  # test for non-null reference
