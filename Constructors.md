@@ -1,11 +1,20 @@
 ## Syntax
 
+    # Constructor call
     ref = ClassName(...)
 
+    # Object Creator Constructor
+    GLOBAL METHODS
+      method create(...)->ClassName
+      ...
+
+    # Initializer Constructor
+    method init(...)
+      ...
+
 ## Description
+A *constructor call* is the call that creates or obtains an object.  A *constructor* is the method that is called.
 
-Rogue repurposes the C++ name *constructor* to mean "the call that creates or obtains an object".
+Most constructor calls implicitly create a new object and then call an [initializer](Initializers) method that matches the constructor call arguments.
 
-Most constructors implicitly create a new object and then call an [initializer](Initializers) method that matches the constructor arguments.
-
-However, if the class supplies a global `create()` method that matches the constructor arguments, that [object creator](Object Creators) method is called instead.
+However, if the class supplies a global `create()` method that matches the constructor call arguments, that [object creator](Object Creators) method is called instead.
