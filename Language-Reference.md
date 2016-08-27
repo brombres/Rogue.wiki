@@ -10,7 +10,7 @@
 
 ## Data Types
 -  [[Primitives]]
--  [[Objects]]
+-  [[Objects and References]]
 -  [[Aspects]]
 -  [[Compounds]]
 -  [[Built-In Types]]
