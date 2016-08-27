@@ -1,3 +1,4 @@
+[Jump to Test](##Test)
 ## Syntax
 
     PROPERTIES/GLOBAL PROPERTIES
@@ -26,3 +27,5 @@ Objects are pass-by-reference data types with mechanisms and behaviors similar t
 -  Once an object becomes unreferenced it is [garbage collected](Garbage Collection).  If an object's class defines the method `clean_up()`, that method is called before the object is deleted.
 -  Rogue is single inheritance.  Any new class must extend exactly one existing class; class `Object` is implicitly extended if no other class is specified; class `Object` is the root of the inhertiance hierarchy.
 -  Rogue [aspects](Aspects) are similar to Java interfaces and allow a group of unrelated classes to all conform to a certain API, where any object of a class type that incorporates a given aspect is polymorphically compatible with references of the aspect type.
+
+## Test
