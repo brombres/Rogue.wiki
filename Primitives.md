@@ -3,7 +3,7 @@ Rogue defines the following 7 primitive types.
 
 Rogue Primitive | Java Equivalent | C++ Equivalent | Literal Values
 ----------------|-----------------|----------------|---------------
-Real64          | double          | double         | 3.4, pi
+Real64          | double          | double         | 3.4, pi, infinity, NaN
 Real32          | float           | float          | 2.2->Real32, Real32(5)
 Int64           | long            | int64_t        | 5->Int64, Int64(0xff)
 Int32           | int             | int            | 42
