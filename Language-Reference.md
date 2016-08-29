@@ -14,7 +14,7 @@
 - [[Aspects]]
 - [[Compounds]]
 - [[Built-In Types]]
-- [[Literal Values]]
+- [[Strings]]
 - [[Value System]] (JSON-Style Data)
 
 ## Type Definitions
