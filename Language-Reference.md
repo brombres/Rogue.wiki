@@ -9,12 +9,13 @@
     - [[$include]]
 
 ## Data Types
--  [[Primitives]]
--  [[Objects and References]]
--  [[Aspects]]
--  [[Compounds]]
--  [[Built-In Types]]
--  [[Literal Values]]
+- [[Primitives]]
+- [[Objects and References]]
+- [[Aspects]]
+- [[Compounds]]
+- [[Built-In Types]]
+- [[Literal Values]]
+- [[Value System]] (JSON-Style Data)
 
 ## Type Definitions
 - Classes
