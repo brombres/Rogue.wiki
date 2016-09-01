@@ -651,7 +651,7 @@ method <tt>applying( fn:Function($DataType) )-&gt;$DataType[]</tt>
 <br />
 method <tt>cloned-&gt;$DataType[]</tt>
 <br />
-method <tt>add( value:$DataType )-&gt;this</tt>
+method <tt>add( value:$DataType )-&gt;this  [nullArgDefault]</tt>
 <br />
 method <tt>add( other:$DataType[] )-&gt;this</tt>
 <br />
@@ -661,9 +661,9 @@ method <tt>clear-&gt;this</tt>
 <br />
 method <tt>contains( value:$DataType )-&gt;Logical [macro]</tt>
 <br />
-method <tt>contains( query:Function($DataType)-&gt;Logical )-&gt;Logical</tt>
+method <tt>contains( query:Function($DataType)-&gt;(Logical) )-&gt;Logical</tt>
 <br />
-method <tt>count( query:Function($DataType)-&gt;Logical )-&gt;Int32</tt>
+method <tt>count( query:Function($DataType)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>ensure_capacity( desired_capacity:Int32 )-&gt;this</tt>
 <br />
@@ -673,7 +673,7 @@ method <tt>expand_to_include( index:Int32 )-&gt;this</tt>
 <br />
 method <tt>first-&gt;$DataType [macro]</tt>
 <br />
-method <tt>first( query:Function($DataType)-&gt;Logical )-&gt;$DataType?</tt>
+method <tt>first( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType?</tt>
 <br />
 method <tt>from( i1:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
@@ -681,53 +681,53 @@ method <tt>from( i1:Int32, i2:Int32 )-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</t
 <br />
 method <tt>discard( i1:Int32, n=1:Int32 )-&gt;this</tt>
 <br />
-method <tt>discard( discard_if:Function($DataType)-&gt;Logical )-&gt;this</tt>
+method <tt>discard( discard_if:Function($DataType)-&gt;(Logical) )-&gt;this</tt>
 <br />
 method <tt>discard_from( index:Int32 )-&gt;this</tt>
 <br />
-method <tt>filter( keep_if:Function($DataType)-&gt;Logical )-&gt;this [macro]</tt>
+method <tt>filter( keep_if:Function($DataType)-&gt;(Logical) )-&gt;this [macro]</tt>
 <br />
-method <tt>filtered( keep_if:Function($DataType)-&gt;Logical )-&gt;$DataType[] [macro]</tt>
+method <tt>filtered( keep_if:Function($DataType)-&gt;(Logical) )-&gt;$DataType[] [macro]</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;$DataType</tt>
 <br />
-method <tt>get( query:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>get( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
-method <tt>heapsort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
+method <tt>heapsort( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;this [macro]</tt>
 <br />
 method <tt>insert( value:$DataType, before_index=0:Int32 )-&gt;this</tt>
 <br />
 method <tt>insert( other:$DataType[], before_index=0:Int32 )-&gt;this</tt>
 <br />
-method <tt>insertion_sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
+method <tt>insertion_sort( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;this [macro]</tt>
 <br />
 method <tt>is_empty-&gt;Logical</tt>
 <br />
-method <tt>keep( keep_if:Function($DataType)-&gt;Logical )-&gt;this</tt>
+method <tt>keep( keep_if:Function($DataType)-&gt;(Logical) )-&gt;this</tt>
 <br />
-method <tt>keeping( keep_if:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>keeping( keep_if:Function($DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
 method <tt>last-&gt;$DataType</tt>
 <br />
-method <tt>last( query:Function($DataType)-&gt;Logical )-&gt;$DataType?</tt>
+method <tt>last( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType?</tt>
 <br />
-method <tt>locate( value:$DataType )-&gt;Int32?</tt>
+method <tt>locate( value:$DataType )-&gt;Int32? [nullArgDefault]</tt>
 <br />
-method <tt>locate( query:Function($DataType)-&gt;Logical )-&gt;Int32[]</tt>
+method <tt>locate( query:Function($DataType)-&gt;(Logical) )-&gt;Int32[]</tt>
 <br />
 method <tt>locate_last( value:$DataType )-&gt;Int32?</tt>
 <br />
-method <tt>mapped&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )-&gt;$ToType[]</tt>
+method <tt>mapped&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;($ToType) )-&gt;$ToType[]</tt>
 <br />
-method <tt>modify( fn:Function($DataType)-&gt;$DataType )-&gt;this</tt>
+method <tt>modify( fn:Function($DataType)-&gt;($DataType) )-&gt;this</tt>
 <br />
-method <tt>modified( fn:Function($DataType)-&gt;$DataType )-&gt;$DataType[]</tt>
+method <tt>modified( fn:Function($DataType)-&gt;($DataType) )-&gt;$DataType[]</tt>
 <br />
 method <tt>permutation( n:Int64, output_list=null:$DataType[] )-&gt;$DataType[]</tt>
 <br />
 method <tt>permutation_count-&gt;Int64</tt>
 <br />
-method <tt>quicksort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this [macro]</tt>
+method <tt>quicksort( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;this [macro]</tt>
 <br />
 method <tt>random-&gt;$DataType</tt>
 <br />
@@ -735,13 +735,13 @@ method <tt>reader-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
 method <tt>rebuilder-&gt;ListRewriter&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
-method <tt>reduced&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;$ToType )-&gt;$ToType</tt>
+method <tt>reduced&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;($ToType) )-&gt;$ToType</tt>
 <br />
 method <tt>reserve( additional_elements:Int32 )-&gt;$DataType[]</tt>
 <br />
 method <tt>remove( value:$DataType )-&gt;$DataType</tt>
 <br />
-method <tt>remove( query:Function($DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>remove( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;$DataType</tt>
 <br />
@@ -765,9 +765,9 @@ method <tt>shuffle-&gt;this</tt>
 <br />
 method <tt>shuffled-&gt;$DataType[]</tt>
 <br />
-method <tt>sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;this</tt>
+method <tt>sort( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;this</tt>
 <br />
-method <tt>sorted( compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+method <tt>sorted( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
 method <tt>subset( i1:Int32 )-&gt;$DataType[]</tt>
 <br />
@@ -1574,6 +1574,8 @@ method <tt>to-&gt;Value</tt>
 === class PrintWriter [aspect] ===
 global method <tt>create( writer:Writer&lt;&lt;Byte&gt;&gt; )-&gt;PrintWriter</tt>
 <br />
+method <tt>close-&gt;this                                         [abstract]</tt>
+<br />
 method <tt>flush-&gt;this                                         [abstract]</tt>
 <br />
 method <tt>print( value:Byte )-&gt;this                           [abstract]</tt>
@@ -1621,6 +1623,8 @@ method <tt>println( value:String )-&gt;this                       [abstract]</tt
 method <tt>write( buffer:StringBuilder )-&gt;this                 [abstract]</tt>
 <br />
 === class PrintWriter&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
+method <tt>close-&gt;this</tt>
+<br />
 method <tt>flush-&gt;this</tt>
 <br />
 method <tt>print( value:Byte )-&gt;this</tt>
@@ -1673,6 +1677,8 @@ property <tt>output : Writer&lt;&lt;Byte&gt;&gt;</tt>
 property <tt>buffer = StringBuilder()</tt>
 <br />
 method <tt>init( output )</tt>
+<br />
+method <tt>close-&gt;this</tt>
 <br />
 method <tt>write( _buffer:StringBuilder )-&gt;this</tt>
 <br />
@@ -1817,18 +1823,18 @@ method <tt>print_to( buffer:StringBuilder ) -&gt; StringBuilder</tt>
 <br />
 == Sort.rogue ==
 === class BubbleSort&lt;&lt;$DataType&gt;&gt; ===
-global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
 === class InsertionSort&lt;&lt;$DataType&gt;&gt; ===
-global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
 === class Heapsort&lt;&lt;$DataType&gt;&gt; ===
-global method <tt>sort( list:$DataType[], compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+global method <tt>sort( list:$DataType[], compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
 === class Quicksort&lt;&lt;$DataType&gt;&gt; ===
-global method <tt>sort( list:$DataType[], compare_fn:Function($DataType,$DataType)-&gt;Logical )-&gt;$DataType[]</tt>
+global method <tt>sort( list:$DataType[], compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
-global method <tt>sort( data:Array&lt;&lt;$DataType&gt;&gt;, compare_fn:Function($DataType,$DataType)-&gt;Logical, i1:Int32, i2:Int32 )</tt>
+global method <tt>sort( data:Array&lt;&lt;$DataType&gt;&gt;, compare_fn:Function($DataType,$DataType)-&gt;(Logical), i1:Int32, i2:Int32 )</tt>
 <br />
 == StackTrace.rogue ==
 === class StackTrace [essential] ===
@@ -2242,7 +2248,7 @@ property <tt>last_entry      : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt
 <br />
 property <tt>cur_entry       : TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
-property <tt>sort_function   : Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical</tt>
+property <tt>sort_function   : Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;(Logical)</tt>
 <br />
 method <tt>init</tt>
 <br />
@@ -2260,9 +2266,9 @@ method <tt>cloned-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>contains( key:$KeyType )-&gt;Logical</tt>
 <br />
-method <tt>contains( query:Function($ValueType)-&gt;Logical )-&gt;Logical</tt>
+method <tt>contains( query:Function($ValueType)-&gt;(Logical) )-&gt;Logical</tt>
 <br />
-method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>entries( list=null:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[] )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</tt>
 <br />
@@ -2272,21 +2278,21 @@ method <tt>find( key:$KeyType )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt
 <br />
 method <tt>first-&gt;$ValueType</tt>
 <br />
-method <tt>first( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType?</tt>
+method <tt>first( query:Function($ValueType)-&gt;(Logical) )-&gt;$ValueType?</tt>
 <br />
 method <tt>get( key:$KeyType )-&gt;$ValueType</tt>
 <br />
-method <tt>get( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+method <tt>get( query:Function($ValueType)-&gt;(Logical) )-&gt;$ValueType[]</tt>
 <br />
 method <tt>keys( list=null:$KeyType[] )-&gt;$KeyType[]</tt>
 <br />
-method <tt>locate( query:Function($ValueType)-&gt;Logical )-&gt;$KeyType[]</tt>
+method <tt>locate( query:Function($ValueType)-&gt;(Logical) )-&gt;$KeyType[]</tt>
 <br />
 method <tt>print_to( buffer:StringBuilder )-&gt;StringBuilder</tt>
 <br />
 method <tt>remove( key:$KeyType )-&gt;$ValueType</tt>
 <br />
-method <tt>remove( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+method <tt>remove( query:Function($ValueType)-&gt;(Logical) )-&gt;$ValueType[]</tt>
 <br />
 method <tt>remove( entry:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
@@ -2294,9 +2300,9 @@ method <tt>set( key:$KeyType, value:$ValueType )-&gt;this</tt>
 <br />
 method <tt>set-sort_function( @sort_function )-&gt;this</tt>
 <br />
-method <tt>sort( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical )-&gt;this</tt>
+method <tt>sort( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;(Logical) )-&gt;this</tt>
 <br />
-method <tt>sorted( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical ) ...</tt>
+method <tt>sorted( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;(Logical) ) ...</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
@@ -2416,7 +2422,7 @@ method <tt>cloned-&gt;Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</tt>
 <br />
 method <tt>contains( key:$KeyType )-&gt;Logical</tt>
 <br />
-method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>is_empty-&gt;Logical</tt>
 <br />
@@ -2424,17 +2430,17 @@ method <tt>find( key:$KeyType )-&gt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt
 <br />
 method <tt>first-&gt;$ValueType</tt>
 <br />
-method <tt>first( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType?</tt>
+method <tt>first( query:Function($ValueType)-&gt;(Logical) )-&gt;$ValueType?</tt>
 <br />
 method <tt>get( key:$KeyType )-&gt;$ValueType</tt>
 <br />
-method <tt>get( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+method <tt>get( query:Function($ValueType)-&gt;(Logical) )-&gt;$ValueType[]</tt>
 <br />
 method <tt>keys-&gt;$KeyType[]</tt>
 <br />
-method <tt>locate( query:Function($ValueType)-&gt;Logical )-&gt;$KeyType[]</tt>
+method <tt>locate( query:Function($ValueType)-&gt;(Logical) )-&gt;$KeyType[]</tt>
 <br />
-method <tt>remove( query:Function($ValueType)-&gt;Logical )-&gt;$ValueType[]</tt>
+method <tt>remove( query:Function($ValueType)-&gt;(Logical) )-&gt;$ValueType[]</tt>
 <br />
 method <tt>remove( key:$KeyType )-&gt;$ValueType</tt>
 <br />
@@ -2794,11 +2800,11 @@ method <tt>contains( table_key_or_list_value:String )-&gt;Logical</tt>
 <br />
 method <tt>contains( table_key_or_list_value:Value )-&gt;Logical</tt>
 <br />
-method <tt>contains( query:Function(Value)-&gt;Logical )-&gt;Logical</tt>
+method <tt>contains( query:Function(Value)-&gt;(Logical) )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
-method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
@@ -2806,13 +2812,13 @@ method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
 <br />
 method <tt>first-&gt;Value</tt>
 <br />
-method <tt>first( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>first( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
-method <tt>get( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>get( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -2844,11 +2850,11 @@ method <tt>keys-&gt;String[]</tt>
 <br />
 method <tt>last-&gt;Value</tt>
 <br />
-method <tt>last( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>locate( value:Value )-&gt;Value</tt>
 <br />
-method <tt>locate( query:Function(Value)-&gt;Logical )-&gt;Value[]</tt>
+method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value[]</tt>
 <br />
 method <tt>operator==( other:Value )-&gt;Logical</tt>
 <br />
@@ -2920,7 +2926,7 @@ method <tt>remove( value:Value )-&gt;Value</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
 <br />
-method <tt>remove( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>remove( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -2958,9 +2964,9 @@ method <tt>set( key:String, value:String )-&gt;this [macro]</tt>
 <br />
 method <tt>set( key:String, value:Value )-&gt;this</tt>
 <br />
-method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;(Logical) )-&gt;this</tt>
 <br />
-method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>to-&gt;Byte</tt>
 <br />
@@ -3139,15 +3145,15 @@ method <tt>contains( value:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
-method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>first-&gt;Value</tt>
 <br />
-method <tt>first( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>first( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
-method <tt>get( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>get( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -3155,15 +3161,15 @@ method <tt>is_list-&gt;Logical</tt>
 <br />
 method <tt>last-&gt;Value</tt>
 <br />
-method <tt>last( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>locate( value:Value )-&gt;Value</tt>
 <br />
-method <tt>locate( query:Function(Value)-&gt;Logical )-&gt;Value[]</tt>
+method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value[]</tt>
 <br />
 method <tt>remove( value:Value )-&gt;Value</tt>
 <br />
-method <tt>remove( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>remove( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -3175,9 +3181,9 @@ method <tt>reserve( additional_elements:Int32 )-&gt;this</tt>
 <br />
 method <tt>set( index:Int32, new_value:Value )-&gt;Value</tt>
 <br />
-method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;(Logical) )-&gt;this</tt>
 <br />
-method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;ValueList</tt>
+method <tt>sorted( compare_fn:Function(a:Value,b:Value)-&gt;(Logical) )-&gt;ValueList</tt>
 <br />
 method <tt>to-&gt;Logical</tt>
 <br />
@@ -3208,19 +3214,19 @@ method <tt>contains( key:Value )-&gt;Logical</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
-method <tt>count( query:Function(Value)-&gt;Logical )-&gt;Int32</tt>
+method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
 method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
 <br />
-method <tt>first( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>first( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>get( key:String )-&gt;Value</tt>
 <br />
-method <tt>get( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>get( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
@@ -3228,15 +3234,15 @@ method <tt>is_table-&gt;Logical</tt>
 <br />
 method <tt>keys-&gt;String[]</tt>
 <br />
-method <tt>last( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>locate( value:Value )-&gt;Value</tt>
 <br />
-method <tt>locate( query:Function(Value)-&gt;Logical )-&gt;Value[]</tt>
+method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value[]</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
 <br />
-method <tt>remove( query:Function(Value)-&gt;Logical )-&gt;Value</tt>
+method <tt>remove( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>remove_at( index:Int32 )-&gt;Value</tt>
 <br />
@@ -3244,7 +3250,7 @@ method <tt>set( index:Int32, value:Value )-&gt;this</tt>
 <br />
 method <tt>set( key:String, new_value:Value )-&gt;this</tt>
 <br />
-method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;Logical )-&gt;this</tt>
+method <tt>sort( compare_fn:Function(a:Value,b:Value)-&gt;(Logical) )-&gt;this</tt>
 <br />
 method <tt>to-&gt;Logical</tt>
 <br />
