@@ -689,7 +689,7 @@ method <tt>filter( keep_if:Function($DataType)-&gt;(Logical) )-&gt;this [macro]<
 <br />
 method <tt>filtered( keep_if:Function($DataType)-&gt;(Logical) )-&gt;$DataType[] [macro]</tt>
 <br />
-method <tt>get( index:Int32 )-&gt;$DataType</tt>
+method <tt>get( index:Int32 )-&gt;$DataType [macro]</tt>
 <br />
 method <tt>get( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
 <br />
