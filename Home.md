@@ -27,10 +27,11 @@ float                    | See [Real32](Primitives)
 [Initializer](Initializers) | Automatically called on a new object when its signature matches the constructor args
 [Int32](Primitives)      | A 32-bit signed integer AKA "int"
 [Int64](Primitives)      | A 64-bit signed integer AKA "long"
+[JSON](Value System)     | See: [[Value System]]
 [Logical](Primitives)    | A true/false value AKA "boolean"
 [Object Creator](Object Creators) | A constructor used to create or obtain an object
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
 [String](Strings)        | A [built-in type](Built-In Types) for working with text.
-
+[Value](Value System)    | An API for manipulating JSON-style data.
