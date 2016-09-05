@@ -34,4 +34,4 @@ float                    | See [Real32](Primitives)
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
 [String](Strings)        | A [built-in type](Built-In Types) for working with text.
-[Value](Value System)    | An API for manipulating JSON-style data.
+[Value](Value-System)    | An API for manipulating JSON-style data.
