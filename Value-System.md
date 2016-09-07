@@ -97,6 +97,21 @@ If the optional `formatted` flag is passed, then the JSON data is formatted (aka
 #### Loading a Value Object from a JSON File
 ```Rogue
 local v = JSON.load( File("filepath") )
+if (not v) ...
+```
+
+#### Loading a Value List from a JSON File
+```Rogue
+local list = JSON.load_list( File("filepath" )
+# Note: an empty list is returned if there are any
+# errors loading the file or parsing the JSON.
+```
+
+#### Loading a Value Table from a JSON File
+```Rogue
+local table = JSON.load_table( File("filepath" )
+# Note: an empty table is returned if there are any
+# errors loading the file or parsing the JSON.
 ```
 
 ### 4.  Converting Value Objects to and from Strings
