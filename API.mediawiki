@@ -575,6 +575,10 @@ global property <tt>buffer = StringBuilder()</tt>
 <br />
 global method <tt>load( file:File )-&gt;Value</tt>
 <br />
+global method <tt>load_list( file:File )-&gt;Value</tt>
+<br />
+global method <tt>load_table( file:File )-&gt;Value</tt>
+<br />
 global method <tt>parse( json:String )-&gt;Value</tt>
 <br />
 global method <tt>parse_list( json:String )-&gt;ValueList</tt>
@@ -2820,6 +2824,22 @@ method <tt>get( key:String )-&gt;Value</tt>
 <br />
 method <tt>get( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
+method <tt>insert( value:Int32, before_index=0:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>insert( value:Logical, before_index=0:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>insert( value:Real64, before_index=0:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>insert( value:Object, before_index=0:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>insert( value:String, before_index=0:Int32 )-&gt;this [macro]</tt>
+<br />
+method <tt>insert( value:Value, before_index=0:Int32 )-&gt;this</tt>
+<br />
+method <tt>insert( other:Value[], before_index=0:Int32 )-&gt;this</tt>
+<br />
+method <tt>insert_all( other:Value, before_index=0:Int32 )-&gt;this</tt>
+<br />
 method <tt>is_collection-&gt;Logical</tt>
 <br />
 method <tt>is_complex-&gt;Logical</tt>
@@ -3136,6 +3156,10 @@ method <tt>cloned-&gt;ValueList</tt>
 method <tt>add( value:Value )-&gt;this</tt>
 <br />
 method <tt>add( other:Value[] )-&gt;this</tt>
+<br />
+method <tt>insert( value:Value, before_index=0:Int32 )-&gt;this</tt>
+<br />
+method <tt>insert( other:Value[], before_index=0:Int32 )-&gt;this</tt>
 <br />
 method <tt>clear-&gt;ValueList</tt>
 <br />
