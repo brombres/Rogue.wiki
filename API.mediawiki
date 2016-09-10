@@ -1226,6 +1226,8 @@ method <tt>is_finite-&gt;Logical</tt>
 <br />
 method <tt>is_infinite-&gt;Logical</tt>
 <br />
+method <tt>is_power_of_two-&gt;Logical</tt>
+<br />
 method <tt>is_NaN-&gt;Logical</tt>
 <br />
 method <tt>is_not_a_number-&gt;Logical</tt>
@@ -1299,6 +1301,8 @@ method <tt>is_not_a_number-&gt;Logical</tt>
 <br />
 method <tt>is_number-&gt;Logical</tt>
 <br />
+method <tt>is_power_of_two-&gt;Logical</tt>
+<br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>or_larger( other:Real32 )-&gt;Real32</tt>
@@ -1347,6 +1351,8 @@ method <tt>digit_count-&gt;Int32</tt>
 method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>introspector-&gt;Introspector</tt>
+<br />
+method <tt>is_power_of_two-&gt;Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1406,6 +1412,8 @@ method <tt>digit_count-&gt;Int32</tt>
 method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>introspector-&gt;Introspector</tt>
+<br />
+method <tt>is_power_of_two-&gt;Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1474,6 +1482,8 @@ method <tt>is_letter-&gt;Logical</tt>
 <br />
 method <tt>is_number( base=10:Int32 )-&gt;Logical</tt>
 <br />
+method <tt>is_power_of_two-&gt;Logical</tt>
+<br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>or_larger( other:Character )-&gt;Character</tt>
@@ -1495,6 +1505,8 @@ method <tt>to_binary_string( digits=16:Int32 )-&gt;String</tt>
 method <tt>to_hex_string( digits=4:Int32 )-&gt;String</tt>
 <br />
 method <tt>to_octal_string( digits=6:Int32 )-&gt;String</tt>
+<br />
+method <tt>to_power_of_two-&gt;Character</tt>
 <br />
 method <tt>to_number( base=10:Int32 )-&gt;Int32</tt>
 <br />
@@ -1521,6 +1533,8 @@ method <tt>hash_code-&gt;Int32</tt>
 <br />
 method <tt>introspector-&gt;Introspector</tt>
 <br />
+method <tt>is_power_of_two-&gt;Logical</tt>
+<br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>or_larger( other:Byte )-&gt;Byte</tt>
@@ -1546,6 +1560,8 @@ method <tt>to_hex_character-&gt;Character</tt>
 method <tt>to_hex_string( digits=2:Int32 )-&gt;String</tt>
 <br />
 method <tt>to_octal_string( digits=3:Int32 )-&gt;String</tt>
+<br />
+method <tt>to_power_of_two-&gt;Byte</tt>
 <br />
 === class Logical [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Logical</tt>
