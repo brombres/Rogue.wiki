@@ -22,6 +22,7 @@ boolean                  | See [Logical](Primitives)
 [[$define]]             | A preprocessor directive similar to `#define` in C/C++
 double                   | See [Real64](Primitives)
 float                    | See [Real32](Primitives)
+[[forEach]]              | A range-based or collection-based per-item and/or per-index loop with many variations
 [$if/$elseIf/$else/$endIf](Conditional Compilation Directives) | Conditional compilation directives
 [[$include]]             | A preprocessor directive used to compile additional source files
 [Initializer](Initializers) | Automatically called on a new object when its signature matches the constructor args
@@ -29,9 +30,11 @@ float                    | See [Real32](Primitives)
 [Int64](Primitives)      | A 64-bit signed integer AKA "long"
 [JSON](Value System)     | See: [[Value System]]
 [Logical](Primitives)    | A true/false value AKA "boolean"
+[[loop]]                 | A control structure that loops either a fixed or an infinite number of times
 [Object Creator](Object Creators) | A constructor used to create or obtain an object
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
 [String](Strings)        | A [built-in type](Built-In Types) for working with text.
 [Value](Value-System)    | An API for manipulating JSON-style data.
+[[while]]                | An expression-based indefinite loop
