@@ -25,7 +25,7 @@
     (forEach in <collection>)
     (forEach of <collection>)
 
-An implicit forEach should be part of a larger expression.  When the compiler encounters an implicit forEach, the current statement is wrapped in a `forEach (<id> in/of <collection>)` and the implicit forEach term is replaced with with <id>.  See [[#Examples]] below.
+An implicit forEach should be part of a larger expression.  When the compiler encounters an implicit forEach, the current statement is wrapped in a `forEach (<id> in/of <collection>)` and the implicit forEach term is replaced with with <id>.  See [examples](forEach#Examples) below.
 
 ### Range Syntax
 
