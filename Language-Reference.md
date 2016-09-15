@@ -48,3 +48,7 @@
     - Conditionals
         - [[contingent]]
         - [[select]]
+    - Loops
+        - [[forEach]]
+        - [[loop]]
+        - [[while]]
