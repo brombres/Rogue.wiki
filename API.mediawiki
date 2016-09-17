@@ -655,7 +655,7 @@ method <tt>applying( fn:Function($DataType) )-&gt;$DataType[]</tt>
 <br />
 method <tt>cloned-&gt;$DataType[]</tt>
 <br />
-method <tt>add( value:$DataType )-&gt;this  [nullArgDefault]</tt>
+method <tt>add( value:$DataType )-&gt;this  [preferred]</tt>
 <br />
 method <tt>add( other:$DataType[] )-&gt;this</tt>
 <br />
@@ -715,7 +715,7 @@ method <tt>last-&gt;$DataType</tt>
 <br />
 method <tt>last( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType?</tt>
 <br />
-method <tt>locate( value:$DataType )-&gt;Int32? [nullArgDefault]</tt>
+method <tt>locate( value:$DataType )-&gt;Int32? [preferred]</tt>
 <br />
 method <tt>locate( query:Function($DataType)-&gt;(Logical) )-&gt;Int32[]</tt>
 <br />
@@ -1777,13 +1777,21 @@ global property <tt>type_info_lookup = Table&lt;&lt;String,TypeInfo&gt;&gt;()</t
 <br />
 global method <tt>init_class</tt>
 <br />
+global method <tt>gc_logging-&gt;Logical</tt>
+<br />
 global method <tt>gc_threshold-&gt;Int32</tt>
 <br />
 global method <tt>literal_string( string_index:Int32 )-&gt;String</tt>
 <br />
 global method <tt>literal_string_count-&gt;Int32</tt>
 <br />
-global method <tt>set_gc_threshold( value:Int32 )</tt>
+global method <tt>object_count-&gt;Int32</tt>
+<br />
+global method <tt>memory_used-&gt;Int32</tt>
+<br />
+global method <tt>set-gc_threshold( value:Int32 )</tt>
+<br />
+global method <tt>set-gc_logging( setting:Logical )</tt>
 <br />
 global method <tt>type_info( name:String )-&gt;TypeInfo</tt>
 <br />
