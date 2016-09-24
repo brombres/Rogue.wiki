@@ -326,6 +326,10 @@ method <tt>is_relative-&gt;Logical [macro]</tt>
 <br />
 method <tt>limited-&gt;FileOptions [macro]</tt>
 <br />
+method <tt>omit_path-&gt;FileOptions [macro]</tt>
+<br />
+method <tt>omitting_paths-&gt;Logical [macro]</tt>
+<br />
 method <tt>relative-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>recursive-&gt;FileOptions [macro]</tt>
@@ -357,7 +361,7 @@ global method <tt>filename( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>is_folder( filepath:String )-&gt;Logical [essential]</tt>
 <br />
-global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute )-&gt;String[]</tt>
+global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute, &amp;omit_path )-&gt;String[]</tt>
 <br />
 global method <tt>listing( folder:String, options:FileOptions )-&gt;String[]</tt>
 <br />
