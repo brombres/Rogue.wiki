@@ -1793,9 +1793,9 @@ global method <tt>object_count-&gt;Int32</tt>
 <br />
 global method <tt>memory_used-&gt;Int32</tt>
 <br />
-global method <tt>set-gc_threshold( value:Int32 )</tt>
+global method <tt>set_gc_threshold( value:Int32 )</tt>
 <br />
-global method <tt>set-gc_logging( setting:Logical )</tt>
+global method <tt>set_gc_logging( setting:Logical )</tt>
 <br />
 global method <tt>type_info( name:String )-&gt;TypeInfo</tt>
 <br />
@@ -2330,7 +2330,7 @@ method <tt>remove( entry:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; )-&gt;Tab
 <br />
 method <tt>set( key:$KeyType, value:$ValueType )-&gt;this</tt>
 <br />
-method <tt>set-sort_function( @sort_function )-&gt;this</tt>
+method <tt>set_sort_function( @sort_function )-&gt;this</tt>
 <br />
 method <tt>sort( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;(Logical) )-&gt;this</tt>
 <br />
