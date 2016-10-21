@@ -41,6 +41,8 @@ method <tt>clear_to_eol</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
+method <tt>height-&gt;Int32</tt>
+<br />
 method <tt>move_cursor( dx:Int32, dy:Int32 )</tt>
 <br />
 method <tt>peek-&gt;Byte</tt>
@@ -54,6 +56,8 @@ method <tt>restore_cursor_position</tt>
 method <tt>save_cursor_position</tt>
 <br />
 method <tt>set_cursor( x:Int32, y:Int32 )</tt>
+<br />
+method <tt>width-&gt;Int32</tt>
 <br />
 method <tt>write( value:String )-&gt;this</tt>
 <br />
@@ -318,6 +322,10 @@ method <tt>files-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>folders-&gt;FileOptions [macro]</tt>
 <br />
+method <tt>include_path-&gt;FileOptions [macro]</tt>
+<br />
+method <tt>includes_path-&gt;Logical [macro]</tt>
+<br />
 method <tt>is_limited-&gt;Logical [macro]</tt>
 <br />
 method <tt>is_recursive-&gt;Logical [macro]</tt>
@@ -341,9 +349,13 @@ method <tt>shows_hidden-&gt;Logical [macro]</tt>
 === class File ===
 global method <tt>absolute_filepath( filepath:String )-&gt;String</tt>
 <br />
+global method <tt>before_wildcard_pattern( filepath:String )-&gt;String</tt>
+<br />
 global method <tt>character_reader( filepath:String )-&gt;UTF8Reader [macro]</tt>
 <br />
 global method <tt>character_writer( filepath:String )-&gt;CharacterToUTF8ByteWriter [macro]</tt>
+<br />
+global method <tt>copy( from_filepath:String, to_filepath:String )</tt>
 <br />
 global method <tt>create_folder( filepath:String )-&gt;Logical</tt>
 <br />
@@ -359,6 +371,8 @@ global method <tt>extension( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>filename( filepath:String )-&gt;String</tt>
 <br />
+global method <tt>folder( filepath:String )-&gt;String</tt>
+<br />
 global method <tt>is_folder( filepath:String )-&gt;Logical [essential]</tt>
 <br />
 global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute, &amp;omit_path )-&gt;String[]</tt>
@@ -370,6 +384,8 @@ global method <tt>listing( folder:String, options:FileOptions, filepath:String, 
 global method <tt>load_as_bytes( filepath:String )-&gt;Byte[]</tt>
 <br />
 global method <tt>load_as_string( filepath:String )-&gt;String</tt>
+<br />
+global method <tt>matches_wildcard_pattern( filepath:String, pattern:String )-&gt;Logical</tt>
 <br />
 global method <tt>options-&gt;FileOptions [macro]</tt>
 <br />
@@ -397,9 +413,13 @@ method <tt>init( filepath )</tt>
 <br />
 method <tt>absolute_filepath-&gt;String [macro]</tt>
 <br />
+method <tt>before_wildcard_pattern-&gt;String [macro]</tt>
+<br />
 method <tt>character_reader-&gt;UTF8Reader [macro]</tt>
 <br />
 method <tt>character_writer-&gt;CharacterToUTF8ByteWriter [macro]</tt>
+<br />
+method <tt>copy( to_filepath:String ) [macro]</tt>
 <br />
 method <tt>create_folder-&gt;Logical [macro]</tt>
 <br />
@@ -415,6 +435,8 @@ method <tt>extension-&gt;String [macro]</tt>
 <br />
 method <tt>filename-&gt;String</tt>
 <br />
+method <tt>folder-&gt;String [macro]</tt>
+<br />
 method <tt>is_folder-&gt;Logical [macro]</tt>
 <br />
 method <tt>listing( &amp;ignore_hidden, &amp;recursive, &amp;absolute )-&gt;String[] [macro]</tt>
@@ -424,6 +446,8 @@ method <tt>listing( options:FileOptions )-&gt;String[] [macro]</tt>
 method <tt>load_as_bytes-&gt;Byte[] [macro]</tt>
 <br />
 method <tt>load_as_string-&gt;String [macro]</tt>
+<br />
+method <tt>matches_wildcard_pattern( pattern:String )-&gt;Logical [macro]</tt>
 <br />
 method <tt>path-&gt;String [macro]</tt>
 <br />
@@ -607,7 +631,7 @@ global method <tt>next_is_identifier( reader:ParseReader )-&gt;Logical</tt>
 <br />
 global method <tt>parse_number( reader:ParseReader )-&gt;Value</tt>
 <br />
-global method <tt>save( value:Value, file:File, &amp;formatted )-&gt;Logical</tt>
+global method <tt>save( value:Value, file:File, &amp;formatted, &amp;omit_commas )-&gt;Logical</tt>
 <br />
 global method <tt>_consume_spaces_and_eols( reader:ParseReader )-&gt;ParseReader</tt>
 <br />
@@ -843,7 +867,7 @@ method <tt>add( hex:String )-&gt;this</tt>
 <br />
 method <tt>to_hex_string-&gt;String</tt>
 <br />
-method <tt>joined( separator="\n":String )-&gt;String</tt>
+method <tt>join( separator="\n":String )-&gt;String</tt>
 <br />
 === class ListRewriter&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list        : $DataType[]</tt>
@@ -1248,6 +1272,8 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>sign-&gt;Real64</tt>
 <br />
+method <tt>sqrt-&gt;Real64 [macro]</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1317,6 +1343,8 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>sign-&gt;Real32</tt>
 <br />
+method <tt>sqrt-&gt;Real32 [macro]</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1369,6 +1397,8 @@ method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuild
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>sign-&gt;Int64</tt>
+<br />
+method <tt>sqrt-&gt;Int64 [macro]</tt>
 <br />
 method <tt>to_hex_character-&gt;Character</tt>
 <br />
@@ -1426,6 +1456,8 @@ method <tt>or_larger( other:Int32 )-&gt;Int32</tt>
 method <tt>or_smaller( other:Int32 )-&gt;Int32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
+<br />
+method <tt>sqrt-&gt;Int32 [macro]</tt>
 <br />
 method <tt>to-&gt;Int64 [macro]</tt>
 <br />
@@ -1496,6 +1528,8 @@ method <tt>or_smaller( other:Character )-&gt;Character</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
+method <tt>sqrt-&gt;Character [macro]</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1548,6 +1582,8 @@ method <tt>or_smaller( other:Byte )-&gt;Byte</tt>
 method <tt>right_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>signed-&gt;Int32</tt>
+<br />
+method <tt>sqrt-&gt;Byte [macro]</tt>
 <br />
 method <tt>to-&gt;Object</tt>
 <br />
@@ -1704,6 +1740,8 @@ method <tt>init( output )</tt>
 <br />
 method <tt>close-&gt;this</tt>
 <br />
+method <tt>flush-&gt;this</tt>
+<br />
 method <tt>write( _buffer:StringBuilder )-&gt;this</tt>
 <br />
 == Random.rogue ==
@@ -1819,6 +1857,8 @@ method <tt>contains (v : $T) -&gt; Logical</tt>
 <br />
 method <tt>at (index : Int32) -&gt; $T</tt>
 <br />
+method <tt>get (index : Int32) -&gt; $T</tt>
+<br />
 method <tt>add (v : $T) -&gt; this</tt>
 <br />
 method <tt>union_update (r : Set&lt;&lt;$T&gt;&gt;) -&gt; this</tt>
@@ -1833,11 +1873,11 @@ method <tt>difference (r : Set&lt;&lt;$T&gt;&gt;) -&gt; Set&lt;&lt;$T&gt;&gt;</t
 <br />
 method <tt>intersection (r : Set&lt;&lt;$T&gt;&gt;) -&gt; Set&lt;&lt;$T&gt;&gt;</tt>
 <br />
-method <tt>discard (v : $T)</tt>
+method <tt>discard (v : $T) -&gt; $T</tt>
 <br />
 method <tt>discard_all (v : Set&lt;&lt;$T&gt;&gt;) -&gt; this</tt>
 <br />
-method <tt>remove (v : $T)</tt>
+method <tt>remove (v : $T) -&gt; $T</tt>
 <br />
 method <tt>remove_all (v : Set&lt;&lt;$T&gt;&gt;) -&gt; this</tt>
 <br />
@@ -1941,6 +1981,10 @@ method <tt>after_last( ch:Character )-&gt;String</tt>
 <br />
 method <tt>after_last( st:String )-&gt;String</tt>
 <br />
+method <tt>after_prefix( ch:Character )-&gt;String</tt>
+<br />
+method <tt>after_prefix( st:String )-&gt;String</tt>
+<br />
 method <tt>before( index:Int32 )-&gt;String</tt>
 <br />
 method <tt>before_first( ch:Character )-&gt;String</tt>
@@ -1950,6 +1994,10 @@ method <tt>before_first( st:String )-&gt;String</tt>
 method <tt>before_last( ch:Character )-&gt;String</tt>
 <br />
 method <tt>before_last( st:String )-&gt;String</tt>
+<br />
+method <tt>before_suffix( ch:Character )-&gt;String</tt>
+<br />
+method <tt>before_suffix( st:String )-&gt;String</tt>
 <br />
 method <tt>begins_with( ch:Character )-&gt;Logical</tt>
 <br />
@@ -2012,8 +2060,6 @@ method <tt>locate( other:String, optional_i1=null:Int32? )-&gt;Int32?</tt>
 method <tt>locate_last( ch:Character, starting_index=null:Int32? )-&gt;Int32?</tt>
 <br />
 method <tt>locate_last( other:String, starting_index=null:Int32? )-&gt;Int32?</tt>
-<br />
-method <tt>matches_wildcard_pattern( wildcard_pattern:String )-&gt;Logical</tt>
 <br />
 method <tt>operator+( value:Byte )-&gt;String [macro]</tt>
 <br />
@@ -2103,9 +2149,11 @@ method <tt>up_to_last( ch:Character )-&gt;String</tt>
 <br />
 method <tt>up_to_last( st:String )-&gt;String</tt>
 <br />
-method <tt>word_wrapped( width:Int32, allow_break_after=null:String )-&gt;String[]</tt>
+method <tt>word_wrap( width:Int32, allow_break_after=null:String )-&gt;String[]</tt>
 <br />
-method <tt>word_wrapped( width:Int32, buffer:StringBuilder, allow_break_after=null:String )-&gt;StringBuilder</tt>
+method <tt>word_wrap( width:Int32, buffer:StringBuilder, allow_break_after=null:String )-&gt;StringBuilder</tt>
+<br />
+method <tt>word_wrapped( width:Int32, allow_break_after=null:String )-&gt;String</tt>
 <br />
 === class StringReader : Reader&lt;&lt;Character&gt;&gt; ===
 property <tt>position   : Int32</tt>
@@ -2986,7 +3034,7 @@ method <tt>reserve( additional_elements:Int32 )-&gt;this</tt>
 <br />
 method <tt>rest( result_list=null:Value )-&gt;Value</tt>
 <br />
-method <tt>save( file:File, formatted=false:Logical )-&gt;Logical</tt>
+method <tt>save( file:File, &amp;formatted, &amp;omit_commas )-&gt;Logical</tt>
 <br />
 method <tt>set( index:Int32, value:Int32 )-&gt;this [macro]</tt>
 <br />
@@ -3009,6 +3057,8 @@ method <tt>set( key:String, value:Real64 )-&gt;this [macro]</tt>
 method <tt>set( key:String, value:Object )-&gt;this [macro]</tt>
 <br />
 method <tt>set( key:String, value:String )-&gt;this [macro]</tt>
+<br />
+method <tt>set( key:Value, value:Value )-&gt;this [macro]</tt>
 <br />
 method <tt>set( key:String, value:Value )-&gt;this</tt>
 <br />
@@ -3040,9 +3090,13 @@ method <tt>to-&gt;ValueTable</tt>
 <br />
 method <tt>to&lt;&lt;$AsType&gt;&gt;()-&gt;$AsType [macro]</tt>
 <br />
-method <tt>to_json( formatted=false:Logical )-&gt;String</tt>
+method <tt>to_json( flags:Int32 )-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( &amp;formatted, &amp;omit_commas )-&gt;String</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, &amp;formatted, &amp;omit_commas )-&gt;StringBuilder</tt>
+<br />
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 method <tt>values( list=null:Value )-&gt;Value</tt>
 <br />
@@ -3061,7 +3115,7 @@ method <tt>to-&gt;Int32</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 === class UndefinedValue : NullValue [singleton] ===
 method <tt>is_undefined-&gt;Logical</tt>
@@ -3081,7 +3135,7 @@ method <tt>to-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 === class Real64Value( value:Real64 ) : Value ===
 method <tt>is_number-&gt;Logical</tt>
@@ -3124,7 +3178,7 @@ method <tt>to-&gt;Real64</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 === class ObjectValue( value:Object ) : Value ===
 method <tt>is_object-&gt;Logical</tt>
@@ -3133,7 +3187,7 @@ method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 === class StringValue( value:String ) : Value ===
 global property <tt>empty_string = StringValue( "" )</tt>
@@ -3166,9 +3220,9 @@ method <tt>to-&gt;Real64</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
-global method <tt>to_json( value:String, buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+global method <tt>to_json( value:String, buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 === class ValueList : Value ===
 property <tt>data : Value[]</tt>
@@ -3241,7 +3295,7 @@ method <tt>to-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 method <tt>_get_element( index:Int32 )-&gt;Value [essential]</tt>
 <br />
@@ -3308,7 +3362,7 @@ method <tt>to-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to_json( buffer:StringBuilder, formatted=false:Logical )-&gt;StringBuilder</tt>
+method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )-&gt;StringBuilder</tt>
 <br />
 method <tt>values( list=null:Value )-&gt;Value</tt>
 <br />
