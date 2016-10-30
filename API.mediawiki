@@ -336,7 +336,7 @@ method <tt>limited-&gt;FileOptions [macro]</tt>
 <br />
 method <tt>omit_path-&gt;FileOptions [macro]</tt>
 <br />
-method <tt>omitting_paths-&gt;Logical [macro]</tt>
+method <tt>omitting_path-&gt;Logical [macro]</tt>
 <br />
 method <tt>relative-&gt;FileOptions [macro]</tt>
 <br />
