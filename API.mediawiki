@@ -484,7 +484,7 @@ property <tt>native "FILE* fp;"</tt>
 <br />
 method <tt>init( _filepath:String )</tt>
 <br />
-method <tt>clean_up</tt>
+method <tt>on_cleanup</tt>
 <br />
 method <tt>close-&gt;this</tt>
 <br />
@@ -515,7 +515,7 @@ property <tt>native "FILE* fp;"</tt>
 <br />
 method <tt>init( _filepath:String, append=false:Logical )</tt>
 <br />
-method <tt>clean_up</tt>
+method <tt>on_cleanup</tt>
 <br />
 method <tt>close-&gt;this</tt>
 <br />
@@ -761,7 +761,7 @@ method <tt>permutation_count-&gt;Int64</tt>
 <br />
 method <tt>quicksort( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;this [macro]</tt>
 <br />
-method <tt>random-&gt;$DataType</tt>
+method <tt>random( generator=Random:Random )-&gt;$DataType</tt>
 <br />
 method <tt>reader-&gt;ListReader&lt;&lt;$DataType&gt;&gt;</tt>
 <br />
@@ -793,9 +793,9 @@ method <tt>set( index:Int32, new_value:$DataType ) [macro]</tt>
 <br />
 method <tt>shift( i1=0:Int32, element_count=null:Int32?, delta=0:Int32, fill=null:$DataType? )-&gt;this</tt>
 <br />
-method <tt>shuffle-&gt;this</tt>
+method <tt>shuffle( generator=Random:Random )-&gt;this</tt>
 <br />
-method <tt>shuffled-&gt;$DataType[]</tt>
+method <tt>shuffled( generator=Random:Random )-&gt;$DataType[]</tt>
 <br />
 method <tt>sort( compare_fn:Function($DataType,$DataType)-&gt;(Logical) )-&gt;this</tt>
 <br />
@@ -2648,7 +2648,11 @@ method <tt>set( key:StringBuilder, value:$ValueType )-&gt;this</tt>
 <br />
 == Task.rogue ==
 === class Task ===
-method <tt>start-&gt;Task</tt>
+property <tt>stop_requested : Logical</tt>
+<br />
+method <tt>start-&gt;this</tt>
+<br />
+method <tt>stop-&gt;this</tt>
 <br />
 method <tt>update-&gt;Logical</tt>
 <br />
@@ -3382,7 +3386,7 @@ property <tt>native "RogueObject* value;"</tt>
 <br />
 method <tt>init( _value:Object )</tt>
 <br />
-method <tt>clean_up</tt>
+method <tt>on_cleanup</tt>
 <br />
 method <tt>set_value( new_value:Object )-&gt;this</tt>
 <br />
