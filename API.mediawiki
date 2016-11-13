@@ -599,8 +599,6 @@ method <tt>to-&gt;Value</tt>
 <br />
 == JSON.rogue ==
 === class JSON ===
-global property <tt>buffer = StringBuilder()</tt>
-<br />
 global method <tt>load( file:File )-&gt;Value</tt>
 <br />
 global method <tt>load_list( file:File )-&gt;Value</tt>
@@ -613,29 +611,36 @@ global method <tt>parse_list( json:String )-&gt;ValueList</tt>
 <br />
 global method <tt>parse_table( json:String )-&gt;ValueTable</tt>
 <br />
-global method <tt>parse_value( reader:ParseReader )-&gt;Value</tt>
-<br />
-global method <tt>parse_table( reader:ParseReader )-&gt;Value</tt>
-<br />
-global method <tt>parse_list( reader:ParseReader )-&gt;Value</tt>
-<br />
-global method <tt>parse_string( reader:ParseReader )-&gt;String</tt>
-<br />
-global method <tt>hex_character_to_value( ch:Character )-&gt;Int32 [macro]</tt>
-<br />
-global method <tt>parse_hex_quad( reader:ParseReader )-&gt;Character</tt>
-<br />
-global method <tt>parse_identifier( reader:ParseReader )-&gt;String</tt>
-<br />
-global method <tt>next_is_identifier( reader:ParseReader )-&gt;Logical</tt>
-<br />
-global method <tt>parse_number( reader:ParseReader )-&gt;Value</tt>
-<br />
 global method <tt>save( value:Value, file:File, &amp;formatted, &amp;omit_commas )-&gt;Logical</tt>
 <br />
-global method <tt>_consume_spaces_and_eols( reader:ParseReader )-&gt;ParseReader</tt>
-<br />
 === class JSONParseError( message ) : Error; ===
+=== class JSONParser ===
+global property <tt>buffer = StringBuilder()</tt>
+<br />
+property <tt>reader : ParseReader</tt>
+<br />
+method <tt>init( json:String )</tt>
+<br />
+method <tt>parse_value-&gt;Value</tt>
+<br />
+method <tt>parse_table-&gt;Value</tt>
+<br />
+method <tt>parse_list-&gt;Value</tt>
+<br />
+method <tt>parse_string-&gt;String</tt>
+<br />
+method <tt>hex_character_to_value( ch:Character )-&gt;Int32 [macro]</tt>
+<br />
+method <tt>parse_hex_quad-&gt;Character</tt>
+<br />
+method <tt>parse_identifier-&gt;String</tt>
+<br />
+method <tt>next_is_identifier-&gt;Logical</tt>
+<br />
+method <tt>parse_number-&gt;Value</tt>
+<br />
+method <tt>_consume_spaces_and_eols-&gt;ParseReader</tt>
+<br />
 == LineReader.rogue ==
 === class LineReader : Reader&lt;&lt;String&gt;&gt; ===
 property <tt>source : Reader&lt;&lt;Character&gt;&gt;</tt>
@@ -745,9 +750,11 @@ method <tt>last( query:Function($DataType)-&gt;(Logical) )-&gt;$DataType?</tt>
 <br />
 method <tt>locate( value:$DataType )-&gt;Int32? [preferred]</tt>
 <br />
-method <tt>locate( query:Function($DataType)-&gt;(Logical) )-&gt;Int32[]</tt>
+method <tt>locate( query:Function($DataType)-&gt;(Logical) )-&gt;Int32?</tt>
 <br />
 method <tt>locate_last( value:$DataType )-&gt;Int32?</tt>
+<br />
+method <tt>locate_last( query:Function($DataType)-&gt;(Logical) )-&gt;Int32?</tt>
 <br />
 method <tt>mapped&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;($ToType) )-&gt;$ToType[]</tt>
 <br />
@@ -2051,7 +2058,7 @@ method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
 method <tt>leftmost( n:Int32 )-&gt;String</tt>
 <br />
-method <tt>leftmost_common_substring_count( other:String )-&gt;Int32</tt>
+method <tt>leftmost_common_substring_count( other:String, max_count=null:Int32? )-&gt;Int32</tt>
 <br />
 method <tt>locate( ch:Character, optional_i1=null:Int32? )-&gt;Int32?</tt>
 <br />
@@ -2890,6 +2897,14 @@ method <tt>count-&gt;Int32</tt>
 <br />
 method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
+method <tt>compressed-&gt;Value</tt>
+<br />
+method <tt>decompressed-&gt;Value</tt>
+<br />
+method <tt>decode_indexed( id_table:ValueIDLookupTable )-&gt;Value</tt>
+<br />
+method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )-&gt;Value</tt>
+<br />
 method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
 method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
@@ -2954,7 +2969,11 @@ method <tt>last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>locate( value:Value )-&gt;Value</tt>
 <br />
-method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value[]</tt>
+method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
+<br />
+method <tt>locate_last( value:Value )-&gt;Value</tt>
+<br />
+method <tt>locate_last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>operator==( other:Value )-&gt;Logical</tt>
 <br />
@@ -3198,6 +3217,10 @@ global property <tt>empty_string = StringValue( "" )</tt>
 <br />
 method <tt>count-&gt;Int32</tt>
 <br />
+method <tt>decode_indexed( id_table:ValueIDLookupTable )-&gt;Value</tt>
+<br />
+method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )-&gt;Value</tt>
+<br />
 method <tt>get( index:Int32 )-&gt;Value</tt>
 <br />
 method <tt>is_string-&gt;Logical</tt>
@@ -3237,6 +3260,10 @@ method <tt>init( initial_capacity:Int32 )</tt>
 <br />
 method <tt>init( data )</tt>
 <br />
+method <tt>decode_indexed( id_table:ValueIDLookupTable )-&gt;Value</tt>
+<br />
+method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )-&gt;Value</tt>
+<br />
 method <tt>cloned-&gt;ValueList</tt>
 <br />
 method <tt>add( value:Value )-&gt;this</tt>
@@ -3275,7 +3302,11 @@ method <tt>last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>locate( value:Value )-&gt;Value</tt>
 <br />
-method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value[]</tt>
+method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
+<br />
+method <tt>locate_last( value:Value )-&gt;Value</tt>
+<br />
+method <tt>locate_last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>remove( value:Value )-&gt;Value</tt>
 <br />
@@ -3326,6 +3357,10 @@ method <tt>count-&gt;Int32</tt>
 <br />
 method <tt>count( query:Function(Value)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
+method <tt>decode_indexed( id_table:ValueIDLookupTable )-&gt;Value</tt>
+<br />
+method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )-&gt;Value</tt>
+<br />
 method <tt>ensure_list( key:String )-&gt;ValueList</tt>
 <br />
 method <tt>ensure_table( key:String )-&gt;ValueTable</tt>
@@ -3348,7 +3383,11 @@ method <tt>last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>locate( value:Value )-&gt;Value</tt>
 <br />
-method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value[]</tt>
+method <tt>locate( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
+<br />
+method <tt>locate_last( value:Value )-&gt;Value</tt>
+<br />
+method <tt>locate_last( query:Function(Value)-&gt;(Logical) )-&gt;Value</tt>
 <br />
 method <tt>remove( key:String )-&gt;Value</tt>
 <br />
@@ -3377,6 +3416,64 @@ method <tt>_get_element( key:String )-&gt;Value [essential]</tt>
 global method <tt>load( file:File )-&gt;ValueTable</tt>
 <br />
 global method <tt>parse( json:String )-&gt;ValueTable</tt>
+<br />
+=== class ValueIDTableBuilder ===
+property <tt>id_table = @{}</tt>
+<br />
+property <tt>id_list  = @[]</tt>
+<br />
+method <tt>get( value:Value )-&gt;Value</tt>
+<br />
+=== class ValueIDListFragmenter ===
+property <tt>fragmentation_threshold : Int32</tt>
+<br />
+property <tt>index_list  = ValueIDFragment[]</tt>
+<br />
+property <tt>list        = ValueIDFragment[]</tt>
+<br />
+property <tt>fragments   = ValueIDFragment[]</tt>
+<br />
+property <tt>lookup      = Table&lt;&lt;String,ValueIDFragment&gt;&gt;()</tt>
+<br />
+method <tt>init( original_list:Value, fragmentation_threshold=8 )</tt>
+<br />
+method <tt>output_index_list-&gt;@[]</tt>
+<br />
+method <tt>output_fragment_list-&gt;@[]</tt>
+<br />
+method <tt>refine_list-&gt;Logical</tt>
+<br />
+method <tt>get_entry( value:String )-&gt;ValueIDFragment</tt>
+<br />
+method <tt>process( a:ValueIDFragment, b:ValueIDFragment )-&gt;Logical</tt>
+<br />
+=== class ValueIDFragment ===
+property <tt>fragmenter     : ValueIDListFragmenter</tt>
+<br />
+property <tt>value          : String</tt>
+<br />
+property <tt>left_fragment  : ValueIDFragment</tt>
+<br />
+property <tt>right_fragment : ValueIDFragment</tt>
+<br />
+property <tt>index          : Int32</tt>
+<br />
+property <tt>is_written     : Logical</tt>
+<br />
+method <tt>init( fragmenter, value )</tt>
+<br />
+method <tt>generate_fragment_list</tt>
+<br />
+method <tt>to_debug_string-&gt;String</tt>
+<br />
+method <tt>to-&gt;String</tt>
+<br />
+=== class ValueIDLookupTable ===
+property <tt>id_list   = @[]</tt>
+<br />
+method <tt>init( info:Value )</tt>
+<br />
+method <tt>get( index_string:String )-&gt;Value</tt>
 <br />
 == WeakReference.rogue ==
 === class WeakReference [essential] ===
