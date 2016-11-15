@@ -51,6 +51,10 @@ method <tt>read-&gt;Byte</tt>
 <br />
 method <tt>read_line-&gt;String</tt>
 <br />
+method <tt>read_line( prompt:String )-&gt;String</tt>
+<br />
+method <tt>read_line( prompt:StringBuilder )-&gt;String</tt>
+<br />
 method <tt>restore_cursor_position</tt>
 <br />
 method <tt>save_cursor_position</tt>
@@ -2683,9 +2687,19 @@ method <tt>update-&gt;Logical [essential]</tt>
 === class Stopwatch ===
 property <tt>start_time = System.time: Real64</tt>
 <br />
+property <tt>stop_time  : Real64?</tt>
+<br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
+method <tt>is_running-&gt;Logical</tt>
+<br />
+method <tt>is_stopped-&gt;Logical</tt>
+<br />
 method <tt>restart-&gt;this</tt>
+<br />
+method <tt>start-&gt;this</tt>
+<br />
+method <tt>stop-&gt;this</tt>
 <br />
 method <tt>operator+( delta_time:Real64 )-&gt;this</tt>
 <br />
@@ -2693,20 +2707,12 @@ method <tt>operator-( delta_time:Real64 )-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-global property <tt>stopwatches : StringTable&lt;&lt;Stopwatch&gt;&gt;</tt>
-<br />
-global method <tt>finish( key:String )</tt>
-<br />
-global method <tt>get( key:String )-&gt;Stopwatch</tt>
-<br />
-global method <tt>remove( key:String )-&gt;Stopwatch</tt>
-<br />
-global method <tt>start( key:String )-&gt;Stopwatch</tt>
-<br />
 === class Timer ===
 property <tt>duration                 : Real64</tt>
 <br />
 property <tt>start_time = System.time : Real64</tt>
+<br />
+property <tt>stop_time                : Real64?</tt>
 <br />
 method <tt>init( duration )</tt>
 <br />
@@ -2723,6 +2729,10 @@ method <tt>remaining-&gt;Real64</tt>
 method <tt>restart-&gt;this</tt>
 <br />
 method <tt>restart( duration )-&gt;this</tt>
+<br />
+method <tt>start-&gt;this</tt>
+<br />
+method <tt>stop-&gt;this</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
