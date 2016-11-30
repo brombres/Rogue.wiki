@@ -1904,6 +1904,113 @@ method <tt>to -&gt; String</tt>
 <br />
 method <tt>print_to( buffer:StringBuilder ) -&gt; StringBuilder</tt>
 <br />
+== Sockets.rogue ==
+=== class Socket ===
+property <tt>remote_address   : String</tt>
+<br />
+property <tt>remote_ip        : String</tt>
+<br />
+property <tt>port             : Int32</tt>
+<br />
+property <tt>socket_id        = -1</tt>
+<br />
+property <tt>state            : Int32</tt>
+<br />
+property <tt>reader           = SocketReader( this )</tt>
+<br />
+property <tt>character_reader = UTF8Reader( reader )</tt>
+<br />
+property <tt>writer           = SocketWriter( this )</tt>
+<br />
+property <tt>printer          = PrintWriterAdapter( writer )</tt>
+<br />
+property <tt>using_mutex      : Logical</tt>
+<br />
+property <tt>native "pthread_mutex_t thread_mutex;"</tt>
+<br />
+property <tt>native "char remote_ip_buffer[NI_MAXHOST];"</tt>
+<br />
+method <tt>init( remote_address, port )</tt>
+<br />
+method <tt>init( socket_id )</tt>
+<br />
+method <tt>close-&gt;this</tt>
+<br />
+method <tt>is_closed-&gt;Logical</tt>
+<br />
+method <tt>is_connected-&gt;Logical</tt>
+<br />
+method <tt>is_connecting-&gt;Logical</tt>
+<br />
+method <tt>on_cleanup</tt>
+<br />
+method <tt>remote_ip-&gt;String</tt>
+<br />
+=== class ServerSocket ===
+property <tt>port         : Int32</tt>
+<br />
+property <tt>is_listening : Logical</tt>
+<br />
+property <tt>socket_id = -1</tt>
+<br />
+property <tt>native    "sockaddr_in address;"</tt>
+<br />
+property <tt>native    "socklen_t   address_size;"</tt>
+<br />
+method <tt>init( port )</tt>
+<br />
+method <tt>accept_connection-&gt;Socket</tt>
+<br />
+method <tt>on_cleanup</tt>
+<br />
+method <tt>close-&gt;this</tt>
+<br />
+=== class SocketReader : Reader&lt;&lt;Byte&gt;&gt; ===
+property <tt>socket       : Socket</tt>
+<br />
+property <tt>buffer_pos   : Int32</tt>
+<br />
+property <tt>buffer_count : Int32</tt>
+<br />
+property <tt>native "RogueByte read_buffer[1024];"</tt>
+<br />
+method <tt>init( socket )</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;Byte</tt>
+<br />
+method <tt>position-&gt;Int32 [fallback]</tt>
+<br />
+method <tt>read-&gt;Byte</tt>
+<br />
+method <tt>reset-&gt;this</tt>
+<br />
+method <tt>seek( pos:Int32 )-&gt;this</tt>
+<br />
+=== class SocketWriter : Writer&lt;&lt;Byte&gt;&gt; ===
+property <tt>socket       : Socket</tt>
+<br />
+property <tt>write_buffer = Byte[]</tt>
+<br />
+method <tt>init( socket )</tt>
+<br />
+method <tt>close-&gt;this</tt>
+<br />
+method <tt>flush-&gt;this</tt>
+<br />
+method <tt>reset-&gt;this</tt>
+<br />
+method <tt>seek( pos:Int32 )-&gt;this</tt>
+<br />
+method <tt>seek_end()-&gt;this</tt>
+<br />
+method <tt>skip( n:Int32 )-&gt;this</tt>
+<br />
+method <tt>write( value:Byte )-&gt;this</tt>
+<br />
+method <tt>write( list:Byte[] )-&gt;this</tt>
+<br />
 == Sort.rogue ==
 === class BubbleSort&lt;&lt;$DataType&gt;&gt; ===
 global method <tt>sort( list:$DataType[], compare_fn:Function(a:$DataType,b:$DataType)-&gt;(Logical) )-&gt;$DataType[]</tt>
@@ -2135,6 +2242,8 @@ method <tt>to-&gt;Byte[]</tt>
 method <tt>to-&gt;Character[]</tt>
 <br />
 method <tt>to-&gt;Int32 [macro]</tt>
+<br />
+method <tt>to-&gt;Int64 [macro]</tt>
 <br />
 method <tt>to-&gt;Object</tt>
 <br />
