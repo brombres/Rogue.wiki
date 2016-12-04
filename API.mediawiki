@@ -23,6 +23,8 @@ method <tt>to-&gt;String</tt>
 === class Console : Reader&lt;&lt;Byte&gt;&gt;, PrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
+property <tt>error             = ConsoleErrorPrinter()</tt>
+<br />
 property <tt>output_buffer     = StringBuilder()</tt>
 <br />
 property <tt>input_buffer      = StringBuilder()</tt>
@@ -67,6 +69,13 @@ method <tt>write( value:String )-&gt;this</tt>
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;this</tt>
 <br />
+=== class ConsoleErrorPrinter : PrintWriter&lt;&lt;output_buffer&gt;&gt; ===
+property <tt>output_buffer = StringBuilder()</tt>
+<br />
+method <tt>write( value:String )-&gt;this</tt>
+<br />
+method <tt>write( buffer:StringBuilder )-&gt;this</tt>
+<br />
 === class ConsoleIOHandler [abstract] ===
 method <tt>has_another-&gt;Logical                      [abstract]</tt>
 <br />
@@ -77,6 +86,10 @@ method <tt>read-&gt;Byte                                [abstract]</tt>
 method <tt>write( value:String )                     [abstract]</tt>
 <br />
 method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 ) [abstract]</tt>
+<br />
+method <tt>write_error( value:String )                     [abstract]</tt>
+<br />
+method <tt>write_error( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 ) [abstract]</tt>
 <br />
 === class BlockingConsoleIOHandler : ConsoleIOHandler ===
 property <tt>next_input_byte   : Int32?</tt>
@@ -90,6 +103,10 @@ method <tt>read-&gt;Byte</tt>
 method <tt>write( value:String )</tt>
 <br />
 method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
+<br />
+method <tt>write_error( value:String )</tt>
+<br />
+method <tt>write_error( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
 <br />
 === class ImmediateConsoleIOHandler : ConsoleIOHandler ===
 property <tt>next_input_byte   : Int32?</tt>
@@ -105,6 +122,10 @@ method <tt>read-&gt;Byte</tt>
 method <tt>write( value:String )</tt>
 <br />
 method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
+<br />
+method <tt>write_error( value:String )</tt>
+<br />
+method <tt>write_error( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
 <br />
 == DataIO.rogue ==
 === class DataReader : Reader&lt;&lt;Byte&gt;&gt; ===
@@ -545,9 +566,9 @@ method <tt>write( builder:StringBuilder )-&gt;this</tt>
 <br />
 == Global.rogue ==
 === class Global : PrintWriter&lt;&lt;global_output_buffer&gt;&gt; [essential singleton] ===
-property <tt>standard_output = Console : PrintWriter</tt>
+property <tt>console              = Console : PrintWriter</tt>
 <br />
-property <tt>global_output_buffer      = StringBuilder()</tt>
+property <tt>global_output_buffer = StringBuilder()</tt>
 <br />
 property <tt>exit_functions : Function()[]</tt>
 <br />
