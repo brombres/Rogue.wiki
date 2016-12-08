@@ -1926,22 +1926,60 @@ method <tt>to -&gt; String</tt>
 method <tt>print_to( buffer:StringBuilder ) -&gt; StringBuilder</tt>
 <br />
 == Sockets.rogue ==
-=== class Socket ===
-property <tt>remote_address   : String</tt>
+=== class Socket [abstract] ===
+global method <tt>create( remote_address:String, port:Int32 )-&gt;Socket</tt>
 <br />
-property <tt>remote_ip        : String</tt>
+global method <tt>create( socket_id:Int32 )-&gt;Socket</tt>
 <br />
-property <tt>port             : Int32</tt>
+method <tt>close-&gt;this [abstract]</tt>
 <br />
+method <tt>character_reader-&gt;Reader&lt;&lt;Character&gt;&gt; [abstract]</tt>
+<br />
+method <tt>remote_ip-&gt;String</tt>
+<br />
+method <tt>is_closed-&gt;Logical     [abstract]</tt>
+<br />
+method <tt>is_connected-&gt;Logical  [abstract]</tt>
+<br />
+method <tt>is_connecting-&gt;Logical [abstract]</tt>
+<br />
+method <tt>printer-&gt;PrintWriter  [abstract]</tt>
+<br />
+method <tt>reader-&gt;Reader&lt;&lt;Byte&gt;&gt; [abstract]</tt>
+<br />
+method <tt>socket_id-&gt;Int32       [abstract]</tt>
+<br />
+method <tt>writer-&gt;Writer&lt;&lt;Byte&gt;&gt; [abstract]</tt>
+<br />
+=== class ServerSocket [abstract] ===
+global method <tt>create( port:Int32 )-&gt;ServerSocket</tt>
+<br />
+method <tt>accept_connection-&gt;Socket [abstract]</tt>
+<br />
+method <tt>close-&gt;this               [abstract]</tt>
+<br />
+method <tt>is_listening-&gt;Logical     [abstract]</tt>
+<br />
+method <tt>port-&gt;Int32               [abstract]</tt>
+<br />
+method <tt>socket_id-&gt;Int32          [abstract]</tt>
+<br />
+=== class BasicSocket : Socket ===
 property <tt>socket_id        = -1</tt>
 <br />
 property <tt>state            : Int32</tt>
 <br />
-property <tt>reader           = SocketReader( this )</tt>
+property <tt>remote_ip        : String</tt>
+<br />
+property <tt>remote_address   : String</tt>
+<br />
+property <tt>port             : Int32</tt>
+<br />
+property <tt>reader           = BasicSocketReader( this )</tt>
 <br />
 property <tt>character_reader = UTF8Reader( reader )</tt>
 <br />
-property <tt>writer           = SocketWriter( this )</tt>
+property <tt>writer           = BasicSocketWriter( this )</tt>
 <br />
 property <tt>printer          = PrintWriterAdapter( writer )</tt>
 <br />
@@ -1953,9 +1991,11 @@ property <tt>native "char remote_ip_buffer[NI_MAXHOST];"</tt>
 <br />
 method <tt>init( remote_address, port )</tt>
 <br />
-method <tt>init( socket_id )</tt>
+method <tt>init( @socket_id )</tt>
 <br />
 method <tt>close-&gt;this</tt>
+<br />
+method <tt>character_reader-&gt;Reader&lt;&lt;Character&gt;&gt;</tt>
 <br />
 method <tt>is_closed-&gt;Logical</tt>
 <br />
@@ -1965,29 +2005,43 @@ method <tt>is_connecting-&gt;Logical</tt>
 <br />
 method <tt>on_cleanup</tt>
 <br />
+method <tt>printer-&gt;PrintWriter</tt>
+<br />
+method <tt>reader-&gt;Reader&lt;&lt;Byte&gt;&gt;</tt>
+<br />
 method <tt>remote_ip-&gt;String</tt>
 <br />
-=== class ServerSocket ===
+method <tt>socket_id-&gt;Int32</tt>
+<br />
+method <tt>writer-&gt;Writer&lt;&lt;Byte&gt;&gt;</tt>
+<br />
+=== class BasicServerSocket : ServerSocket ===
+property <tt>socket_id = -1</tt>
+<br />
 property <tt>port         : Int32</tt>
 <br />
 property <tt>is_listening : Logical</tt>
-<br />
-property <tt>socket_id = -1</tt>
 <br />
 property <tt>native    "sockaddr_in address;"</tt>
 <br />
 property <tt>native    "socklen_t   address_size;"</tt>
 <br />
-method <tt>init( port )</tt>
+method <tt>init( @port )</tt>
 <br />
-method <tt>accept_connection-&gt;Socket</tt>
-<br />
-method <tt>on_cleanup</tt>
+method <tt>accept_connection-&gt;BasicSocket</tt>
 <br />
 method <tt>close-&gt;this</tt>
 <br />
-=== class SocketReader : Reader&lt;&lt;Byte&gt;&gt; ===
-property <tt>socket       : Socket</tt>
+method <tt>is_listening-&gt;Logical</tt>
+<br />
+method <tt>on_cleanup</tt>
+<br />
+method <tt>port-&gt;Int32</tt>
+<br />
+method <tt>socket_id-&gt;Int32</tt>
+<br />
+=== class BasicSocketReader : Reader&lt;&lt;Byte&gt;&gt; ===
+property <tt>socket       : BasicSocket</tt>
 <br />
 property <tt>buffer_pos   : Int32</tt>
 <br />
@@ -2009,8 +2063,8 @@ method <tt>reset-&gt;this</tt>
 <br />
 method <tt>seek( pos:Int32 )-&gt;this</tt>
 <br />
-=== class SocketWriter : Writer&lt;&lt;Byte&gt;&gt; ===
-property <tt>socket       : Socket</tt>
+=== class BasicSocketWriter : Writer&lt;&lt;Byte&gt;&gt; ===
+property <tt>socket       : BasicSocket</tt>
 <br />
 property <tt>write_buffer = Byte[]</tt>
 <br />
@@ -2443,6 +2497,8 @@ global property <tt>environment            : SystemEnvironment</tt>
 global method <tt>exit( result_code:Int32 )</tt>
 <br />
 global method <tt>run( command:String )-&gt;Int32</tt>
+<br />
+global method <tt>sleep( seconds:Real64 )</tt>
 <br />
 global method <tt>time-&gt;Real64</tt>
 <br />
