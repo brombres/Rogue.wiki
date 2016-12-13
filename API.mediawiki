@@ -400,6 +400,10 @@ global method <tt>folder( filepath:String )-&gt;String</tt>
 <br />
 global method <tt>is_folder( filepath:String )-&gt;Logical [essential]</tt>
 <br />
+global method <tt>is_newer_than( filepath:String, other_filepath:String )-&gt;Logical</tt>
+<br />
+global method <tt>line_reader( filepath:String )-&gt;LineReader</tt>
+<br />
 global method <tt>listing( folder:String, &amp;ignore_hidden, &amp;recursive, &amp;absolute, &amp;omit_path )-&gt;String[]</tt>
 <br />
 global method <tt>listing( folder:String, options:FileOptions )-&gt;String[]</tt>
@@ -463,6 +467,10 @@ method <tt>filename-&gt;String</tt>
 method <tt>folder-&gt;String [macro]</tt>
 <br />
 method <tt>is_folder-&gt;Logical [macro]</tt>
+<br />
+method <tt>is_newer_than( other_filepath:String )-&gt;Logical [macro]</tt>
+<br />
+method <tt>line_reader-&gt;LineReader</tt>
 <br />
 method <tt>listing( &amp;ignore_hidden, &amp;recursive, &amp;absolute )-&gt;String[] [macro]</tt>
 <br />
@@ -681,6 +689,8 @@ method <tt>init( source )</tt>
 method <tt>init( file:File )</tt>
 <br />
 method <tt>init( string:String )</tt>
+<br />
+method <tt>close-&gt;this</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
@@ -1829,6 +1839,8 @@ method <tt>to-&gt;String</tt>
 === class Reader&lt;&lt;$DataType&gt;&gt; [aspect] ===
 property <tt>position : Int32</tt>
 <br />
+method <tt>close-&gt;this</tt>
+<br />
 method <tt>has_another-&gt;Logical [abstract]</tt>
 <br />
 method <tt>peek-&gt;$DataType [abstract]</tt>
@@ -2238,6 +2250,12 @@ method <tt>indented( spaces:Int32 )-&gt;String</tt>
 <br />
 method <tt>is_ascii-&gt;Logical [macro]</tt>
 <br />
+method <tt>is_integer-&gt;Logical</tt>
+<br />
+method <tt>is_number-&gt;Logical [macro]</tt>
+<br />
+method <tt>is_real-&gt;Logical</tt>
+<br />
 method <tt>last-&gt;Character</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
@@ -2495,6 +2513,8 @@ global property <tt>executable_filepath    : String</tt>
 global property <tt>environment            : SystemEnvironment</tt>
 <br />
 global method <tt>exit( result_code:Int32 )</tt>
+<br />
+global method <tt>os-&gt;String</tt>
 <br />
 global method <tt>run( command:String )-&gt;Int32</tt>
 <br />
@@ -2990,6 +3010,8 @@ property <tt>byte_reader : Reader&lt;&lt;Byte&gt;&gt;</tt>
 property <tt>next        : Character?</tt>
 <br />
 method <tt>init( byte_reader )</tt>
+<br />
+method <tt>close-&gt;this</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
