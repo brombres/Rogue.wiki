@@ -319,7 +319,7 @@ method <tt>init( assertion:String )</tt>
 method <tt>init( requirement:String )</tt>
 <br />
 === class UnsupportedOperationError : Error ===
-method <tt>init</tt>
+method <tt>init( type_context_name=type_name:String, method_signature=$methodSignature:String )</tt>
 <br />
 method <tt>init( operation_name:String )</tt>
 <br />
@@ -647,9 +647,8 @@ global method <tt>parse_table( json:String )-&gt;ValueTable</tt>
 global method <tt>save( value:Value, file:File, &amp;formatted, &amp;omit_commas )-&gt;Logical</tt>
 <br />
 === class JSONParseError( message ) : Error; ===
+=== class JSONParserBuffer : StringBuilder [singleton]; ===
 === class JSONParser ===
-global property <tt>buffer = StringBuilder()</tt>
-<br />
 property <tt>reader : ParseReader</tt>
 <br />
 method <tt>init( json:String )</tt>
@@ -2895,6 +2894,8 @@ property <tt>start_time = System.time: Real64</tt>
 <br />
 property <tt>stop_time  : Real64?</tt>
 <br />
+method <tt>init( &amp;stopped )</tt>
+<br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
 method <tt>is_running-&gt;Logical</tt>
@@ -2920,7 +2921,7 @@ property <tt>start_time = System.time : Real64</tt>
 <br />
 property <tt>stop_time                : Real64?</tt>
 <br />
-method <tt>init( duration )</tt>
+method <tt>init( duration, &amp;expired )</tt>
 <br />
 method <tt>elapsed-&gt;Real64</tt>
 <br />
