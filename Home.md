@@ -38,6 +38,7 @@ float                    | See [Real32](Primitives)
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
+[[$sourceFilepath]]      | A preprocessor directive that evaluates to the filepath of the current source file
 [String](Strings)        | A [built-in type](Built-In Types) for working with text
 [Value](Value-System)    | An API for manipulating JSON-style data
 [[while]]                | An expression-based indefinite loop
