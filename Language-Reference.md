@@ -9,6 +9,7 @@
     - [[$essential]]
     - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
     - [[$include]]
+    - [[$methodSignature]]
 
 ## Data Types
 - [[Primitives]]
