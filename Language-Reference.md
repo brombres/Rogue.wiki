@@ -5,6 +5,7 @@
 - [[Comments]]
 - [[Directives]]
     - [[$define]]
+    - [[$defined]]
     - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
     - [[$include]]
 
