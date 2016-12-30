@@ -7,3 +7,4 @@ Rogue's three directives are:
 - [[$essential]]
 - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
 - [[$include]]
+- [[$methodSignature]]
