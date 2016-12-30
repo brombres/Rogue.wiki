@@ -34,6 +34,7 @@ float                    | See [Real32](Primitives)
 [Logical](Primitives)    | A true/false value AKA "boolean"
 [[loop]]                 | A control structure that loops either a fixed or an infinite number of times
 [[$methodSignature]]     | A preprocessor directive that evaluates to the current method signature as a string
+[[module]]               | A module directive that specifies which module remaining source code belongs to
 [Object Creator](Object Creators) | A constructor used to create or obtain an object
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
@@ -41,5 +42,6 @@ float                    | See [Real32](Primitives)
 [[$sourceFilepath]]      | A preprocessor directive that evaluates to the filepath of the current source file
 [[$sourceLine]]          | A preprocessor directive that evaluates to the current line number of the current source file
 [String](Strings)        | A [built-in type](Built-In Types) for working with text
+[[using]]                | A module directive that allows source code to use types and methods under a different module (namespace) without explicitly writing the module name each time
 [Value](Value-System)    | An API for manipulating JSON-style data
 [[while]]                | An expression-based indefinite loop
