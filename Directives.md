@@ -4,5 +4,6 @@ Rogue's three directives are:
 
 - [[$define]]
 - [[$defined]]
+- [[$essential]]
 - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
 - [[$include]]
