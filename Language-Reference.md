@@ -4,14 +4,18 @@
 ## Preprocessor
 - [[Comments]]
 - [[Directives]]
-    - [[$define]]
-    - [[$defined]]
-    - [[$essential]]
-    - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
-    - [[$include]]
-    - [[$methodSignature]]
-    - [[$sourceFilepath]]
-    - [[$sourceLine]]
+    - Preprocessor Directives
+        - [[$define]]
+        - [[$defined]]
+        - [[$essential]]
+        - [$if/$elseIf/$else/$endIf](Conditional Compilation Directives)
+        - [[$include]]
+        - [[$methodSignature]]
+        - [[$sourceFilepath]]
+        - [[$sourceLine]]
+    - Module Directives
+        - [[module]]
+        - [[using]]
 
 ## Data Types
 - [[Primitives]]
