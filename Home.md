@@ -33,10 +33,11 @@ float                    | See [Real32](Primitives)
 [JSON](Value System)     | See: [[Value System]]
 [Logical](Primitives)    | A true/false value AKA "boolean"
 [[loop]]                 | A control structure that loops either a fixed or an infinite number of times
+[[$methodSignature]]     | A preprocessor directive that evaluates to the current method signature as a string
 [Object Creator](Object Creators) | A constructor used to create or obtain an object
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
-[String](Strings)        | A [built-in type](Built-In Types) for working with text.
-[Value](Value-System)    | An API for manipulating JSON-style data.
+[String](Strings)        | A [built-in type](Built-In Types) for working with text
+[Value](Value-System)    | An API for manipulating JSON-style data
 [[while]]                | An expression-based indefinite loop
