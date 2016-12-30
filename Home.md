@@ -20,6 +20,7 @@ boolean                  | See [Logical](Primitives)
 [Constructor Call](Constructors) | The call that creates or obtains an object 
 [create()](Object Creators) | An object creator method
 [[$define]]             | A preprocessor directive similar to `#define` in C/C++
+[[$defined]]             | A preprocessor directive similar to `defined()` in C/C++
 double                   | See [Real64](Primitives)
 float                    | See [Real32](Primitives)
 [[forEach]]              | A range-based or collection-based per-item and/or per-index loop with many variations
