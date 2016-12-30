@@ -4,7 +4,7 @@
 ## Preprocessor
 - [[Comments]]
 - [[Directives]]
-    - Preprocessor Directives
+    - [[Preprocessor Directives|Directives#preprocessor-directives]]
         - [[$define]]
         - [[$defined]]
         - [[$essential]]
@@ -13,7 +13,7 @@
         - [[$methodSignature]]
         - [[$sourceFilepath]]
         - [[$sourceLine]]
-    - Module Directives
+    - [[Module Directives|Directives#module-directives]]
         - [[module]]
         - [[using]]
 
