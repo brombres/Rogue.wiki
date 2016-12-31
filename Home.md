@@ -36,6 +36,7 @@ float                    | See [Real32](Primitives)
 [[$methodSignature]]     | A preprocessor directive that evaluates to the current method signature as a string
 [[module]]               | A directive that specifies which module remaining source code belongs to
 [Object Creator](Object Creators) | A constructor used to create or obtain an object
+[[Primitives]]           | Rogue's 7 primitive types: Real64, Real32, Int64, Int32, Character, Byte, Logical
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
