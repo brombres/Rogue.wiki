@@ -3,7 +3,7 @@ An "ENUMERATE" section of a type definition assigns sequential integers to each 
 
 ## Syntax
     ENUMERATE
-      name [[=] value]
+      name [= value]
 
 ## Example
     class HexNumber
