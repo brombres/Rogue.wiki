@@ -1216,11 +1216,11 @@ property <tt>column         : Int32</tt>
 <br />
 property <tt>spaces_per_tab : Int32</tt>
 <br />
-method <tt>init( source:String, spaces_per_tab=0 )</tt>
+method <tt>init( source:String, spaces_per_tab=0, &amp;preserve_crlf )</tt>
 <br />
 method <tt>init( file:File, spaces_per_tab=0 )</tt>
 <br />
-method <tt>init( source:Character[], spaces_per_tab=0 )</tt>
+method <tt>init( source:Character[], spaces_per_tab=0, &amp;preserve_crlf )</tt>
 <br />
 method <tt>consume( ch:Character )-&gt;Logical</tt>
 <br />
@@ -1231,6 +1231,8 @@ method <tt>consume_id( text:String )-&gt;Logical</tt>
 method <tt>consume_eols-&gt;Logical</tt>
 <br />
 method <tt>consume_spaces-&gt;Logical</tt>
+<br />
+method <tt>convert_crlf_to_newline-&gt;this</tt>
 <br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
