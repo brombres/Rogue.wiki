@@ -47,6 +47,7 @@ float                    | See [Real32](Primitives)
 [[$sourceFilepath]]      | A preprocessor directive that evaluates to the filepath of the current source file
 [[$sourceLine]]          | A preprocessor directive that evaluates to the current line number of the current source file
 [String](Strings)        | A [built-in type](Built-In Types) for working with text
+[`[task]`](Task)         | Qualifier that allows a method or routine to be used as a [[Task]].
 [[using]]                | A directive that allows source code to use types and methods under a different module (namespace) without explicitly writing the module name each time
 [Value](Value-System)    | An API for manipulating JSON-style data
 [[while]]                | An expression-based indefinite loop
