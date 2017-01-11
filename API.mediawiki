@@ -2868,6 +2868,10 @@ method <tt>set( key:StringBuilder, value:$ValueType )-&gt;this</tt>
 === class Task ===
 property <tt>stop_requested : Logical</tt>
 <br />
+property <tt>has_result     : Logical</tt>
+<br />
+method <tt>execute-&gt;Logical</tt>
+<br />
 method <tt>start-&gt;this</tt>
 <br />
 method <tt>stop-&gt;this</tt>
@@ -2875,7 +2879,7 @@ method <tt>stop-&gt;this</tt>
 method <tt>update-&gt;Logical</tt>
 <br />
 === class TaskWithResult&lt;&lt;$ResultType&gt;&gt; : Task ===
-property <tt>result : $ResultType</tt>
+property <tt>result     : $ResultType</tt>
 <br />
 method <tt>finish-&gt;$ResultType</tt>
 <br />
