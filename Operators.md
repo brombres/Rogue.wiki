@@ -54,7 +54,7 @@ Operator        | Description
 `is`            | `a is b` is true when references `a` and `b` refer to the same object
 `is not`        | `a is not b` is true when references `a` and `b` do not refer to the same object
 `instanceOf`    | `a instanceOf SomeType` is true if the class of `a` is or inherits from `SomeType`
-`not instanceOf` | `a notInstanceOf SomeType` is true if `SomeType` is not the class or ancestor class of `a`
+`not instanceOf` | `a not instanceOf SomeType` is true if `SomeType` is not the class or ancestor class of `a`
 `and`           | Logical And (same as `&&` in C/Java)
 `or`            | Logical Or (same as `||` in C/Java)
 `xor`           | Logical Exclusive Or
