@@ -36,7 +36,7 @@
     - [[GLOBAL METHODS]]
     - [[PROPERTIES]]
     - [[METHODS]]
-- [[Parameter Properties]]
+- [[Property Parameters]]
 - [[Getters and Setters]]
 - [[Extended Instances]]
 - [[Dependency-Level Statements]]
