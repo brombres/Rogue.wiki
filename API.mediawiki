@@ -2878,8 +2878,15 @@ method <tt>stop-&gt;this</tt>
 <br />
 method <tt>update-&gt;Logical</tt>
 <br />
-=== class TaskWithResult&lt;&lt;$ResultType&gt;&gt; : Task ===
-property <tt>result     : $ResultType</tt>
+=== class NilTask : Task, Function() ===
+method <tt>call</tt>
+<br />
+method <tt>finish</tt>
+<br />
+=== class TaskWithResult&lt;&lt;$ResultType&gt;&gt; : Task, Function()-&gt;($ResultType) ===
+property <tt>result : $ResultType</tt>
+<br />
+method <tt>call-&gt;$ResultType</tt>
 <br />
 method <tt>finish-&gt;$ResultType</tt>
 <br />
