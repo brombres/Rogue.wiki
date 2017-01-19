@@ -1104,13 +1104,13 @@ method <tt>init_object</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>get_property( name:String )-&gt;Value</tt>
+method <tt>get_property( name:String )-&gt;Value [notAPI]</tt>
 <br />
-method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
+method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType [notAPI]</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
-method <tt>introspector-&gt;Introspector</tt>
+method <tt>introspector-&gt;Introspector [notAPI]</tt>
 <br />
 method <tt>object_id-&gt;Int64</tt>
 <br />
@@ -1120,21 +1120,21 @@ method <tt>property_count-&gt;Int32</tt>
 <br />
 method <tt>property_name( index:Int32 )-&gt;String</tt>
 <br />
-method <tt>set_properties( value:Value )-&gt;this</tt>
+method <tt>set_properties( value:Value )-&gt;this [notAPI]</tt>
 <br />
-method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
+method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this [notAPI]</tt>
 <br />
-method <tt>set_property( name:String, value:Value )-&gt;this</tt>
+method <tt>set_property( name:String, value:Value )-&gt;this [notAPI]</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
-method <tt>to-&gt;Value</tt>
+method <tt>to-&gt;Value [notAPI]</tt>
 <br />
-method <tt>to-&gt;ValueList</tt>
+method <tt>to-&gt;ValueList [notAPI]</tt>
 <br />
-method <tt>to-&gt;ValueTable</tt>
+method <tt>to-&gt;ValueTable [notAPI]</tt>
 <br />
-method <tt>type_info-&gt;TypeInfo</tt>
+method <tt>type_info-&gt;TypeInfo [notAPI]</tt>
 <br />
 == Optional.rogue ==
 === class Optional&lt;&lt;$DataType&gt;&gt;( value:$DataType, exists=true:Logical ) [compound] ===
@@ -1559,9 +1559,13 @@ method <tt>is_identifier( &amp;start, &amp;allow_dollar )-&gt;Logical</tt>
 <br />
 method <tt>is_letter-&gt;Logical</tt>
 <br />
+method <tt>is_lowercase-&gt;Logical</tt>
+<br />
 method <tt>is_number( base=10:Int32 )-&gt;Logical</tt>
 <br />
 method <tt>is_power_of_two-&gt;Logical</tt>
+<br />
+method <tt>is_uppercase-&gt;Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )-&gt;String</tt>
 <br />
@@ -1860,8 +1864,6 @@ method <tt>skip( n:Int32 )-&gt;this</tt>
 <br />
 == Runtime.rogue ==
 === class Runtime [essential] ===
-global property <tt>type_info_lookup = Table&lt;&lt;String,TypeInfo&gt;&gt;()</tt>
-<br />
 global method <tt>init_class</tt>
 <br />
 global method <tt>gc_logging-&gt;Logical</tt>
@@ -1886,6 +1888,7 @@ global method <tt>type_info( type_index:Int32 )-&gt;TypeInfo</tt>
 <br />
 global method <tt>collect_garbage ( force=false:Logical )-&gt;Logical</tt>
 <br />
+=== class RuntimeTypeInfoLookup : Table&lt;&lt;String,TypeInfo&gt;&gt; [singleton]; ===
 == Set.rogue ==
 === class Set&lt;&lt;$T&gt;&gt; ===
 property <tt>_t : Table&lt;&lt;$T,Logical&gt;&gt;</tt>
@@ -2957,7 +2960,7 @@ method <tt>stop-&gt;this</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == TypeInfo.rogue ==
-=== class TypeInfo [essential] ===
+=== class TypeInfo ===
 property <tt>index             : Int32</tt>
 <br />
 property <tt>name              : String</tt>
