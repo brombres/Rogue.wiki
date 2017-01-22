@@ -1104,13 +1104,13 @@ method <tt>init_object</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>get_property( name:String )-&gt;Value [notAPI]</tt>
+method <tt>get_property( name:String )-&gt;Value [nonAPI]</tt>
 <br />
-method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType [notAPI]</tt>
+method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType [nonAPI]</tt>
 <br />
 method <tt>hash_code-&gt;Int32</tt>
 <br />
-method <tt>introspector-&gt;Introspector [notAPI]</tt>
+method <tt>introspector-&gt;Introspector [nonAPI]</tt>
 <br />
 method <tt>object_id-&gt;Int64</tt>
 <br />
@@ -1120,21 +1120,21 @@ method <tt>property_count-&gt;Int32</tt>
 <br />
 method <tt>property_name( index:Int32 )-&gt;String</tt>
 <br />
-method <tt>set_properties( value:Value )-&gt;this [notAPI]</tt>
+method <tt>set_properties( value:Value )-&gt;this [nonAPI]</tt>
 <br />
-method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this [notAPI]</tt>
+method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this [nonAPI]</tt>
 <br />
-method <tt>set_property( name:String, value:Value )-&gt;this [notAPI]</tt>
+method <tt>set_property( name:String, value:Value )-&gt;this [nonAPI]</tt>
 <br />
-method <tt>to-&gt;String</tt>
+method <tt>to-&gt;String [nonAPI]</tt>
 <br />
-method <tt>to-&gt;Value [notAPI]</tt>
+method <tt>to-&gt;Value [nonAPI]</tt>
 <br />
-method <tt>to-&gt;ValueList [notAPI]</tt>
+method <tt>to-&gt;ValueList [nonAPI]</tt>
 <br />
-method <tt>to-&gt;ValueTable [notAPI]</tt>
+method <tt>to-&gt;ValueTable [nonAPI]</tt>
 <br />
-method <tt>type_info-&gt;TypeInfo [notAPI]</tt>
+method <tt>type_info-&gt;TypeInfo [nonAPI]</tt>
 <br />
 == Optional.rogue ==
 === class Optional&lt;&lt;$DataType&gt;&gt;( value:$DataType, exists=true:Logical ) [compound] ===
