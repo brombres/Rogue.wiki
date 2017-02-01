@@ -1805,17 +1805,29 @@ method <tt>advance_state()-&gt;Int64</tt>
 <br />
 method <tt>reset( state )</tt>
 <br />
-method <tt>next_real64-&gt;Real64</tt>
+method <tt>next_real64-&gt;Real64 [deprecated]</tt>
 <br />
-method <tt>next_real64( low:Real64, high:Real64 )-&gt;Real64</tt>
+method <tt>next_real64( low:Real64, high:Real64 )-&gt;Real64 [deprecated]</tt>
 <br />
-method <tt>next_int32-&gt;Int32</tt>
+method <tt>next_int32-&gt;Int32 [deprecated]</tt>
 <br />
-method <tt>next_int32( limit:Int32 )-&gt;Int32</tt>
+method <tt>next_int32( limit:Int32 )-&gt;Int32 [deprecated]</tt>
 <br />
-method <tt>next_int32( low:Int32, high:Int32 )-&gt;Int32</tt>
+method <tt>next_int32( low:Int32, high:Int32 )-&gt;Int32 [deprecated]</tt>
 <br />
-method <tt>next_logical-&gt;Logical</tt>
+method <tt>next_logical-&gt;Logical [deprecated]</tt>
+<br />
+method <tt>real64-&gt;Real64</tt>
+<br />
+method <tt>real64( low:Real64, high:Real64 )-&gt;Real64</tt>
+<br />
+method <tt>int32-&gt;Int32</tt>
+<br />
+method <tt>int32( limit:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>int32( low:Int32, high:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>logical-&gt;Logical</tt>
 <br />
 == Range.rogue ==
 === class Range&lt;&lt;$DataType&gt;&gt;( current:$DataType, last:$DataType, step_size=1:$DataType ) ===
