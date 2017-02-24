@@ -1504,6 +1504,8 @@ method <tt>sqrt-&gt;Int32 [macro]</tt>
 <br />
 method <tt>to-&gt;Int64 [macro]</tt>
 <br />
+method <tt>to-&gt;Int64( unsigned:Logical )</tt>
+<br />
 method <tt>to-&gt;Object</tt>
 <br />
 method <tt>to-&gt;String</tt>
@@ -1594,6 +1596,10 @@ method <tt>to_octal_string( digits=6:Int32 )-&gt;String</tt>
 method <tt>to_power_of_two-&gt;Character</tt>
 <br />
 method <tt>to_number( base=10:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>to_lowercase-&gt;Character</tt>
+<br />
+method <tt>to_uppercase-&gt;Character</tt>
 <br />
 === class Byte [primitive] ===
 global method <tt>create( value:Real64 )-&gt;Byte</tt>
@@ -2535,6 +2541,8 @@ global method <tt>os-&gt;String</tt>
 global method <tt>run( command:String )-&gt;Int32</tt>
 <br />
 global method <tt>sleep( seconds:Real64 )</tt>
+<br />
+global method <tt>sync_storage</tt>
 <br />
 global method <tt>time-&gt;Real64</tt>
 <br />
