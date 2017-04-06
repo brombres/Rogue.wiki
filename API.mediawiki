@@ -20,20 +20,28 @@ method <tt>to-&gt;$DataType [special]</tt>
 method <tt>to-&gt;String</tt>
 <br />
 == Console.rogue ==
-=== class Console : Reader&lt;&lt;Byte&gt;&gt;, PrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
+=== class Console : Reader&lt;&lt;Character&gt;&gt;, PrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )-&gt;String</tt>
 <br />
 property <tt>error             = ConsoleErrorPrinter()</tt>
 <br />
-property <tt>output_buffer     = StringBuilder()</tt>
+property <tt>immediate_mode       = false</tt>
 <br />
-property <tt>input_buffer      = StringBuilder()</tt>
+property <tt>is_blocking          = true</tt>
 <br />
-property <tt>next_input_byte   : Int32?</tt>
+property <tt>decode_bytes         = true</tt>
 <br />
-property <tt>io_handler        : ConsoleIOHandler</tt>
+property <tt>output_buffer        = StringBuilder()</tt>
+<br />
+property <tt>input_buffer         = StringBuilder()</tt>
+<br />
+property <tt>next_input_character : Int32?</tt>
+<br />
+property <tt>input_bytes          = Byte[]</tt>
 <br />
 property <tt>native "termios original_terminal_settings;"</tt>
+<br />
+property <tt>native "int     original_stdin_flags;"</tt>
 <br />
 method <tt>init</tt>
 <br />
@@ -41,15 +49,17 @@ method <tt>clear</tt>
 <br />
 method <tt>clear_to_eol</tt>
 <br />
+method <tt>fill_input_queue</tt>
+<br />
 method <tt>has_another-&gt;Logical</tt>
 <br />
 method <tt>height-&gt;Int32</tt>
 <br />
 method <tt>move_cursor( dx:Int32, dy:Int32 )</tt>
 <br />
-method <tt>peek-&gt;Byte</tt>
+method <tt>peek-&gt;Character</tt>
 <br />
-method <tt>read-&gt;Byte</tt>
+method <tt>read-&gt;Character</tt>
 <br />
 method <tt>read_line-&gt;String</tt>
 <br />
@@ -57,11 +67,17 @@ method <tt>read_line( prompt:String )-&gt;String</tt>
 <br />
 method <tt>read_line( prompt:StringBuilder )-&gt;String</tt>
 <br />
+method <tt>reset_input_mode</tt>
+<br />
 method <tt>restore_cursor_position</tt>
+<br />
+method <tt>set_is_blocking( setting:Logical )-&gt;this</tt>
 <br />
 method <tt>save_cursor_position</tt>
 <br />
 method <tt>set_cursor( x:Int32, y:Int32 )</tt>
+<br />
+method <tt>set_immediate_mode( setting:Logical )-&gt;this</tt>
 <br />
 method <tt>width-&gt;Int32</tt>
 <br />
@@ -75,57 +91,6 @@ property <tt>output_buffer = StringBuilder()</tt>
 method <tt>write( value:String )-&gt;this</tt>
 <br />
 method <tt>write( buffer:StringBuilder )-&gt;this</tt>
-<br />
-=== class ConsoleIOHandler [abstract] ===
-method <tt>has_another-&gt;Logical                      [abstract]</tt>
-<br />
-method <tt>peek-&gt;Byte                                [abstract]</tt>
-<br />
-method <tt>read-&gt;Byte                                [abstract]</tt>
-<br />
-method <tt>write( value:String )                     [abstract]</tt>
-<br />
-method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 ) [abstract]</tt>
-<br />
-method <tt>write_error( value:String )                     [abstract]</tt>
-<br />
-method <tt>write_error( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 ) [abstract]</tt>
-<br />
-=== class BlockingConsoleIOHandler : ConsoleIOHandler ===
-property <tt>next_input_byte   : Int32?</tt>
-<br />
-method <tt>has_another-&gt;Logical</tt>
-<br />
-method <tt>peek-&gt;Byte</tt>
-<br />
-method <tt>read-&gt;Byte</tt>
-<br />
-method <tt>write( value:String )</tt>
-<br />
-method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
-<br />
-method <tt>write_error( value:String )</tt>
-<br />
-method <tt>write_error( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
-<br />
-=== class ImmediateConsoleIOHandler : ConsoleIOHandler ===
-property <tt>next_input_byte   : Int32?</tt>
-<br />
-method <tt>init</tt>
-<br />
-method <tt>has_another-&gt;Logical</tt>
-<br />
-method <tt>peek-&gt;Byte</tt>
-<br />
-method <tt>read-&gt;Byte</tt>
-<br />
-method <tt>write( value:String )</tt>
-<br />
-method <tt>write( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
-<br />
-method <tt>write_error( value:String )</tt>
-<br />
-method <tt>write_error( bytes:Array&lt;&lt;Byte&gt;&gt;, count:Int32 )</tt>
 <br />
 == DataIO.rogue ==
 === class DataReader : Reader&lt;&lt;Byte&gt;&gt; ===
@@ -862,7 +827,7 @@ method <tt>_get_element( index:Int32 )-&gt;$DataType [essential]</tt>
 <br />
 method <tt>_set_element( index:Int32, new_value:$DataType ) [essential]</tt>
 <br />
-method <tt>_get_base_address()-&gt;PointerInt [essential]</tt>
+method <tt>_get_base_address()-&gt;IntPtr [essential]</tt>
 <br />
 === class ListReader&lt;&lt;$DataType&gt;&gt; : Reader&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list       : $DataType[]</tt>
@@ -2876,7 +2841,7 @@ method <tt>remove( key:StringBuilder )-&gt;$ValueType</tt>
 method <tt>set( key:StringBuilder, value:$ValueType )-&gt;this</tt>
 <br />
 == Task.rogue ==
-=== class Task ===
+=== class Task [aspect] ===
 property <tt>stop_requested : Logical</tt>
 <br />
 property <tt>has_result     : Logical</tt>
