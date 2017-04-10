@@ -1079,6 +1079,10 @@ method <tt>introspector-&gt;Introspector [nonAPI]</tt>
 <br />
 method <tt>object_id-&gt;Int64</tt>
 <br />
+method <tt>on_end_use</tt>
+<br />
+method <tt>on_end_use( err:Exception )-&gt;Exception</tt>
+<br />
 method <tt>operator==( other:Object )-&gt;Logical</tt>
 <br />
 method <tt>property_count-&gt;Int32</tt>
@@ -1656,6 +1660,10 @@ method <tt>close-&gt;this                                         [abstract]</tt
 <br />
 method <tt>flush-&gt;this                                         [abstract]</tt>
 <br />
+method <tt>on_use-&gt;this</tt>
+<br />
+method <tt>on_end_use( err:Exception )-&gt;Exception</tt>
+<br />
 method <tt>print( value:Byte )-&gt;this                           [abstract]</tt>
 <br />
 method <tt>print( value:Character )-&gt;this                      [abstract]</tt>
@@ -1820,6 +1828,10 @@ method <tt>close-&gt;this</tt>
 method <tt>has_another-&gt;Logical [abstract]</tt>
 <br />
 method <tt>peek-&gt;$DataType [abstract]</tt>
+<br />
+method <tt>on_use-&gt;this</tt>
+<br />
+method <tt>on_end_use( err:Exception )-&gt;Exception</tt>
 <br />
 method <tt>position-&gt;Int32 [fallback]</tt>
 <br />
@@ -3707,6 +3719,10 @@ property <tt>position : Int32</tt>
 method <tt>close-&gt;this</tt>
 <br />
 method <tt>flush-&gt;this</tt>
+<br />
+method <tt>on_use-&gt;this</tt>
+<br />
+method <tt>on_end_use( err:Exception )-&gt;Exception</tt>
 <br />
 method <tt>position-&gt;Int32 [fallback]</tt>
 <br />
