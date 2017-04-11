@@ -614,7 +614,7 @@ global method <tt>save( value:Value, file:File, &amp;formatted, &amp;omit_commas
 === class JSONParseError( message ) : Error; ===
 === class JSONParserBuffer : StringBuilder [singleton]; ===
 === class JSONParser ===
-property <tt>reader : ParseReader</tt>
+property <tt>reader : Scanner</tt>
 <br />
 method <tt>init( json:String )</tt>
 <br />
@@ -636,7 +636,7 @@ method <tt>next_is_identifier-&gt;Logical</tt>
 <br />
 method <tt>parse_number-&gt;Value</tt>
 <br />
-method <tt>_consume_spaces_and_eols-&gt;ParseReader</tt>
+method <tt>_consume_spaces_and_eols-&gt;Scanner</tt>
 <br />
 == LineReader.rogue ==
 === class LineReader : Reader&lt;&lt;String&gt;&gt; ===
@@ -1170,58 +1170,6 @@ method <tt>to-&gt;Int64?</tt>
 method <tt>to-&gt;Int32?</tt>
 <br />
 method <tt>to-&gt;Character?</tt>
-<br />
-== ParseReader.rogue ==
-=== class ParseReader : Reader&lt;&lt;Character&gt;&gt; ===
-property <tt>data           : Character[]</tt>
-<br />
-property <tt>position       : Int32</tt>
-<br />
-property <tt>count          : Int32</tt>
-<br />
-property <tt>line           : Int32</tt>
-<br />
-property <tt>column         : Int32</tt>
-<br />
-property <tt>spaces_per_tab : Int32</tt>
-<br />
-method <tt>init( source:String, spaces_per_tab=0, &amp;preserve_crlf )</tt>
-<br />
-method <tt>init( file:File, spaces_per_tab=0 )</tt>
-<br />
-method <tt>init( source:Character[], spaces_per_tab=0, &amp;preserve_crlf )</tt>
-<br />
-method <tt>consume( ch:Character )-&gt;Logical</tt>
-<br />
-method <tt>consume( text:String )-&gt;Logical</tt>
-<br />
-method <tt>consume_id( text:String )-&gt;Logical</tt>
-<br />
-method <tt>consume_eols-&gt;Logical</tt>
-<br />
-method <tt>consume_spaces-&gt;Logical</tt>
-<br />
-method <tt>convert_crlf_to_newline-&gt;this</tt>
-<br />
-method <tt>has_another-&gt;Logical</tt>
-<br />
-method <tt>has_another( n:Int32 )-&gt;Logical</tt>
-<br />
-method <tt>peek-&gt;Character</tt>
-<br />
-method <tt>peek( num_ahead:Int32 )-&gt;Character</tt>
-<br />
-method <tt>read-&gt;Character</tt>
-<br />
-method <tt>read_hex_value-&gt;Int32</tt>
-<br />
-method <tt>reset-&gt;this</tt>
-<br />
-method <tt>seek( pos:Int32 )-&gt;this</tt>
-<br />
-method <tt>seek_location( new_line:Int32, new_column:Int32 )-&gt;this</tt>
-<br />
-method <tt>set_location( line, column )-&gt;ParseReader</tt>
 <br />
 == Primitives.rogue ==
 === class PrimitiveWorkBuffer : StringBuilder [singleton]; ===
@@ -1872,6 +1820,58 @@ global method <tt>type_info( type_index:Int32 )-&gt;TypeInfo</tt>
 global method <tt>collect_garbage ( force=false:Logical )-&gt;Logical</tt>
 <br />
 === class RuntimeTypeInfoLookup : Table&lt;&lt;String,TypeInfo&gt;&gt; [singleton]; ===
+== Scanner.rogue ==
+=== class Scanner : Reader&lt;&lt;Character&gt;&gt; ===
+property <tt>data           : Character[]</tt>
+<br />
+property <tt>position       : Int32</tt>
+<br />
+property <tt>count          : Int32</tt>
+<br />
+property <tt>line           : Int32</tt>
+<br />
+property <tt>column         : Int32</tt>
+<br />
+property <tt>spaces_per_tab : Int32</tt>
+<br />
+method <tt>init( source:String, spaces_per_tab=0, &amp;preserve_crlf )</tt>
+<br />
+method <tt>init( file:File, spaces_per_tab=0 )</tt>
+<br />
+method <tt>init( source:Character[], spaces_per_tab=0, &amp;preserve_crlf )</tt>
+<br />
+method <tt>consume( ch:Character )-&gt;Logical</tt>
+<br />
+method <tt>consume( text:String )-&gt;Logical</tt>
+<br />
+method <tt>consume_id( text:String )-&gt;Logical</tt>
+<br />
+method <tt>consume_eols-&gt;Logical</tt>
+<br />
+method <tt>consume_spaces-&gt;Logical</tt>
+<br />
+method <tt>convert_crlf_to_newline-&gt;this</tt>
+<br />
+method <tt>has_another-&gt;Logical</tt>
+<br />
+method <tt>has_another( n:Int32 )-&gt;Logical</tt>
+<br />
+method <tt>peek-&gt;Character</tt>
+<br />
+method <tt>peek( num_ahead:Int32 )-&gt;Character</tt>
+<br />
+method <tt>read-&gt;Character</tt>
+<br />
+method <tt>read_hex_value-&gt;Int32</tt>
+<br />
+method <tt>reset-&gt;this</tt>
+<br />
+method <tt>seek( pos:Int32 )-&gt;this</tt>
+<br />
+method <tt>seek_location( new_line:Int32, new_column:Int32 )-&gt;this</tt>
+<br />
+method <tt>set_location( line, column )-&gt;Scanner</tt>
+<br />
 == Set.rogue ==
 === class Set&lt;&lt;$T&gt;&gt; ===
 property <tt>_t : Table&lt;&lt;$T,Logical&gt;&gt;</tt>
