@@ -583,6 +583,8 @@ method <tt>init( value_context )</tt>
 method <tt>to-&gt;Value</tt>
 <br />
 === class CompoundIntrospection&lt;&lt;$ValueType&gt;&gt; [aspect] ===
+method <tt>get_property( name:String )-&gt;Value [nonAPI]</tt>
+<br />
 method <tt>get_property&lt;&lt;$PropertyType&gt;&gt;( name:String )-&gt;$PropertyType</tt>
 <br />
 method <tt>introspector-&gt;Introspector</tt>
@@ -590,6 +592,8 @@ method <tt>introspector-&gt;Introspector</tt>
 method <tt>property_count-&gt;Int32</tt>
 <br />
 method <tt>property_name( index:Int32 )-&gt;String</tt>
+<br />
+method <tt>set_property( name:String, value:Value )-&gt;this [nonAPI]</tt>
 <br />
 method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this</tt>
 <br />
@@ -1088,8 +1092,6 @@ method <tt>operator==( other:Object )-&gt;Logical</tt>
 method <tt>property_count-&gt;Int32</tt>
 <br />
 method <tt>property_name( index:Int32 )-&gt;String</tt>
-<br />
-method <tt>set_properties( value:Value )-&gt;this [nonAPI]</tt>
 <br />
 method <tt>set_property&lt;&lt;$PropertyType&gt;&gt;( name:String, value:$PropertyType )-&gt;this [nonAPI]</tt>
 <br />
