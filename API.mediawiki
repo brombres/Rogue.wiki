@@ -683,7 +683,11 @@ method <tt>init</tt>
 <br />
 method <tt>init( initial_capacity:Int32 )</tt>
 <br />
-method <tt>init( initial_capacity:Int32, initial_value:$DataType )</tt>
+method <tt>init( initial_capacity:Int32, initial_value:$DataType ) [preferred]</tt>
+<br />
+method <tt>init( initial_capacity:Int32, fn:Function()-&gt;($DataType) )</tt>
+<br />
+method <tt>init( initial_capacity:Int32, fn:Function(Int32)-&gt;($DataType) )</tt>
 <br />
 method <tt>apply( fn:Function($DataType) )-&gt;this</tt>
 <br />
@@ -1722,8 +1726,6 @@ method <tt>write( _buffer:StringBuilder )-&gt;this</tt>
 <br />
 == Random.rogue ==
 === class Random [singleton] ===
-global method <tt>next_state( state:Int64 )-&gt;Int64 [macro]</tt>
-<br />
 property <tt>state : Int64</tt>
 <br />
 method <tt>init</tt>
@@ -1738,11 +1740,19 @@ method <tt>real64-&gt;Real64</tt>
 <br />
 method <tt>real64( low:Real64, high:Real64 )-&gt;Real64</tt>
 <br />
+method <tt>int64-&gt;Int32</tt>
+<br />
+method <tt>int64( limit:Int64 )-&gt;Int64</tt>
+<br />
+method <tt>int64( low:Int64, high:Int64 )-&gt;Int64</tt>
+<br />
 method <tt>int32-&gt;Int32</tt>
 <br />
 method <tt>int32( limit:Int32 )-&gt;Int32</tt>
 <br />
 method <tt>int32( low:Int32, high:Int32 )-&gt;Int32</tt>
+<br />
+method <tt>byte-&gt;Byte</tt>
 <br />
 method <tt>logical-&gt;Logical</tt>
 <br />
@@ -2973,6 +2983,8 @@ method <tt>global_property_count-&gt;Int32</tt>
 method <tt>global_property_name( global_property_index:Int32 )-&gt;String</tt>
 <br />
 method <tt>global_property_info( property_name:String )-&gt;PropertyInfo</tt>
+<br />
+method <tt>instance_of( other:TypeInfo )-&gt;Logical</tt>
 <br />
 method <tt>is_aspect-&gt;Logical</tt>
 <br />
