@@ -260,6 +260,16 @@ method <tt>operator==( other:TimeInterval )-&gt;Logical</tt>
 <br />
 method <tt>to-&gt;String</tt>
 <br />
+== Dim.rogue ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32 )-&gt;$DataType[] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, fn:Function()-&gt;($DataType) )-&gt;$DataType[] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, fn:Function(Int32)-&gt;($DataType) )-&gt;$DataType[] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, o:Int32 )-&gt;$DataType[][] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, o:Int32, fn:Function()-&gt;($DataType) )-&gt;$DataType[][] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, o:Int32, fn:Function(Int32,Int32)-&gt;($DataType) )-&gt;$DataType[][] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, o:Int32, p:Int32 )-&gt;$DataType[][][] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, o:Int32, p:Int32, fn:Function()-&gt;($DataType) )-&gt;$DataType[][][] ==
+== routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32, o:Int32, p:Int32, ==
 == Exception.rogue ==
 === class Exception [essential] ===
 property <tt>message     : String</tt>
