@@ -22,10 +22,21 @@
 
 ### Implicit forEach
 
-    (forEach in <collection>)
-    (forEach of <collection>)
+    (forEach in <collection> [from <from-range> | step <step>])
+    (forEach of <collection> [from <from-range> | step <step>])
 
 An implicit forEach should be part of a larger expression.  When the compiler encounters an implicit forEach, the current statement is wrapped in a `forEach (<id> in/of <collection>)` and the implicit forEach term is replaced with with <id>.  See [examples](forEach#examples) below.
+
+### `from` Clause
+Any `forEach` range based on a random-access collection (using the `count`/`get` interface described below) can have an optional `from` clause after the collection:
+
+    from <first index>
+    from <range>
+
+Examples:
+
+    forEach (n in list from 1)
+    forEach (n in list from 0..list.count-2)
 
 ### Range Syntax
 
@@ -46,6 +57,10 @@ Range Syntax                       | Description
     forEach (i of names) println i  # Prints: 0 / 1 / 2
     println (forEach of names)      # Prints: 0 / 1 / 2
     forEach (n at i in names) println "$:$"(i,n)  # Prints: 0:Alpha / 1:Beta / 2:Gamma
+
+    forEach (n in names from 1) println n     # Prints: Beta / Gamma
+    forEach (n in names from 0..1) println n  # Prints: Alpha / Beta
+    forEach (n in names step 2) println n     # Prints: Alpha / Gamma
 
     forEach (1..3) println "Check"  # Prints: Check / Check / Check
     forEach (n in 1..5) println n   # Prints: 1 / 2 / 3 / 4 / 5
