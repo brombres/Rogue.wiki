@@ -46,6 +46,8 @@
 ## Description
 An `enum` is an efficient, well-rounded way to manage a set of integer constants.  An `enum` is internally converted to a `compound` with a single Int32 `value`.
 
+Custom `METHODS` may be added to `enum` definitions.
+
 A `which` compared against various enum case values is converted into an efficient `switch`.
 
 ## Examples
