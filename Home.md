@@ -26,6 +26,7 @@ boolean                  | See [Logical](Primitives)
 [create()](Object Creators) | An object creator method
 [[$define]]             | A preprocessor directive similar to `#define` in C/C++
 [[$defined]]             | A preprocessor directive similar to `defined()` in C/C++
+[[enum]]                 | An enumerated type
 [[$essential]]           | Prevents apparently unused types and methods from being culled during compilation.
 double                   | See [Real64](Primitives)
 float                    | See [Real32](Primitives)
