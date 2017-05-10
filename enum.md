@@ -24,10 +24,10 @@
 
 ### MEMBERS
    
-    .name  : String
     .value : Int32    # explicitly assigned or automatic serial integer
 
     .index()->Int32?  # ordinal
+    .name()->String
     .operator+(n:Int32)->EnumType
     .operator-(n:Int32)->EnumType
     .operator&(n:Int32)->EnumType
