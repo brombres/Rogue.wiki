@@ -8,13 +8,13 @@
         ...
     endEnum
 
-### CONSTRUCTORS
+### Constructors
 
     EnumName.CATEGORY_NAME
     EnumName( value:Int32 )
     EnumName( "CATEGORY_NAME" )
 
-### GLOBAL MEMBERS
+### Global Members
 
     .count : Int32
     .names : String[]
@@ -22,7 +22,7 @@
     .contains( name:String )->Logical
     .get( index:Int32 )->EnumName
 
-### MEMBERS
+### Members
    
     .value : Int32    # explicitly assigned or automatic serial integer
 
