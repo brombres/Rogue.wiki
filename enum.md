@@ -30,11 +30,13 @@
     .name()->String
     .operator+(n:Int32)->EnumType
     .operator-(n:Int32)->EnumType
+    .operator%(n:Int32)->EnumType
     .operator&(n:Int32)->EnumType
     .operator|(n:Int32)->EnumType
     .operator~(n:Int32)->EnumType
     .operator+(other:EnumType)->EnumType
     .operator-(other:EnumType)->EnumType
+    .operator%(other:EnumType)->EnumType
     .operator&(other:EnumType)->EnumType
     .operator|(other:EnumType)->EnumType
     .operator~(other:EnumType)->EnumType
