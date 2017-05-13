@@ -40,8 +40,9 @@
     .operator~(other:EnumType)->EnumType
     .operator!()->EnumType
 
-    ->Int32   # returns the value
-    ->String  # returns the name
+    ->Int32    # returns the value
+    ->Logical  # returns true if 'value' != 0
+    ->String   # returns the name
 
 ## Description
 An `enum` is an efficient, well-rounded way to manage a set of integer constants.  An `enum` is internally converted to a `compound` with a single Int32 `value`.
