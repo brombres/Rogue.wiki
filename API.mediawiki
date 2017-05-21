@@ -721,6 +721,8 @@ method <tt>count( query:Function($DataType)-&gt;(Logical) )-&gt;Int32</tt>
 <br />
 method <tt>ensure_capacity( desired_capacity:Int32 )-&gt;this</tt>
 <br />
+method <tt>expand( additional_count:Int32 )-&gt;this</tt>
+<br />
 method <tt>expand_to_count( minimum_count:Int32 )-&gt;this</tt>
 <br />
 method <tt>expand_to_include( index:Int32 )-&gt;this</tt>
