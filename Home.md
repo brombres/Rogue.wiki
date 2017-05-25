@@ -9,6 +9,9 @@ The [Application Programming Interface](API) is currently a comprehensive but un
 ## Language Reference (Under Construction)
 The Rogue [[Language Reference]] is a syntax guide listing Rogue's various keywords and operators.
 
+## Rogue Alteration Proposals
+The [[Rogue Alteration Proposals]] describe proposed Rogue language changes and their status.
+
 ## Index (Under Construction)
 This index provides a quick way to find more information on a keyword or operator.
 
