@@ -3,13 +3,13 @@
 Status: Merged
 
 ## Part 1: Tuple types
-    class Tuple <<$T1, $T2>> (e1:$T1,e2:$T2) [compound]
-    class Tuple <<$T1, $T2, $T3>> (e1:$T1,e2:$T2,e3:$T3) [compound]
+    class Tuple <<$T1, $T2>> (_1:$T1,_2:$T2) [compound]
+    class Tuple <<$T1, $T2, $T3>> (_1:$T1,_2:$T2,_3:$T3) [compound]
     #(Plus variants for more elements)
 
 There's nothing special here.  These are just compound templates.
 
-The names of the elements are "e" prefixing the element number starting at 1.
+The names of the elements are "_" prefixing the element number starting at 1.
 
 Should support hash_code() by bitwise xor of element hash_codes.
 Should support operator== by comparing elements.
@@ -31,8 +31,8 @@ A gotcha is that you may be expecting to create a tuple but actually are adding 
     local r  = (1,"1")
     local a : Int32
     local b : String
-    a = r.e1
-    b = r.e2
+    a = r._1
+    b = r._2
 
     local c : Int32
     local d : String
@@ -140,6 +140,8 @@ require(m == 11)
 require(n == 22)
 require(o == 33)
 
+require((111,222)._2 == 222)
+
 println "All tests passed!"
 ```
 
@@ -152,27 +154,27 @@ def gen (n):
     TS += "$T" + str(i)
   o = []
 
-  o.append("class Tuple <<%s>> (%s) [compound]" % (TS, ",".join("e%s:$T%s" % (x,x) for x in xrange(1,n+1))))
+  o.append("class Tuple <<%s>> (%s) [compound]" % (TS, ",".join("_%s:$T%s" % (x,x) for x in xrange(1,n+1))))
   o.append("  METHODS")
   o.append("    method to->String")
-  o.append('      return "(%s)" (%s)' % (",".join("$" for _ in xrange(1,n+1)), ",".join("e"+str(x) for x in xrange(1,n+1))))
+  o.append('      return "(%s)" (%s)' % (",".join("$" for _ in xrange(1,n+1)), ",".join("_"+str(x) for x in xrange(1,n+1))))
   o.append("")
   o.append("    method hash_code->Int32")
-  o.append("      return " + " ~ ".join("e"+str(x)+".hash_code" for x in xrange(1,n+1)))
+  o.append("      return " + " ~ ".join("_"+str(x)+".hash_code" for x in xrange(1,n+1)))
   o.append("")
   o.append("    method operator== (other:Tuple<<%s>>)->Logical" % (TS,))
   for i in xrange(1,n+1):
-    o.append("      if (e%s != other.e%s) return false" % (i,i))
+    o.append("      if (_%s != other._%s) return false" % (i,i))
   o.append("      return true")
   o.append("")
   o.append("    method operator< (other:Tuple<<%s>>)->Logical" % (TS,))
   for i in xrange(1,n+1):
-    o.append("      if (e%s < other.e%s) return true" % (i,i))
-    o.append("      if (e%s > other.e%s) return false" % (i,i))
+    o.append("      if (_%s < other._%s) return true" % (i,i))
+    o.append("      if (_%s > other._%s) return false" % (i,i))
   o.append("      return false")
   o.append("")
   o.append("    method cloned->this")
-  o.append("      return Tuple<<%s>>(%s)" % (TS, ",".join("e"+str(x) for x in xrange(1,n+1))))
+  o.append("      return Tuple<<%s>>(%s)" % (TS, ",".join("_"+str(x) for x in xrange(1,n+1))))
   o.append("endClass")
   return "\n".join(o) + "\n\n"
 
