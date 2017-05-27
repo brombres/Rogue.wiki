@@ -69,7 +69,7 @@ An alternate thought is to provide something like a magic "Tuple" return type, a
 
 ## Implementation
 
-Section 1 can be implemented now with a simple addition to the standard library.  Such an implementation would be limited to tuples with some finite number of elements.  Compiler support could synthesize Tuple templates on the fly, but this could be done at a later date.
+Section 1 can be implemented now with a simple addition to the standard library, and this has started.  Such an implementation is limited to tuples with some finite number of elements.  Compiler support could synthesize Tuple templates on the fly, but this can be done at a later date.
 
 Section 2 will require compiler work but would add significant value to Rogue and is underway.
 
