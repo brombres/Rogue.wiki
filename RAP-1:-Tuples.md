@@ -44,38 +44,42 @@ The second and third examples are the new bits.  The second is just plain destru
 
 Note that all this destructuring assignment is related to Tuples.  Destructuring of other types (e.g., Lists) could also be added, but should be part of another RAP.
 
-## Part 4: Extended destructuring
+## Part 4: Destructure skipping
 
-Sometimes you don't care about all of the elements on the right hand side.  It might be nice to allow skipping uninteresting ones.  It might also be nice to allow a "catch all" for "the rest" of the elements (especially probably useful for list destructuring).  It's not clear exactly what this should look like.  One possibility would be something like...
+Sometimes you don't care about all of the elements on the right hand side.  It might be nice to allow skipping uninteresting ones.  
 
-    local (,,a,) = (0,0,1,0)
+    local (,a,b,) = (0,1,1,0)
 
-This would extract the single 1 value into "a" and ignore the others.
+This would extract the 1s into "a" and "b" and ignore the others.
 
-Possible thoughts for the "rest" would be...
+## Part 5: Destructure "rest"
 
-    local (,,a,..) = (0,0,1,2,3,4) # Form 1.  a=1, Ignores 2,3,4
+Similar to the previous part, it might also be nice to allow a "catch all" for "the rest" of the elements (especially probably useful for list destructuring).  It's not clear exactly what this should look like.  One possibility would be something like...
+
+    local (,,a,..) = (0,0,1,2,3,4)  # Form 1.  a=1, Ignores 2,3,4
     local (,,a,b..) = (0,0,1,2,3,4) # Form 2.  a=1, b=(2,3,4)
 
 In short, we use the "range" operator.  It would be nice if we could use an ellipsis, but that seems problematic since it's the line-continuation sequence.
 
-## Part 5: Tuple type definitions
+## Part 6: Concise tuple type specification
 
-Tuples are templates, so a tuple type definition looks something like `Tuple<<A,B,...>>`.  However, a shorter and more syntactically-consistent version would just look like `(A,B)`.  This is believed to be unambiguous.
+Tuples are templates, so a tuple type specification looks something like `Tuple<<A,B,...>>`.  However, a shorter and more syntactically-consistent version would just look like `(A,B)`.  This is believed to be unambiguous.
 
 ## Implementation
 
 This section describes the status of the current proposed implementation and notes about future enhancements.
 
-Part 1: A "plain Rogue" version of this has has been added to the standard library supporting tuples with between 1 and 9 values; it was generated with the Python script below.  Compiler support could synthesize Tuple templates on the fly, but this can be done at a later date.
+Part 1: In the current proposal, the "plain Rogue" version of this has has been added to the standard library supporting tuples with between 1 and 9 values; it was generated with the Python script below.  Compiler support could synthesize Tuple templates on the fly, but this can be done at a later date.
 
 Part 2: This is implemented in the current proposal.
 
 Part 3: This is implemented in the current proposal.
 
-Part 4: This would be nice, but is probably not vital.  It would be especially nice if list destructuring were supported, but that is out of scope for this RAP.
+Part 4: This is implemented in the current proposal.
 
-Part 5: This is implemented in the current proposal.
+Part 5: This would be nice, but is probably not vital.  It would be especially nice for use with list destructuring, but list destructuring is out of scope for this RAP.
+
+Part 6: This is implemented in the current proposal.
 
 ## Backend Considerations
 
@@ -123,6 +127,13 @@ require(e == 31)
 local (h,i) = (1,2)
 require(h == 1)
 require(i == 2)
+
+local (j,) = (100,200)
+require(j == 100)
+local (,k) = (100,200)
+require(k == 200)
+local (,,l,,) = (1,2,3,4,5)
+require(l == 3)
 
 println "All tests passed!"
 ```
