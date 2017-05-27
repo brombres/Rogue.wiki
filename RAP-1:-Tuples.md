@@ -1,6 +1,6 @@
 # Tuple support
 
-Status: Specification in progress, Development in progress
+Status: Merged
 
 ## Part 1: Tuple types
     class Tuple <<$T1, $T2>> (e1:$T1,e2:$T2) [compound]
@@ -134,6 +134,11 @@ local (,k) = (100,200)
 require(k == 200)
 local (,,l,,) = (1,2,3,4,5)
 require(l == 3)
+
+local (m,(n,o)) = (11,(22,33))
+require(m == 11)
+require(n == 22)
+require(o == 33)
 
 println "All tests passed!"
 ```
