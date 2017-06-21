@@ -35,7 +35,7 @@ Do we keep Introspector at all or just eliminate it?
 
 Initially, compounds were converted to ValueTables, with elements for each property of the compound.  This turns out to be fairly heavyweight -- every property requires at least two reference type instances (for key and value), and then there are a couple more on top of that (e.g., for the table itself).
 
-For this reason, Compounds are now put in a `Boxed<<CompoundTable>>`, which can then be put into a normal ObjectValue.  Indeed, my_compound->Value returns an ObjectValue holding a boxed compound.
+For this reason, Compounds are now put in a `Boxed<<CompoundType>>`, which can then be put into a normal ObjectValue.  Indeed, my_compound->Value returns an ObjectValue holding a boxed compound.
 
 At the minimum, a boxed compound is an opaque compound-holder.  It can be used, for example, to get a compound as the return value from one function and pass it to another function as a parameter.  However, it would also be useful to get the old behavior (ability to convert it to a table and convert a table to a compound).
 
