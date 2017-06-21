@@ -1,3 +1,4 @@
 RAP Sheet | Description | Status | Updated
 ---------|-------------|--------|--------
 [RAP 1](https://github.com/AbePralle/Rogue/wiki/RAP-1:-Tuples) | [Tuples](https://github.com/AbePralle/Rogue/wiki/RAP-1:-Tuples) | Merged | May 27, 2017
+[RAP 2](https://github.com/AbePralle/Rogue/wiki/RAP-2:-Introspection-and-Value-Cleanup) | [Introspection & Value Cleanup](https://github.com/AbePralle/Rogue/wiki/RAP-2:-Introspection-and-Value-Cleanup) | Preliminary | June 20, 2017
