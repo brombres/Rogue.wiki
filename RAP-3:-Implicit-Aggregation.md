@@ -21,7 +21,8 @@ To implement the second portion, we propose to add a new [implicit] attribute th
 
 This new lookup behavior would (probably) have to be implemented in (at least):
 - CmdAccess
-- CmdElementAccess resolve
+- CmdElementAccess
+- resolve
 - resolve_assignment
 - resolve_adjust (aka stepper)
 - resolve_modify_and_assign
