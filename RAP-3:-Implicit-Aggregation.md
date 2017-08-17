@@ -6,7 +6,7 @@ This RAP proposes to incorporate similar functionality to the "Alias This" featu
 
 D supports a feature "Alias This", described in [15.18 of the D specification](https://dlang.org/spec/class.html#alias-this).
 
-Essentially this allows for type P to aggregate type C.  If P were to contain "alias foo this", then foo would be either a property of type C or a no-argument method which returns C.  There are two major results of this:
+Essentially this allows for type P to aggregate type C.  If P were to contain "alias foo this", then foo would be either a property of P with type C or a no-argument method of P which returns type C.  There are two major results of this:
 
 1) P can be implicitly converted to C (the compiler simply does P.foo or P.foo() to convert)
 2) When accessing P.some_member, if P itself does not actually have .some_member, the compiler will automatically forward the lookup to P.foo.some_member or P.foo().some_member.
