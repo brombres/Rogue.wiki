@@ -1,5 +1,5 @@
 ## Description
-Strings are a [Built-In Type](Built-In Types).
+Strings are a [Built-In Type](Built-In%20Types).
 
 Rogue offers full, seamless support for 21-bit Unicode.
 - Primitive type `Character` is a signed 32-bit value that can hold any 21-bit Unicode value.
