@@ -13,7 +13,9 @@ method <tt>zero( i1:Int32, n:Int32 )</tt>
 === class Array&lt;&lt;$DataType&gt;&gt; : Array [native] ===
 method <tt>cloned->Array<<$DataType>></tt>
 <br />
-method <tt>get( index:Int32 )->$DataType [macro]</tt>
+method <tt>get( index:Int32 )->$DataType</tt>
+<br />
+method <tt>set( index:Int32, new_value:$DataType )</tt>
 <br />
 == Atomics.rogue ==
 === class Atomic &lt;&lt;$DataType&gt;&gt; ===
@@ -156,9 +158,13 @@ property <tt>next_input_character : Int32?</tt>
 <br />
 property <tt>input_bytes          = Byte[]</tt>
 <br />
-property <tt>native "termios original_terminal_settings;"</tt>
+property <tt>native @|#if (ROGUE_CONSOLE_FULL)</tt>
 <br />
-property <tt>native "int     original_stdin_flags;"</tt>
+property <tt>|  termios original_terminal_settings;</tt>
+<br />
+property <tt>|  int     original_stdin_flags;</tt>
+<br />
+property <tt>|#endif</tt>
 <br />
 method <tt>init</tt>
 <br />
@@ -413,6 +419,8 @@ method <tt>to->String [essential]</tt>
 <br />
 method <tt>format->String [essential]</tt>
 <br />
+method <tt>_throw->this [propagated]</tt>
+<br />
 === class Error : Exception; ===
 === class AssertionError : Error ===
 method <tt>init( assertion:String )</tt>
@@ -426,10 +434,169 @@ method <tt>init( type_context_name=type_name:String, method_signature=$methodSig
 method <tt>init( operation_name:String )</tt>
 <br />
 === class OutOfBoundsError : Error ===
+method <tt>init( message )</tt>
+<br />
 method <tt>init( index:Int32, limit:Int32 )</tt>
 <br />
 === class IOError : Error; ===
 == File.rogue ==
+=== class File ===
+global method <tt>absolute_filepath( filepath:String )->String</tt>
+<br />
+global method <tt>before_wildcard_pattern( filepath:String )->String</tt>
+<br />
+global method <tt>character_writer( filepath:String )->CharacterToUTF8ByteWriter</tt>
+<br />
+global method <tt>copy( from_filepath:String, to_filepath:String, &if_newer, &if_size_different, &dry_run )->Logical</tt>
+<br />
+global method <tt>copy_newer( from_filepath:String, to_filepath:String, &if_size_different, &dry_run )->Logical</tt>
+<br />
+global method <tt>create_folder( filepath:String )->Logical</tt>
+<br />
+global method <tt>delete( filepath:String )->Logical</tt>
+<br />
+global method <tt>ends_with_separator( filepath:String )->Logical</tt>
+<br />
+global method <tt>ensure_ends_with_separator( filepath:String )->String</tt>
+<br />
+global method <tt>exists( filepath:String )->Logical</tt>
+<br />
+global method <tt>extension( filepath:String )->String</tt>
+<br />
+global method <tt>filename( filepath:String )->String</tt>
+<br />
+global method <tt>fix_slashes( filepath:String )->String</tt>
+<br />
+global method <tt>folder( filepath:String )->String</tt>
+<br />
+global method <tt>is_folder( filepath:String )->Logical [essential]</tt>
+<br />
+global method <tt>is_hidden( filepath:String )->Logical</tt>
+<br />
+global method <tt>is_newer_than( filepath:String, other_filepath:String )->Logical</tt>
+<br />
+global method <tt>join( parts:String[] )->String</tt>
+<br />
+global method <tt>join( part1:String, part2:String )->String</tt>
+<br />
+global method <tt>join( part1:String, part2:String, part3:String, part4=null:String, part5=null:String, part6=null:String )->String</tt>
+<br />
+global method <tt>listing( folder:String, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
+<br />
+global method <tt>listing( folder:String, options:FileOptions )->String[]</tt>
+<br />
+global method <tt>listing( folder:String, options:FileOptions, filepath:String, result:String[] )->String[]</tt>
+<br />
+global method <tt>load_as_bytes( filepath:String )->Byte[]</tt>
+<br />
+global method <tt>load_as_string( filepath:String )->String</tt>
+<br />
+global method <tt>matches_wildcard_pattern( filepath:String, pattern:String )->Logical</tt>
+<br />
+global method <tt>_matches_wildcard_pattern( filepath:String, f0:Int32, fcount:Int32, pattern:String, p0:Int32, pcount:Int32 )->Logical</tt>
+<br />
+global method <tt>options->FileOptions</tt>
+<br />
+global method <tt>parent( filepath:String, level=1:Int32 )->String</tt>
+<br />
+global method <tt>path( filepath:String )->String</tt>
+<br />
+global method <tt>reader( filepath:String )->FileReader</tt>
+<br />
+global method <tt>save( filepath:String, data:Byte[] )->Logical</tt>
+<br />
+global method <tt>save( filepath:String, data:String )->Logical</tt>
+<br />
+global method <tt>save( filepath:String, data:StringBuilder )->Logical</tt>
+<br />
+global method <tt>separator->Character</tt>
+<br />
+global method <tt>size( filepath:String )->Int64</tt>
+<br />
+global method <tt>sync_from( source_folder:String, dest_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
+<br />
+global method <tt>sync_from( source_files:Files, dest_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
+<br />
+global method <tt>timestamp( filepath:String )->Real64</tt>
+<br />
+global method <tt>writer( filepath:String )->FileWriter</tt>
+<br />
+global method <tt>append_writer( filepath:String )->FileWriter</tt>
+<br />
+property <tt>filepath : String</tt>
+<br />
+method <tt>init( filepath )</tt>
+<br />
+method <tt>absolute_filepath->String</tt>
+<br />
+method <tt>before_wildcard_pattern->String</tt>
+<br />
+method <tt>character_writer->CharacterToUTF8ByteWriter</tt>
+<br />
+method <tt>copy( to_filepath:String, &if_newer, &if_size_different, &dry_run )->Logical</tt>
+<br />
+method <tt>copy_newer( to_filepath:String, &if_size_different, &dry_run )->Logical</tt>
+<br />
+method <tt>create_folder->Logical</tt>
+<br />
+method <tt>ends_with_separator->Logical</tt>
+<br />
+method <tt>ensure_ends_with_separator->this</tt>
+<br />
+method <tt>delete->Logical</tt>
+<br />
+method <tt>exists->Logical</tt>
+<br />
+method <tt>extension->String</tt>
+<br />
+method <tt>filename->String</tt>
+<br />
+method <tt>fix_slashes->String</tt>
+<br />
+method <tt>folder->String</tt>
+<br />
+method <tt>is_folder->Logical</tt>
+<br />
+method <tt>is_hidden->Logical</tt>
+<br />
+method <tt>is_newer_than( other_filepath:String )->Logical</tt>
+<br />
+method <tt>listing( &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
+<br />
+method <tt>listing( options:FileOptions )->String[]</tt>
+<br />
+method <tt>load_as_bytes->Byte[]</tt>
+<br />
+method <tt>load_as_string->String</tt>
+<br />
+method <tt>matches_wildcard_pattern( pattern:String )->Logical</tt>
+<br />
+method <tt>parent( level=1:Int32 )->String</tt>
+<br />
+method <tt>path->String</tt>
+<br />
+method <tt>reader->FileReader</tt>
+<br />
+method <tt>save( data:Byte[] )->Logical</tt>
+<br />
+method <tt>save( data:String )->Logical</tt>
+<br />
+method <tt>save( data:StringBuilder )->Logical</tt>
+<br />
+method <tt>size->Int64</tt>
+<br />
+method <tt>sync_from( source_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
+<br />
+method <tt>sync_from( source_files:Files, &verbose, &keep_unused, &dry_run )->Int32</tt>
+<br />
+method <tt>timestamp->Real64</tt>
+<br />
+method <tt>writer->FileWriter</tt>
+<br />
+method <tt>append_writer->FileWriter</tt>
+<br />
+method <tt>to->String</tt>
+<br />
 === class FileOptions( flags=0:Int32 ) [compound] ===
 method <tt>absolute->FileOptions [macro]</tt>
 <br />
@@ -472,141 +639,6 @@ method <tt>recursive->FileOptions [macro]</tt>
 method <tt>showing_hidden->FileOptions [macro]</tt>
 <br />
 method <tt>shows_hidden->Logical [macro]</tt>
-<br />
-=== class File ===
-global method <tt>absolute_filepath( filepath:String )->String</tt>
-<br />
-global method <tt>before_wildcard_pattern( filepath:String )->String</tt>
-<br />
-global method <tt>character_writer( filepath:String )->CharacterToUTF8ByteWriter [macro]</tt>
-<br />
-global method <tt>copy( from_filepath:String, to_filepath:String )</tt>
-<br />
-global method <tt>copy_newer( from_filepath:String, to_filepath:String )</tt>
-<br />
-global method <tt>create_folder( filepath:String )->Logical</tt>
-<br />
-global method <tt>delete( filepath:String )->Logical</tt>
-<br />
-global method <tt>ends_with_separator( filepath:String )->Logical</tt>
-<br />
-global method <tt>ensure_ends_with_separator( filepath:String )->String</tt>
-<br />
-global method <tt>exists( filepath:String )->Logical</tt>
-<br />
-global method <tt>extension( filepath:String )->String</tt>
-<br />
-global method <tt>filename( filepath:String )->String</tt>
-<br />
-global method <tt>folder( filepath:String )->String</tt>
-<br />
-global method <tt>is_folder( filepath:String )->Logical [essential]</tt>
-<br />
-global method <tt>is_newer_than( filepath:String, other_filepath:String )->Logical</tt>
-<br />
-global method <tt>listing( folder:String, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
-<br />
-global method <tt>listing( folder:String, options:FileOptions )->String[]</tt>
-<br />
-global method <tt>listing( folder:String, options:FileOptions, filepath:String, result:String[] )->String[]</tt>
-<br />
-global method <tt>load_as_bytes( filepath:String )->Byte[]</tt>
-<br />
-global method <tt>load_as_string( filepath:String )->String</tt>
-<br />
-global method <tt>matches_wildcard_pattern( filepath:String, pattern:String )->Logical</tt>
-<br />
-global method <tt>_matches_wildcard_pattern( filepath:String, f0:Int32, fcount:Int32, pattern:String, p0:Int32, pcount:Int32 )->Logical</tt>
-<br />
-global method <tt>options->FileOptions [macro]</tt>
-<br />
-global method <tt>parent( filepath:String, level=1:Int32 )->String</tt>
-<br />
-global method <tt>path( filepath:String )->String</tt>
-<br />
-global method <tt>reader( filepath:String )->FileReader</tt>
-<br />
-global method <tt>save( filepath:String, data:Byte[] )->Logical</tt>
-<br />
-global method <tt>save( filepath:String, data:String )->Logical</tt>
-<br />
-global method <tt>save( filepath:String, data:StringBuilder )->Logical</tt>
-<br />
-global method <tt>separator->Character</tt>
-<br />
-global method <tt>size( filepath:String )->Int64</tt>
-<br />
-global method <tt>timestamp( filepath:String )->Real64</tt>
-<br />
-global method <tt>writer( filepath:String )->FileWriter</tt>
-<br />
-global method <tt>append_writer( filepath:String )->FileWriter</tt>
-<br />
-property <tt>filepath : String</tt>
-<br />
-method <tt>init( filepath )</tt>
-<br />
-method <tt>absolute_filepath->String [macro]</tt>
-<br />
-method <tt>before_wildcard_pattern->String [macro]</tt>
-<br />
-method <tt>character_writer->CharacterToUTF8ByteWriter [macro]</tt>
-<br />
-method <tt>copy( to_filepath:String ) [macro]</tt>
-<br />
-method <tt>copy_newer( to_filepath:String ) [macro]</tt>
-<br />
-method <tt>create_folder->Logical [macro]</tt>
-<br />
-method <tt>ends_with_separator->Logical [macro]</tt>
-<br />
-method <tt>ensure_ends_with_separator->this</tt>
-<br />
-method <tt>delete->Logical [macro]</tt>
-<br />
-method <tt>exists->Logical [macro]</tt>
-<br />
-method <tt>extension->String [macro]</tt>
-<br />
-method <tt>filename->String</tt>
-<br />
-method <tt>folder->String [macro]</tt>
-<br />
-method <tt>is_folder->Logical [macro]</tt>
-<br />
-method <tt>is_newer_than( other_filepath:String )->Logical [macro]</tt>
-<br />
-method <tt>listing( &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[] [macro]</tt>
-<br />
-method <tt>listing( options:FileOptions )->String[] [macro]</tt>
-<br />
-method <tt>load_as_bytes->Byte[] [macro]</tt>
-<br />
-method <tt>load_as_string->String [macro]</tt>
-<br />
-method <tt>matches_wildcard_pattern( pattern:String )->Logical [macro]</tt>
-<br />
-method <tt>parent( level=1:Int32 )->String [macro]</tt>
-<br />
-method <tt>path->String [macro]</tt>
-<br />
-method <tt>reader->FileReader [macro]</tt>
-<br />
-method <tt>save( data:Byte[] )->Logical [macro]</tt>
-<br />
-method <tt>save( data:String )->Logical [macro]</tt>
-<br />
-method <tt>save( data:StringBuilder )->Logical [macro]</tt>
-<br />
-method <tt>size->Int64 [macro]</tt>
-<br />
-method <tt>timestamp->Real64 [macro]</tt>
-<br />
-method <tt>writer->FileWriter [macro]</tt>
-<br />
-method <tt>append_writer->FileWriter [macro]</tt>
-<br />
-method <tt>to->String</tt>
 <br />
 === class FileReader : Reader&lt;&lt;Byte&gt;&gt; ===
 property <tt>filepath        : String</tt>
@@ -701,6 +733,8 @@ method <tt>buffer_more->Logical</tt>
 <br />
 method <tt>close->this</tt>
 <br />
+method <tt>is_open->Logical</tt>
+<br />
 method <tt>has_another->Logical</tt>
 <br />
 method <tt>peek->Byte</tt>
@@ -738,15 +772,13 @@ method <tt>write( builder:StringBuilder )->this</tt>
 === class Files ===
 property <tt>base_folder : String</tt>
 <br />
-property <tt>filepaths   = String[]</tt>
+property <tt>filepaths   = StringLookup()</tt>
 <br />
-property <tt>lookup      = Set<<String>>()</tt>
+method <tt>init( base_folder:String )</tt>
 <br />
-method <tt>init( pattern:String, &ignore_hidden )</tt>
+method <tt>init( base_folder:String, pattern:String, &ignore_hidden=true )</tt>
 <br />
-method <tt>init( base_folder, pattern:String, &ignore_hidden )</tt>
-<br />
-method <tt>add( pattern:String, &ignore_hidden )->this</tt>
+method <tt>add( pattern:String, &ignore_hidden=true )->this</tt>
 <br />
 method <tt>any_newer_than( filepath:String )->Logical</tt>
 <br />
@@ -764,7 +796,11 @@ method <tt>newest_timestamp->Real64?</tt>
 <br />
 method <tt>oldest_timestamp->Real64?</tt>
 <br />
+method <tt>relative_filepath( filepath:String )->String</tt>
+<br />
 method <tt>remove( pattern:String )->this</tt>
+<br />
+method <tt>remove( files:Files )->this</tt>
 <br />
 method <tt>to->String</tt>
 <br />
@@ -818,6 +854,8 @@ method <tt>init( context, address, type )</tt>
 <br />
 method <tt>get( name:String )->Value</tt>
 <br />
+method <tt>get( property_info:PropertyInfo )->Value</tt>
+<br />
 method <tt>has_inner->Logical</tt>
 <br />
 method <tt>inner->Introspector</tt>
@@ -825,6 +863,8 @@ method <tt>inner->Introspector</tt>
 method <tt>inspect( property_name:String )->Introspector</tt>
 <br />
 method <tt>set( name:String, new_value:Value )->this</tt>
+<br />
+method <tt>set( property_info:PropertyInfo, new_value:Value )->this</tt>
 <br />
 method <tt>set( new_value:Value )->this</tt>
 <br />
@@ -838,6 +878,8 @@ method <tt>call ( name:String, args:Value[] )->Value</tt>
 <br />
 method <tt>call ( name:String, args=NullValue:Value )->Value</tt>
 <br />
+method <tt>call ( m:MethodInfo, args=NullValue:Value )->Value</tt>
+<br />
 === class BoxedIntrospector&lt;&lt;$ValueType&gt;&gt; : Introspector ===
 method <tt>init( context )</tt>
 <br />
@@ -846,6 +888,8 @@ method <tt>has_inner->Logical</tt>
 method <tt>inner->Introspector</tt>
 <br />
 method <tt>set( name:String, new_value:Value )->this</tt>
+<br />
+method <tt>set( property_info:PropertyInfo, new_value:Value )->this</tt>
 <br />
 method <tt>to->$ValueType</tt>
 <br />
@@ -978,7 +1022,7 @@ method <tt>capacity->Int32</tt>
 <br />
 method <tt>clear->this</tt>
 <br />
-method <tt>contains( value:$DataType )->Logical [macro]</tt>
+method <tt>contains( value:$DataType )->Logical</tt>
 <br />
 method <tt>contains( query:(Function($DataType)->Logical) )->Logical</tt>
 <br />
@@ -992,7 +1036,7 @@ method <tt>expand_to_count( minimum_count:Int32 )->this</tt>
 <br />
 method <tt>expand_to_include( index:Int32 )->this</tt>
 <br />
-method <tt>first->$DataType [macro]</tt>
+method <tt>first->$DataType</tt>
 <br />
 method <tt>first( query:(Function($DataType)->Logical) )->$DataType?</tt>
 <br />
@@ -1006,21 +1050,25 @@ method <tt>discard( discard_if:(Function($DataType)->Logical) )->this</tt>
 <br />
 method <tt>discard_from( index:Int32 )->this</tt>
 <br />
-method <tt>filter( keep_if:(Function($DataType)->Logical) )->this [macro]</tt>
+method <tt>filter( keep_if:(Function($DataType)->Logical) )->this</tt>
 <br />
-method <tt>filtered( keep_if:(Function($DataType)->Logical) )->$DataType[] [macro]</tt>
+method <tt>filtered( keep_if:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
-method <tt>get( index:Int32 )->$DataType [macro]</tt>
+method <tt>find( query:(Function($DataType)->Logical) )->$DataType?</tt>
+<br />
+method <tt>get( index:Int32 )->$DataType</tt>
 <br />
 method <tt>get( query:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
-method <tt>heapsort( compare_fn:(Function($DataType,$DataType)->Logical) )->this [macro]</tt>
+method <tt>get_x( index:Int32 )->$DataType</tt>
+<br />
+method <tt>heapsort( compare_fn:(Function($DataType,$DataType)->Logical) )->this</tt>
 <br />
 method <tt>insert( value:$DataType, before_index=0:Int32 )->this</tt>
 <br />
 method <tt>insert( other:$DataType[], before_index=0:Int32 )->this</tt>
 <br />
-method <tt>insertion_sort( compare_fn:(Function($DataType,$DataType)->Logical) )->this [macro]</tt>
+method <tt>insertion_sort( compare_fn:(Function($DataType,$DataType)->Logical) )->this</tt>
 <br />
 method <tt>is_empty->Logical</tt>
 <br />
@@ -1050,7 +1098,7 @@ method <tt>permutation( n:Int64, output_list=null:$DataType[] )->$DataType[]</tt
 <br />
 method <tt>permutation_count->Int64</tt>
 <br />
-method <tt>quicksort( compare_fn:(Function($DataType,$DataType)->Logical) )->this [macro]</tt>
+method <tt>quicksort( compare_fn:(Function($DataType,$DataType)->Logical) )->this</tt>
 <br />
 method <tt>random( generator=Random:Random )->$DataType</tt>
 <br />
@@ -1068,7 +1116,7 @@ method <tt>remove( query:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
 method <tt>remove_at( index:Int32 )->$DataType</tt>
 <br />
-method <tt>remove_first->$DataType [macro]</tt>
+method <tt>remove_first->$DataType</tt>
 <br />
 method <tt>remove_last->$DataType</tt>
 <br />
@@ -1082,11 +1130,13 @@ method <tt>reverse( i1:Int32, i2:Int32 )->this</tt>
 <br />
 method <tt>rewriter->ListRewriter<<$DataType>></tt>
 <br />
-method <tt>set( index:Int32, new_value:$DataType ) [macro]</tt>
+method <tt>set( index:Int32, new_value:$DataType )</tt>
 <br />
 method <tt>set_first( new_value:$DataType )->this</tt>
 <br />
 method <tt>set_last( new_value:$DataType )->this</tt>
+<br />
+method <tt>set_x( index:Int32, new_value:$DataType )->this</tt>
 <br />
 method <tt>shift( i1=0:Int32, element_count=null:Int32?, delta=0:Int32, fill=null:$DataType? )->this</tt>
 <br />
@@ -1198,6 +1248,54 @@ method <tt>contains( key:$KeyType )->Logical</tt>
 method <tt>remove( key:$KeyType, value:$ValueType )->$ValueType</tt>
 <br />
 method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
+<br />
+== Lookup.rogue ==
+=== class Lookup&lt;&lt;$ValueType&gt;&gt; : Lookup&lt;&lt;$ValueType,Table&lt;&lt;$ValueType,Int32&gt;&gt;&gt;&gt;; ===
+=== class StringLookup         : Lookup&lt;&lt;String,StringTable&lt;&lt;Int32&gt;&gt;&gt;&gt;; ===
+=== class Lookup&lt;&lt;$ValueType,$TableType&gt;&gt; ===
+property <tt>values     : $ValueType[]</tt>
+<br />
+property <tt>indices    : Int32[]</tt>
+<br />
+property <tt>ids        = $TableType()</tt>
+<br />
+property <tt>unused     = Int32[]</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>init( initial_capacity:Int32 )</tt>
+<br />
+method <tt>clear->this</tt>
+<br />
+method <tt>add( value:$ValueType )->this</tt>
+<br />
+method <tt>contains( value:$ValueType )->Logical</tt>
+<br />
+method <tt>count->Int32</tt>
+<br />
+method <tt>id( value:$ValueType )->Int32</tt>
+<br />
+method <tt>index( value:$ValueType )->Int32</tt>
+<br />
+method <tt>get( index:Int32 )->$ValueType</tt>
+<br />
+method <tt>locate( value:$ValueType )->Int32?</tt>
+<br />
+method <tt>remove( value:$ValueType )->$ValueType</tt>
+<br />
+method <tt>remove_at( index:Int32 )->$ValueType</tt>
+<br />
+method <tt>remove_first->$ValueType</tt>
+<br />
+method <tt>remove_id( id:Int32 )->$ValueType</tt>
+<br />
+method <tt>remove_last->$ValueType</tt>
+<br />
+method <tt>set( index:Int32, new_value:$ValueType )->this</tt>
+<br />
+method <tt>to->String</tt>
+<br />
+method <tt>value( id:Int32 )->$ValueType</tt>
 <br />
 == Math.rogue ==
 === class Math ===
@@ -1413,10 +1511,6 @@ method <tt>introspector->Introspector [nonAPI]</tt>
 <br />
 method <tt>object_id->Int64</tt>
 <br />
-method <tt>on_end_use</tt>
-<br />
-method <tt>on_end_use( err:Exception )->Exception</tt>
-<br />
 method <tt>operator==( other:Object )->Logical</tt>
 <br />
 method <tt>to->String [nonAPI]</tt>
@@ -1429,7 +1523,7 @@ method <tt>to->ValueTable [nonAPI]</tt>
 <br />
 method <tt>type_info->TypeInfo [nonAPI]</tt>
 <br />
-method <tt>unpack( values:Value )</tt>
+method <tt>unpack( values:Value ) [nonAPI]</tt>
 <br />
 == Optional.rogue ==
 === class Optional&lt;&lt;$DataType&gt;&gt;( value:$DataType, exists=true:Logical ) [compound] ===
@@ -1678,6 +1772,10 @@ global method <tt>create( value:Logical )->Int64</tt>
 <br />
 global method <tt>from_value( value:Value )->Int64</tt>
 <br />
+global method <tt>maximum->Int64 [macro]</tt>
+<br />
+global method <tt>minimum->Int64 [macro]</tt>
+<br />
 method <tt>abs->Int64</tt>
 <br />
 method <tt>real_bits->Real64</tt>
@@ -1711,6 +1809,8 @@ method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 method <tt>sign->Int64</tt>
 <br />
 method <tt>sqrt->Int64 [macro]</tt>
+<br />
+method <tt>th->String</tt>
 <br />
 method <tt>to_hex_character->Character</tt>
 <br />
@@ -1782,6 +1882,8 @@ method <tt>or_smaller( other:Int32 )->Int32</tt>
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
 method <tt>sqrt->Int32 [macro]</tt>
+<br />
+method <tt>th->String</tt>
 <br />
 method <tt>to->Int64 [macro]</tt>
 <br />
@@ -2098,11 +2200,11 @@ method <tt>write( _buffer:StringBuilder )->this</tt>
 === class Process ===
 property <tt>args          : String[]</tt>
 <br />
-property <tt>output_reader : ProcessReader</tt>
+property <tt>output_reader : Reader<<Byte>></tt>
 <br />
-property <tt>error_reader  : ProcessReader</tt>
+property <tt>error_reader  : Reader<<Byte>></tt>
 <br />
-property <tt>input_writer  : FDWriter</tt>
+property <tt>input_writer  : Writer<<Byte>></tt>
 <br />
 property <tt>error         : Logical</tt>
 <br />
@@ -2110,25 +2212,19 @@ property <tt>is_finished   : Logical</tt>
 <br />
 property <tt>exit_code     : Int32</tt>
 <br />
-property <tt>native "pid_t pid;"</tt>
+property <tt>is_blocking   : Logical</tt>
 <br />
-property <tt>native "int cin_pipe[2];"</tt>
+global method <tt>create( cmd:String, &readable, &writable, &is_blocking, &inherit_environment )->Process</tt>
 <br />
-property <tt>native "int cout_pipe[2];"</tt>
+global method <tt>create( args:String[], &readable, &writable, &is_blocking, &inherit_environment )->Process</tt>
 <br />
-property <tt>native "int cerr_pipe[2];"</tt>
+global method <tt>run( cmd:String, &inherit_environment )->ProcessOutput</tt>
 <br />
-property <tt>native "posix_spawn_file_actions_t actions;"</tt>
+global method <tt>run( args:String[], &inherit_environment )->ProcessOutput</tt>
 <br />
-property <tt>native "pollfd poll_list[2];"</tt>
+global method <tt>run( process:Process )->ProcessOutput</tt>
 <br />
-global method <tt>run( cmd:String )->ProcessOutput</tt>
-<br />
-method <tt>init( cmd:String, &readable, &writable )</tt>
-<br />
-method <tt>init( args, &readable, &writable )</tt>
-<br />
-method <tt>launch( &readable, &writable )->Logical</tt>
+method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
 method <tt>close->this</tt>
 <br />
@@ -2144,9 +2240,38 @@ method <tt>on_cleanup</tt>
 <br />
 method <tt>run->Int32</tt>
 <br />
-method <tt>update_readers->Logical</tt>
+method <tt>update_io( &poll_blocks )->Logical</tt>
 <br />
-=== class ProcessReader : Reader&lt;&lt;Byte&gt;&gt; ===
+=== class PosixProcess : Process ===
+property <tt>native @|#ifndef ROGUE_PLATFORM_WINDOWS</tt>
+<br />
+property <tt>|pid_t pid;</tt>
+<br />
+property <tt>|int cin_pipe[2];</tt>
+<br />
+property <tt>|int cout_pipe[2];</tt>
+<br />
+property <tt>|int cerr_pipe[2];</tt>
+<br />
+property <tt>|posix_spawn_file_actions_t actions;</tt>
+<br />
+property <tt>|pollfd poll_list[2];</tt>
+<br />
+property <tt>|#endif</tt>
+<br />
+method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment )</tt>
+<br />
+method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment )</tt>
+<br />
+method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
+<br />
+method <tt>is_finished->Logical</tt>
+<br />
+method <tt>finish->this</tt>
+<br />
+method <tt>update_io( &poll_blocks )->Logical</tt>
+<br />
+=== class PosixProcessReader : Reader&lt;&lt;Byte&gt;&gt; ===
 property <tt>process   : Process</tt>
 <br />
 property <tt>fd_reader : FDReader</tt>
@@ -2160,6 +2285,85 @@ method <tt>has_another->Logical</tt>
 method <tt>peek->Byte</tt>
 <br />
 method <tt>read->Byte</tt>
+<br />
+=== class WindowsProcess : Process ===
+property <tt>process_created : Logical</tt>
+<br />
+property <tt>native @|#ifdef ROGUE_PLATFORM_WINDOWS</tt>
+<br />
+property <tt>|STARTUPINFO         startup_info;</tt>
+<br />
+property <tt>|PROCESS_INFORMATION process_info;</tt>
+<br />
+property <tt>|#endif</tt>
+<br />
+method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment )</tt>
+<br />
+method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment )</tt>
+<br />
+method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
+<br />
+method <tt>is_finished->Logical</tt>
+<br />
+method <tt>finish->this</tt>
+<br />
+method <tt>on_cleanup</tt>
+<br />
+method <tt>update_io->Logical</tt>
+<br />
+=== class WindowsProcessReader : Reader&lt;&lt;Byte&gt;&gt; ===
+property <tt>buffer = Byte[]( 1024 )</tt>
+<br />
+property <tt>native @|#ifdef ROGUE_PLATFORM_WINDOWS</tt>
+<br />
+property <tt>|HANDLE output_writer;</tt>
+<br />
+property <tt>|HANDLE output_reader;</tt>
+<br />
+property <tt>|#endif</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>close->this</tt>
+<br />
+method <tt>fill_buffer->Logical</tt>
+<br />
+method <tt>has_another->Logical</tt>
+<br />
+method <tt>peek->Byte</tt>
+<br />
+method <tt>read->Byte</tt>
+<br />
+method <tt>read( result:Byte[], limit:Int32 )</tt>
+<br />
+=== class WindowsProcessWriter : Writer&lt;&lt;Byte&gt;&gt; ===
+property <tt>buffer = Byte[]( 1024 )</tt>
+<br />
+property <tt>native @|#ifdef ROGUE_PLATFORM_WINDOWS</tt>
+<br />
+property <tt>|HANDLE input_writer;</tt>
+<br />
+property <tt>|HANDLE input_reader;</tt>
+<br />
+property <tt>|#endif</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>close->this</tt>
+<br />
+method <tt>close_pipe->this</tt>
+<br />
+method <tt>flush->this</tt>
+<br />
+method <tt>seek( pos:Int32 )->this</tt>
+<br />
+method <tt>seek_end()->this</tt>
+<br />
+method <tt>skip( n:Int32 )->this</tt>
+<br />
+method <tt>write( value:Byte )->this</tt>
+<br />
+method <tt>write( list:Byte[] )->this</tt>
 <br />
 === class ProcessOutput ===
 property <tt>exit_code     : Int32</tt>
@@ -2287,8 +2491,6 @@ global method <tt>set_gc_threshold( value:Int32 )</tt>
 <br />
 global method <tt>set_gc_logging( setting:Logical )</tt>
 <br />
-global method <tt>type_info ( name:String )->TypeInfo [deprecated]</tt>
-<br />
 global method <tt>collect_garbage ( force=false:Logical )->Logical</tt>
 <br />
 == Scanner.rogue ==
@@ -2391,6 +2593,8 @@ method <tt>is_empty -> Logical</tt>
 <br />
 method <tt>as_array -> $T[]</tt>
 <br />
+method <tt>to->$T[]</tt>
+<br />
 method <tt>to -> String</tt>
 <br />
 method <tt>print_to( buffer:StringBuilder ) -> StringBuilder</tt>
@@ -2449,7 +2653,7 @@ property <tt>writer           = BasicSocketWriter( this )</tt>
 <br />
 property <tt>printer          = PrintWriterAdapter( writer )</tt>
 <br />
-property <tt>$if (not "Web")</tt>
+property <tt>$if (not target("Web"))</tt>
 <br />
 property <tt>mutex            = Mutex()</tt>
 <br />
@@ -2590,11 +2794,11 @@ method <tt>to->String</tt>
 == Standard.rogue ==
 == String.rogue ==
 === class String ===
-global method <tt>create( utf8:Byte[] )->String [macro]</tt>
+global method <tt>create( utf8:Byte[] )->String</tt>
 <br />
-global method <tt>create( utf8:Byte[], i1:Int32, count:Int32 )->String [macro]</tt>
+global method <tt>create( utf8:Byte[], i1:Int32, count:Int32 )->String</tt>
 <br />
-global method <tt>create( characters:Character[] )->String [macro]</tt>
+global method <tt>create( characters:Character[] )->String</tt>
 <br />
 global method <tt>create( characters:StringBuilder )->String</tt>
 <br />
@@ -2666,9 +2870,9 @@ method <tt>begins_with( ch:Character )->Logical</tt>
 <br />
 method <tt>begins_with( other:String )->Logical</tt>
 <br />
-method <tt>byte( byte_index:Int32 )->Byte [macro]</tt>
+method <tt>byte( byte_index:Int32 )->Byte</tt>
 <br />
-method <tt>byte_count->Int32 [macro]</tt>
+method <tt>byte_count->Int32</tt>
 <br />
 method <tt>capitalized->String</tt>
 <br />
@@ -2682,7 +2886,7 @@ method <tt>contains( substring:String )->Logical</tt>
 <br />
 method <tt>contains_at( substring:String, at_index:Int32 )->Logical</tt>
 <br />
-method <tt>count->Int32 [macro]</tt>
+method <tt>count->Int32</tt>
 <br />
 method <tt>ends_with( ch:Character )->Logical</tt>
 <br />
@@ -2702,17 +2906,17 @@ method <tt>from_last( ch:Character )->String</tt>
 <br />
 method <tt>from_last( st:String )->String</tt>
 <br />
-method <tt>get( index:Int32 )->Character [macro]</tt>
+method <tt>get( index:Int32 )->Character</tt>
 <br />
 method <tt>hash_code->Int32</tt>
 <br />
 method <tt>indented( spaces:Int32 )->String</tt>
 <br />
-method <tt>is_ascii->Logical [macro]</tt>
+method <tt>is_ascii->Logical</tt>
 <br />
 method <tt>is_integer->Logical</tt>
 <br />
-method <tt>is_number->Logical [macro]</tt>
+method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_real->Logical</tt>
 <br />
@@ -2732,7 +2936,7 @@ method <tt>locate_last( ch:Character, starting_index=null:Int32? )->Int32?</tt>
 <br />
 method <tt>locate_last( other:String, starting_index=null:Int32? )->Int32?</tt>
 <br />
-method <tt>operator+( value:Byte )->String [macro]</tt>
+method <tt>operator+( value:Byte )->String</tt>
 <br />
 method <tt>operator+( value:Character )->String</tt>
 <br />
@@ -2752,11 +2956,11 @@ method <tt>operator+( value:Object )->String</tt>
 <br />
 method <tt>operator+( value:Real64 )->String</tt>
 <br />
-method <tt>operator+( value:Real32 )->String [macro]</tt>
+method <tt>operator+( value:Real32 )->String</tt>
 <br />
 method <tt>operator+( value:String )->String</tt>
 <br />
-method <tt>operator*( value:Int32 )->String [macro]</tt>
+method <tt>operator*( value:Int32 )->String</tt>
 <br />
 method <tt>pluralized( quantity:Int32 )->String</tt>
 <br />
@@ -2794,13 +2998,13 @@ method <tt>to->Byte[]</tt>
 <br />
 method <tt>to->Character[]</tt>
 <br />
-method <tt>to->Int32 [macro]</tt>
+method <tt>to->Int32</tt>
 <br />
-method <tt>to->Int64 [macro]</tt>
+method <tt>to->Int64</tt>
 <br />
 method <tt>to->Object</tt>
 <br />
-method <tt>to->Real64 [macro]</tt>
+method <tt>to->Real64</tt>
 <br />
 method <tt>to->String</tt>
 <br />
@@ -2810,7 +3014,7 @@ method <tt>to_lowercase->String</tt>
 <br />
 method <tt>to_uppercase->String</tt>
 <br />
-method <tt>to_utf8->Byte[] [macro]</tt>
+method <tt>to_utf8->Byte[]</tt>
 <br />
 method <tt>trimmed->String</tt>
 <br />
@@ -2856,7 +3060,7 @@ method <tt>get( buffer:StringBuilder )->String</tt>
 <br />
 == StringBuilder.rogue ==
 === class StringBuilder [essential] ===
-global property <tt>$if (THREAD_MODE)</tt>
+global property <tt>$if (THREAD_MODE != "NONE")</tt>
 <br />
 global property <tt>work_bytes [threadLocal] = Byte[]</tt>
 <br />
@@ -2865,6 +3069,8 @@ global property <tt>$else</tt>
 global property <tt>work_bytes = Byte[]</tt>
 <br />
 global property <tt>$endIf</tt>
+<br />
+global property <tt>pool = StringBuilderPool</tt>
 <br />
 property <tt>utf8          : Byte[]</tt>
 <br />
@@ -2891,6 +3097,8 @@ method <tt>clear->this [essential]</tt>
 method <tt>consolidated->String</tt>
 <br />
 method <tt>contains( ch:Character )->Logical</tt>
+<br />
+method <tt>discard_from( index:Int32 )</tt>
 <br />
 method <tt>get( index:Int32 )->Character</tt>
 <br />
@@ -2960,6 +3168,12 @@ method <tt>println( value:Object )->this</tt>
 <br />
 method <tt>println( value:String )->this</tt>
 <br />
+method <tt>remove_at( index:Int32 )->Character</tt>
+<br />
+method <tt>remove_first->Character [macro]</tt>
+<br />
+method <tt>remove_last->Character</tt>
+<br />
 method <tt>reserve( additional_bytes:Int32 )->this [essential]</tt>
 <br />
 method <tt>round_off_work_bytes</tt>
@@ -2972,6 +3186,13 @@ method <tt>to->String</tt>
 <br />
 method <tt>write( byte:Byte )->this</tt>
 <br />
+=== class StringBuilderPool [singleton] ===
+property <tt>available = StringBuilder[]</tt>
+<br />
+method <tt>on_use->StringBuilder</tt>
+<br />
+method <tt>on_end_use( builder:StringBuilder )</tt>
+<br />
 == System.rogue ==
 === class System [essential] ===
 global property <tt>command_line_arguments = String[]</tt>
@@ -2981,6 +3202,8 @@ global property <tt>executable_filepath    : String</tt>
 global property <tt>environment            : SystemEnvironment</tt>
 <br />
 global method <tt>exit( result_code=0:Int32 )</tt>
+<br />
+global method <tt>home_folder->String</tt>
 <br />
 global method <tt>os->String</tt>
 <br />
@@ -3050,6 +3273,8 @@ method <tt>first->$ValueType</tt>
 method <tt>first( query:(Function($ValueType)->Logical) )->$ValueType?</tt>
 <br />
 method <tt>get( key:$KeyType )->$ValueType</tt>
+<br />
+method <tt>get( key:$KeyType, default_value:$ValueType )->$ValueType</tt>
 <br />
 method <tt>get( query:(Function($ValueType)->Logical) )->$ValueType[]</tt>
 <br />
@@ -3228,26 +3453,45 @@ method <tt>await_all( tasks:Task[] ) [task]</tt>
 method <tt>update->Logical [essential]</tt>
 <br />
 == Thread.rogue ==
-=== class Thread (id:Int64) [compound] ===
+=== class RogueSemaphoreType ===
+=== class Thread ===
+property <tt>$if THREAD_MODE == "PTHREADS"</tt>
+<br />
+property <tt>native "pthread_t thread;" # We assume 0 is invalid</tt>
+<br />
+property <tt>$else</tt>
+<br />
+property <tt>native "std::thread thread;"</tt>
+<br />
+property <tt>$endIf</tt>
+<br />
+method <tt>has_thread () -> Logical</tt>
+<br />
 method <tt>join ()</tt>
 <br />
 method <tt>detach ()</tt>
 <br />
 method <tt>is_current () -> Logical</tt>
 <br />
+method <tt>operator== (other:Thread) -> Logical</tt>
+<br />
 method <tt>to -> String</tt>
 <br />
 method <tt>pin_to_core (core:Int32) -> Logical</tt>
 <br />
-global method <tt>create (f:Function()) -> Thread</tt>
+method <tt>init (f:Function())</tt>
 <br />
-global method <tt>create <<$T1>> (f:Function($T1), a1:$T1) -> Thread</tt>
+method <tt>init <<$T1>> (f:Function($T1), a1:$T1)</tt>
 <br />
-global method <tt>create <<$T1,$T2>> (f:Function($T1,$T2), a1:$T1, a2:$T2) -> Thread</tt>
+method <tt>init <<$T1,$T2>> (f:Function($T1,$T2), a1:$T1, a2:$T2)</tt>
 <br />
-global method <tt>create <<$T1,$T2,$T3>> (f:Function($T1,$T2,$T3), a1:$T1, a2:$T2, a3:$T3) -> Thread</tt>
+method <tt>init <<$T1,$T2,$T3>> (f:Function($T1,$T2,$T3), a1:$T1, a2:$T2, a3:$T3)</tt>
 <br />
-global method <tt>create () -> Thread [essential]</tt>
+method <tt>init () -> Thread [essential]</tt>
+<br />
+method <tt>on_cleanup ()</tt>
+<br />
+method <tt>id () -> Int64</tt>
 <br />
 global method <tt>current () -> Thread [essential]</tt>
 <br />
@@ -3284,6 +3528,8 @@ method <tt>on_use -> this</tt>
 <br />
 method <tt>lock [macro]</tt>
 <br />
+method <tt>try_lock () -> Logical</tt>
+<br />
 method <tt>on_end_use</tt>
 <br />
 method <tt>unlock [macro]</tt>
@@ -3298,6 +3544,23 @@ method <tt>on_cleanup</tt>
 method <tt>on_use -> this</tt>
 <br />
 method <tt>lock [macro]</tt>
+<br />
+method <tt>on_end_use</tt>
+<br />
+method <tt>unlock [macro]</tt>
+<br />
+=== class Mutex ===
+property <tt>native "std::mutex * _lock;"</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>on_cleanup</tt>
+<br />
+method <tt>on_use -> this</tt>
+<br />
+method <tt>lock [macro]</tt>
+<br />
+method <tt>try_lock () -> Logical</tt>
 <br />
 method <tt>on_end_use</tt>
 <br />
@@ -3520,6 +3783,10 @@ global method <tt>get ( index : Int32 ) -> TypeInfo</tt>
 <br />
 global method <tt>get ( name : String ) -> TypeInfo</tt>
 <br />
+global method <tt>get ( name : StringBuilder ) -> TypeInfo</tt>
+<br />
+global method <tt>_create_type_info( name:String )->TypeInfo</tt>
+<br />
 global method <tt>type_count -> Int32</tt>
 <br />
 property <tt>index             : Int32</tt>
@@ -3530,7 +3797,11 @@ property <tt>global_properties = PropertyInfo[]</tt>
 <br />
 property <tt>properties        = PropertyInfo[]</tt>
 <br />
+property <tt>global_methods    = MethodInfo[]</tt>
+<br />
 property <tt>methods           = MethodInfo[]</tt>
+<br />
+property <tt>primitive_type    = TYPE_NA : Int32</tt>
 <br />
 method <tt>init( index, name ) [essential]</tt>
 <br />
@@ -3540,7 +3811,17 @@ method <tt>add_property_info( property_name_index:Int32, property_type_index:Int
 <br />
 method <tt>add_method_info( method_index:Int32 ) [essential]</tt>
 <br />
-method <tt>call( context:Object, name_or_sig:String, args=NullValue:Value )->Value</tt>
+method <tt>add_global_method_info( method_index:Int32 ) [essential]</tt>
+<br />
+method <tt>create_method( method_index:Int32 )->MethodInfo</tt>
+<br />
+method <tt>call( name_or_sig:String, args=UndefinedValue:Value )->Value</tt>
+<br />
+method <tt>call( m:MethodInfo, args=UndefinedValue:Value )->Value</tt>
+<br />
+method <tt>call( context:Object, name_or_sig:String, args=UndefinedValue:Value )->Value</tt>
+<br />
+method <tt>call( context:Object, m:MethodInfo, args=UndefinedValue:Value )->Value</tt>
 <br />
 method <tt>create_object->Object</tt>
 <br />
@@ -3550,11 +3831,17 @@ method <tt>create_object<<$AsType>>->$AsType</tt>
 <br />
 method <tt>global_property( property_name:String )->Value</tt>
 <br />
+method <tt>global_property( property_info:PropertyInfo )->Value</tt>
+<br />
+method <tt>global_property<<$PropertyType>>( property_name:String )->$PropertyType</tt>
+<br />
+method <tt>global_property<<$PropertyType>>( property_info:PropertyInfo )->$PropertyType</tt>
+<br />
 method <tt>global_property_count->Int32</tt>
 <br />
 method <tt>global_property_name( global_property_index:Int32 )->String</tt>
 <br />
-method <tt>global_property_info( property_name:String )->PropertyInfo</tt>
+method <tt>find_global_property( property_name:String )->PropertyInfo</tt>
 <br />
 method <tt>instance_of( other:TypeInfo )->Logical</tt>
 <br />
@@ -3568,7 +3855,23 @@ method <tt>is_direct->Logical</tt>
 <br />
 method <tt>is_primitive->Logical</tt>
 <br />
+method <tt>is_real64->Logical</tt>
+<br />
+method <tt>is_real32->Logical</tt>
+<br />
+method <tt>is_int64->Logical</tt>
+<br />
+method <tt>is_int32->Logical</tt>
+<br />
+method <tt>is_character->Logical</tt>
+<br />
+method <tt>is_byte->Logical</tt>
+<br />
+method <tt>is_logical->Logical</tt>
+<br />
 method <tt>is_reference->Logical</tt>
+<br />
+method <tt>is_singleton->Logical</tt>
 <br />
 method <tt>base_class->TypeInfo</tt>
 <br />
@@ -3576,15 +3879,47 @@ method <tt>aspects->TypeInfo[]</tt>
 <br />
 method <tt>is_subclass( other:TypeInfo )->Logical</tt>
 <br />
-method <tt>property_info( property_name:String )->PropertyInfo</tt>
+method <tt>find_property( property_name:String )->PropertyInfo</tt>
 <br />
-method <tt>find_method( name_or_sig:String, args=NullValue:Value )->MethodInfo</tt>
+method <tt>find_global_method( name_or_sig:String, arg_count=null:Int32? )->MethodInfo</tt>
+<br />
+method <tt>find_method( name_or_sig:String, arg_count=null:Int32? )->MethodInfo</tt>
+<br />
+method <tt>find_method( method_list:MethodInfo[], name_or_sig:String, arg_count=null:Int32? )->MethodInfo</tt>
+<br />
+method <tt>find_global_method( name_or_sig:String, args:Value )->MethodInfo</tt>
+<br />
+method <tt>find_method( name_or_sig:String, args:Value )->MethodInfo</tt>
+<br />
+method <tt>find_method( method_list:MethodInfo[], name_or_sig:String, args:Value )->MethodInfo</tt>
 <br />
 method <tt>find_methods( method_name:String )->MethodInfo[] [macro]</tt>
 <br />
 method <tt>method_info( method_name:String )->MethodInfo[]</tt>
 <br />
+method <tt>property( context:Object, name:String )->Value</tt>
+<br />
+method <tt>property( context:Object, property_info:PropertyInfo )->Value</tt>
+<br />
+method <tt>property<<$PropertyType>>( context:Object, property_name:String )->$PropertyType</tt>
+<br />
+method <tt>property<<$PropertyType>>( context:Object, property_info:PropertyInfo )->$PropertyType</tt>
+<br />
 method <tt>set_global_property( property_name:String, value:Value )->this</tt>
+<br />
+method <tt>set_global_property( property_info:PropertyInfo, value:Value )->this</tt>
+<br />
+method <tt>set_global_property<<$PropertyType>>( property_name:String, new_value:$PropertyType )->this</tt>
+<br />
+method <tt>set_global_property<<$PropertyType>>( property_info:PropertyInfo, new_value:$PropertyType )->this</tt>
+<br />
+method <tt>set_property( context:Object, name:String, new_value:Value )->this</tt>
+<br />
+method <tt>set_property( context:Object, property_info:PropertyInfo, new_value:Value )->this</tt>
+<br />
+method <tt>set_property<<$PropertyType>>( context:Object, property_name:String, new_value:$PropertyType )->this</tt>
+<br />
+method <tt>set_property<<$PropertyType>>( context:Object, property_info:PropertyInfo, new_value:$PropertyType )->this</tt>
 <br />
 method <tt>set_singleton( new_singleton:Object )->this</tt>
 <br />
@@ -3594,7 +3929,7 @@ method <tt>singleton<<$OfType>>->$OfType</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-=== class RuntimeTypeInfoLookup : Table&lt;&lt;String,TypeInfo&gt;&gt; [singleton]; ===
+=== class RuntimeTypeInfoLookup : StringTable&lt;&lt;TypeInfo&gt;&gt; [singleton]; ===
 === class PropertyInfo ===
 property <tt>index               : Int32</tt>
 <br />
@@ -3651,16 +3986,88 @@ method <tt>signature->String</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>call( context:Object, args=null:Value )->Value</tt>
-<br />
 method <tt>call( args:Value )->Value</tt>
 <br />
+method <tt>call( context:Object, args:Value )->Value</tt>
+<br />
+method <tt>call ()</tt>
+<br />
+method <tt>call<<$T1>> (t1:$T1)</tt>
+<br />
+method <tt>call<<$T1,$T2>> (t1:$T1,t2:$T2)</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3>> (t1:$T1,t2:$T2,t3:$T3)</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4>> (t1:$T1,t2:$T2,t3:$T3,t4:$T4)</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4,$T5>> (t1:$T1,t2:$T2,t3:$T3,t4:$T4,t5:$T5)</tt>
+<br />
+method <tt>call (o:Object)</tt>
+<br />
+method <tt>call<<$T1>> (o:Object,t1:$T1)</tt>
+<br />
+method <tt>call<<$T1,$T2>> (o:Object,t1:$T1,t2:$T2)</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3>> (o:Object,t1:$T1,t2:$T2,t3:$T3)</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4>> (o:Object,t1:$T1,t2:$T2,t3:$T3,t4:$T4)</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4,$T5>> (o:Object,t1:$T1,t2:$T2,t3:$T3,t4:$T4,t5:$T5)</tt>
+<br />
+method <tt>returns<<$RT>> () -> MethodCallerReturning<<$RT>></tt>
+<br />
+method <tt>_check_count (c : Int32)</tt>
+<br />
+method <tt>_check_return<<$RT>> ()</tt>
+<br />
+method <tt>_check_noreturn ()</tt>
+<br />
 global method <tt>call( fn:IntPtr, i:Int32, args:Value )->Value</tt>
+<br />
+=== class DynamicCallback [aspect] ===
+method <tt>update_function_pointer</tt>
+<br />
+global method <tt>find_compatible_method( context_type:TypeInfo, original_signature:String, specializing_signature:String )->MethodInfo</tt>
+<br />
+global method <tt>find_opening_paren( signature:String )->Int32?</tt>
+<br />
+global method <tt>parse_param_types( signature:String, i1:Int32, param_types:TypeInfo[], builder:StringBuilder )</tt>
 <br />
 === class NoSuchMethodError : Error ===
 method <tt>init( sig:String )</tt>
 <br />
 === class InstanceError : Error ===
+=== class MethodCallerReturning &lt;&lt;$R&gt;&gt; ===
+property <tt>fn_ptr : IntPtr</tt>
+<br />
+property <tt>parent : MethodInfo</tt>
+<br />
+method <tt>init (parent)</tt>
+<br />
+method <tt>call () -> $R</tt>
+<br />
+method <tt>call<<$T1>> (t1:$T1) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2>> (t1:$T1,t2:$T2) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3>> (t1:$T1,t2:$T2,t3:$T3) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4>> (t1:$T1,t2:$T2,t3:$T3,t4:$T4) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4,$T5>> (t1:$T1,t2:$T2,t3:$T3,t4:$T4,t5:$T5) -> $R</tt>
+<br />
+method <tt>call (o:Object) -> $R</tt>
+<br />
+method <tt>call<<$T1>> (o:Object,t1:$T1) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2>> (o:Object,t1:$T1,t2:$T2) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3>> (o:Object,t1:$T1,t2:$T2,t3:$T3) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4>> (o:Object,t1:$T1,t2:$T2,t3:$T3,t4:$T4) -> $R</tt>
+<br />
+method <tt>call<<$T1,$T2,$T3,$T4,$T5>> (o:Object,t1:$T1,t2:$T2,t3:$T3,t4:$T4,t5:$T5) -> $R</tt>
+<br />
 == UTF8.rogue ==
 === class UTF8Reader : Reader&lt;&lt;Character&gt;&gt; ===
 property <tt>byte_reader : Reader<<Byte>></tt>
@@ -3745,7 +4152,7 @@ global method <tt>create( value:Object )->Value</tt>
 <br />
 global method <tt>create( value:String )->Value</tt>
 <br />
-global method <tt>create( value:Value )->Value</tt>
+global method <tt>create( value:Value )->Value [preferred]</tt>
 <br />
 global method <tt>load( file:File )->Value</tt>
 <br />
@@ -3774,6 +4181,8 @@ method <tt>add_all( other:Value )->this</tt>
 method <tt>clear->this</tt>
 <br />
 method <tt>cloned->Value</tt>
+<br />
+method <tt>apply( fn:Function(Value)->Value )->Value</tt>
 <br />
 method <tt>contains( table_key_or_list_value:String )->Logical</tt>
 <br />
@@ -3919,6 +4328,8 @@ method <tt>operator/( other:Value )->Value</tt>
 <br />
 method <tt>operator%( other:Value )->Value</tt>
 <br />
+method <tt>operator^( other:Value )->Value</tt>
+<br />
 method <tt>operator+( other:Real64 )->Value</tt>
 <br />
 method <tt>operator-( other:Real64 )->Value</tt>
@@ -3928,6 +4339,8 @@ method <tt>operator*( other:Real64 )->Value</tt>
 method <tt>operator/( other:Real64 )->Value</tt>
 <br />
 method <tt>operator%( other:Real64 )->Value</tt>
+<br />
+method <tt>operator^( other:Real64 )->Value</tt>
 <br />
 method <tt>operator+( other:String )->Value</tt>
 <br />
@@ -4079,6 +4492,8 @@ method <tt>operator/( other:Value )->Value</tt>
 <br />
 method <tt>operator%( other:Value )->Value</tt>
 <br />
+method <tt>operator^( other:Value )->Value</tt>
+<br />
 method <tt>operator+( other:Real64 )->Value</tt>
 <br />
 method <tt>operator-( other:Real64 )->Value</tt>
@@ -4089,9 +4504,13 @@ method <tt>operator/( other:Real64 )->Value</tt>
 <br />
 method <tt>operator%( other:Real64 )->Value</tt>
 <br />
+method <tt>operator^( other:Real64 )->Value</tt>
+<br />
 method <tt>operator+( other:String )->Value</tt>
 <br />
 method <tt>operator*( other:String )->Value</tt>
+<br />
+method <tt>to->Character</tt>
 <br />
 method <tt>to->Int64</tt>
 <br />
@@ -4101,7 +4520,7 @@ method <tt>to->String</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
-=== class Int32Value( value:Int64 ) : Value ===
+=== class Int32Value( value:Int32 ) : Value ===
 method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_int32->Logical</tt>
@@ -4109,6 +4528,18 @@ method <tt>is_int32->Logical</tt>
 method <tt>operator==( other:Value )->Logical</tt>
 <br />
 method <tt>operator<( other:Value )->Logical</tt>
+<br />
+method <tt>operator==( other:Real64 )->Logical</tt>
+<br />
+method <tt>operator==( other:Int64 )->Logical</tt>
+<br />
+method <tt>operator==( other:Int32 )->Logical</tt>
+<br />
+method <tt>operator<( other:Real64 )->Logical</tt>
+<br />
+method <tt>operator<( other:Int64 )->Logical</tt>
+<br />
+method <tt>operator<( other:Int32 )->Logical</tt>
 <br />
 method <tt>operator-()->Value</tt>
 <br />
@@ -4122,6 +4553,8 @@ method <tt>operator/( other:Value )->Value</tt>
 <br />
 method <tt>operator%( other:Value )->Value</tt>
 <br />
+method <tt>operator^( other:Value )->Value</tt>
+<br />
 method <tt>operator+( other:Int32 )->Value</tt>
 <br />
 method <tt>operator-( other:Int32 )->Value</tt>
@@ -4132,9 +4565,37 @@ method <tt>operator/( other:Int32 )->Value</tt>
 <br />
 method <tt>operator%( other:Int32 )->Value</tt>
 <br />
+method <tt>operator^( other:Int32 )->Value</tt>
+<br />
+method <tt>operator+( other:Int64 )->Value</tt>
+<br />
+method <tt>operator-( other:Int64 )->Value</tt>
+<br />
+method <tt>operator*( other:Int64 )->Value</tt>
+<br />
+method <tt>operator/( other:Int64 )->Value</tt>
+<br />
+method <tt>operator%( other:Int64 )->Value</tt>
+<br />
+method <tt>operator^( other:Int64 )->Value</tt>
+<br />
+method <tt>operator+( other:Real64 )->Value</tt>
+<br />
+method <tt>operator-( other:Real64 )->Value</tt>
+<br />
+method <tt>operator*( other:Real64 )->Value</tt>
+<br />
+method <tt>operator/( other:Real64 )->Value</tt>
+<br />
+method <tt>operator%( other:Real64 )->Value</tt>
+<br />
+method <tt>operator^( other:Real64 )->Value</tt>
+<br />
 method <tt>operator+( other:String )->Value</tt>
 <br />
 method <tt>operator*( other:String )->Value</tt>
+<br />
+method <tt>to->Character</tt>
 <br />
 method <tt>to->Int32</tt>
 <br />
@@ -4155,6 +4616,18 @@ method <tt>operator==( other:Value )->Logical</tt>
 <br />
 method <tt>operator<( other:Value )->Logical</tt>
 <br />
+method <tt>operator==( other:Real64 )->Logical</tt>
+<br />
+method <tt>operator==( other:Int64 )->Logical</tt>
+<br />
+method <tt>operator==( other:Int32 )->Logical</tt>
+<br />
+method <tt>operator<( other:Real64 )->Logical</tt>
+<br />
+method <tt>operator<( other:Int64 )->Logical</tt>
+<br />
+method <tt>operator<( other:Int32 )->Logical</tt>
+<br />
 method <tt>operator-()->Value</tt>
 <br />
 method <tt>operator+( other:Value )->Value</tt>
@@ -4167,6 +4640,8 @@ method <tt>operator/( other:Value )->Value</tt>
 <br />
 method <tt>operator%( other:Value )->Value</tt>
 <br />
+method <tt>operator^( other:Value )->Value</tt>
+<br />
 method <tt>operator+( other:Int64 )->Value</tt>
 <br />
 method <tt>operator-( other:Int64 )->Value</tt>
@@ -4177,9 +4652,37 @@ method <tt>operator/( other:Int64 )->Value</tt>
 <br />
 method <tt>operator%( other:Int64 )->Value</tt>
 <br />
+method <tt>operator^( other:Int64 )->Value</tt>
+<br />
+method <tt>operator+( other:Int32 )->Value</tt>
+<br />
+method <tt>operator-( other:Int32 )->Value</tt>
+<br />
+method <tt>operator*( other:Int32 )->Value</tt>
+<br />
+method <tt>operator/( other:Int32 )->Value</tt>
+<br />
+method <tt>operator%( other:Int32 )->Value</tt>
+<br />
+method <tt>operator^( other:Int32 )->Value</tt>
+<br />
+method <tt>operator+( other:Real64 )->Value</tt>
+<br />
+method <tt>operator-( other:Real64 )->Value</tt>
+<br />
+method <tt>operator*( other:Real64 )->Value</tt>
+<br />
+method <tt>operator/( other:Real64 )->Value</tt>
+<br />
+method <tt>operator%( other:Real64 )->Value</tt>
+<br />
+method <tt>operator^( other:Real64 )->Value</tt>
+<br />
 method <tt>operator+( other:String )->Value</tt>
 <br />
 method <tt>operator*( other:String )->Value</tt>
+<br />
+method <tt>to->Character</tt>
 <br />
 method <tt>to->Int32</tt>
 <br />
@@ -4193,6 +4696,8 @@ method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 === class ObjectValue( value:Object ) : Value ===
 method <tt>is_object->Logical</tt>
+<br />
+method <tt>to->Logical</tt>
 <br />
 method <tt>to->Object</tt>
 <br />
@@ -4252,11 +4757,13 @@ method <tt>init( initial_capacity:Int32 )</tt>
 <br />
 method <tt>init( data )</tt>
 <br />
+method <tt>cloned->ValueList</tt>
+<br />
+method <tt>apply( fn:Function(Value)->Value )->Value</tt>
+<br />
 method <tt>decode_indexed( id_table:ValueIDLookupTable )->Value</tt>
 <br />
 method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )->Value</tt>
-<br />
-method <tt>cloned->ValueList</tt>
 <br />
 method <tt>add( value:Value )->this</tt>
 <br />
@@ -4339,9 +4846,11 @@ method <tt>init</tt>
 <br />
 method <tt>init( data )</tt>
 <br />
-method <tt>clear->this</tt>
-<br />
 method <tt>cloned->ValueTable</tt>
+<br />
+method <tt>apply( fn:Function(Value)->Value )->Value</tt>
+<br />
+method <tt>clear->this</tt>
 <br />
 method <tt>contains( key:String )->Logical</tt>
 <br />
