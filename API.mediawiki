@@ -525,7 +525,7 @@ global method <tt>append_writer( filepath:String )->FileWriter</tt>
 <br />
 property <tt>filepath : String</tt>
 <br />
-method <tt>init( filepath )</tt>
+method <tt>init( filepath:String )</tt>
 <br />
 method <tt>absolute_filepath->String</tt>
 <br />
