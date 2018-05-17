@@ -5026,6 +5026,8 @@ method <tt>locate_last( value:Value )->Value</tt>
 <br />
 method <tt>locate_last( query:(Function(Value)->Logical) )->Value</tt>
 <br />
+method <tt>remove( value:Value )->Value</tt>
+<br />
 method <tt>remove( key:String )->Value</tt>
 <br />
 method <tt>remove( query:(Function(Value)->Logical) )->Value</tt>
