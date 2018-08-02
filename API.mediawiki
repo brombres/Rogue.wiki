@@ -876,7 +876,7 @@ method <tt>write( builder:StringBuilder )->this</tt>
 === class Files ===
 property <tt>base_folder : String</tt>
 <br />
-property <tt>filepaths   = StringLookup()</tt>
+property <tt>filepaths   = StringLookupList()</tt>
 <br />
 method <tt>init( base_folder:String )</tt>
 <br />
@@ -1184,6 +1184,8 @@ method <tt>last->$DataType</tt>
 <br />
 method <tt>last( query:(Function($DataType)->Logical) )->$DataType?</tt>
 <br />
+method <tt>limit_capacity( max_capacity:Int32 )->this</tt>
+<br />
 method <tt>locate( value:$DataType )->Int32? [preferred]</tt>
 <br />
 method <tt>locate( query:(Function($DataType)->Logical) )->Int32?</tt>
@@ -1353,10 +1355,10 @@ method <tt>remove( key:$KeyType, value:$ValueType )->$ValueType</tt>
 <br />
 method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
 <br />
-== Lookup.rogue ==
-=== class Lookup&lt;&lt;$ValueType&gt;&gt; : Lookup&lt;&lt;$ValueType,Table&lt;&lt;$ValueType,Int32&gt;&gt;&gt;&gt;; ===
-=== class StringLookup         : Lookup&lt;&lt;String,StringTable&lt;&lt;Int32&gt;&gt;&gt;&gt;; ===
-=== class Lookup&lt;&lt;$ValueType,$TableType&gt;&gt; ===
+== LookupList.rogue ==
+=== class LookupList&lt;&lt;$ValueType&gt;&gt; : LookupList&lt;&lt;$ValueType,Table&lt;&lt;$ValueType,Int32&gt;&gt;&gt;&gt;; ===
+=== class StringLookupList         : LookupList&lt;&lt;String,StringTable&lt;&lt;Int32&gt;&gt;&gt;&gt;; ===
+=== class LookupList&lt;&lt;$ValueType,$TableType&gt;&gt; ===
 property <tt>values     : $ValueType[]</tt>
 <br />
 property <tt>indices    : Int32[]</tt>
@@ -1377,11 +1379,13 @@ method <tt>contains( value:$ValueType )->Logical</tt>
 <br />
 method <tt>count->Int32</tt>
 <br />
+method <tt>get( index:Int32 )->$ValueType</tt>
+<br />
+method <tt>get_by_id( id:Int32 )->$ValueType</tt>
+<br />
 method <tt>id( value:$ValueType )->Int32</tt>
 <br />
 method <tt>index( value:$ValueType )->Int32</tt>
-<br />
-method <tt>get( index:Int32 )->$ValueType</tt>
 <br />
 method <tt>locate( value:$ValueType )->Int32?</tt>
 <br />
@@ -1398,8 +1402,6 @@ method <tt>remove_last->$ValueType</tt>
 method <tt>set( index:Int32, new_value:$ValueType )->this</tt>
 <br />
 method <tt>to->String</tt>
-<br />
-method <tt>value( id:Int32 )->$ValueType</tt>
 <br />
 == Math.rogue ==
 === class Math ===
