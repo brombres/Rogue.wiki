@@ -109,6 +109,41 @@ method <tt>lazy_set (value : Logical) [macro]</tt>
 <br />
 method <tt>to->String</tt>
 <br />
+== BitIO.rogue ==
+=== class BitReader ===
+property <tt>reader       : Reader<<Byte>></tt>
+<br />
+property <tt>bit_buffer   : Int64</tt>
+<br />
+property <tt>buffer_count : Int32</tt>
+<br />
+method <tt>init( input:Byte[] )</tt>
+<br />
+method <tt>init( reader )</tt>
+<br />
+method <tt>has_another->Logical</tt>
+<br />
+method <tt>read( nbits:Int32 )->Int32</tt>
+<br />
+=== class BitWriter ===
+property <tt>bytes        : Byte[]</tt>
+<br />
+property <tt>writer       : Writer<<Byte>></tt>
+<br />
+property <tt>bit_buffer   : Int64</tt>
+<br />
+property <tt>buffer_count : Int32</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>init( bytes )</tt>
+<br />
+method <tt>init( writer )</tt>
+<br />
+method <tt>flush</tt>
+<br />
+method <tt>write( value:Int32, nbits:Int32 )</tt>
+<br />
 == Boxed.rogue ==
 === class Boxed [abstract] ===
 method <tt>address->IntPtr [abstract]</tt>
@@ -1096,7 +1131,7 @@ method <tt>reset->this</tt>
 method <tt>seek( n:Int32 )->this</tt>
 <br />
 == List.rogue ==
-=== class GenericList ===
+=== class GenericList [abstract] ===
 === class List&lt;&lt;$DataType&gt;&gt; : GenericList ===
 property <tt>data      : Array<<$DataType>></tt>
 <br />
@@ -1130,6 +1165,8 @@ method <tt>contains( value:$DataType )->Logical</tt>
 <br />
 method <tt>contains( query:(Function($DataType)->Logical) )->Logical</tt>
 <br />
+method <tt>contains( other:$DataType[] )->Logical</tt>
+<br />
 method <tt>count( query:(Function($DataType)->Logical) )->Int32</tt>
 <br />
 method <tt>ensure_capacity( desired_capacity:Int32 )->this</tt>
@@ -1148,6 +1185,14 @@ method <tt>from( i1:Int32 )->ListReader<<$DataType>></tt>
 <br />
 method <tt>from( i1:Int32, i2:Int32 )->ListReader<<$DataType>></tt>
 <br />
+method <tt>dim( n:Int32 )</tt>
+<br />
+method <tt>dim( n:Int32, fn:Function()->$DataType )</tt>
+<br />
+method <tt>dim( n:Int32, fn:Function(Int32)->$DataType )</tt>
+<br />
+method <tt>dim( n:Int32, o:Int32 )</tt>
+<br />
 method <tt>discard( i1:Int32, n=1:Int32 )->this</tt>
 <br />
 method <tt>discard( discard_if:(Function($DataType)->Logical) )->this</tt>
@@ -1160,7 +1205,7 @@ method <tt>filtered( keep_if:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
 method <tt>find( query:(Function($DataType)->Logical) )->$DataType?</tt>
 <br />
-method <tt>get( index:Int32 )->$DataType</tt>
+method <tt>get( index:Int32 )->$DataType [macro]</tt>
 <br />
 method <tt>get( query:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
@@ -1186,19 +1231,25 @@ method <tt>last( query:(Function($DataType)->Logical) )->$DataType?</tt>
 <br />
 method <tt>limit_capacity( max_capacity:Int32 )->this</tt>
 <br />
-method <tt>locate( value:$DataType )->Int32? [preferred]</tt>
+method <tt>locate( value:$DataType, i1=0:Int32 )->Int32? [preferred]</tt>
 <br />
-method <tt>locate( query:(Function($DataType)->Logical) )->Int32?</tt>
+method <tt>locate( query:(Function($DataType)->Logical), i1=0:Int32 )->Int32?</tt>
 <br />
-method <tt>locate_last( value:$DataType )->Int32?</tt>
+method <tt>locate( other:$DataType[], i1=0:Int32 )->Int32?</tt>
 <br />
-method <tt>locate_last( query:(Function($DataType)->Logical) )->Int32?</tt>
+method <tt>locate_last( value:$DataType, i1=null:Int32? )->Int32?</tt>
+<br />
+method <tt>locate_last( query:(Function($DataType)->Logical), i1=null:Int32? )->Int32?</tt>
+<br />
+method <tt>locate_last( other:$DataType[], i1=null:Int32? )->Int32?</tt>
 <br />
 method <tt>mapped<<$ToType>>( map_fn:(Function($DataType)->$ToType) )->$ToType[]</tt>
 <br />
 method <tt>modify( fn:(Function($DataType)->$DataType) )->this</tt>
 <br />
 method <tt>modified( fn:(Function($DataType)->$DataType) )->$DataType[]</tt>
+<br />
+method <tt>operator==( other:$DataType[] )->Logical</tt>
 <br />
 method <tt>permutation( n:Int64, output_list=null:$DataType[] )->$DataType[]</tt>
 <br />
@@ -1209,8 +1260,6 @@ method <tt>quicksort( compare_fn:(Function($DataType,$DataType)->Logical) )->thi
 method <tt>random( generator=Random:Random )->$DataType</tt>
 <br />
 method <tt>reader->ListReader<<$DataType>></tt>
-<br />
-method <tt>rebuilder->ListRewriter<<$DataType>></tt>
 <br />
 method <tt>reduced<<$ToType>>( reduce_fn:(Function(Int32,$DataType,$ToType)->$ToType) )->$ToType</tt>
 <br />
@@ -1324,16 +1373,27 @@ method <tt>to_hex_string->String</tt>
 <br />
 method <tt>join( separator="\n":String )->String</tt>
 <br />
-=== class ListRewriter&lt;&lt;$DataType&gt;&gt; ===
+=== class GenericListRewriter [abstract]; ===
+=== class ListRewriter&lt;&lt;$DataType&gt;&gt; : GenericListRewriter ===
+global property <tt>pool [threadLocal] : GenericListRewriter[]</tt>
+<br />
 property <tt>list        : $DataType[]</tt>
 <br />
 property <tt>read_index  : Int32</tt>
 <br />
 property <tt>write_index : Int32</tt>
 <br />
+global method <tt>acquire( list:$DataType[] )->ListRewriter<<$DataType>></tt>
+<br />
 method <tt>init( list )</tt>
 <br />
+method <tt>finish</tt>
+<br />
 method <tt>has_another->Logical</tt>
+<br />
+method <tt>on_use->this</tt>
+<br />
+method <tt>on_end_use</tt>
 <br />
 method <tt>peek( lookahead=0:Int32 )->$DataType</tt>
 <br />
@@ -1402,6 +1462,8 @@ method <tt>remove_last->$ValueType</tt>
 method <tt>set( index:Int32, new_value:$ValueType )->this</tt>
 <br />
 method <tt>to->String</tt>
+<br />
+method <tt>to->$ValueType[]</tt>
 <br />
 == Math.rogue ==
 === class Math ===
@@ -1700,7 +1762,6 @@ method <tt>to->Int32?</tt>
 method <tt>to->Character?</tt>
 <br />
 == Primitives.rogue ==
-=== class PrimitiveWorkBuffer : StringBuilder [singleton]; ===
 === class Real64 [primitive] ===
 global method <tt>create( value:Real64 )->Real64</tt>
 <br />
@@ -1910,6 +1971,8 @@ method <tt>or_smaller( other:Int64 )->Int64</tt>
 <br />
 method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuilder )->StringBuilder</tt>
 <br />
+method <tt>required_bit_count->Int32</tt>
+<br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
 method <tt>sign->Int64</tt>
@@ -1984,6 +2047,8 @@ method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
 method <tt>or_larger( other:Int32 )->Int32</tt>
 <br />
 method <tt>or_smaller( other:Int32 )->Int32</tt>
+<br />
+method <tt>required_bit_count->Int32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
@@ -2066,6 +2131,8 @@ method <tt>or_larger( other:Character )->Character</tt>
 <br />
 method <tt>or_smaller( other:Character )->Character</tt>
 <br />
+method <tt>required_bit_count->Int32</tt>
+<br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
 method <tt>sqrt->Character [macro]</tt>
@@ -2085,6 +2152,8 @@ method <tt>to_hex_string( digits=4:Int32 )->String</tt>
 method <tt>to_octal_string( digits=6:Int32 )->String</tt>
 <br />
 method <tt>to_power_of_two->Character</tt>
+<br />
+method <tt>to_printable_string->String</tt>
 <br />
 method <tt>to_number( base=10:Int32 )->Int32</tt>
 <br />
@@ -2130,6 +2199,8 @@ method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
 method <tt>or_larger( other:Byte )->Byte</tt>
 <br />
 method <tt>or_smaller( other:Byte )->Byte</tt>
+<br />
+method <tt>required_bit_count->Int32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
@@ -2603,6 +2674,8 @@ global method <tt>collect_garbage ( force=false:Logical )->Logical</tt>
 === class Scanner : Reader&lt;&lt;Character&gt;&gt; ===
 property <tt>data           : Character[]</tt>
 <br />
+property <tt>source         : String</tt>
+<br />
 property <tt>position       : Int32</tt>
 <br />
 property <tt>count          : Int32</tt>
@@ -2613,7 +2686,7 @@ property <tt>column         : Int32</tt>
 <br />
 property <tt>spaces_per_tab : Int32</tt>
 <br />
-method <tt>init( source:String, spaces_per_tab=0, &preserve_crlf )</tt>
+method <tt>init( source, spaces_per_tab=0, &preserve_crlf )</tt>
 <br />
 method <tt>init( file:File, spaces_per_tab=0 )</tt>
 <br />
@@ -2629,7 +2702,7 @@ method <tt>consume_eols->Logical</tt>
 <br />
 method <tt>consume_spaces->Logical</tt>
 <br />
-method <tt>convert_crlf_to_newline->this</tt>
+method <tt>convert_crlf_to_newline</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
@@ -3032,6 +3105,14 @@ method <tt>ends_with( other:String )->Logical</tt>
 <br />
 method <tt>equals( other:String, &ignore_case )->Logical</tt>
 <br />
+method <tt>extract_string( format:String )->String</tt>
+<br />
+method <tt>extract_strings( format:String )->String[]</tt>
+<br />
+method <tt>extract_strings( format:String, result:String[] )->Logical</tt>
+<br />
+method <tt>_extraction_point( i0:Int32, remaining_count:Int32, format:String, f0:Int32, fcount:Int32, found_match:Logical,</tt>
+<br />
 method <tt>from( i1:Int32 )->String</tt>
 <br />
 method <tt>from( i1:Int32, i2:Int32 )->String</tt>
@@ -3252,7 +3333,7 @@ method <tt>print( value:Byte )->this</tt>
 <br />
 method <tt>print( value:Character, &formatted=true )->this</tt>
 <br />
-method <tt>print( value:Real32 )->this [macro]</tt>
+method <tt>print( value:Real32 )->StringBuilder [macro]</tt>
 <br />
 method <tt>print( value:Int32 )->this</tt>
 <br />
@@ -3282,7 +3363,7 @@ method <tt>println( value:Character )->this</tt>
 <br />
 method <tt>println( value:Real32 )->this [macro]</tt>
 <br />
-method <tt>println( value:Real32, decimal_places:Int32 )->this [macro]</tt>
+method <tt>println( value:Real32, decimal_places:Int32 )->StringBuilder [macro]</tt>
 <br />
 method <tt>println( value:Int32 )->this</tt>
 <br />
