@@ -123,6 +123,8 @@ method <tt>init( reader )</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
+method <tt>has_another( nbits:Int32 )->Logical</tt>
+<br />
 method <tt>read( nbits:Int32 )->Int32</tt>
 <br />
 === class BitWriter ===
@@ -1279,6 +1281,8 @@ method <tt>init( hex:String )</tt>
 <br />
 method <tt>add( hex:String )->this</tt>
 <br />
+method <tt>to_base64->String</tt>
+<br />
 method <tt>to_hex_string->String</tt>
 <br />
 method <tt>join( separator="\n":String )->String</tt>
@@ -1978,7 +1982,7 @@ method <tt>to->String( digits=0:Int32, &hex, &octal, &binary )</tt>
 <br />
 method <tt>to->Value</tt>
 <br />
-method <tt>to_digit->Character</tt>
+method <tt>to_digit( &base64 )->Character</tt>
 <br />
 method <tt>to_binary_string( digits=32:Int32 )->String</tt>
 <br />
@@ -2023,6 +2027,8 @@ method <tt>introspector->Introspector</tt>
 <br />
 method <tt>is_alphanumeric->Logical</tt>
 <br />
+method <tt>is_base64_digit->Logical</tt>
+<br />
 method <tt>is_identifier( &start, &allow_dollar )->Logical</tt>
 <br />
 method <tt>is_letter->Logical</tt>
@@ -2054,6 +2060,8 @@ method <tt>to->String</tt>
 method <tt>to->Value</tt>
 <br />
 method <tt>to->String( digits=0:Int32, &hex, &octal, &binary )</tt>
+<br />
+method <tt>to_base64_value->Int32</tt>
 <br />
 method <tt>to_binary_string( digits=16:Int32 )->String</tt>
 <br />
@@ -3008,6 +3016,8 @@ method <tt>contains( substring:String )->Logical</tt>
 method <tt>contains_at( substring:String, at_index:Int32 )->Logical</tt>
 <br />
 method <tt>count->Int32</tt>
+<br />
+method <tt>decode_base64->Byte[]</tt>
 <br />
 method <tt>ends_with( ch:Character )->Logical</tt>
 <br />
