@@ -2313,11 +2313,11 @@ global method <tt>create( cmd:String, &readable, &writable, &is_blocking, &inher
 <br />
 global method <tt>create( args:String[], &readable, &writable, &is_blocking, &inherit_environment )->Process</tt>
 <br />
-global method <tt>run( cmd:String, &inherit_environment )->ProcessOutput</tt>
+global method <tt>run( cmd:String, &inherit_environment, &writable )->ProcessResult</tt>
 <br />
-global method <tt>run( args:String[], &inherit_environment )->ProcessOutput</tt>
+global method <tt>run( args:String[], &inherit_environment, &writable )->ProcessResult</tt>
 <br />
-global method <tt>run( process:Process )->ProcessOutput</tt>
+global method <tt>run( process:Process )->ProcessResult</tt>
 <br />
 method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
@@ -2460,7 +2460,7 @@ method <tt>write( value:Byte )->this</tt>
 <br />
 method <tt>write( list:Byte[] )->this</tt>
 <br />
-=== class ProcessOutput ===
+=== class ProcessResult ===
 property <tt>exit_code     : Int32</tt>
 <br />
 property <tt>output_bytes  : Byte[]</tt>
