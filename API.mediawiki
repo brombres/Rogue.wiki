@@ -538,11 +538,17 @@ global method <tt>_matches_wildcard_pattern( filepath:String, f0:Int32, fcount:I
 <br />
 global method <tt>options->FileOptions</tt>
 <br />
+global method <tt>rename( old_filepath:String, new_filepath:String )->Logical</tt>
+<br />
 global method <tt>parent( filepath:String, level=1:Int32 )->String</tt>
 <br />
 global method <tt>path( filepath:String )->String</tt>
 <br />
 global method <tt>reader( filepath:String )->FileReader</tt>
+<br />
+global method <tt>rewrite( filepath:String, mappings:Table<<String,String>> )</tt>
+<br />
+global method <tt>rewrite( filepath:String, fn1:Function(String)->String, fn2=null:Function(String)->String, fn3=null:Function(String)->String )</tt>
 <br />
 global method <tt>save( filepath:String, data:Byte[] )->Logical</tt>
 <br />
@@ -623,6 +629,12 @@ method <tt>parent( level=1:Int32 )->String</tt>
 method <tt>path->String</tt>
 <br />
 method <tt>reader->FileReader</tt>
+<br />
+method <tt>rename( new_filepath:String )->Logical [macro]</tt>
+<br />
+method <tt>rewrite( mappings:Table<<String,String>> )</tt>
+<br />
+method <tt>rewrite( fn1:Function(String)->String, fn2=null:Function(String)->String, fn3=null:Function(String)->String )</tt>
 <br />
 method <tt>save( data:Byte[] )->Logical</tt>
 <br />
@@ -970,7 +982,6 @@ global method <tt>parse_table( json:String )->ValueTable</tt>
 global method <tt>save( value:Value, file:File, &formatted, &omit_commas )->Logical</tt>
 <br />
 === class JSONParseError( message ) : Error; ===
-=== class JSONParserBuffer : StringBuilder [singleton]; ===
 === class JSONParser ===
 property <tt>reader : Scanner</tt>
 <br />
@@ -1041,6 +1052,8 @@ method <tt>read->String</tt>
 method <tt>reset->this</tt>
 <br />
 method <tt>seek( n:Int32 )->this</tt>
+<br />
+method <tt>to->String[]</tt>
 <br />
 == List.rogue ==
 === class GenericList [abstract] ===
@@ -1283,7 +1296,7 @@ method <tt>add( hex:String )->this</tt>
 <br />
 method <tt>to_base64->String</tt>
 <br />
-method <tt>to_hex_string->String</tt>
+method <tt>to_hex_string( &uppercase, &lowercase )->String</tt>
 <br />
 method <tt>join( separator="\n":String )->String</tt>
 <br />
@@ -2564,6 +2577,8 @@ method <tt>seek( pos:Int32 )->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
+method <tt>to->String</tt>
+<br />
 == Runtime.rogue ==
 === class Runtime [essential] ===
 global method <tt>init_class</tt>
@@ -3111,6 +3126,8 @@ method <tt>replacing( look_for:Character, replace_with:String )->String</tt>
 <br />
 method <tt>replacing( look_for:String, replace_with:String )->String</tt>
 <br />
+method <tt>replacing( begins_with:String, ends_with:String, replace_with:Function(String)->String )->String</tt>
+<br />
 method <tt>reversed->String</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
@@ -3420,6 +3437,8 @@ method <tt>get( query:(Function($ValueType)->Logical) )->$ValueType[]</tt>
 method <tt>keys( list=null:$KeyType[] )->$KeyType[]</tt>
 <br />
 method <tt>locate( query:(Function($ValueType)->Logical) )->$KeyType[]</tt>
+<br />
+method <tt>operator==( other:Table<<$KeyType,$ValueType>> )->Logical</tt>
 <br />
 method <tt>print_to( buffer:StringBuilder )->StringBuilder</tt>
 <br />
@@ -4268,6 +4287,16 @@ method <tt>seek_end()->this</tt>
 method <tt>skip( n:Int32 )->this</tt>
 <br />
 method <tt>write( value:Byte )->this</tt>
+<br />
+== UUID.rogue ==
+=== class UUID ===
+property <tt>bytes     = Byte[](16)</tt>
+<br />
+property <tt>as_string : String</tt>
+<br />
+method <tt>init</tt>
+<br />
+method <tt>to->String</tt>
 <br />
 == Value.rogue ==
 === class Value ===
