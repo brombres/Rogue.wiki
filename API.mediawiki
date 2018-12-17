@@ -363,6 +363,10 @@ method <tt>write( list:Byte[] )->this</tt>
 === class Date( timestamp=System.time:Real64 ) [compound] ===
 global method <tt>create( year:Int32, month:Int32, day:Int32, hour=0:Int32, minute=0:Int32, second=0:Int32, millisecond=0:Int32 )->Date</tt>
 <br />
+global method <tt>create( date:String )->Date</tt>
+<br />
+global method <tt>month_name_to_index( month_name:String )->Int32</tt>
+<br />
 global method <tt>now->Date</tt>
 <br />
 global method <tt>ymd( year:Int32, month:Int32, day:Int32 )->Date</tt>
@@ -370,6 +374,8 @@ global method <tt>ymd( year:Int32, month:Int32, day:Int32 )->Date</tt>
 global property <tt>month_names = [ "January", "February", "March", "April", "May", "June",</tt>
 <br />
 global property <tt>"July", "August", "September", "October", "November", "December" ]</tt>
+<br />
+global property <tt>weekday_names = [ "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" ]</tt>
 <br />
 method <tt>year->Int32</tt>
 <br />
@@ -406,6 +412,10 @@ method <tt>operator==( other:Date )->Logical</tt>
 method <tt>to->String</tt>
 <br />
 method <tt>to->String( &ymd, &hms, &ms, &format=24:Int32 )</tt>
+<br />
+method <tt>weekday->Int32</tt>
+<br />
+method <tt>weekday_name->String</tt>
 <br />
 === class TimeInterval( total_seconds:Real64 ) [compound] ===
 global method <tt>create( flag=true:Logical, days=0:Real64, hours=0:Real64, minutes=0:Real64, seconds=0:Real64, milliseconds=0:Real64 )->TimeInterval</tt>
@@ -476,6 +486,7 @@ method <tt>init( message )</tt>
 method <tt>init( index:Int32, limit:Int32 )</tt>
 <br />
 === class IOError : Error; ===
+=== class SyntaxError : Error; ===
 == File.rogue ==
 === class File ===
 global method <tt>absolute_filepath( filepath:String )->String</tt>
@@ -501,6 +512,8 @@ global method <tt>ends_with_separator( filepath:String )->Logical</tt>
 global method <tt>ensure_ends_with_separator( filepath:String )->String</tt>
 <br />
 global method <tt>exists( filepath:String )->Logical</tt>
+<br />
+global method <tt>expand_filepath( filepath:String )->String</tt>
 <br />
 global method <tt>extension( filepath:String )->String</tt>
 <br />
@@ -1343,54 +1356,41 @@ method <tt>remove( key:$KeyType, value:$ValueType )->$ValueType</tt>
 method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
 <br />
 == LookupList.rogue ==
-=== class LookupList&lt;&lt;$ValueType&gt;&gt; : LookupList&lt;&lt;$ValueType,Table&lt;&lt;$ValueType,Int32&gt;&gt;&gt;&gt;; ===
-=== class StringLookupList         : LookupList&lt;&lt;String,StringTable&lt;&lt;Int32&gt;&gt;&gt;&gt;; ===
-=== class LookupList&lt;&lt;$ValueType,$TableType&gt;&gt; ===
-property <tt>values     : $ValueType[]</tt>
+=== class StringLookupList : LookupList&lt;&lt;String&gt;&gt; ===
+method <tt>add( key:String )</tt>
 <br />
-property <tt>indices    : Int32[]</tt>
+method <tt>to->String[]</tt>
 <br />
-property <tt>ids        = $TableType()</tt>
+=== class LookupList&lt;&lt;$ValueType&gt;&gt; ===
+property <tt>indices = StringTable<<Int32>>()</tt>
 <br />
-property <tt>unused     = Int32[]</tt>
+property <tt>values  = $ValueType[]</tt>
 <br />
-method <tt>init</tt>
+property <tt>keys    = String[]</tt>
 <br />
-method <tt>init( initial_capacity:Int32 )</tt>
+method <tt>clear</tt>
 <br />
-method <tt>clear->this</tt>
-<br />
-method <tt>add( value:$ValueType )->this</tt>
-<br />
-method <tt>contains( value:$ValueType )->Logical</tt>
+method <tt>contains( key:String )->Logical [macro]</tt>
 <br />
 method <tt>count->Int32</tt>
 <br />
 method <tt>get( index:Int32 )->$ValueType</tt>
 <br />
-method <tt>get_by_id( id:Int32 )->$ValueType</tt>
+method <tt>get( key:String )->$ValueType</tt>
 <br />
-method <tt>id( value:$ValueType )->Int32</tt>
+method <tt>index( key:String )->Int32 [macro]</tt>
 <br />
-method <tt>index( value:$ValueType )->Int32</tt>
+method <tt>locate( key:String )->Int32?</tt>
 <br />
-method <tt>locate( value:$ValueType )->Int32?</tt>
-<br />
-method <tt>remove( value:$ValueType )->$ValueType</tt>
+method <tt>remove( key:String )->$ValueType</tt>
 <br />
 method <tt>remove_at( index:Int32 )->$ValueType</tt>
 <br />
-method <tt>remove_first->$ValueType</tt>
+method <tt>set( index:Int32, value:$ValueType ) [macro]</tt>
 <br />
-method <tt>remove_id( id:Int32 )->$ValueType</tt>
-<br />
-method <tt>remove_last->$ValueType</tt>
-<br />
-method <tt>set( index:Int32, new_value:$ValueType )->this</tt>
+method <tt>set( key:String, value:$ValueType )</tt>
 <br />
 method <tt>to->String</tt>
-<br />
-method <tt>to->$ValueType[]</tt>
 <br />
 == Math.rogue ==
 === class Math ===
@@ -2980,39 +2980,39 @@ global method <tt>operator*( count:Int32, string:String )->String</tt>
 <br />
 method <tt>after( index:Int32 )->String</tt>
 <br />
-method <tt>after_any( ch:Character )->String</tt>
+method <tt>after_any( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>after_any( st:String )->String</tt>
+method <tt>after_any( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>after_first( ch:Character )->String</tt>
+method <tt>after_first( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>after_first( st:String )->String</tt>
+method <tt>after_first( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>after_last( ch:Character )->String</tt>
+method <tt>after_last( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>after_last( st:String )->String</tt>
+method <tt>after_last( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>after_prefix( ch:Character )->String</tt>
+method <tt>after_prefix( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>after_prefix( st:String )->String</tt>
+method <tt>after_prefix( st:String, &ignore_case )->String</tt>
 <br />
 method <tt>before( index:Int32 )->String</tt>
 <br />
-method <tt>before_first( ch:Character )->String</tt>
+method <tt>before_first( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>before_first( st:String )->String</tt>
+method <tt>before_first( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>before_last( ch:Character )->String</tt>
+method <tt>before_last( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>before_last( st:String )->String</tt>
+method <tt>before_last( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>before_suffix( ch:Character )->String</tt>
+method <tt>before_suffix( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>before_suffix( st:String )->String</tt>
+method <tt>before_suffix( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>begins_with( ch:Character )->Logical</tt>
+method <tt>begins_with( ch:Character, &ignore_case )->Logical</tt>
 <br />
-method <tt>begins_with( other:String )->Logical</tt>
+method <tt>begins_with( other:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>byte( byte_index:Int32 )->Byte</tt>
 <br />
@@ -3024,19 +3024,19 @@ method <tt>clipped( &left=0:Int32, &right=0:Int32 )->String</tt>
 <br />
 method <tt>consolidated->String</tt>
 <br />
-method <tt>contains( ch:Character )->Logical</tt>
+method <tt>contains( ch:Character, &ignore_case )->Logical</tt>
 <br />
-method <tt>contains( substring:String )->Logical</tt>
+method <tt>contains( substring:String, &ignore_case )->Logical</tt>
 <br />
-method <tt>contains_at( substring:String, at_index:Int32 )->Logical</tt>
+method <tt>contains_at( substring:String, at_index:Int32, &ignore_case )->Logical</tt>
 <br />
 method <tt>count->Int32</tt>
 <br />
 method <tt>decode_base64->Byte[]</tt>
 <br />
-method <tt>ends_with( ch:Character )->Logical</tt>
+method <tt>ends_with( ch:Character, &ignore_case )->Logical</tt>
 <br />
-method <tt>ends_with( other:String )->Logical</tt>
+method <tt>ends_with( other:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>equals( other:String, &ignore_case )->Logical</tt>
 <br />
@@ -3052,13 +3052,13 @@ method <tt>from( i1:Int32 )->String</tt>
 <br />
 method <tt>from( i1:Int32, i2:Int32 )->String</tt>
 <br />
-method <tt>from_first( ch:Character )->String</tt>
+method <tt>from_first( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>from_first( st:String )->String</tt>
+method <tt>from_first( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>from_last( ch:Character )->String</tt>
+method <tt>from_last( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>from_last( st:String )->String</tt>
+method <tt>from_last( st:String, &ignore_case )->String</tt>
 <br />
 method <tt>get( index:Int32 )->Character</tt>
 <br />
@@ -3074,6 +3074,10 @@ method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_real->Logical</tt>
 <br />
+method <tt>join( substrings:String[] )->String</tt>
+<br />
+method <tt>join( substrings:Reader<<String>> )->String</tt>
+<br />
 method <tt>last->Character</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
@@ -3082,13 +3086,13 @@ method <tt>leftmost( n:Int32 )->String</tt>
 <br />
 method <tt>leftmost_common_substring_count( other:String, max_count=null:Int32? )->Int32</tt>
 <br />
-method <tt>locate( ch:Character, optional_i1=null:Int32? )->Int32?</tt>
+method <tt>locate( ch:Character, optional_i1=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
-method <tt>locate( other:String, optional_i1=null:Int32? )->Int32?</tt>
+method <tt>locate( other:String, optional_i1=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
-method <tt>locate_last( ch:Character, starting_index=null:Int32? )->Int32?</tt>
+method <tt>locate_last( ch:Character, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
-method <tt>locate_last( other:String, starting_index=null:Int32? )->Int32?</tt>
+method <tt>locate_last( other:String, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
 method <tt>operator+( value:Byte )->String</tt>
 <br />
@@ -3120,13 +3124,13 @@ method <tt>pluralized( quantity:Int32 )->String</tt>
 <br />
 method <tt>reader->StringReader</tt>
 <br />
-method <tt>replacing( look_for:Character, replace_with:Character )->String</tt>
+method <tt>replacing( look_for:Character, replace_with:Character, &ignore_case )->String</tt>
 <br />
-method <tt>replacing( look_for:Character, replace_with:String )->String</tt>
+method <tt>replacing( look_for:Character, replace_with:String, &ignore_case )->String</tt>
 <br />
-method <tt>replacing( look_for:String, replace_with:String )->String</tt>
+method <tt>replacing( look_for:String, replace_with:String, &ignore_case )->String</tt>
 <br />
-method <tt>replacing( begins_with:String, ends_with:String, replace_with:Function(String)->String )->String</tt>
+method <tt>replacing( begins_with:String, ends_with:String, replace_with:Function(String)->String, &ignore_case )->String</tt>
 <br />
 method <tt>reversed->String</tt>
 <br />
@@ -3136,15 +3140,11 @@ method <tt>rightmost( n:Int32 )->String</tt>
 <br />
 method <tt>rightmost_common_substring_count( other:String )->Int32</tt>
 <br />
-method <tt>split( separator:Character )->String[]</tt>
+method <tt>split( separator:Character, &ignore_case )->String[]</tt>
 <br />
-method <tt>split( separator:String )->String[]</tt>
+method <tt>split( separator:String, &ignore_case )->String[]</tt>
 <br />
 method <tt>split->String[]</tt>
-<br />
-method <tt>join( substrings:String[] )->String</tt>
-<br />
-method <tt>join( substrings:Reader<<String>> )->String</tt>
 <br />
 method <tt>substring( i1:Int32, n:Int32 )->String</tt>
 <br />
@@ -3174,13 +3174,13 @@ method <tt>to_utf8->Byte[]</tt>
 <br />
 method <tt>trimmed->String</tt>
 <br />
-method <tt>up_to_first( ch:Character )->String</tt>
+method <tt>up_to_first( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>up_to_first( st:String )->String</tt>
+method <tt>up_to_first( st:String, &ignore_case )->String</tt>
 <br />
-method <tt>up_to_last( ch:Character )->String</tt>
+method <tt>up_to_last( ch:Character, &ignore_case )->String</tt>
 <br />
-method <tt>up_to_last( st:String )->String</tt>
+method <tt>up_to_last( st:String, &ignore_case )->String</tt>
 <br />
 method <tt>word_wrap( width:Int32, allow_break_after=null:String )->String[]</tt>
 <br />
