@@ -880,6 +880,8 @@ method <tt>remove( files:Files )->this</tt>
 <br />
 method <tt>to->String</tt>
 <br />
+method <tt>to->String[]</tt>
+<br />
 == Global.rogue ==
 === class Global : PrintWriter&lt;&lt;global_output_buffer&gt;&gt; [essential singleton] ===
 property <tt>console              = Console : PrintWriter</tt>
@@ -1159,6 +1161,8 @@ method <tt>insertion_sort( compare_fn:(Function($DataType,$DataType)->Logical) )
 <br />
 method <tt>is_empty->Logical</tt>
 <br />
+method <tt>join( separator="\n":String )->String</tt>
+<br />
 method <tt>keep( keep_if:(Function($DataType)->Logical) )->this</tt>
 <br />
 method <tt>keeping( keep_if:(Function($DataType)->Logical) )->$DataType[]</tt>
@@ -1310,8 +1314,6 @@ method <tt>add( hex:String )->this</tt>
 method <tt>to_base64->String</tt>
 <br />
 method <tt>to_hex_string( &uppercase, &lowercase )->String</tt>
-<br />
-method <tt>join( separator="\n":String )->String</tt>
 <br />
 === class GenericListRewriter [abstract]; ===
 === class ListRewriter&lt;&lt;$DataType&gt;&gt; : GenericListRewriter ===
@@ -2060,6 +2062,8 @@ method <tt>or_larger( other:Character )->Character</tt>
 <br />
 method <tt>or_smaller( other:Character )->Character</tt>
 <br />
+method <tt>print_escaped_ascii( builder:StringBuilder )</tt>
+<br />
 method <tt>required_bit_count->Int32</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
@@ -2084,7 +2088,7 @@ method <tt>to_octal_string( digits=6:Int32 )->String</tt>
 <br />
 method <tt>to_power_of_two->Character</tt>
 <br />
-method <tt>to_printable_string->String</tt>
+method <tt>to_escaped_ascii->String</tt>
 <br />
 method <tt>to_number( base=10:Int32 )->Int32</tt>
 <br />
@@ -3167,6 +3171,8 @@ method <tt>to->String</tt>
 method <tt>to->Value</tt>
 <br />
 method <tt>to_lowercase->String</tt>
+<br />
+method <tt>to_escaped_ascii->String</tt>
 <br />
 method <tt>to_uppercase->String</tt>
 <br />
