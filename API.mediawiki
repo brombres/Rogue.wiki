@@ -523,6 +523,8 @@ global method <tt>fix_slashes( filepath:String )->String</tt>
 <br />
 global method <tt>folder( filepath:String )->String</tt>
 <br />
+global method <tt>is_different_than( filepath:String, other_filepath:String )->Logical</tt>
+<br />
 global method <tt>is_folder( filepath:String )->Logical [essential]</tt>
 <br />
 global method <tt>is_hidden( filepath:String )->Logical</tt>
@@ -610,6 +612,8 @@ method <tt>ends_with_separator->Logical</tt>
 method <tt>ensure_ends_with_separator->this</tt>
 <br />
 method <tt>delete->Logical</tt>
+<br />
+method <tt>is_different_than( other_filepath:String )->Logical</tt>
 <br />
 method <tt>exists->Logical</tt>
 <br />
@@ -2940,6 +2944,9 @@ method <tt>print( buffer:StringBuilder )->StringBuilder</tt>
 method <tt>to->String</tt>
 <br />
 == Standard.rogue ==
+== routine compare_versions( a:String, b:String )-&gt;Int32 ==
+== routine compare_verisons_count_dots( st:String )-&gt;Int32 ==
+== routine compare_versions_extract_part( v:String, part:Int32 )-&gt;Int32 ==
 == String.rogue ==
 === class String ===
 global method <tt>create( utf8:Byte[] )->String</tt>
