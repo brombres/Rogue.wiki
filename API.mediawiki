@@ -499,6 +499,8 @@ global method <tt>common_path( filepath_a:String, filepath_b:String )->String</t
 <br />
 global method <tt>copy( from_filepath:String, to_filepath:String, &if_newer, &if_size_different, &dry_run )->Logical</tt>
 <br />
+global method <tt>conventional_filepath( filepath:String )->String</tt>
+<br />
 global method <tt>copy_newer( from_filepath:String, to_filepath:String, &if_size_different, &dry_run )->Logical</tt>
 <br />
 global method <tt>crc32( filepath:String )->Int32</tt>
@@ -531,17 +533,17 @@ global method <tt>is_hidden( filepath:String )->Logical</tt>
 <br />
 global method <tt>is_newer_than( filepath:String, other_filepath:String )->Logical</tt>
 <br />
-global method <tt>join( parts:String[] )->String</tt>
+global method <tt>join( segments:String[] )->String</tt>
 <br />
 global method <tt>join( part1:String, part2:String )->String</tt>
 <br />
 global method <tt>join( part1:String, part2:String, part3:String, part4=null:String, part5=null:String, part6=null:String )->String</tt>
 <br />
-global method <tt>listing( folder:String, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
+global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
-global method <tt>listing( folder:String, options:FileOptions )->String[]</tt>
+global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, options:FileOptions )->String[]</tt>
 <br />
-global method <tt>listing( folder:String, options:FileOptions, filepath:String, result:String[] )->String[]</tt>
+global method <tt>_listing( folder:String, collector:Function(String) )</tt>
 <br />
 global method <tt>load_as_bytes( filepath:String )->Byte[]</tt>
 <br />
@@ -573,6 +575,8 @@ global method <tt>save( filepath:String, data:StringBuilder )->Logical</tt>
 <br />
 global method <tt>separator->Character</tt>
 <br />
+global method <tt>shell_escaped( filepath:String )->String</tt>
+<br />
 global method <tt>size( filepath:String )->Int64</tt>
 <br />
 global method <tt>sync_from( source_folder:String, dest_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
@@ -603,6 +607,8 @@ method <tt>copy( to_filepath:String, &if_newer, &if_size_different, &dry_run )->
 <br />
 method <tt>copy_newer( to_filepath:String, &if_size_different, &dry_run )->Logical</tt>
 <br />
+method <tt>conventional_filepath->String</tt>
+<br />
 method <tt>crc32->Int32</tt>
 <br />
 method <tt>create_folder->Logical</tt>
@@ -631,9 +637,9 @@ method <tt>is_hidden->Logical</tt>
 <br />
 method <tt>is_newer_than( other_filepath:String )->Logical</tt>
 <br />
-method <tt>listing( &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
+method <tt>listing( filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
-method <tt>listing( options:FileOptions )->String[]</tt>
+method <tt>listing( filepattern=FilePattern("*"):FilePattern, options:FileOptions )->String[]</tt>
 <br />
 method <tt>load_as_bytes->Byte[]</tt>
 <br />
@@ -658,6 +664,8 @@ method <tt>save( data:Byte[] )->Logical</tt>
 method <tt>save( data:String )->Logical</tt>
 <br />
 method <tt>save( data:StringBuilder )->Logical</tt>
+<br />
+method <tt>shell_escaped->String</tt>
 <br />
 method <tt>size->Int64</tt>
 <br />
@@ -684,9 +692,9 @@ method <tt>ignoring_hidden->Logical [macro]</tt>
 <br />
 method <tt>is_files_and_folders->Logical</tt>
 <br />
-method <tt>is_files->Logical</tt>
+method <tt>keep_files->Logical</tt>
 <br />
-method <tt>is_folders->Logical</tt>
+method <tt>keep_folders->Logical</tt>
 <br />
 method <tt>is_absolute->Logical [macro]</tt>
 <br />
@@ -848,6 +856,34 @@ method <tt>write( data:String )->this</tt>
 <br />
 method <tt>write( builder:StringBuilder )->this</tt>
 <br />
+=== class FilePattern( pattern:String ) [compound] ===
+method <tt>matches( st:String )->Logical</tt>
+<br />
+method <tt>to->String</tt>
+<br />
+=== class FileListing ===
+property <tt>folder            : String</tt>
+<br />
+property <tt>pattern           : String</tt>
+<br />
+property <tt>options           : FileOptions</tt>
+<br />
+property <tt>path_segments     : String[]</tt>
+<br />
+property <tt>pattern_segments  : String[]</tt>
+<br />
+property <tt>filepath_segments = String[]</tt>
+<br />
+property <tt>empty_segments    = String[]</tt>
+<br />
+property <tt>results           = String[]</tt>
+<br />
+property <tt>callback          : Function(String)</tt>
+<br />
+method <tt>init( folder, pattern, options )</tt>
+<br />
+method <tt>collect( filename:String )</tt>
+<br />
 == Files.rogue ==
 === class Files ===
 property <tt>base_folder : String</tt>
@@ -856,7 +892,11 @@ property <tt>filepaths   = StringLookupList()</tt>
 <br />
 method <tt>init( base_folder:String )</tt>
 <br />
+method <tt>init( base_folder:String, pattern:FilePattern, &ignore_hidden=true, &include_folders )</tt>
+<br />
 method <tt>init( base_folder:String, pattern:String, &ignore_hidden=true, &include_folders )</tt>
+<br />
+method <tt>add( pattern:FilePattern, &ignore_hidden=true, &include_folders )->this</tt>
 <br />
 method <tt>add( pattern:String, &ignore_hidden=true, &include_folders )->this</tt>
 <br />
@@ -1363,7 +1403,7 @@ method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
 <br />
 == LookupList.rogue ==
 === class StringLookupList : LookupList&lt;&lt;String&gt;&gt; ===
-method <tt>add( key:String )</tt>
+method <tt>add( key:String )->Int32</tt>
 <br />
 method <tt>to->String[]</tt>
 <br />
@@ -1392,9 +1432,11 @@ method <tt>remove( key:String )->$ValueType</tt>
 <br />
 method <tt>remove_at( index:Int32 )->$ValueType</tt>
 <br />
+method <tt>reserve( additional_elements:Int32 )</tt>
+<br />
 method <tt>set( index:Int32, value:$ValueType ) [macro]</tt>
 <br />
-method <tt>set( key:String, value:$ValueType )</tt>
+method <tt>set( key:String, value:$ValueType )->Int32</tt>
 <br />
 method <tt>to->String</tt>
 <br />
@@ -2066,7 +2108,7 @@ method <tt>or_larger( other:Character )->Character</tt>
 <br />
 method <tt>or_smaller( other:Character )->Character</tt>
 <br />
-method <tt>print_escaped_ascii( builder:StringBuilder )</tt>
+method <tt>print_escaped_ascii( builder:StringBuilder, additional_characters_to_escape="":String )</tt>
 <br />
 method <tt>required_bit_count->Int32</tt>
 <br />
@@ -2092,7 +2134,7 @@ method <tt>to_octal_string( digits=6:Int32 )->String</tt>
 <br />
 method <tt>to_power_of_two->Character</tt>
 <br />
-method <tt>to_escaped_ascii->String</tt>
+method <tt>to_escaped_ascii( additional_characters_to_escape="":String )->String</tt>
 <br />
 method <tt>to_number( base=10:Int32 )->Int32</tt>
 <br />
@@ -2340,9 +2382,11 @@ global method <tt>run( args:String[], &inherit_environment, &writable )->Process
 <br />
 global method <tt>run( process:Process )->ProcessResult</tt>
 <br />
-method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
-<br />
 method <tt>close->this</tt>
+<br />
+method <tt>error_bytes->Byte[]</tt>
+<br />
+method <tt>error_string->String</tt>
 <br />
 method <tt>exit_code->Int32</tt>
 <br />
@@ -2352,7 +2396,13 @@ method <tt>is_running->Logical</tt>
 <br />
 method <tt>finish->this</tt>
 <br />
+method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
+<br />
 method <tt>on_cleanup</tt>
+<br />
+method <tt>output_bytes->Byte[]</tt>
+<br />
+method <tt>output_string->String</tt>
 <br />
 method <tt>run->Int32</tt>
 <br />
@@ -3179,7 +3229,7 @@ method <tt>to->Value</tt>
 <br />
 method <tt>to_lowercase->String</tt>
 <br />
-method <tt>to_escaped_ascii->String</tt>
+method <tt>to_escaped_ascii( additional_characters_to_escape="":String )->String</tt>
 <br />
 method <tt>to_uppercase->String</tt>
 <br />
@@ -3371,6 +3421,20 @@ global property <tt>environment            : SystemEnvironment</tt>
 global method <tt>exit( result_code=0:Int32 )</tt>
 <br />
 global method <tt>home_folder->String</tt>
+<br />
+global method <tt>is_android->Logical</tt>
+<br />
+global method <tt>is_cygwin->Logical</tt>
+<br />
+global method <tt>is_ios->Logical</tt>
+<br />
+global method <tt>is_linux->Logical</tt>
+<br />
+global method <tt>is_macos->Logical</tt>
+<br />
+global method <tt>is_web->Logical</tt>
+<br />
+global method <tt>is_windows->Logical</tt>
 <br />
 global method <tt>os->String</tt>
 <br />
