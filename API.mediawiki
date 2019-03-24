@@ -539,9 +539,13 @@ global method <tt>join( part1:String, part2:String )->String</tt>
 <br />
 global method <tt>join( part1:String, part2:String, part3:String, part4=null:String, part5=null:String, part6=null:String )->String</tt>
 <br />
-global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
+global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
+<br />
+global method <tt>listing( folder:String, filepattern:String, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
 global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, options:FileOptions )->String[]</tt>
+<br />
+global method <tt>listing( folder:String, filepattern:String, options:FileOptions )->String[]</tt>
 <br />
 global method <tt>_listing( folder:String, collector:Function(String) )</tt>
 <br />
@@ -637,7 +641,7 @@ method <tt>is_hidden->Logical</tt>
 <br />
 method <tt>is_newer_than( other_filepath:String )->Logical</tt>
 <br />
-method <tt>listing( filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &recursive, &absolute, &omit_path, &files, &folders )->String[]</tt>
+method <tt>listing( filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
 method <tt>listing( filepattern=FilePattern("*"):FilePattern, options:FileOptions )->String[]</tt>
 <br />
@@ -688,13 +692,13 @@ method <tt>absolute->FileOptions [macro]</tt>
 <br />
 method <tt>ignore_hidden->FileOptions [macro]</tt>
 <br />
-method <tt>ignoring_hidden->Logical [macro]</tt>
+method <tt>is_ignoring_hidden->Logical [macro]</tt>
 <br />
-method <tt>is_files_and_folders->Logical</tt>
+method <tt>keeping_files_and_folders->Logical</tt>
 <br />
-method <tt>keep_files->Logical</tt>
+method <tt>keeping_files->Logical</tt>
 <br />
-method <tt>keep_folders->Logical</tt>
+method <tt>keeping_folders->Logical</tt>
 <br />
 method <tt>is_absolute->Logical [macro]</tt>
 <br />
@@ -708,23 +712,23 @@ method <tt>includes_path->Logical [macro]</tt>
 <br />
 method <tt>is_limited->Logical [macro]</tt>
 <br />
+method <tt>is_omitting_path->Logical [macro]</tt>
+<br />
 method <tt>is_recursive->Logical [macro]</tt>
 <br />
 method <tt>is_relative->Logical [macro]</tt>
+<br />
+method <tt>is_showing_hidden->Logical [macro]</tt>
 <br />
 method <tt>limited->FileOptions [macro]</tt>
 <br />
 method <tt>omit_path->FileOptions [macro]</tt>
 <br />
-method <tt>omitting_path->Logical [macro]</tt>
-<br />
 method <tt>relative->FileOptions [macro]</tt>
 <br />
 method <tt>recursive->FileOptions [macro]</tt>
 <br />
-method <tt>showing_hidden->FileOptions [macro]</tt>
-<br />
-method <tt>shows_hidden->Logical [macro]</tt>
+method <tt>show_hidden->FileOptions [macro]</tt>
 <br />
 === class FileReader : Reader&lt;&lt;Byte&gt;&gt; ===
 property <tt>filepath        : String</tt>
