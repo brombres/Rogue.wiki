@@ -579,6 +579,8 @@ global method <tt>save( filepath:String, data:StringBuilder )->Logical</tt>
 <br />
 global method <tt>separator->Character</tt>
 <br />
+global method <tt>is_valid_filename_character( ch:Character, &any_os )->Logical</tt>
+<br />
 global method <tt>shell_escaped( filepath:String )->String</tt>
 <br />
 global method <tt>size( filepath:String )->Int64</tt>
