@@ -3005,9 +3005,9 @@ method <tt>to->String</tt>
 == routine compare_versions_extract_part( v:String, part:Int32 )-&gt;Int32 ==
 == String.rogue ==
 === class String ===
-global method <tt>create( utf8:Byte[] )->String</tt>
+global method <tt>create( bytes:Byte[], encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
-global method <tt>create( utf8:Byte[], i1:Int32, count:Int32 )->String</tt>
+global method <tt>create( bytes:Byte[], i1:Int32, count:Int32, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
 global method <tt>create( characters:Character[] )->String</tt>
 <br />
@@ -4445,6 +4445,8 @@ method <tt>count( query:(Function(Value)->Logical) )->Int32</tt>
 <br />
 method <tt>compressed->Value</tt>
 <br />
+method <tt>datatype->String</tt>
+<br />
 method <tt>decompressed->Value</tt>
 <br />
 method <tt>decode_indexed( id_table:ValueIDLookupTable )->Value</tt>
@@ -4710,6 +4712,8 @@ global property <tt>true_value  = LogicalValue( true )</tt>
 <br />
 global property <tt>false_value = LogicalValue( false )</tt>
 <br />
+method <tt>datatype->String</tt>
+<br />
 method <tt>is_logical->Logical</tt>
 <br />
 method <tt>to->Int64</tt>
@@ -4721,6 +4725,8 @@ method <tt>to->String</tt>
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 === class Real64Value( value:Real64 ) : Value ===
+method <tt>datatype->String</tt>
+<br />
 method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_real64->Logical</tt>
@@ -4770,6 +4776,8 @@ method <tt>to->String</tt>
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 === class Int32Value( value:Int32 ) : Value ===
+method <tt>datatype->String</tt>
+<br />
 method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_int32->Logical</tt>
@@ -4857,6 +4865,8 @@ method <tt>to->String</tt>
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 === class Int64Value( value:Int64 ) : Value ===
+method <tt>datatype->String</tt>
+<br />
 method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_int64->Logical</tt>
@@ -4959,6 +4969,8 @@ method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 === class StringValue( value:String ) : Value ===
 global property <tt>empty_string = StringValue( "" )</tt>
 <br />
+method <tt>datatype->String</tt>
+<br />
 method <tt>count->Int32</tt>
 <br />
 method <tt>decode_indexed( id_table:ValueIDLookupTable )->Value</tt>
@@ -5009,6 +5021,8 @@ method <tt>init( data )</tt>
 method <tt>cloned->ValueList</tt>
 <br />
 method <tt>apply( fn:Function(Value)->Value )->Value</tt>
+<br />
+method <tt>datatype->String</tt>
 <br />
 method <tt>decode_indexed( id_table:ValueIDLookupTable )->Value</tt>
 <br />
@@ -5108,6 +5122,8 @@ method <tt>contains( key:Value )->Logical</tt>
 method <tt>count->Int32</tt>
 <br />
 method <tt>count( query:(Function(Value)->Logical) )->Int32</tt>
+<br />
+method <tt>datatype->String</tt>
 <br />
 method <tt>decode_indexed( id_table:ValueIDLookupTable )->Value</tt>
 <br />
