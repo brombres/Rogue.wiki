@@ -1235,7 +1235,7 @@ method <tt>locate_last( query:(Function($DataType)->Logical), i1=null:Int32? )->
 <br />
 method <tt>locate_last( other:$DataType[], i1=null:Int32? )->Int32?</tt>
 <br />
-method <tt>mapped<<$ToType>>( map_fn:(Function($DataType)->$ToType) )->$ToType[]</tt>
+method <tt>map<<$ToType>>( map_fn:(Function($DataType)->$ToType) )->$ToType[]</tt>
 <br />
 method <tt>modify( fn:(Function($DataType)->$DataType) )->this</tt>
 <br />
@@ -1253,7 +1253,7 @@ method <tt>random( generator=Random:Random )->$DataType</tt>
 <br />
 method <tt>reader->ListReader<<$DataType>></tt>
 <br />
-method <tt>reduced<<$ToType>>( reduce_fn:(Function(Int32,$DataType,$ToType)->$ToType) )->$ToType</tt>
+method <tt>reduce<<$ToType>>( reduce_fn:(Function(Int32,$DataType,$ToType)->$ToType) )->$ToType</tt>
 <br />
 method <tt>reserve( additional_elements:Int32 )->$DataType[]</tt>
 <br />
@@ -1411,8 +1411,6 @@ method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
 === class StringLookupList : LookupList&lt;&lt;String&gt;&gt; ===
 method <tt>add( key:String )->Int32</tt>
 <br />
-method <tt>to->String[]</tt>
-<br />
 === class LookupList&lt;&lt;$ValueType&gt;&gt; ===
 property <tt>indices = StringTable<<Int32>>()</tt>
 <br />
@@ -1432,6 +1430,8 @@ method <tt>get( key:String )->$ValueType</tt>
 <br />
 method <tt>index( key:String )->Int32 [macro]</tt>
 <br />
+method <tt>is_empty->Logical [macro]</tt>
+<br />
 method <tt>locate( key:String )->Int32?</tt>
 <br />
 method <tt>remove( key:String )->$ValueType</tt>
@@ -1445,6 +1445,8 @@ method <tt>set( index:Int32, value:$ValueType ) [macro]</tt>
 method <tt>set( key:String, value:$ValueType )->Int32</tt>
 <br />
 method <tt>to->String</tt>
+<br />
+method <tt>to->$ValueType[]</tt>
 <br />
 == Math.rogue ==
 === class Math ===
@@ -3284,7 +3286,7 @@ method <tt>get( st:String )->String</tt>
 method <tt>get( buffer:StringBuilder )->String</tt>
 <br />
 == StringBuilder.rogue ==
-=== class StringBuilder [essential] ===
+=== class StringBuilder : PrintWriter [essential] ===
 global property <tt>work_bytes [threadLocal] = Byte[]</tt>
 <br />
 global property <tt>pool [threadLocal] = StringBuilderPool()</tt>
@@ -3307,15 +3309,19 @@ method <tt>init( initial_capacity:Int32 )</tt>
 <br />
 method <tt>init( initial_content:String )</tt>
 <br />
-method <tt>capacity->Int32 [macro]</tt>
+method <tt>capacity->Int32</tt>
 <br />
 method <tt>clear->this [essential]</tt>
+<br />
+method <tt>close->this</tt>
 <br />
 method <tt>consolidated->String</tt>
 <br />
 method <tt>contains( ch:Character )->Logical</tt>
 <br />
 method <tt>discard_from( index:Int32 )</tt>
+<br />
+method <tt>flush->this</tt>
 <br />
 method <tt>get( index:Int32 )->Character</tt>
 <br />
@@ -3337,9 +3343,11 @@ method <tt>operator==( value:StringBuilder )->Logical</tt>
 <br />
 method <tt>print( value:Byte )->this</tt>
 <br />
-method <tt>print( value:Character, &formatted=true )->this</tt>
+method <tt>print( value:Character )->this</tt>
 <br />
-method <tt>print( value:Real32 )->StringBuilder [macro]</tt>
+method <tt>print( value:Character, formatted:Logical )->this</tt>
+<br />
+method <tt>print( value:Real32 )->StringBuilder</tt>
 <br />
 method <tt>print( value:Int32 )->this</tt>
 <br />
@@ -3367,9 +3375,9 @@ method <tt>println( value:Byte )->this</tt>
 <br />
 method <tt>println( value:Character )->this</tt>
 <br />
-method <tt>println( value:Real32 )->this [macro]</tt>
+method <tt>println( value:Real32 )->this</tt>
 <br />
-method <tt>println( value:Real32, decimal_places:Int32 )->StringBuilder [macro]</tt>
+method <tt>println( value:Real32, decimal_places:Int32 )->StringBuilder</tt>
 <br />
 method <tt>println( value:Int32 )->this</tt>
 <br />
@@ -3387,7 +3395,7 @@ method <tt>println( value:String )->this</tt>
 <br />
 method <tt>remove_at( index:Int32 )->Character</tt>
 <br />
-method <tt>remove_first->Character [macro]</tt>
+method <tt>remove_first->Character</tt>
 <br />
 method <tt>remove_last->Character</tt>
 <br />
@@ -3396,8 +3404,6 @@ method <tt>reserve( additional_bytes:Int32 )->this [essential]</tt>
 method <tt>round_off_work_bytes</tt>
 <br />
 method <tt>scan_work_bytes->Real64</tt>
-<br />
-method <tt>set( index:Int32, ch:Character )->this</tt>
 <br />
 method <tt>to->Int32</tt>
 <br />
@@ -3408,6 +3414,8 @@ method <tt>to->Real64</tt>
 method <tt>to->String</tt>
 <br />
 method <tt>write( byte:Byte )->this</tt>
+<br />
+method <tt>write( buffer:StringBuilder )->this</tt>
 <br />
 === class StringBuilderPool ===
 property <tt>available = StringBuilder[]</tt>
