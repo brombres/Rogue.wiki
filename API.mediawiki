@@ -916,6 +916,8 @@ method <tt>copy_newer( to_folder:String )</tt>
 <br />
 method <tt>count->Int32</tt>
 <br />
+method <tt>delete( &verbose )</tt>
+<br />
 method <tt>get( index:Int32 )->String</tt>
 <br />
 method <tt>newest_timestamp->Real64?</tt>
@@ -2463,6 +2465,8 @@ method <tt>read->Byte</tt>
 === class WindowsProcess : Process ===
 property <tt>process_created : Logical</tt>
 <br />
+property <tt>arg_string      : String</tt>
+<br />
 property <tt>native @|#ifdef ROGUE_PLATFORM_WINDOWS</tt>
 <br />
 property <tt>|STARTUPINFO         startup_info;</tt>
@@ -3046,6 +3050,8 @@ global method <tt>operator+( st:String, value:String )->String</tt>
 global method <tt>operator*( st:String, value:Int32 )->String</tt>
 <br />
 global method <tt>operator*( count:Int32, string:String )->String</tt>
+<br />
+method <tt>cloned->String</tt>
 <br />
 method <tt>after( index:Int32 )->String</tt>
 <br />
