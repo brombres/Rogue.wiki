@@ -1070,8 +1070,6 @@ method <tt>parse_list( open_ch='[':Character, close_ch=']':Character )->Value</t
 <br />
 method <tt>parse_string->String</tt>
 <br />
-method <tt>hex_character_to_value( ch:Character )->Int32 [macro]</tt>
-<br />
 method <tt>parse_hex_quad->Character</tt>
 <br />
 method <tt>parse_identifier->String</tt>
@@ -1268,6 +1266,8 @@ method <tt>remove_at( index:Int32 )->$DataType</tt>
 method <tt>remove_first->$DataType</tt>
 <br />
 method <tt>remove_last->$DataType</tt>
+<br />
+method <tt>remove_random( generator=Random:Random )->$DataType</tt>
 <br />
 method <tt>resize( new_count:Int32 )->this</tt>
 <br />
