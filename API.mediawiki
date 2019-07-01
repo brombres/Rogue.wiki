@@ -3107,6 +3107,10 @@ method <tt>contains_at( substring:String, at_index:Int32, &ignore_case )->Logica
 <br />
 method <tt>count->Int32</tt>
 <br />
+method <tt>count( look_for:Character )->Int32</tt>
+<br />
+method <tt>count( look_for:String )->Int32</tt>
+<br />
 method <tt>decode_base64->Byte[]</tt>
 <br />
 method <tt>ends_with( ch:Character, &ignore_case )->Logical</tt>
