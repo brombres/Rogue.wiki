@@ -1243,6 +1243,8 @@ method <tt>modified( fn:(Function($DataType)->$DataType) )->$DataType[]</tt>
 <br />
 method <tt>operator==( other:$DataType[] )->Logical</tt>
 <br />
+method <tt>operator*( n:Int32 )->$DataType[]</tt>
+<br />
 method <tt>permutation( n:Int64, output_list=null:$DataType[] )->$DataType[]</tt>
 <br />
 method <tt>permutation_count->Int64</tt>
@@ -4689,6 +4691,8 @@ method <tt>to->ValueList</tt>
 <br />
 method <tt>to->ValueTable</tt>
 <br />
+method <tt>to->VarArgs</tt>
+<br />
 method <tt>to<<$AsType>>()->$AsType [macro]</tt>
 <br />
 method <tt>to_json( flags:Int32 )->String</tt>
@@ -5054,7 +5058,7 @@ method <tt>insert( value:Value, before_index=0:Int32 )->this</tt>
 <br />
 method <tt>insert( other:Value[], before_index=0:Int32 )->this</tt>
 <br />
-method <tt>clear->ValueList</tt>
+method <tt>clear->this</tt>
 <br />
 method <tt>contains( value:String )->Logical</tt>
 <br />
@@ -5112,6 +5116,8 @@ method <tt>to->String</tt>
 <br />
 method <tt>to->ValueList</tt>
 <br />
+method <tt>to->VarArgs</tt>
+<br />
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 method <tt>_get_element( index:Int32 )->Value [essential]</tt>
@@ -5119,6 +5125,25 @@ method <tt>_get_element( index:Int32 )->Value [essential]</tt>
 global method <tt>load( file:File )->ValueList</tt>
 <br />
 global method <tt>parse( json:String )->ValueList</tt>
+<br />
+=== class VarArgs : ValueList ===
+method <tt>cloned->VarArgs</tt>
+<br />
+method <tt>add( value:Value )->this</tt>
+<br />
+method <tt>add( other:Value[] )->this</tt>
+<br />
+method <tt>insert( value:Value, before_index=0:Int32 )->this</tt>
+<br />
+method <tt>insert( other:Value[], before_index=0:Int32 )->this</tt>
+<br />
+method <tt>clear->this</tt>
+<br />
+method <tt>reserve( additional_elements:Int32 )->this</tt>
+<br />
+method <tt>sort( compare_fn:(Function(a:Value,b:Value)->Logical) )->this</tt>
+<br />
+method <tt>sorted( compare_fn:(Function(a:Value,b:Value)->Logical) )->this</tt>
 <br />
 === class ValueTable : Value ===
 property <tt>data    : Table<<String,Value>></tt>
