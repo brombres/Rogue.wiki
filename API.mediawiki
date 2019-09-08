@@ -361,7 +361,7 @@ method <tt>write( list:Byte[] )->this</tt>
 <br />
 == Date.rogue ==
 === class Date( timestamp=System.time:Real64 ) [compound] ===
-global method <tt>create( year:Int32, month:Int32, day:Int32, hour=0:Int32, minute=0:Int32, second=0:Int32, millisecond=0:Int32 )->Date</tt>
+global method <tt>create( year:Int32, month:Int32, day:Int32, hour=12:Int32, minute=0:Int32, second=0:Int32, millisecond=0:Int32 )->Date</tt>
 <br />
 global method <tt>create( date:String )->Date</tt>
 <br />
@@ -3149,6 +3149,8 @@ method <tt>indented( spaces:Int32 )->String</tt>
 <br />
 method <tt>is_ascii->Logical</tt>
 <br />
+method <tt>is_false->Logical</tt>
+<br />
 method <tt>is_integer->Logical</tt>
 <br />
 method <tt>is_number->Logical</tt>
@@ -4509,6 +4511,8 @@ method <tt>is_collection->Logical</tt>
 <br />
 method <tt>is_complex->Logical</tt>
 <br />
+method <tt>is_false->Logical</tt>
+<br />
 method <tt>is_int32->Logical</tt>
 <br />
 method <tt>is_int64->Logical</tt>
@@ -5000,6 +5004,8 @@ method <tt>decode_indexed( id_table:ValueIDLookupTable )->Value</tt>
 method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )->Value</tt>
 <br />
 method <tt>get( index:Int32 )->Value</tt>
+<br />
+method <tt>is_false->Logical</tt>
 <br />
 method <tt>is_string->Logical</tt>
 <br />
