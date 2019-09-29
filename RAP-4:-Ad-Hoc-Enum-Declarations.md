@@ -6,7 +6,7 @@ This RAP adds convenience syntax for augmenting enums by adding two features:
 
 2. In any class's `ENUMERATE` section, writing `TypeName.IDENTIFIER` is shorthand for declaring `enum TypeName.IDENTIFIER` outside the class as well as creating the definition `IDENTIFIER = TypeName.IDENTIFIER` within the class.
 
-These alterations provide a convenient syntax for distributing the declaration of enumerated values and encapsulating those declarations within the class or classes that need them. These alterations allow for the ad-hoc creation of unique enumerated values (somewhat like [Ruby's _symbols_](http://ruby-for-beginners.rubymonstas.org/built_in_classes/symbols.html) while still organizing those categories within the scope of a relevant type and retaining the benefits of declaring enumerated values before using them and allowing compile-time checks to catch typos.
+These alterations provide a convenient syntax for distributing the declaration of enumerated values and encapsulating those declarations within the class or classes that need them. These alterations allow for the ad-hoc creation of unique enumerated values (somewhat like [Ruby's _symbols_](http://ruby-for-beginners.rubymonstas.org/built_in_classes/symbols.html) while still organizing those categories within the scope of a relevant type and retaining the compile-time checking benefits of declaring enumerated values before using them.
 
 # Example
 
