@@ -1369,6 +1369,8 @@ method <tt>to_base64->String</tt>
 <br />
 method <tt>to_hex_string( &uppercase, &lowercase )->String</tt>
 <br />
+method <tt>join( separator="\n":String )->String</tt>
+<br />
 === class GenericListRewriter [abstract]; ===
 === class ListRewriter&lt;&lt;$DataType&gt;&gt; : GenericListRewriter ===
 global property <tt>pool [threadLocal] : GenericListRewriter[]</tt>
@@ -3098,6 +3100,8 @@ method <tt>byte_count->Int32</tt>
 method <tt>capitalized->String</tt>
 <br />
 method <tt>clipped( &left=0:Int32, &right=0:Int32 )->String</tt>
+<br />
+method <tt>compare_to( other:String, &ignore_case )->Int32</tt>
 <br />
 method <tt>consolidated->String</tt>
 <br />
