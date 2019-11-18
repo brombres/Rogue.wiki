@@ -25,6 +25,7 @@ boolean                  | See [Logical](Primitives)
 [Built-In Type](Built-In%20Types) | A type that is implicitly relied on by Rogue language syntax
 [Byte](Primitives)       | A single unsigned byte primitive
 [case](which)            | Part of the `which` conditional.
+[caseNext](which)        | Part of the `which` conditional.
 [Character](Primitives)  | A signed 32-bit integer representing a Unicode character
 [[Comments]]             | `# Single Line` and `#{ Multi Line }#` comments
 [Compound](Compounds)    | A class-like data structure that is stored and passed by-value rather than by-reference
@@ -50,6 +51,7 @@ float                    | See [Real32](Primitives)
 [[module]]               | A directive that specifies which module remaining source code belongs to
 [Object Creator](Object%20Creators) | A constructor used to create or obtain an object
 [Objects](Objects%20and%20References) | Objects are instances of classes.
+[others](which)          | Part of the `which` conditional.
 [[Primitives]]           | Rogue's 7 primitive types: Real64, Real32, Int64, Int32, Character, Byte, Logical
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
