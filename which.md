@@ -8,10 +8,12 @@ Single line and multi-line `case` syntax can be intermixed.
         <code for case N>
       case M
         <code for case M>
+      case O, P
+        <code for cases O and P>
       caseNext
-        <code for case M+1>
+        <code for case P+1>
       caseNext
-        <code for case M+2>
+        <code for case P+2>
       others  # optional
         <code for any other cases>
     endWhich
@@ -19,12 +21,18 @@ Single line and multi-line `case` syntax can be intermixed.
 ## Single Line `case` Syntax
 
     which (expression)
-      case N:   <code for case N>
-      case M:   <code for case M>
-      caseNext: <code for case M+1>
-      caseNext: <code for case M+2>
-      others:   <code for any other cases>
+      case N:    <code for case N>
+      case M:    <code for case M>
+      case O, P: <code for case O and P> 
+      caseNext:  <code for case P+1>
+      caseNext:  <code for case P+2>
+      others:    <code for any other cases>
     endWhich
+
+# Notes
+- `caseNext` automatically converts to `case <N+1>`, where `N` is the value of the previous case.
+- Writing `caseNext` as the first case is equivalent to writing `case 0`.
+- Writing `caseNext` after a multi-condition `case A,B,C` is equivalent to writing `case C+1`.
 
 # Example
 
