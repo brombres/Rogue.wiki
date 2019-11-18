@@ -1,4 +1,4 @@
-## Syntax
+# Syntax
 
     select{ <conditional value> || <conditional value> ... || [others:]<default value> }
     select( <expression> ) { <match value> || <match value> ... || [others:]<default value> }
@@ -10,11 +10,11 @@ Command             | Description
 `<conditional value>` | `<condition>:<value>` or `<value>` (equivalent to `<value>:<value>` for most types and `<value>.exists:<value>.value` for optional types such as `Int32?`)
 `<match value>`       | `<matching value>:<result value>` or `<value>` (equivalent to `<value>:<value>`)
 
-## Description
+# Description
 
 Rogue's more flexible alternative to the C-family *decision operator* (`c ? a : b`), `select` selects one of multiple expressions to evaluate to.  It lets you specify any number of condition-value pairs and has an optional designated expression to perform matches with.  In some ways it is similar to an inline `which` control statement.
 
-## Examples
+# Examples
 
     # The following four lines produce equivalent results
     println "The lever is " + select{ setting:"ON" || "OFF" }
