@@ -24,6 +24,7 @@ Term                     | Description
 boolean                  | See [Logical](Primitives)
 [Built-In Type](Built-In%20Types) | A type that is implicitly relied on by Rogue language syntax
 [Byte](Primitives)       | A single unsigned byte primitive
+[case](which)            | Part of the `which` conditional.
 [Character](Primitives)  | A signed 32-bit integer representing a Unicode character
 [[Comments]]             | `# Single Line` and `#{ Multi Line }#` comments
 [Compound](Compounds)    | A class-like data structure that is stored and passed by-value rather than by-reference
@@ -61,4 +62,5 @@ float                    | See [Real32](Primitives)
 [[ThisType]]             | Refers to the current class type and can be used as a return type or constructor.
 [[using]]                | A directive that allows source code to use types and methods under a different module (namespace) without explicitly writing the module name each time
 [Value](Value-System)    | An API for manipulating JSON-style data
+[[which]]                | Analogous to C's `switch`.
 [[while]]                | An expression-based indefinite loop
