@@ -1,16 +1,16 @@
-## Syntax
+# Syntax
 
-### Multi-line
+## Multi-line
 
     forEach (<control>)
       <statements>
     endForEach
    
-### Single Line
+## Single Line
 
     forEach (<control>) <statement>; <statement>; ...
 
-### Control Variations   
+## Control Variations   
 
     forEach (<range>)
     forEach (<value id> in <range>)
@@ -20,14 +20,14 @@
     forEach (... in <collection id>=<collection>)
     forEach (... of <collection id>=<collection>)
 
-### Implicit forEach
+## Implicit forEach
 
     (forEach in <collection> [from <from-range> | step <step>])
     (forEach of <collection> [from <from-range> | step <step>])
 
 An implicit forEach should be part of a larger expression.  When the compiler encounters an implicit forEach, the current statement is wrapped in a `forEach (<id> in/of <collection>)` and the implicit forEach term is replaced with with <id>.  See [examples](forEach#examples) below.
 
-### `from` Clause
+## `from` Clause
 Any `forEach` range based on a random-access collection (using the `count`/`get` interface described below) can have an optional `from` clause after the collection:
 
     from <first index>
@@ -38,7 +38,7 @@ Examples:
     forEach (n in list from 1)
     forEach (n in list from 0..list.count-2)
 
-### Range Syntax
+## Range Syntax
 
 Range Syntax                       | Description
 -----------------------------------|--------------
@@ -49,7 +49,7 @@ Range Syntax                       | Description
 `<high> downTo <low>`              | Iterates from high down to low, inclusive, in steps of -1
 `<high> downTo <low> step <step>`  | Iterates from high down to low with the given step size (e.g. -2, -3, ...)
 
-## Examples
+# Examples
 
     local names = ["Alpha", "Beta", "Gamma"]
     forEach (n in names) println n  # Prints: Alpha / Beta / Gamma
@@ -74,7 +74,7 @@ Range Syntax                       | Description
     forEach (n in 5 downTo 1) println n          # Prints: 5 / 4 / 3 / 2 / 1
     forEach (n in 5 downTo 1 step -2) println n  # Prints: 5 / 3 / 1
 
-## Collections
+# Collections
 
 A **collection** in Rogue `forEach` terms is any object that provides one of the following pairs of properties and/or methods, listed here in the order of precedence:
 
@@ -84,7 +84,7 @@ Random Access `at`          | `count:Int32` or `count()->Int32`, `at(index:Int32
 Random Access `get`         | `count:Int32` or `count()->Int32`, `get(index:Int32)->DataType`
 Sequential Access `read`    | `has_another:Logical` or `has_another()->Logical`, `read()->DataType`
 
-### Example `forEach` Collection Implementation
+## Example `forEach` Collection Implementation
 
     forEach (n at i in FibonacciGen(10)) println "f($) = $" (i,n)
 
