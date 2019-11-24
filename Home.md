@@ -18,6 +18,8 @@ The [[Rogue Alteration Proposals]] describe proposed Rogue language changes and 
 ## Index (Under Construction)
 This index provides a quick way to find more information on a keyword or operator.
 
+### Keywords
+
 Term                     | Description
 -------------------------|------------------------------------------
 [Aspect](Aspects)        | Rogue's version of a Java interface or a Python/Ruby mixin
@@ -47,6 +49,7 @@ float                    | See [Real32](Primitives)
 [JSON](Value%20System)     | See: [[Value System]]
 [Logical](Primitives)    | A true/false value AKA "boolean"
 [[loop]]                 | A control structure that loops either a fixed or an infinite number of times
+[$metacode](Metacode)    | A block of embedded Rogue code that runs during compilation.
 [[$methodSignature]]     | A preprocessor directive that evaluates to the current method signature as a string
 [[module]]               | A directive that specifies which module remaining source code belongs to
 [Object Creator](Object%20Creators) | A constructor used to create or obtain an object
@@ -66,3 +69,7 @@ float                    | See [Real32](Primitives)
 [Value](Value-System)    | An API for manipulating JSON-style data
 [[which]]                | Analogous to C's `switch`.
 [[while]]                | An expression-based indefinite loop
+
+Symbols                  | Description
+-------------------------|------------------------------------------
+[`${` ... `}$`](Metacode)| Shorthand for [$metacode](Metacode).
