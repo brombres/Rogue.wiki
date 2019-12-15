@@ -110,39 +110,29 @@ method <tt>lazy_set (value : Logical) [macro]</tt>
 method <tt>to->String</tt>
 <br />
 == BitIO.rogue ==
-=== class BitReader ===
-property <tt>reader       : Reader<<Byte>></tt>
-<br />
+=== class BitReader : DataReader ===
 property <tt>bit_buffer   : Int64</tt>
 <br />
 property <tt>buffer_count : Int32</tt>
-<br />
-method <tt>init( input:Byte[] )</tt>
-<br />
-method <tt>init( reader )</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
 method <tt>has_another( nbits:Int32 )->Logical</tt>
 <br />
+method <tt>read->Byte</tt>
+<br />
 method <tt>read( nbits:Int32 )->Int32</tt>
 <br />
-=== class BitWriter ===
+=== class BitWriter : DataWriter ===
 property <tt>bytes        : Byte[]</tt>
-<br />
-property <tt>writer       : Writer<<Byte>></tt>
 <br />
 property <tt>bit_buffer   : Int64</tt>
 <br />
 property <tt>buffer_count : Int32</tt>
 <br />
-method <tt>init</tt>
+method <tt>flush->this</tt>
 <br />
-method <tt>init( bytes )</tt>
-<br />
-method <tt>init( writer )</tt>
-<br />
-method <tt>flush</tt>
+method <tt>write( value:Byte )->this</tt>
 <br />
 method <tt>write( value:Int32, nbits:Int32 )</tt>
 <br />
@@ -286,6 +276,10 @@ method <tt>read_int32x->Int32</tt>
 <br />
 method <tt>read_byte->Byte [macro]</tt>
 <br />
+method <tt>read_bytes->Byte[]</tt>
+<br />
+method <tt>read_bytes( buffer:Byte[] )->Byte[]</tt>
+<br />
 method <tt>read_logical->Logical</tt>
 <br />
 method <tt>read_string->String</tt>
@@ -343,6 +337,8 @@ method <tt>write_int32( value:Int32 )->this</tt>
 method <tt>write_int32x( value:Int32 )->this</tt>
 <br />
 method <tt>write_byte( value:Byte )->this [macro]</tt>
+<br />
+method <tt>write_bytes( data:Byte[], index=0:Int32, count=null:Int32? )</tt>
 <br />
 method <tt>write_logical( value:Logical )->this</tt>
 <br />
@@ -411,7 +407,7 @@ method <tt>operator==( other:Date )->Logical</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>to->String( &ymd, &hms, &ms, &format=24:Int32 )</tt>
+method <tt>to->String( &ymd, &hms, &ms, &format=24:Int32, &mdy )</tt>
 <br />
 method <tt>weekday->Int32</tt>
 <br />
@@ -539,7 +535,7 @@ global method <tt>join( part1:String, part2:String )->String</tt>
 <br />
 global method <tt>join( part1:String, part2:String, part3:String, part4=null:String, part5=null:String, part6=null:String )->String</tt>
 <br />
-global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
+global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted )->String[]</tt>
 <br />
 global method <tt>listing( folder:String, filepattern:String, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
@@ -551,7 +547,7 @@ global method <tt>_listing( folder:String, collector:Function(String) )</tt>
 <br />
 global method <tt>load_as_bytes( filepath:String )->Byte[]</tt>
 <br />
-global method <tt>load_as_string( filepath:String )->String</tt>
+global method <tt>load_as_string( filepath:String, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
 global method <tt>matches_wildcard_pattern( filepath:String, pattern:String )->Logical</tt>
 <br />
@@ -649,7 +645,7 @@ method <tt>listing( filepattern=FilePattern("*"):FilePattern, options:FileOption
 <br />
 method <tt>load_as_bytes->Byte[]</tt>
 <br />
-method <tt>load_as_string->String</tt>
+method <tt>load_as_string( encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
 method <tt>matches_wildcard_pattern( pattern:String )->Logical</tt>
 <br />
@@ -722,6 +718,8 @@ method <tt>is_relative->Logical [macro]</tt>
 <br />
 method <tt>is_showing_hidden->Logical [macro]</tt>
 <br />
+method <tt>is_unsorted->Logical [macro]</tt>
+<br />
 method <tt>limited->FileOptions [macro]</tt>
 <br />
 method <tt>omit_path->FileOptions [macro]</tt>
@@ -731,6 +729,8 @@ method <tt>relative->FileOptions [macro]</tt>
 method <tt>recursive->FileOptions [macro]</tt>
 <br />
 method <tt>show_hidden->FileOptions [macro]</tt>
+<br />
+method <tt>unsorted->FileOptions [macro]</tt>
 <br />
 === class FileReader : Reader&lt;&lt;Byte&gt;&gt; ===
 property <tt>filepath        : String</tt>
@@ -898,13 +898,13 @@ property <tt>filepaths   = StringLookupList()</tt>
 <br />
 method <tt>init( base_folder:String )</tt>
 <br />
-method <tt>init( base_folder:String, pattern:FilePattern, &ignore_hidden=true, &include_folders )</tt>
+method <tt>init( base_folder:String, pattern:FilePattern, &ignore_hidden=true, &include_folders, &unsorted )</tt>
 <br />
 method <tt>init( base_folder:String, pattern:String, &ignore_hidden=true, &include_folders )</tt>
 <br />
-method <tt>add( pattern:FilePattern, &ignore_hidden=true, &include_folders )->this</tt>
+method <tt>add( pattern:FilePattern, &ignore_hidden=true, &include_folders, &unsorted )->this</tt>
 <br />
-method <tt>add( pattern:String, &ignore_hidden=true, &include_folders )->this</tt>
+method <tt>add( pattern:String, &ignore_hidden=true, &include_folders, &unsorted )->this</tt>
 <br />
 method <tt>any_newer_than( filepath:String )->Logical</tt>
 <br />
@@ -2582,6 +2582,8 @@ method <tt>advance_state()->Int64</tt>
 <br />
 method <tt>reset( state )</tt>
 <br />
+method <tt>gaussian->Real64</tt>
+<br />
 method <tt>real64->Real64</tt>
 <br />
 method <tt>real64( low:Real64, high:Real64 )->Real64</tt>
@@ -3025,6 +3027,8 @@ global method <tt>create( characters:StringBuilder )->String</tt>
 <br />
 global method <tt>create( characters:StringBuilder, i1:Int32, count:Int32 )->String</tt>
 <br />
+global method <tt>create( file:File, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
+<br />
 global method <tt>create( value:Value )->String</tt>
 <br />
 global method <tt>operator==( a:String, b:String )->Logical</tt>
@@ -3111,6 +3115,8 @@ method <tt>contains( substring:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>contains_at( substring:String, at_index:Int32, &ignore_case )->Logical</tt>
 <br />
+method <tt>contains_pattern( pattern:String )->Logical</tt>
+<br />
 method <tt>count->Int32</tt>
 <br />
 method <tt>count( look_for:Character )->Int32</tt>
@@ -3180,6 +3186,10 @@ method <tt>locate( other:String, optional_i1=null:Int32?, &ignore_case )->Int32?
 method <tt>locate_last( ch:Character, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
 method <tt>locate_last( other:String, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
+<br />
+method <tt>locate_pattern( pattern:String )->Int32?</tt>
+<br />
+method <tt>matches_pattern( pattern:String )->Logical</tt>
 <br />
 method <tt>operator+( value:Byte )->String</tt>
 <br />
