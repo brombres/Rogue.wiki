@@ -119,6 +119,8 @@ method <tt>has_another->Logical</tt>
 <br />
 method <tt>has_another( nbits:Int32 )->Logical</tt>
 <br />
+method <tt>peek( nbits:Int32 )->Int32</tt>
+<br />
 method <tt>read->Byte</tt>
 <br />
 method <tt>read( nbits:Int32 )->Int32</tt>
@@ -3187,7 +3189,7 @@ method <tt>locate_last( ch:Character, starting_index=null:Int32?, &ignore_case )
 <br />
 method <tt>locate_last( other:String, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
-method <tt>locate_pattern( pattern:String )->Int32?</tt>
+method <tt>locate_pattern( pattern:String, i1=0:Int32 )->Span?</tt>
 <br />
 method <tt>matches_pattern( pattern:String )->Logical</tt>
 <br />
@@ -3312,6 +3314,13 @@ method <tt>seek( pos:Int32 )->this</tt>
 method <tt>get( st:String )->String</tt>
 <br />
 method <tt>get( buffer:StringBuilder )->String</tt>
+<br />
+=== class Span( index:Int32, count:Int32 ) [compound] ===
+method <tt>i2->Int32</tt>
+<br />
+method <tt>limit->Int32</tt>
+<br />
+method <tt>to->String</tt>
 <br />
 == StringBuilder.rogue ==
 === class StringBuilder : PrintWriter [essential] ===
