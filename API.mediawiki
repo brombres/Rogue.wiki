@@ -495,6 +495,8 @@ global method <tt>character_writer( filepath:String )->CharacterToUTF8ByteWriter
 <br />
 global method <tt>common_path( filepath_a:String, filepath_b:String )->String</tt>
 <br />
+global method <tt>contains( filepath:String, filename:String )->Logical</tt>
+<br />
 global method <tt>copy( from_filepath:String, to_filepath:String, &if_newer, &if_size_different, &dry_run )->Logical</tt>
 <br />
 global method <tt>conventional_filepath( filepath:String )->String</tt>
@@ -606,6 +608,8 @@ method <tt>before_wildcard_pattern->String</tt>
 method <tt>character_writer->CharacterToUTF8ByteWriter</tt>
 <br />
 method <tt>common_path( other_filepath:String )->String</tt>
+<br />
+method <tt>contains( filename:String )->Logical</tt>
 <br />
 method <tt>copy( to_filepath:String, &if_newer, &if_size_different, &dry_run )->Logical</tt>
 <br />
@@ -2388,13 +2392,13 @@ property <tt>exit_code     : Int32</tt>
 <br />
 property <tt>is_blocking   : Logical</tt>
 <br />
-global method <tt>create( cmd:String, &readable, &writable, &is_blocking, &inherit_environment )->Process</tt>
+global method <tt>create( cmd:String, &readable, &writable, &is_blocking, &inherit_environment, &env )->Process</tt>
 <br />
-global method <tt>create( args:String[], &readable, &writable, &is_blocking, &inherit_environment )->Process</tt>
+global method <tt>create( args:String[], &readable, &writable, &is_blocking, &inherit_environment, &env )->Process</tt>
 <br />
-global method <tt>run( cmd:String, &inherit_environment, &writable )->ProcessResult</tt>
+global method <tt>run( cmd:String, &inherit_environment, &env, &writable )->ProcessResult</tt>
 <br />
-global method <tt>run( args:String[], &inherit_environment, &writable )->ProcessResult</tt>
+global method <tt>run( args:String[], &inherit_environment, &env, &writable )->ProcessResult</tt>
 <br />
 global method <tt>run( process:Process )->ProcessResult</tt>
 <br />
@@ -2441,9 +2445,9 @@ property <tt>|pollfd poll_list[2];</tt>
 <br />
 property <tt>|#endif</tt>
 <br />
-method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment )</tt>
+method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment, &env )</tt>
 <br />
-method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment )</tt>
+method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment, &env )</tt>
 <br />
 method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
@@ -2481,9 +2485,9 @@ property <tt>|PROCESS_INFORMATION process_info;</tt>
 <br />
 property <tt>|#endif</tt>
 <br />
-method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment )</tt>
+method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment, &env )</tt>
 <br />
-method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment )</tt>
+method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment, &env )</tt>
 <br />
 method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
