@@ -1367,6 +1367,8 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>write( value:$DataType )->this</tt>
 <br />
+global method <tt>create( file:File )->Byte[]</tt>
+<br />
 method <tt>init( hex:String )</tt>
 <br />
 method <tt>add( hex:String )->this</tt>
@@ -1495,6 +1497,10 @@ global method <tt>abs( n:Real64 )->Real64</tt>
 global method <tt>abs( n:Int64 )->Int64</tt>
 <br />
 global method <tt>abs( n:Int32 )->Int32</tt>
+<br />
+global method <tt>lerp( a:Real64, b:Real64, progress:Real64 )->Real64</tt>
+<br />
+global method <tt>lerp( a:Int32,  b:Int32,  progress:Real64 )->Int32</tt>
 <br />
 global method <tt>max( a:Int32, b:Int32 )->Int32</tt>
 <br />
@@ -1816,9 +1822,13 @@ method <tt>is_number->Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
+method <tt>lerp( a:Real64, b:Real64 )->Real64</tt>
+<br />
 method <tt>or_larger( other:Real64 )->Real64</tt>
 <br />
 method <tt>or_smaller( other:Real64 )->Real64</tt>
+<br />
+method <tt>progress( a:Real64, b:Real64 )->Real64</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
@@ -1895,9 +1905,13 @@ method <tt>is_power_of_two->Logical</tt>
 <br />
 method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
+method <tt>lerp( a:Real32, b:Real32 )->Real32</tt>
+<br />
 method <tt>or_larger( other:Real32 )->Real32</tt>
 <br />
 method <tt>or_smaller( other:Real32 )->Real32</tt>
+<br />
+method <tt>progress( a:Real32, b:Real32 )->Real64</tt>
 <br />
 method <tt>right_justified( spaces:Int32, fill=' ':Character )->String</tt>
 <br />
@@ -1965,6 +1979,8 @@ method <tt>or_larger( other:Int64 )->Int64</tt>
 method <tt>or_smaller( other:Int64 )->Int64</tt>
 <br />
 method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuilder )->StringBuilder</tt>
+<br />
+method <tt>progress( a:Int64, b:Int64 )->Real64</tt>
 <br />
 method <tt>required_bit_count->Int32</tt>
 <br />
@@ -2042,6 +2058,8 @@ method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
 method <tt>or_larger( other:Int32 )->Int32</tt>
 <br />
 method <tt>or_smaller( other:Int32 )->Int32</tt>
+<br />
+method <tt>progress( a:Int32, b:Int32 )->Real64</tt>
 <br />
 method <tt>required_bit_count->Int32</tt>
 <br />
@@ -2200,6 +2218,8 @@ method <tt>left_justified( spaces:Int32, fill=' ':Character )->String</tt>
 method <tt>or_larger( other:Byte )->Byte</tt>
 <br />
 method <tt>or_smaller( other:Byte )->Byte</tt>
+<br />
+method <tt>progress( a:Byte, b:Byte )->Real64</tt>
 <br />
 method <tt>required_bit_count->Int32</tt>
 <br />
@@ -3914,11 +3934,13 @@ method <tt>update->Logical</tt>
 <br />
 == Timing.rogue ==
 === class Stopwatch ===
-property <tt>start_time = System.time: Real64</tt>
+property <tt>start_time : Real64</tt>
 <br />
 property <tt>stop_time  : Real64?</tt>
 <br />
-method <tt>init( &stopped )</tt>
+property <tt>time_fn    : Function->Real64</tt>
+<br />
+method <tt>init( time_fn=null, &stopped )</tt>
 <br />
 method <tt>elapsed->Real64</tt>
 <br />
@@ -3932,6 +3954,8 @@ method <tt>start->this</tt>
 <br />
 method <tt>stop->this</tt>
 <br />
+method <tt>time->Real64</tt>
+<br />
 method <tt>operator+( delta_time:Real64 )->this</tt>
 <br />
 method <tt>operator-( delta_time:Real64 )->this</tt>
@@ -3939,13 +3963,15 @@ method <tt>operator-( delta_time:Real64 )->this</tt>
 method <tt>to->String</tt>
 <br />
 === class Timer ===
-property <tt>duration                 : Real64</tt>
+property <tt>duration   : Real64</tt>
 <br />
-property <tt>start_time = System.time : Real64</tt>
+property <tt>start_time : Real64</tt>
 <br />
-property <tt>stop_time                : Real64?</tt>
+property <tt>stop_time  : Real64?</tt>
 <br />
-method <tt>init( duration, &expired )</tt>
+property <tt>time_fn    : Function->Real64</tt>
+<br />
+method <tt>init( duration, time_fn=null, &expired )</tt>
 <br />
 method <tt>elapsed->Real64</tt>
 <br />
@@ -3964,6 +3990,8 @@ method <tt>restart( duration )->this</tt>
 method <tt>start->this</tt>
 <br />
 method <tt>stop->this</tt>
+<br />
+method <tt>time->Real64</tt>
 <br />
 method <tt>to->String</tt>
 <br />
@@ -4643,6 +4671,30 @@ method <tt>operator/( other:Real64 )->Value</tt>
 method <tt>operator%( other:Real64 )->Value</tt>
 <br />
 method <tt>operator^( other:Real64 )->Value</tt>
+<br />
+method <tt>operator+( other:Int64 )->Value</tt>
+<br />
+method <tt>operator-( other:Int64 )->Value</tt>
+<br />
+method <tt>operator*( other:Int64 )->Value</tt>
+<br />
+method <tt>operator/( other:Int64 )->Value</tt>
+<br />
+method <tt>operator%( other:Int64 )->Value</tt>
+<br />
+method <tt>operator^( other:Int64 )->Value</tt>
+<br />
+method <tt>operator+( other:Int32 )->Value</tt>
+<br />
+method <tt>operator-( other:Int32 )->Value</tt>
+<br />
+method <tt>operator*( other:Int32 )->Value</tt>
+<br />
+method <tt>operator/( other:Int32 )->Value</tt>
+<br />
+method <tt>operator%( other:Int32 )->Value</tt>
+<br />
+method <tt>operator^( other:Int32 )->Value</tt>
 <br />
 method <tt>operator+( other:String )->Value</tt>
 <br />
