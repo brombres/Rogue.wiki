@@ -2465,7 +2465,7 @@ property <tt>|pollfd poll_list[2];</tt>
 <br />
 property <tt>|#endif</tt>
 <br />
-method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment, &env )</tt>
+method <tt>init( cmd:String, &readable, &writable, is_blocking=false:Logical, &inherit_environment, &env )</tt>
 <br />
 method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment, &env )</tt>
 <br />
@@ -2505,7 +2505,7 @@ property <tt>|PROCESS_INFORMATION process_info;</tt>
 <br />
 property <tt>|#endif</tt>
 <br />
-method <tt>init( cmd:String, &readable, &writable, &is_blocking, &inherit_environment, &env )</tt>
+method <tt>init( cmd:String, &readable, &writable, is_blocking=false:Logical, &inherit_environment, &env )</tt>
 <br />
 method <tt>init( args, &readable, &writable, is_blocking=false, &inherit_environment, &env )</tt>
 <br />
