@@ -179,8 +179,6 @@ property <tt>is_blocking          = true</tt>
 <br />
 property <tt>decode_bytes         = true</tt>
 <br />
-property <tt>output_buffer        = StringBuilder()</tt>
-<br />
 property <tt>input_buffer         = StringBuilder()</tt>
 <br />
 property <tt>next_input_character : Int32?</tt>
@@ -240,8 +238,6 @@ method <tt>write( value:String )->this</tt>
 method <tt>write( buffer:StringBuilder )->this</tt>
 <br />
 === class ConsoleErrorPrinter : BufferedPrintWriter&lt;&lt;output_buffer&gt;&gt; ===
-property <tt>output_buffer = StringBuilder()</tt>
-<br />
 method <tt>flush( buffer:StringBuilder )</tt>
 <br />
 method <tt>write( value:String )->this</tt>
@@ -946,9 +942,7 @@ method <tt>to->String[]</tt>
 <br />
 == Global.rogue ==
 === class Global : BufferedPrintWriter&lt;&lt;global_output_buffer&gt;&gt; [essential singleton] ===
-property <tt>console              = Console : PrintWriter</tt>
-<br />
-property <tt>global_output_buffer = StringBuilder()</tt>
+property <tt>console        = Console : PrintWriter</tt>
 <br />
 property <tt>exit_functions : (Function)[]</tt>
 <br />
@@ -2337,6 +2331,8 @@ method <tt>println( value:Object )->this                       [abstract]</tt>
 method <tt>println( value:String )->this                       [abstract]</tt>
 <br />
 === class BufferedPrintWriter&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
+property <tt>$buffer = StringBuilder()</tt>
+<br />
 method <tt>close->this</tt>
 <br />
 method <tt>flush->this</tt>
@@ -2389,8 +2385,6 @@ method <tt>println( value:String )->this</tt>
 <br />
 === class BufferedPrintWriter : BufferedPrintWriter&lt;&lt;buffer&gt;&gt; ===
 property <tt>output : Writer<<Byte>></tt>
-<br />
-property <tt>buffer = StringBuilder()</tt>
 <br />
 method <tt>init( output )</tt>
 <br />
