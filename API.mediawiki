@@ -168,7 +168,7 @@ method <tt>type->TypeInfo</tt>
 method <tt>unpack( values:Value )</tt>
 <br />
 == Console.rogue ==
-=== class Console : Reader&lt;&lt;Character&gt;&gt;, PrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
+=== class Console : Reader&lt;&lt;Character&gt;&gt;, BufferedPrintWriter&lt;&lt;output_buffer&gt;&gt; [singleton] ===
 global method <tt>input( prompt=null:String )->String</tt>
 <br />
 property <tt>error             = ConsoleErrorPrinter()</tt>
@@ -202,6 +202,8 @@ method <tt>clear</tt>
 method <tt>clear_to_eol</tt>
 <br />
 method <tt>fill_input_queue</tt>
+<br />
+method <tt>flush( buffer:StringBuilder )</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
@@ -237,8 +239,10 @@ method <tt>write( value:String )->this</tt>
 <br />
 method <tt>write( buffer:StringBuilder )->this</tt>
 <br />
-=== class ConsoleErrorPrinter : PrintWriter&lt;&lt;output_buffer&gt;&gt; ===
+=== class ConsoleErrorPrinter : BufferedPrintWriter&lt;&lt;output_buffer&gt;&gt; ===
 property <tt>output_buffer = StringBuilder()</tt>
+<br />
+method <tt>flush( buffer:StringBuilder )</tt>
 <br />
 method <tt>write( value:String )->this</tt>
 <br />
@@ -941,7 +945,7 @@ method <tt>to->String</tt>
 method <tt>to->String[]</tt>
 <br />
 == Global.rogue ==
-=== class Global : PrintWriter&lt;&lt;global_output_buffer&gt;&gt; [essential singleton] ===
+=== class Global : BufferedPrintWriter&lt;&lt;global_output_buffer&gt;&gt; [essential singleton] ===
 property <tt>console              = Console : PrintWriter</tt>
 <br />
 property <tt>global_output_buffer = StringBuilder()</tt>
@@ -952,9 +956,9 @@ method <tt>init</tt>
 <br />
 method <tt>call_exit_functions [essential]</tt>
 <br />
-method <tt>on_exit( fn:(Function) )</tt>
+method <tt>flush( buffer:StringBuilder )</tt>
 <br />
-method <tt>write( buffer:StringBuilder )->this</tt>
+method <tt>on_exit( fn:(Function) )</tt>
 <br />
 == Introspection.rogue ==
 === class Introspector ===
@@ -2308,6 +2312,8 @@ method <tt>print( value:Real32 )->this                         [abstract]</tt>
 <br />
 method <tt>print( value:String )->this                         [abstract]</tt>
 <br />
+method <tt>print( buffer:StringBuilder )->this                 [abstract]</tt>
+<br />
 method <tt>println->this                                       [abstract]</tt>
 <br />
 method <tt>println( value:Byte )->this                         [abstract]</tt>
@@ -2330,12 +2336,12 @@ method <tt>println( value:Object )->this                       [abstract]</tt>
 <br />
 method <tt>println( value:String )->this                       [abstract]</tt>
 <br />
-method <tt>write( buffer:StringBuilder )->this                 [abstract]</tt>
-<br />
-=== class PrintWriter&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
+=== class BufferedPrintWriter&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
 method <tt>close->this</tt>
 <br />
 method <tt>flush->this</tt>
+<br />
+method <tt>flush( buffer:StringBuilder ) [abstract]</tt>
 <br />
 method <tt>print( value:Byte )->this</tt>
 <br />
@@ -2356,6 +2362,8 @@ method <tt>print( value:Real64 )->this</tt>
 method <tt>print( value:Real32 )->this</tt>
 <br />
 method <tt>print( value:String )->this</tt>
+<br />
+method <tt>print( value:StringBuilder )->this</tt>
 <br />
 method <tt>println->this</tt>
 <br />
@@ -2379,9 +2387,7 @@ method <tt>println( value:Object )->this</tt>
 <br />
 method <tt>println( value:String )->this</tt>
 <br />
-method <tt>write( buffer:StringBuilder )->this [abstract]</tt>
-<br />
-=== class PrintWriterAdapter : PrintWriter&lt;&lt;buffer&gt;&gt; ===
+=== class BufferedPrintWriter : BufferedPrintWriter&lt;&lt;buffer&gt;&gt; ===
 property <tt>output : Writer<<Byte>></tt>
 <br />
 property <tt>buffer = StringBuilder()</tt>
@@ -2390,9 +2396,7 @@ method <tt>init( output )</tt>
 <br />
 method <tt>close->this</tt>
 <br />
-method <tt>flush->this</tt>
-<br />
-method <tt>write( _buffer:StringBuilder )->this</tt>
+method <tt>flush( buffer:StringBuilder )</tt>
 <br />
 == Process.rogue ==
 === class Process ===
@@ -2897,7 +2901,7 @@ property <tt>reader           = BasicSocketReader( this )</tt>
 <br />
 property <tt>writer           = BasicSocketWriter( this )</tt>
 <br />
-property <tt>printer          = PrintWriterAdapter( writer )</tt>
+property <tt>printer          = PrintWriter( writer )</tt>
 <br />
 property <tt>$if (not target("Web"))</tt>
 <br />
@@ -3423,6 +3427,8 @@ method <tt>print( value:Real64 )->StringBuilder</tt>
 method <tt>print( value:Real64, decimal_places:Int32 )->this</tt>
 <br />
 method <tt>print( value:String )->this</tt>
+<br />
+method <tt>print( value:StringBuilder )->this</tt>
 <br />
 method <tt>print_indent</tt>
 <br />
