@@ -1191,6 +1191,8 @@ method <tt>discard( i1:Int32, n=1:Int32 )->this</tt>
 <br />
 method <tt>discard( discard_if:(Function($DataType)->Logical) )->this</tt>
 <br />
+method <tt>discarding( discard_if:(Function($DataType)->Logical) )->$DataType[]</tt>
+<br />
 method <tt>discard_from( index:Int32 )->this</tt>
 <br />
 method <tt>filter( keep_if:(Function($DataType)->Logical) )->this</tt>
