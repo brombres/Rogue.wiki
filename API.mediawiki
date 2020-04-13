@@ -358,14 +358,22 @@ method <tt>clear->BufferedDataWriter</tt>
 method <tt>write( list:Byte[] )->this</tt>
 <br />
 == Date.rogue ==
-=== class Date( timestamp=System.time:Real64 ) [compound] ===
-global method <tt>create( year:Int32, month:Int32, day:Int32, hour=12:Int32, minute=0:Int32, second=0:Int32, millisecond=0:Int32 )->Date</tt>
-<br />
+=== class Date( year:Int32, month:Int32, day:Int32 ) [compound] ===
 global method <tt>create( date:String )->Date</tt>
+<br />
+global method <tt>day_of_year( year:Int32, month:Int32, day:Int32 )->Int32</tt>
+<br />
+global method <tt>days_in_month( year:Int32, month:Int32 )->Int32</tt>
+<br />
+global method <tt>days_in_year( year:Int32 )->Int32</tt>
+<br />
+global method <tt>is_leap_year( year:Int32 )->Logical</tt>
+<br />
+global method <tt>mdy( month:Int32, day:Int32, year:Int32 )->Date</tt>
 <br />
 global method <tt>month_name_to_index( month_name:String )->Int32</tt>
 <br />
-global method <tt>now->Date</tt>
+global method <tt>today->Date</tt>
 <br />
 global method <tt>ymd( year:Int32, month:Int32, day:Int32 )->Date</tt>
 <br />
@@ -373,35 +381,33 @@ global property <tt>month_names = [ "January", "February", "March", "April", "Ma
 <br />
 global property <tt>"July", "August", "September", "October", "November", "December" ]</tt>
 <br />
-global property <tt>weekday_names = [ "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" ]</tt>
+global property <tt>day_names = [ "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" ]</tt>
 <br />
-method <tt>year->Int32</tt>
+global property <tt>standard_days_in_month = [ 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31 ]</tt>
 <br />
-method <tt>day->Int32</tt>
+method <tt>day_of_week->Int32</tt>
 <br />
-method <tt>hour->Int32</tt>
+method <tt>day_of_year->Int32</tt>
 <br />
-method <tt>millisecond->Int32</tt>
+method <tt>days_in_year->Int32</tt>
 <br />
-method <tt>minute->Int32</tt>
+method <tt>day_name->String</tt>
 <br />
-method <tt>month->Int32</tt>
+method <tt>days_in_month->Int32</tt>
+<br />
+method <tt>decremented->Date</tt>
+<br />
+method <tt>hash_code->Int32</tt>
+<br />
+method <tt>incremented->Date</tt>
 <br />
 method <tt>month_name->String</tt>
 <br />
-method <tt>second->Int32</tt>
+method <tt>operator+( days:Int32 )->Date</tt>
 <br />
-method <tt>hour12->Int32</tt>
+method <tt>operator-( days:Int32 )->Date</tt>
 <br />
-method <tt>is_am->Logical</tt>
-<br />
-method <tt>is_pm->Logical</tt>
-<br />
-method <tt>operator+( other:TimeInterval )->Date</tt>
-<br />
-method <tt>operator-( other:TimeInterval )->Date</tt>
-<br />
-method <tt>operator-( other:Date )->TimeInterval</tt>
+method <tt>operator-( other:Date )->Int32</tt>
 <br />
 method <tt>operator<( other:Date )->Logical</tt>
 <br />
@@ -409,34 +415,43 @@ method <tt>operator==( other:Date )->Logical</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>to->String( &ymd, &hms, &ms, &format=24:Int32, &mdy )</tt>
+method <tt>to->String( format="yyyy-mm-dd":String, &verbose )</tt>
 <br />
-method <tt>weekday->Int32</tt>
+== DateTime.rogue ==
+=== class DateTime( date:Date, time:Time ) [compound] ===
+global method <tt>create( t:Timestamp )->DateTime</tt>
 <br />
-method <tt>weekday_name->String</tt>
+global method <tt>create( timestamp:Real64 )->DateTime</tt>
 <br />
-=== class TimeInterval( total_seconds:Real64 ) [compound] ===
-global method <tt>create( flag=true:Logical, days=0:Real64, hours=0:Real64, minutes=0:Real64, seconds=0:Real64, milliseconds=0:Real64 )->TimeInterval</tt>
+global method <tt>create( text:String )->DateTime</tt>
 <br />
-global method <tt>hms( hours:Real64, minutes:Real64, seconds:Real64, ms=0:Real64 )->TimeInterval</tt>
+global method <tt>now->DateTime</tt>
 <br />
-method <tt>days->Int32 [macro]</tt>
+method <tt>adjusted( years=0:Int32, months=0:Int32, weeks=0:Int32, days=0:Int32,</tt>
 <br />
-method <tt>hours->Int32 [macro]</tt>
+method <tt>plus( years=0:Int32, months=0:Int32, weeks=0:Int32, days=0:Int32,</tt>
 <br />
-method <tt>is_negative->Logical [macro]</tt>
+method <tt>minus( years=0:Int32, months=0:Int32, weeks=0:Int32, days=0:Int32,</tt>
 <br />
-method <tt>minutes->Int32 [macro]</tt>
+method <tt>operator-( other:DateTime )->TimeInterval</tt>
 <br />
-method <tt>seconds->Int32 [macro]</tt>
+method <tt>operator<( other:DateTime )->Logical</tt>
 <br />
-method <tt>milliseconds->Int32 [macro]</tt>
+method <tt>operator==( other:DateTime )->Logical</tt>
 <br />
-method <tt>operator<( other:TimeInterval )->Logical</tt>
-<br />
-method <tt>operator==( other:TimeInterval )->Logical</tt>
+method <tt>to->Date</tt>
 <br />
 method <tt>to->String</tt>
+<br />
+method <tt>to->String( format:String )</tt>
+<br />
+method <tt>to->Time</tt>
+<br />
+method <tt>to->Timestamp</tt>
+<br />
+method <tt>with_date( date:Date )->DateTime</tt>
+<br />
+method <tt>with_time( time:Time )->DateTime</tt>
 <br />
 == Dim.rogue ==
 == routine Dim&lt;&lt;$DataType&gt;&gt;( n:Int32 )-&gt;$DataType[] ==
@@ -3934,6 +3949,146 @@ method <tt>handle_run</tt>
 <br />
 method <tt>update->Logical</tt>
 <br />
+== Time.rogue ==
+=== class Time( total_seconds:Real64 ) [compound] ===
+global method <tt>create( hour:Int32, minute:Int32, second=0:Int32, millisecond=0:Int32 )->Time</tt>
+<br />
+global method <tt>create( text:String )->Time</tt>
+<br />
+global method <tt>from_timestamp( timestamp:Timestamp )->Time</tt>
+<br />
+global method <tt>now->Time</tt>
+<br />
+method <tt>days->Int32</tt>
+<br />
+method <tt>hour->Int32</tt>
+<br />
+method <tt>is_am->Logical</tt>
+<br />
+method <tt>is_pm->Logical</tt>
+<br />
+method <tt>minute->Int32</tt>
+<br />
+method <tt>second->Int32</tt>
+<br />
+method <tt>millisecond->Int32</tt>
+<br />
+method <tt>operator+( other:Time )->Time</tt>
+<br />
+method <tt>operator-( other:Time )->Time</tt>
+<br />
+method <tt>operator<>( other:Time )->Int32</tt>
+<br />
+method <tt>removing_days->Time</tt>
+<br />
+method <tt>to->String</tt>
+<br />
+method <tt>to->String( format:String )</tt>
+<br />
+method <tt>total_days->Real64</tt>
+<br />
+method <tt>total_hours->Real64</tt>
+<br />
+method <tt>total_minutes->Real64</tt>
+<br />
+method <tt>_replace_hours_12( text:String, find:String, h:Int32, fmt:String )->String</tt>
+<br />
+== TimeInterval.rogue ==
+=== class TimeInterval( total_seconds:Real64 ) [compound] ===
+global method <tt>create( flag=true:Logical, days=0:Real64, hours=0:Real64, minutes=0:Real64, seconds=0:Real64, milliseconds=0:Real64 )->TimeInterval</tt>
+<br />
+global method <tt>hms( hours:Real64, minutes:Real64, seconds:Real64, ms=0:Real64 )->TimeInterval</tt>
+<br />
+method <tt>days->Int32</tt>
+<br />
+method <tt>hours->Int32</tt>
+<br />
+method <tt>is_negative->Logical</tt>
+<br />
+method <tt>minutes->Int32</tt>
+<br />
+method <tt>seconds->Int32</tt>
+<br />
+method <tt>milliseconds->Int32 [macro]</tt>
+<br />
+method <tt>operator<( other:TimeInterval )->Logical</tt>
+<br />
+method <tt>operator==( other:TimeInterval )->Logical</tt>
+<br />
+method <tt>to->String</tt>
+<br />
+method <tt>total_days->Real64</tt>
+<br />
+method <tt>total_hours->Real64</tt>
+<br />
+== Timestamp.rogue ==
+=== class Timestamp( value=System.time:Real64 ) [compound] ===
+global method <tt>create( date:Date, time:Time )->Timestamp</tt>
+<br />
+global method <tt>create( year:Int32, month:Int32, day:Int32, hour=12:Int32, minute=0:Int32, second=0:Int32, millisecond=0:Int32 )->Timestamp</tt>
+<br />
+global method <tt>create( date:String )->Timestamp</tt>
+<br />
+global method <tt>gmt_time_zone_offset->Int32</tt>
+<br />
+global method <tt>month_name_to_index( month_name:String )->Int32</tt>
+<br />
+global method <tt>now->Timestamp</tt>
+<br />
+global method <tt>ymd( year:Int32, month:Int32, day:Int32 )->Timestamp</tt>
+<br />
+global property <tt>month_names = [ "January", "February", "March", "April", "May", "June",</tt>
+<br />
+global property <tt>"July", "August", "September", "October", "November", "December" ]</tt>
+<br />
+global property <tt>weekday_names = [ "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday" ]</tt>
+<br />
+method <tt>year->Int32</tt>
+<br />
+method <tt>day->Int32</tt>
+<br />
+method <tt>hash_code->Int32</tt>
+<br />
+method <tt>hour->Int32</tt>
+<br />
+method <tt>millisecond->Int32</tt>
+<br />
+method <tt>minute->Int32</tt>
+<br />
+method <tt>month->Int32</tt>
+<br />
+method <tt>month_name->String</tt>
+<br />
+method <tt>second->Int32</tt>
+<br />
+method <tt>hour12->Int32</tt>
+<br />
+method <tt>is_am->Logical</tt>
+<br />
+method <tt>is_pm->Logical</tt>
+<br />
+method <tt>operator+( other:TimeInterval )->Timestamp</tt>
+<br />
+method <tt>operator-( other:TimeInterval )->Timestamp</tt>
+<br />
+method <tt>operator-( other:Timestamp )->TimeInterval</tt>
+<br />
+method <tt>operator<( other:Timestamp )->Logical</tt>
+<br />
+method <tt>operator==( other:Timestamp )->Logical</tt>
+<br />
+method <tt>to->Date</tt>
+<br />
+method <tt>to->String</tt>
+<br />
+method <tt>to->String( &ymd, &hms, &ms, &format=24:Int32, &mdy )</tt>
+<br />
+method <tt>to->Time</tt>
+<br />
+method <tt>weekday->Int32</tt>
+<br />
+method <tt>weekday_name->String</tt>
+<br />
 == Timing.rogue ==
 === class Stopwatch ===
 property <tt>start_time : Real64</tt>
@@ -4482,11 +4637,15 @@ global method <tt>create( value:String )->Value</tt>
 <br />
 global method <tt>create( value:Value )->Value [preferred]</tt>
 <br />
+global method <tt>list->@[]</tt>
+<br />
 global method <tt>load( file:File )->Value</tt>
 <br />
 global method <tt>parse( json:String )->Value</tt>
 <br />
 global method <tt>operator?( value:Value )->Logical</tt>
+<br />
+global method <tt>table->@{}</tt>
 <br />
 method <tt>add( value:Int32 )->this [macro]</tt>
 <br />
@@ -4567,6 +4726,8 @@ method <tt>insert_all( other:Value, before_index=0:Int32 )->this</tt>
 method <tt>is_collection->Logical</tt>
 <br />
 method <tt>is_complex->Logical</tt>
+<br />
+method <tt>is_empty->Logical</tt>
 <br />
 method <tt>is_false->Logical</tt>
 <br />
@@ -4808,6 +4969,8 @@ method <tt>to->String</tt>
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 === class UndefinedValue : NullValue [singleton] ===
+method <tt>is_empty->Logical</tt>
+<br />
 method <tt>is_undefined->Logical</tt>
 <br />
 method <tt>to->String</tt>
@@ -5086,6 +5249,8 @@ method <tt>encode_indexed( id_table_builder:ValueIDTableBuilder )->Value</tt>
 <br />
 method <tt>get( index:Int32 )->Value</tt>
 <br />
+method <tt>is_empty->Logical</tt>
+<br />
 method <tt>is_false->Logical</tt>
 <br />
 method <tt>is_string->Logical</tt>
@@ -5162,6 +5327,8 @@ method <tt>first( query:(Function(Value)->Logical) )->Value</tt>
 method <tt>get( index:Int32 )->Value</tt>
 <br />
 method <tt>get( query:(Function(Value)->Logical) )->Value</tt>
+<br />
+method <tt>is_empty->Logical</tt>
 <br />
 method <tt>is_collection->Logical</tt>
 <br />
@@ -5272,6 +5439,8 @@ method <tt>get( key:String )->Value</tt>
 method <tt>get( query:(Function(Value)->Logical) )->Value</tt>
 <br />
 method <tt>is_collection->Logical</tt>
+<br />
+method <tt>is_empty->Logical</tt>
 <br />
 method <tt>is_table->Logical</tt>
 <br />
