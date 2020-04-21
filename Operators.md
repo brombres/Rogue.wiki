@@ -53,7 +53,9 @@ Operator        | Description
 `is`            | `a is b` is true when references `a` and `b` refer to the same object
 `is not`        | `a is not b` is true when references `a` and `b` do not refer to the same object
 `instanceOf`    | `a instanceOf SomeType` is true if the class of `a` is or inherits from `SomeType`. Note: if `a` is a literal class name then the expression is resolved to `true` or `false` at compile time.
-`not instanceOf` | `a not instanceOf SomeType` is true if `SomeType` is not the class or ancestor class of `a`.  Note: if `a` is a literal class name then the expression is resolved to `true` or `false` at compile time.
+`not instanceOf` | `a not instanceOf SomeType` is true if `SomeType` is not the class or ancestor class of `a`. Note: if `a` is a literal class name then the expression is resolved to `true` or `false` at compile time.
+`isType`        | `a isType X` behaves like `a instanceOf X` except that types must be an exact match.
+`not isType`    | `a not isType X` is equivalent to `not (a isType X)`.
 `and`           | Logical And (same as `&&` in C/Java)
 `or`            | Logical Or (same as `||` in C/Java)
 `xor`           | Logical Exclusive Or
