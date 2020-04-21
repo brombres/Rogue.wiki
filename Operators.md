@@ -21,6 +21,8 @@ Listed in order of precedence.  Note that logical operators are words (`and`, `o
 Operator        | Description
 ----------------|------------
 `(...)`         | Nested expression or post-unary function call invocation - if `a` is a function object then `a(b)` is shorthand for `a.call(b)`
+`isReference(a)` | Returns `true` when the type of expression `a` term is a class or aspect but not a primitive or compound; useful in templates. Note: resolves to `true` or `false` at compile time.
+`isAspect(a)`, `isClass(a)`, `isCompound(a)`, `isPrimitive(a)`, `isString(a)` | Similar to `isReference()`. Note: `isString()` is supplied because String used to exist outside of the object hierarchy.
 `.`             | Property or method access - `obj.property_name` or `obj.method_name(args)`
 `[...]`         | Element access - example: `list[index])` is shorthand for `list.get(index)` or `.set(index,value)`
 `//`            | Literal string identifier element access - `table//key` is shorthand for `table["key"]`
@@ -28,7 +30,6 @@ Operator        | Description
 `=>`            | Expression callback - see **Object Construction Operators** below.
 `as`            | Reinterpretation - `x as String` produces a String reference to object `x` or `null` if `x` is not an instance of a String
 `?`             | Logicalize (postfix unary) - converts preceding term into Logical `true` or `false`
-`isReference`   | Returns `true` when type of preceding term is a class or aspect but not a primitive or compound; useful in templates
 `-`             | Negate (unary)
 `not`           | Logical Not (unary)
 `!`             | Bitwise Complement (bit flip)
@@ -53,8 +54,8 @@ Operator        | Description
 `<>`            | Compare - for `a <> b`, returns `-1/0/1` if `a </==/> b`.
 `is`            | `a is b` is true when references `a` and `b` refer to the same object
 `is not`        | `a is not b` is true when references `a` and `b` do not refer to the same object
-`instanceOf`    | `a instanceOf SomeType` is true if the class of `a` is or inherits from `SomeType`
-`not instanceOf` | `a not instanceOf SomeType` is true if `SomeType` is not the class or ancestor class of `a`
+`instanceOf`    | `a instanceOf SomeType` is true if the class of `a` is or inherits from `SomeType`. Note: if `a` is a literal class name then the expression is resolved to `true` or `false` at compile time.
+`not instanceOf` | `a not instanceOf SomeType` is true if `SomeType` is not the class or ancestor class of `a`.  Note: if `a` is a literal class name then the expression is resolved to `true` or `false` at compile time.
 `and`           | Logical And (same as `&&` in C/Java)
 `or`            | Logical Or (same as `||` in C/Java)
 `xor`           | Logical Exclusive Or
