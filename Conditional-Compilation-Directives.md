@@ -14,7 +14,7 @@
 
 ### `<preprocessor condition>`
 
-    "CompileTargetName"   # e.g. "C++", "iOS"
+    target("CompileTargetName")   # e.g. target("C++"), target("iOS")
     true   # usually from a $define'd value
     false
     <condition> and <condition>
@@ -24,4 +24,4 @@
 ## Description
 Allow conditional compilation of code.  Conditional compilation directives can be used anywhere - inside or outside of classes, methods, and control structures.
 
-Every `--target` option passed to `roguec` becomes available in quoted form.  For example, if `--target=iOS` is passed then `$if "iOS"` will be true.
+Every `--target` option passed to `roguec` becomes available to `target()` in quoted form.  For example, if `--target=iOS` is passed then `$if target("iOS")` will be true.
