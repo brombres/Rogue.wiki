@@ -21,8 +21,6 @@ Listed in order of precedence.  Note that logical operators are words (`and`, `o
 Operator        | Description
 ----------------|------------
 `(...)`         | Nested expression or post-unary function call invocation - if `a` is a function object then `a(b)` is shorthand for `a.call(b)`
-`isReference(a)` | Returns `true` when the type of expression `a` term is a class or aspect but not a primitive or compound; useful in templates. Note: resolves to `true` or `false` at compile time.
-`isAspect(a)`, `isClass(a)`, `isCompound(a)`, `isPrimitive(a)`, `isString(a)` | Similar to `isReference()`. Note: `isString()` is supplied because String used to exist outside of the object hierarchy.
 `.`             | Property or method access - `obj.property_name` or `obj.method_name(args)`
 `[...]`         | Element access - example: `list[index])` is shorthand for `list.get(index)` or `.set(index,value)`
 `//`            | Literal string identifier element access - `table//key` is shorthand for `table["key"]`
@@ -75,3 +73,9 @@ TypeName(args)   | Constructor call - calls the global (AKA static) create metho
 `@[...]`         | Literal ValueList (a dynamically typed JSON-style list) - example: `@[true,43,"Rogue"]`
 `@{...}`         | Literal ValueTable - example: `@{name:"Abe",age:43}`
 `=>`             | Creates an expression callback. `obj=>method_name` produces a callback function that can be used to call the specified method within the context of `obj`; `function(x)=>x+2` defines a generic callback function
+
+## Compile-Time Expressions
+Syntax           | Description
+-----------------|-------------
+`isAspect(a)`, `isClass(a)`, `isCompound(a)`, `isPrimitive(a)`, `isReference(a)`, `isString(a)` | Returns `true` when the compile-time type of expression `a` (not the runtime type or polymorphic true type) is of a certain specified type. Useful in templates. Notes: 1) resolves to `true` or `false` at compile time. 2) `isString()` is vestigial; it is supplied because String used to exist outside of the object hierarchy.
+`ThisType` | Replaced with the current method's type context at compile time. For example, `ThisType()` will create another object of the current type (assuming a default constructor has been defined).
