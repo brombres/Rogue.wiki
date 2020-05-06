@@ -59,6 +59,7 @@ float                    | See [Real32](Primitives)
 [Real32](Primitives)     | A 32-bit real number AKA "float"
 [Real64](Primitives)     | A 64-bit real number AKA "double"
 [References](Objects%20and%20References) | Variables that reference objects are called references
+[[$requireRogue]]        | Specifies minimum required version of Rogue compiler.
 [[select]]               | An inline expression selector similar to C's *decision operator* (c ? a : b)
 [[$sourceFilepath]]      | A preprocessor directive that evaluates to the filepath of the current source file
 [[$sourceLine]]          | A preprocessor directive that evaluates to the current line number of the current source file
