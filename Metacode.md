@@ -29,8 +29,8 @@ Command             | Description
 `source(...)`       | Variant of above.
 `sourceln ...`      | Like a println version of above.
 `compileSource`     | Compiles output of all previous 'source' commands from the current metacode block (does not span blocks). This is also the default at the end of a block if 'injectX' not specified.
-`injectMethod       | Compiles and injects produced source as a new method of the current type. Call at the end of a series of `source` commands which write out `method ...` etc.
-`injectGlobalMethod | Global version of injectMethod.
+`injectMethod`       | Compiles and injects produced source as a new method of the current type. Call at the end of a series of `source` commands which write out `method ...` etc.
+`injectGlobalMethod` | Global version of injectMethod.
 
 - The `<phase>` indicates when the metacode block is run. `<inline>` is the default, which means metacode blocks are run as soon as they are encountered. The table below lists the different phases a metablock can run in.
 - The implicit 'this' context object varies with phase. For example, if the phase is <inline> then 'this' will be the Tokenizer that is tokenizing the source code. The following table shows the value of `this` per phase.
