@@ -33,7 +33,7 @@ Command             | Description
 `injectGlobalMethod` | Global version of injectMethod.
 
 - The `<phase>` indicates when the metacode block is run. `<inline>` is the default, which means metacode blocks are run as soon as they are encountered. The table below lists the different phases a metablock can run in.
-- The implicit 'this' context object varies with phase. For example, if the phase is <inline> then 'this' will be the Tokenizer that is tokenizing the source code. The following table shows the value of `this` per phase.
+- The implicit 'this' context object varies with phase. For example, if the phase is `<inline>` then 'this' will be the Tokenizer that is tokenizing the source code. The following table shows the value of `this` per phase.
 
 Phase                                | this             | Description
 -------------------------------------|------------------|-----------------------------------
