@@ -4,7 +4,7 @@
 This [presentation](https://abepralle.github.io/Presentations/Rogue-Language-Overview-v1.0.pdf) (PDF) gives an overview of the Rogue Language. (February 2017)
 
 ## Hacking Rogue
-[Hacking Rogue](http://tiny.cc/hacking-rogue) (Google Doc) is a book-in-progress about the Rogue language, written by Murphy McCauley. It is an excellent resource for learning Rogue.
+[Hacking Rogue](https://docs.google.com/document/d/1g32VgQ9V8_shiJcxMTz_mzB3sejR0AR7hv4Ftk1Yz_U) (Google Doc) is a book-in-progress about the Rogue language, written by Murphy McCauley. It is an excellent resource for learning Rogue.
 
 ## API
 The [Application Programming Interface](API) is currently a comprehensive but uncommented list of classes and methods in the Rogue Standard Library.
