@@ -66,6 +66,7 @@ float                    | See [Real32](Primitives)
 [String](Strings)        | A [built-in type](Built-In%20Types) for working with text
 [`[task]`](Tasks)        | An attribute that allows a method or routine to be used as a [Task](Tasks).
 [[ThisType]]             | Refers to the current class type and can be used as a return type or constructor.
+[[use]]                  | Facilitates variable and resource management over a given scope.
 [[using]]                | A directive that allows source code to use types and methods under a different module (namespace) without explicitly writing the module name each time
 [Value](Value-System)    | An API for manipulating JSON-style data
 [[which]]                | Analogous to C's `switch`.
