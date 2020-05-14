@@ -9,6 +9,9 @@
       ...
     endBlock
 
+## Description
+1. `block v` is equivalent to `block v = v`, where a new local `v` is created containing the value of an existing local or property also named `v`.
+
 ## Examples
 
 ### Example 1
