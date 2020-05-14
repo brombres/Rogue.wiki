@@ -28,3 +28,6 @@
     @trace x,y     # x:1,y:2
     
 ### Example 3
+    block temp_result = calculation
+      process( temp_result )
+    endBlock
