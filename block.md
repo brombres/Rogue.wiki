@@ -25,8 +25,10 @@
 ### Example 2
     local x=1, y=2
     @trace x,y     # x:1,y:2
-    block x=3, y=4
-      @trace x,y   # x:3,y:4
+    block x, y=4
+      ++x
+      ++y
+      @trace x,y   # x:2,y:5
     endUse
     @trace x,y     # x:1,y:2
     
