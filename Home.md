@@ -24,6 +24,7 @@ Term                     | Description
 -------------------------|------------------------------------------
 [Aspect](Aspects)        | Rogue's version of a Java interface or a Python/Ruby mixin
 boolean                  | See [Logical](Primitives)
+[[block]]                | A scope for local variables and a simple escapable structure.
 [Built-In Type](Built-In%20Types) | A type that is implicitly relied on by Rogue language syntax
 [Byte](Primitives)       | A single unsigned byte primitive
 [case](which)            | Part of the `which` conditional.
