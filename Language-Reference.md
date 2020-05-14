@@ -55,6 +55,9 @@
 ## Statements
 - [[Operators]]
 - Control Structures
+    - Scopes
+      - [[block]]
+      - [[use]]
     - Conditionals
         - [[contingent]]
         - [[select]]
