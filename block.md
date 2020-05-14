@@ -29,7 +29,7 @@
       ++x
       ++y
       @trace x,y   # x:2,y:5
-    endUse
+    endBlock
     @trace x,y     # x:1,y:2
     
 ### Example 3
