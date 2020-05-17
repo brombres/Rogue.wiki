@@ -57,6 +57,7 @@
 - Control Structures
     - Scopes
       - [[block]]
+      - [[temporarily]]
       - [[use]]
     - Conditionals
         - [[contingent]]
