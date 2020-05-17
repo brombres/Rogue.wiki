@@ -66,6 +66,7 @@ float                    | See [Real32](Primitives)
 [[$sourceLine]]          | A preprocessor directive that evaluates to the current line number of the current source file
 [String](Strings)        | A [built-in type](Built-In%20Types) for working with text
 [`[task]`](Tasks)        | An attribute that allows a method or routine to be used as a [Task](Tasks).
+[[temporarily]]          | A control structure that temporarily reassigns any arbitrary value.
 [[ThisType]]             | Refers to the current class type and can be used as a return type or constructor.
 [[use]]                  | Facilitates variable and resource management over a given scope.
 [[using]]                | A directive that allows source code to use types and methods under a different module (namespace) without explicitly writing the module name each time
