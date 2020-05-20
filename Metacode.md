@@ -4,7 +4,7 @@
     statements...
     $endMetacode
   
-    $metacode<phase>
+    $metacode<hook>
     statements...
     $endMetacode
   
@@ -32,10 +32,11 @@ Command             | Description
 `injectMethod`       | Compiles and injects produced source as a new method of the current type. Call at the end of a series of `source` commands which write out `method ...` etc.
 `injectGlobalMethod` | Global version of injectMethod.
 
-- The `<phase>` indicates when the metacode block is run. `<inline>` is the default, which means metacode blocks are run as soon as they are encountered. The table below lists the different phases a metablock can run in.
-- The implicit 'this' context object varies with phase. For example, if the phase is `<inline>` then 'this' will be the Tokenizer that is tokenizing the source code. The following table shows the value of `this` per phase.
+- The `<hook>` indicates when the metacode block is run. `<inline>` is the default, which means metacode blocks are run as soon as they are encountered. The table below lists the different hooks a metablock can be defined with.
+- The `<Type>` hooks are called twice for each type: once with the literal string "Type" and once with the actual name of the type. So when type "ABC" is about to organize its methods, `$metacode<Type.organize_methods>` is called first and then `$metacode<ABC.organize_methods>` is called second.
+- The implicit 'this' context object varies with hook. For example, if the hook is `<inline>` then 'this' will be the Tokenizer that is tokenizing the source code. The following table shows the value of `this` per hook.
 
-Phase                                | this             | Description
+Hook                                 | this             | Description
 -------------------------------------|------------------|-----------------------------------
 `<inline>`                           | Tokenizer        | Meta block is run as soon as it is encountered.
 `<Type.configure>`                   | Type             | Run at beginning of Type configuration.
