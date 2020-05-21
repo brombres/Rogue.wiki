@@ -244,6 +244,109 @@ method <tt>write( value:String )->this</tt>
 <br />
 method <tt>write( buffer:StringBuilder )->this</tt>
 <br />
+=== class ConsoleStyle ===
+global property <tt>RESET            = 0</tt>
+<br />
+global property <tt>BOLD             = 1</tt>
+<br />
+global property <tt>DIM              = 2</tt>
+<br />
+global property <tt>UNDERLINE        = 4</tt>
+<br />
+global property <tt>BLINK            = 5</tt>
+<br />
+global property <tt>INVERSE          = 7</tt>
+<br />
+global property <tt>HIDDEN           = 8</tt>
+<br />
+global property <tt>BOLD_OFF         = 22</tt>
+<br />
+global property <tt>DIM_OFF          = 22</tt>
+<br />
+global property <tt>UNDERLINE_OFF    = 24</tt>
+<br />
+global property <tt>BLINK_OFF        = 25</tt>
+<br />
+global property <tt>INVERSE_OFF      = 27</tt>
+<br />
+global property <tt>HIDDEN_OFF       = 28</tt>
+<br />
+global property <tt>FG_DEFAULT       = 39</tt>
+<br />
+global property <tt>FG_BLACK         = 30</tt>
+<br />
+global property <tt>FG_RED           = 31</tt>
+<br />
+global property <tt>FG_GREEN         = 32</tt>
+<br />
+global property <tt>FG_YELLOW        = 33</tt>
+<br />
+global property <tt>FG_BLUE          = 34</tt>
+<br />
+global property <tt>FG_MAGENTA       = 35</tt>
+<br />
+global property <tt>FG_CYAN          = 36</tt>
+<br />
+global property <tt>FG_LIGHT_GRAY    = 37</tt>
+<br />
+global property <tt>FG_DARK_GRAY     = 90</tt>
+<br />
+global property <tt>FG_LIGHT_RED     = 91</tt>
+<br />
+global property <tt>FG_LIGHT_GREEN   = 92</tt>
+<br />
+global property <tt>FG_LIGHT_YELLOW  = 93</tt>
+<br />
+global property <tt>FG_LIGHT_BLUE    = 94</tt>
+<br />
+global property <tt>FG_LIGHT_MAGENTA = 95</tt>
+<br />
+global property <tt>FG_LIGHT_CYAN    = 96</tt>
+<br />
+global property <tt>FG_WHITE         = 97</tt>
+<br />
+global property <tt>BG_DEFAULT       = 49</tt>
+<br />
+global property <tt>BG_BLACK         = 40</tt>
+<br />
+global property <tt>BG_RED           = 41</tt>
+<br />
+global property <tt>BG_GREEN         = 42</tt>
+<br />
+global property <tt>BG_YELLOW        = 43</tt>
+<br />
+global property <tt>BG_BLUE          = 44</tt>
+<br />
+global property <tt>BG_MAGENTA       = 45</tt>
+<br />
+global property <tt>BG_CYAN          = 46</tt>
+<br />
+global property <tt>BG_LIGHT_GRAY    = 47</tt>
+<br />
+global property <tt>BG_DARK_GRAY     = 100</tt>
+<br />
+global property <tt>BG_LIGHT_RED     = 101</tt>
+<br />
+global property <tt>BG_LIGHT_GREEN   = 102</tt>
+<br />
+global property <tt>BG_LIGHT_YELLOW  = 103</tt>
+<br />
+global property <tt>BG_LIGHT_BLUE    = 104</tt>
+<br />
+global property <tt>BG_LIGHT_MAGENTA = 105</tt>
+<br />
+global property <tt>BG_LIGHT_CYAN    = 106</tt>
+<br />
+global property <tt>BG_WHITE         = 107</tt>
+<br />
+global method <tt>print( code:Int32 )</tt>
+<br />
+global method <tt>print( code:Int32, builder:StringBuilder )</tt>
+<br />
+property <tt>codes = Int32[]</tt>
+<br />
+method <tt>to->String</tt>
+<br />
 == DataIO.rogue ==
 === class DataReader : Reader&lt;&lt;Byte&gt;&gt; ===
 property <tt>source : Reader<<Byte>></tt>
@@ -540,6 +643,8 @@ global method <tt>fix_slashes( filepath:String )->String</tt>
 <br />
 global method <tt>folder( filepath:String )->String</tt>
 <br />
+global method <tt>has_byte_order_mark( filepath:String )->Logical</tt>
+<br />
 global method <tt>is_different_than( filepath:String, other_filepath:String )->Logical</tt>
 <br />
 global method <tt>is_folder( filepath:String )->Logical [essential]</tt>
@@ -547,6 +652,8 @@ global method <tt>is_folder( filepath:String )->Logical [essential]</tt>
 global method <tt>is_hidden( filepath:String )->Logical</tt>
 <br />
 global method <tt>is_newer_than( filepath:String, other_filepath:String )->Logical</tt>
+<br />
+global method <tt>is_valid_utf8( filepath:String )->Logical</tt>
 <br />
 global method <tt>join( segments:String[] )->String</tt>
 <br />
@@ -588,9 +695,9 @@ global method <tt>rewrite( filepath:String, fn1:Function(String)->String, fn2=nu
 <br />
 global method <tt>save( filepath:String, data:Byte[] )->Logical</tt>
 <br />
-global method <tt>save( filepath:String, data:String )->Logical</tt>
+global method <tt>save( filepath:String, data:String, &bom )->Logical</tt>
 <br />
-global method <tt>save( filepath:String, data:StringBuilder )->Logical</tt>
+global method <tt>save( filepath:String, data:StringBuilder, &bom )->Logical</tt>
 <br />
 global method <tt>separator->Character</tt>
 <br />
@@ -642,6 +749,8 @@ method <tt>ensure_ends_with_separator->this</tt>
 <br />
 method <tt>delete->Logical</tt>
 <br />
+method <tt>has_byte_order_mark->Logical</tt>
+<br />
 method <tt>is_different_than( other_filepath:String )->Logical</tt>
 <br />
 method <tt>exists->Logical</tt>
@@ -659,6 +768,8 @@ method <tt>is_folder->Logical</tt>
 method <tt>is_hidden->Logical</tt>
 <br />
 method <tt>is_newer_than( other_filepath:String )->Logical</tt>
+<br />
+method <tt>is_valid_utf8->Logical</tt>
 <br />
 method <tt>listing( filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
@@ -684,9 +795,9 @@ method <tt>rewrite( fn1:Function(String)->String, fn2=null:Function(String)->Str
 <br />
 method <tt>save( data:Byte[] )->Logical</tt>
 <br />
-method <tt>save( data:String )->Logical</tt>
+method <tt>save( data:String, &bom )->Logical</tt>
 <br />
-method <tt>save( data:StringBuilder )->Logical</tt>
+method <tt>save( data:StringBuilder, &bom )->Logical</tt>
 <br />
 method <tt>shell_escaped->String</tt>
 <br />
@@ -1216,7 +1327,7 @@ method <tt>filtered( keep_if:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
 method <tt>find( query:(Function($DataType)->Logical) )->$DataType?</tt>
 <br />
-method <tt>get( index:Int32 )->$DataType [macro]</tt>
+method <tt>get( index:Int32 )->$DataType [essential macro]</tt>
 <br />
 method <tt>get( query:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
@@ -1387,6 +1498,10 @@ global method <tt>create( file:File )->Byte[]</tt>
 method <tt>init( hex:String )</tt>
 <br />
 method <tt>add( hex:String )->this</tt>
+<br />
+method <tt>has_byte_order_mark->Logical</tt>
+<br />
+method <tt>is_valid_utf8->Logical</tt>
 <br />
 method <tt>to_base64->String</tt>
 <br />
@@ -3406,6 +3521,8 @@ method <tt>hash_code->Int32</tt>
 method <tt>insert( ch:Character )->this</tt>
 <br />
 method <tt>insert_spaces( index=0:Int32, spaces=2:Int32 )->this</tt>
+<br />
+method <tt>last->Character</tt>
 <br />
 method <tt>locate( ch:Character )->Int32?</tt>
 <br />
