@@ -715,6 +715,8 @@ global method <tt>timestamp( filepath:String )->Real64</tt>
 <br />
 global method <tt>touch( filepath:String )</tt>
 <br />
+global method <tt>without_trailing_separator( filepath:String )->String</tt>
+<br />
 global method <tt>writer( filepath:String )->FileWriter</tt>
 <br />
 global method <tt>append_writer( filepath:String )->FileWriter</tt>
@@ -811,6 +813,8 @@ method <tt>timestamp->Real64</tt>
 <br />
 method <tt>touch</tt>
 <br />
+method <tt>without_trailing_separator->String</tt>
+<br />
 method <tt>writer->FileWriter</tt>
 <br />
 method <tt>append_writer->FileWriter</tt>
@@ -883,7 +887,7 @@ method <tt>on_cleanup</tt>
 <br />
 method <tt>close->this</tt>
 <br />
-method <tt>fp->IntPtr [macro]</tt>
+method <tt>fp->Int64 [macro]</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
@@ -918,7 +922,7 @@ method <tt>close->this</tt>
 <br />
 method <tt>flush->this</tt>
 <br />
-method <tt>fp->IntPtr [macro]</tt>
+method <tt>fp->Int64 [macro]</tt>
 <br />
 method <tt>open( filepath, append=false:Logical )->Logical</tt>
 <br />
