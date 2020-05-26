@@ -508,9 +508,13 @@ method <tt>month_name->String</tt>
 <br />
 method <tt>operator+( days:Int32 )->Date</tt>
 <br />
+method <tt>operator+( interval:DateInterval )->Date</tt>
+<br />
 method <tt>operator-( days:Int32 )->Date</tt>
 <br />
 method <tt>operator-( other:Date )->Int32</tt>
+<br />
+method <tt>operator-( interval:DateInterval )->Date</tt>
 <br />
 method <tt>operator<( other:Date )->Logical</tt>
 <br />
@@ -519,6 +523,21 @@ method <tt>operator==( other:Date )->Logical</tt>
 method <tt>to->String</tt>
 <br />
 method <tt>to->String( format="yyyy-mm-dd":String, &verbose )</tt>
+<br />
+=== class DateInterval( years:Int32, months:Int32, days:Int32 ) [compound] ===
+global method <tt>days( n:Int32 )->DateInterval</tt>
+<br />
+global method <tt>months( n:Int32 )->DateInterval</tt>
+<br />
+global method <tt>years( n:Int32 )->DateInterval</tt>
+<br />
+method <tt>operator+( date:Date )->Date</tt>
+<br />
+method <tt>operator+( other:DateInterval )->DateInterval</tt>
+<br />
+method <tt>operator-( other:DateInterval )->DateInterval</tt>
+<br />
+method <tt>to->String</tt>
 <br />
 == DateTime.rogue ==
 === class DateTime( date:Date, time:Time ) [compound] ===
@@ -661,11 +680,11 @@ global method <tt>join( part1:String, part2:String )->String</tt>
 <br />
 global method <tt>join( part1:String, part2:String, part3:String, part4=null:String, part5=null:String, part6=null:String )->String</tt>
 <br />
-global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted )->String[]</tt>
+global method <tt>listing( folder:String, filepattern=null:FilePattern?, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted )->String[]</tt>
 <br />
 global method <tt>listing( folder:String, filepattern:String, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
-global method <tt>listing( folder:String, filepattern=FilePattern("*"):FilePattern, options:FileOptions )->String[]</tt>
+global method <tt>listing( folder:String, filepattern=null:FilePattern?, options:FileOptions )->String[]</tt>
 <br />
 global method <tt>listing( folder:String, filepattern:String, options:FileOptions )->String[]</tt>
 <br />
@@ -773,9 +792,9 @@ method <tt>is_newer_than( other_filepath:String )->Logical</tt>
 <br />
 method <tt>is_valid_utf8->Logical</tt>
 <br />
-method <tt>listing( filepattern=FilePattern("*"):FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
+method <tt>listing( filepattern=null:FilePattern, &ignore_hidden, &absolute, &omit_path, &files, &folders )->String[]</tt>
 <br />
-method <tt>listing( filepattern=FilePattern("*"):FilePattern, options:FileOptions )->String[]</tt>
+method <tt>listing( filepattern=null:FilePattern, options:FileOptions )->String[]</tt>
 <br />
 method <tt>load_as_bytes->Byte[]</tt>
 <br />
@@ -1032,7 +1051,7 @@ property <tt>base_folder : String</tt>
 <br />
 property <tt>filepaths   = StringLookupList()</tt>
 <br />
-method <tt>init( base_folder:String )</tt>
+method <tt>init( base_folder:String, &allow_pattern=true )</tt>
 <br />
 method <tt>init( base_folder:String, pattern:FilePattern, &ignore_hidden=true, &include_folders, &unsorted )</tt>
 <br />
@@ -3632,6 +3651,8 @@ global property <tt>executable_filepath    : String</tt>
 global property <tt>environment            : SystemEnvironment</tt>
 <br />
 global method <tt>exit( result_code=0:Int32 )</tt>
+<br />
+global method <tt>find_program( name:String )->String</tt>
 <br />
 global method <tt>home_folder->String</tt>
 <br />
