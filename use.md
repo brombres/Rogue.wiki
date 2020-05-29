@@ -70,3 +70,21 @@ Writing `use v = resource` becomes `local v = resource.on_use()`.
     endUse
     @trace x,y     # x:1,y:2
     
+### Example 3
+    # Using 'use' to create temporary files
+
+    use file = TempFile("test")
+      trace file.filepath
+      local printer = file.print_writer
+      printer.println "Hello World!"
+      printer.close
+    endUse
+
+    class TempFile( base_name:String )
+      METHODS
+        method on_use->File
+          return File( "/tmp/$-$" (base_name,Random.int32->String(&hex)) )
+
+        method on_end_use( file:File )
+          if (file.exists) file.delete
+    endClass
