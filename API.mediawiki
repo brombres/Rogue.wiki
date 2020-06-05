@@ -345,6 +345,10 @@ global method <tt>print( code:Int32, builder:StringBuilder )</tt>
 <br />
 property <tt>codes = Int32[]</tt>
 <br />
+method <tt>clear</tt>
+<br />
+method <tt>print( builder:StringBuilder )</tt>
+<br />
 method <tt>to->String</tt>
 <br />
 == DataIO.rogue ==
@@ -706,6 +710,8 @@ global method <tt>parent( filepath:String, level=1:Int32 )->String</tt>
 <br />
 global method <tt>path( filepath:String )->String</tt>
 <br />
+global method <tt>print_writer( filepath:String )->PrintWriter</tt>
+<br />
 global method <tt>reader( filepath:String )->FileReader</tt>
 <br />
 global method <tt>rewrite( filepath:String, mappings:Table<<String,String>> )</tt>
@@ -805,6 +811,8 @@ method <tt>matches_wildcard_pattern( pattern:String )->Logical</tt>
 method <tt>parent( level=1:Int32 )->String</tt>
 <br />
 method <tt>path->String</tt>
+<br />
+method <tt>print_writer->PrintWriter</tt>
 <br />
 method <tt>reader->FileReader</tt>
 <br />
@@ -2587,7 +2595,7 @@ method <tt>is_finished->Logical</tt>
 <br />
 method <tt>is_running->Logical</tt>
 <br />
-method <tt>finish->this</tt>
+method <tt>finish->ProcessResult</tt>
 <br />
 method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
@@ -2626,7 +2634,7 @@ method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
 method <tt>is_finished->Logical</tt>
 <br />
-method <tt>finish->this</tt>
+method <tt>finish->ProcessResult</tt>
 <br />
 method <tt>update_io( &poll_blocks )->Logical</tt>
 <br />
@@ -2666,7 +2674,7 @@ method <tt>launch( &readable, &writable, &inherit_environment )->Logical</tt>
 <br />
 method <tt>is_finished->Logical</tt>
 <br />
-method <tt>finish->this</tt>
+method <tt>finish->ProcessResult</tt>
 <br />
 method <tt>on_cleanup</tt>
 <br />
@@ -3406,7 +3414,7 @@ method <tt>replacing( look_for:Character, replace_with:String, &ignore_case )->S
 <br />
 method <tt>replacing( look_for:String, replace_with:String, &ignore_case )->String</tt>
 <br />
-method <tt>replacing( begins_with:String, ends_with:String, replace_with:Function(String)->String, &ignore_case )->String</tt>
+method <tt>replacing_pattern( search_pattern:String, replacement_pattern:String )->String</tt>
 <br />
 method <tt>reversed->String</tt>
 <br />
@@ -3423,6 +3431,8 @@ method <tt>split( separator:String, &ignore_case )->String[]</tt>
 method <tt>split->String[]</tt>
 <br />
 method <tt>substring( i1:Int32, n:Int32 )->String</tt>
+<br />
+method <tt>substring( span:Span )->String</tt>
 <br />
 method <tt>times( n:Int32 )->String</tt>
 <br />
