@@ -161,8 +161,6 @@ method <tt>to->$DataType [special]</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>to->ValueTable</tt>
-<br />
 method <tt>type->TypeInfo</tt>
 <br />
 method <tt>unpack( values:Value )</tt>
@@ -1189,10 +1187,6 @@ method <tt>introspector->BoxedIntrospector<<$ValueType>></tt>
 <br />
 method <tt>to->Value</tt>
 <br />
-method <tt>to->ValueTable</tt>
-<br />
-method <tt>to->ValueList</tt>
-<br />
 == JSON.rogue ==
 === class JSON ===
 global method <tt>load( file:File )->Value</tt>
@@ -1408,6 +1402,8 @@ method <tt>operator==( other:$DataType[] )->Logical</tt>
 <br />
 method <tt>operator*( n:Int32 )->$DataType[]</tt>
 <br />
+method <tt>package->Value</tt>
+<br />
 method <tt>permutation( n:Int64, output_list=null:$DataType[] )->$DataType[]</tt>
 <br />
 method <tt>permutation_count->Int64</tt>
@@ -1471,8 +1467,6 @@ method <tt>swap( i1:Int32, i2:Int32 )->this</tt>
 method <tt>to->String</tt>
 <br />
 method <tt>to->Value</tt>
-<br />
-method <tt>to->ValueList</tt>
 <br />
 method <tt>to_array->Array<<$DataType>></tt>
 <br />
@@ -1843,13 +1837,11 @@ method <tt>object_id->Int64</tt>
 <br />
 method <tt>operator==( other:Object )->Logical</tt>
 <br />
+method <tt>package->Value [nonAPI]</tt>
+<br />
 method <tt>to->String [nonAPI]</tt>
 <br />
 method <tt>to->Value [nonAPI]</tt>
-<br />
-method <tt>to->ValueList [nonAPI]</tt>
-<br />
-method <tt>to->ValueTable [nonAPI]</tt>
 <br />
 method <tt>type_info->TypeInfo [nonAPI]</tt>
 <br />
@@ -3000,6 +2992,8 @@ method <tt>is_empty -> Logical</tt>
 <br />
 method <tt>as_array -> $T[]</tt>
 <br />
+method <tt>package->Value</tt>
+<br />
 method <tt>to->$T[]</tt>
 <br />
 method <tt>to -> String</tt>
@@ -3217,6 +3211,8 @@ global method <tt>create( characters:StringBuilder, i1:Int32, count:Int32 )->Str
 global method <tt>create( file:File, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
 global method <tt>create( value:Value )->String</tt>
+<br />
+global method <tt>exists( string:String )->Logical</tt>
 <br />
 global method <tt>operator==( a:String, b:String )->Logical</tt>
 <br />
@@ -3761,6 +3757,8 @@ method <tt>locate( query:(Function($ValueType)->Logical) )->$KeyType[]</tt>
 <br />
 method <tt>operator==( other:Table<<$KeyType,$ValueType>> )->Logical</tt>
 <br />
+method <tt>package->Value</tt>
+<br />
 method <tt>print_to( buffer:StringBuilder )->StringBuilder</tt>
 <br />
 method <tt>random->TableEntry<<$KeyType,$ValueType>></tt>
@@ -3782,8 +3780,6 @@ method <tt>sorted( compare_fn:(Function(TableEntry<<$KeyType,$ValueType>>,TableE
 method <tt>to->String</tt>
 <br />
 method <tt>to->Value</tt>
-<br />
-method <tt>to->ValueTable</tt>
 <br />
 method <tt>unpack( values:Value )</tt>
 <br />
@@ -5015,6 +5011,8 @@ method <tt>operator+( other:String )->Value</tt>
 <br />
 method <tt>operator*( other:String )->Value</tt>
 <br />
+method <tt>package->Value</tt>
+<br />
 method <tt>remove( value:Value )->Value</tt>
 <br />
 method <tt>remove( key:String )->Value</tt>
@@ -5085,10 +5083,6 @@ method <tt>to->Object</tt>
 <br />
 method <tt>to->Value</tt>
 <br />
-method <tt>to->ValueList</tt>
-<br />
-method <tt>to->ValueTable</tt>
-<br />
 method <tt>to->VarArgs</tt>
 <br />
 method <tt>to<<$AsType>>()->$AsType [macro]</tt>
@@ -5126,8 +5120,6 @@ method <tt>is_empty->Logical</tt>
 method <tt>is_undefined->Logical</tt>
 <br />
 method <tt>to->String</tt>
-<br />
-method <tt>to->ValueList</tt>
 <br />
 === class LogicalValue( value:Logical ) : Value ===
 global property <tt>true_value  = LogicalValue( true )</tt>
@@ -5378,13 +5370,13 @@ method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 === class ObjectValue( value:Object ) : Value ===
 method <tt>is_object->Logical</tt>
 <br />
+method <tt>package->Value</tt>
+<br />
 method <tt>to->Logical</tt>
 <br />
 method <tt>to->Object</tt>
 <br />
 method <tt>to->String</tt>
-<br />
-method <tt>to->ValueTable</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
@@ -5520,8 +5512,6 @@ method <tt>to->Logical</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>to->ValueList</tt>
-<br />
 method <tt>to->VarArgs</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
@@ -5626,8 +5616,6 @@ method <tt>to->Logical</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>to->ValueTable</tt>
-<br />
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 <br />
 method <tt>values( list=null:Value )->Value</tt>
@@ -5692,7 +5680,7 @@ method <tt>to_debug_string->String</tt>
 method <tt>to->String</tt>
 <br />
 === class ValueIDLookupTable ===
-property <tt>id_list   = @[]</tt>
+property <tt>id_list : Value</tt>
 <br />
 method <tt>init( info:Value )</tt>
 <br />
