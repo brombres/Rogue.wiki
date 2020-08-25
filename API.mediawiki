@@ -217,6 +217,8 @@ method <tt>read_line( prompt:String )->String</tt>
 <br />
 method <tt>read_line( prompt:StringBuilder )->String</tt>
 <br />
+method <tt>reset_input</tt>
+<br />
 method <tt>reset_input_mode</tt>
 <br />
 method <tt>restore_cursor_position</tt>
