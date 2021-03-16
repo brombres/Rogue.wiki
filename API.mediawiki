@@ -132,9 +132,9 @@ property <tt>bit_buffer   : Int64</tt>
 <br />
 property <tt>buffer_count : Int32</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
-method <tt>write( value:Byte )->this</tt>
+method <tt>write( value:Byte )</tt>
 <br />
 method <tt>write( value:Int32, nbits:Int32 )</tt>
 <br />
@@ -173,17 +173,25 @@ property <tt>error             = ConsoleErrorPrinter()</tt>
 <br />
 property <tt>immediate_mode       = false</tt>
 <br />
-property <tt>is_blocking          = true</tt>
+property <tt>show_cursor          : Logical</tt>
 <br />
-property <tt>decode_bytes         = true</tt>
+property <tt>events = ConsoleEvent[]</tt>
 <br />
-property <tt>input_buffer         = StringBuilder()</tt>
+property <tt>windows_in_quick_edit_mode : Logical</tt>
+<br />
+property <tt>windows_button_state       : Int32</tt>
+<br />
+property <tt>windows_last_press_type    : Int32</tt>
+<br />
+property <tt>decode_utf8  = true</tt>
+<br />
+property <tt>input_buffer = StringBuilder()</tt>
 <br />
 property <tt>next_input_character : Int32?</tt>
 <br />
-property <tt>input_bytes          = Byte[]</tt>
+property <tt>_input_bytes         = Byte[]</tt>
 <br />
-property <tt>native @|#if (ROGUE_CONSOLE_FULL)</tt>
+property <tt>native @|#if !defined(ROGUE_PLATFORM_WINDOWS)</tt>
 <br />
 property <tt>|  termios original_terminal_settings;</tt>
 <br />
@@ -193,23 +201,39 @@ property <tt>|#endif</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>clear</tt>
+method <tt>clear( output=Global:PrintWriter )</tt>
 <br />
-method <tt>clear_to_eol</tt>
+method <tt>clear_to_eol( output=Global:PrintWriter )</tt>
 <br />
-method <tt>fill_input_queue</tt>
+method <tt>_fill_input_buffer( minimum=1:Int32 )->Logical</tt>
 <br />
 method <tt>flush( buffer:StringBuilder )</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
+method <tt>has_another_event->Logical</tt>
+<br />
+method <tt>_fill_event_queue</tt>
+<br />
+method <tt>_fill_event_queue_windows</tt>
+<br />
+method <tt>_fill_event_queue_windows_process_next</tt>
+<br />
+method <tt>_fill_event_queue_unix</tt>
+<br />
+method <tt>_fill_event_queue_unix_process_next</tt>
+<br />
 method <tt>height->Int32</tt>
 <br />
-method <tt>move_cursor( dx:Int32, dy:Int32 )</tt>
+method <tt>move_cursor( dx:Int32, dy:Int32, output=Global:PrintWriter )</tt>
 <br />
 method <tt>peek->Character</tt>
 <br />
+method <tt>peek_event->ConsoleEvent</tt>
+<br />
 method <tt>read->Character</tt>
+<br />
+method <tt>read_event->ConsoleEvent</tt>
 <br />
 method <tt>read_line->String</tt>
 <br />
@@ -219,137 +243,154 @@ method <tt>read_line( prompt:StringBuilder )->String</tt>
 <br />
 method <tt>reset_input</tt>
 <br />
-method <tt>reset_input_mode</tt>
+method <tt>reset_io_mode</tt>
 <br />
-method <tt>restore_cursor_position</tt>
+method <tt>restore_cursor_position( output=Global:PrintWriter )</tt>
 <br />
-method <tt>set_is_blocking( setting:Logical )->this</tt>
+method <tt>save_cursor_position( output=Global:PrintWriter )</tt>
 <br />
-method <tt>save_cursor_position</tt>
+method <tt>set_cursor( x:Int32, y:Int32, output=Global:PrintWriter )</tt>
 <br />
-method <tt>set_cursor( x:Int32, y:Int32 )</tt>
+method <tt>set_enable_mouse_events( setting=true:Logical, output=Global:PrintWriter )</tt>
 <br />
-method <tt>set_immediate_mode( setting:Logical )->this</tt>
+method <tt>set_immediate_mode( setting:Logical )</tt>
+<br />
+method <tt>set_show_cursor( setting=true:Logical, output=Global:PrintWriter )</tt>
 <br />
 method <tt>width->Int32</tt>
 <br />
-method <tt>write( value:String )->this</tt>
+method <tt>write( value:String )</tt>
 <br />
-method <tt>write( buffer:StringBuilder )->this</tt>
+method <tt>write( buffer:StringBuilder )</tt>
 <br />
 === class ConsoleErrorPrinter : BufferedPrintWriter&lt;&lt;output_buffer&gt;&gt; ===
 method <tt>flush( buffer:StringBuilder )</tt>
 <br />
-method <tt>write( value:String )->this</tt>
+method <tt>write( value:String )</tt>
 <br />
-method <tt>write( buffer:StringBuilder )->this</tt>
+method <tt>write( buffer:StringBuilder )</tt>
 <br />
-=== class ConsoleStyle ===
-global property <tt>RESET            = 0</tt>
+=== class ConsoleEvent( type:ConsoleEventType, x:Int32, y:Int32 ) [compound] ===
+method <tt>is_character->Logical</tt>
 <br />
-global property <tt>BOLD             = 1</tt>
+method <tt>is_pointer_press->Logical</tt>
 <br />
-global property <tt>DIM              = 2</tt>
+method <tt>is_pointer_press_left->Logical</tt>
 <br />
-global property <tt>UNDERLINE        = 4</tt>
+method <tt>is_pointer_press_right->Logical</tt>
 <br />
-global property <tt>BLINK            = 5</tt>
+method <tt>is_pointer_release->Logical</tt>
 <br />
-global property <tt>INVERSE          = 7</tt>
+method <tt>is_scroll_up->Logical</tt>
 <br />
-global property <tt>HIDDEN           = 8</tt>
-<br />
-global property <tt>BOLD_OFF         = 22</tt>
-<br />
-global property <tt>DIM_OFF          = 22</tt>
-<br />
-global property <tt>UNDERLINE_OFF    = 24</tt>
-<br />
-global property <tt>BLINK_OFF        = 25</tt>
-<br />
-global property <tt>INVERSE_OFF      = 27</tt>
-<br />
-global property <tt>HIDDEN_OFF       = 28</tt>
-<br />
-global property <tt>FG_DEFAULT       = 39</tt>
-<br />
-global property <tt>FG_BLACK         = 30</tt>
-<br />
-global property <tt>FG_RED           = 31</tt>
-<br />
-global property <tt>FG_GREEN         = 32</tt>
-<br />
-global property <tt>FG_YELLOW        = 33</tt>
-<br />
-global property <tt>FG_BLUE          = 34</tt>
-<br />
-global property <tt>FG_MAGENTA       = 35</tt>
-<br />
-global property <tt>FG_CYAN          = 36</tt>
-<br />
-global property <tt>FG_LIGHT_GRAY    = 37</tt>
-<br />
-global property <tt>FG_DARK_GRAY     = 90</tt>
-<br />
-global property <tt>FG_LIGHT_RED     = 91</tt>
-<br />
-global property <tt>FG_LIGHT_GREEN   = 92</tt>
-<br />
-global property <tt>FG_LIGHT_YELLOW  = 93</tt>
-<br />
-global property <tt>FG_LIGHT_BLUE    = 94</tt>
-<br />
-global property <tt>FG_LIGHT_MAGENTA = 95</tt>
-<br />
-global property <tt>FG_LIGHT_CYAN    = 96</tt>
-<br />
-global property <tt>FG_WHITE         = 97</tt>
-<br />
-global property <tt>BG_DEFAULT       = 49</tt>
-<br />
-global property <tt>BG_BLACK         = 40</tt>
-<br />
-global property <tt>BG_RED           = 41</tt>
-<br />
-global property <tt>BG_GREEN         = 42</tt>
-<br />
-global property <tt>BG_YELLOW        = 43</tt>
-<br />
-global property <tt>BG_BLUE          = 44</tt>
-<br />
-global property <tt>BG_MAGENTA       = 45</tt>
-<br />
-global property <tt>BG_CYAN          = 46</tt>
-<br />
-global property <tt>BG_LIGHT_GRAY    = 47</tt>
-<br />
-global property <tt>BG_DARK_GRAY     = 100</tt>
-<br />
-global property <tt>BG_LIGHT_RED     = 101</tt>
-<br />
-global property <tt>BG_LIGHT_GREEN   = 102</tt>
-<br />
-global property <tt>BG_LIGHT_YELLOW  = 103</tt>
-<br />
-global property <tt>BG_LIGHT_BLUE    = 104</tt>
-<br />
-global property <tt>BG_LIGHT_MAGENTA = 105</tt>
-<br />
-global property <tt>BG_LIGHT_CYAN    = 106</tt>
-<br />
-global property <tt>BG_WHITE         = 107</tt>
-<br />
-global method <tt>print( code:Int32 )</tt>
-<br />
-global method <tt>print( code:Int32, builder:StringBuilder )</tt>
-<br />
-property <tt>codes = Int32[]</tt>
-<br />
-method <tt>clear</tt>
-<br />
-method <tt>print( builder:StringBuilder )</tt>
+method <tt>is_scroll_down->Logical</tt>
 <br />
 method <tt>to->String</tt>
+<br />
+method <tt>unicode->Character</tt>
+<br />
+=== class ConsoleStyle [singleton] ===
+property <tt>RESET            = 0</tt>
+<br />
+property <tt>BOLD             = 1</tt>
+<br />
+property <tt>DIM              = 2</tt>
+<br />
+property <tt>UNDERLINE        = 4</tt>
+<br />
+property <tt>BLINK            = 5</tt>
+<br />
+property <tt>INVERSE          = 7</tt>
+<br />
+property <tt>HIDDEN           = 8</tt>
+<br />
+property <tt>BOLD_OFF         = 22</tt>
+<br />
+property <tt>DIM_OFF          = 22</tt>
+<br />
+property <tt>UNDERLINE_OFF    = 24</tt>
+<br />
+property <tt>BLINK_OFF        = 25</tt>
+<br />
+property <tt>INVERSE_OFF      = 27</tt>
+<br />
+property <tt>HIDDEN_OFF       = 28</tt>
+<br />
+property <tt>FG_DEFAULT       = 39</tt>
+<br />
+property <tt>FG_BLACK         = 30</tt>
+<br />
+property <tt>FG_RED           = 31</tt>
+<br />
+property <tt>FG_GREEN         = 32</tt>
+<br />
+property <tt>FG_YELLOW        = 33</tt>
+<br />
+property <tt>FG_BLUE          = 34</tt>
+<br />
+property <tt>FG_MAGENTA       = 35</tt>
+<br />
+property <tt>FG_CYAN          = 36</tt>
+<br />
+property <tt>FG_LIGHT_GRAY    = 37</tt>
+<br />
+property <tt>FG_DARK_GRAY     = 90</tt>
+<br />
+property <tt>FG_LIGHT_RED     = 91</tt>
+<br />
+property <tt>FG_LIGHT_GREEN   = 92</tt>
+<br />
+property <tt>FG_LIGHT_YELLOW  = 93</tt>
+<br />
+property <tt>FG_LIGHT_BLUE    = 94</tt>
+<br />
+property <tt>FG_LIGHT_MAGENTA = 95</tt>
+<br />
+property <tt>FG_LIGHT_CYAN    = 96</tt>
+<br />
+property <tt>FG_WHITE         = 97</tt>
+<br />
+property <tt>BG_DEFAULT       = 49</tt>
+<br />
+property <tt>BG_BLACK         = 40</tt>
+<br />
+property <tt>BG_RED           = 41</tt>
+<br />
+property <tt>BG_GREEN         = 42</tt>
+<br />
+property <tt>BG_YELLOW        = 43</tt>
+<br />
+property <tt>BG_BLUE          = 44</tt>
+<br />
+property <tt>BG_MAGENTA       = 45</tt>
+<br />
+property <tt>BG_CYAN          = 46</tt>
+<br />
+property <tt>BG_LIGHT_GRAY    = 47</tt>
+<br />
+property <tt>BG_DARK_GRAY     = 100</tt>
+<br />
+property <tt>BG_LIGHT_RED     = 101</tt>
+<br />
+property <tt>BG_LIGHT_GREEN   = 102</tt>
+<br />
+property <tt>BG_LIGHT_YELLOW  = 103</tt>
+<br />
+property <tt>BG_LIGHT_BLUE    = 104</tt>
+<br />
+property <tt>BG_LIGHT_MAGENTA = 105</tt>
+<br />
+property <tt>BG_LIGHT_CYAN    = 106</tt>
+<br />
+property <tt>BG_WHITE         = 107</tt>
+<br />
+method <tt>print( code:Int32, output=Global:PrintWriter )</tt>
+<br />
+method <tt>print( code:Int32, builder:StringBuilder )</tt>
+<br />
+method <tt>flush</tt>
+<br />
+method <tt>string( code:Int32 )->String</tt>
 <br />
 == DataIO.rogue ==
 === class DataReader : Reader&lt;&lt;Byte&gt;&gt; ===
@@ -417,9 +458,9 @@ method <tt>init( file:File )</tt>
 <br />
 method <tt>init( list:Byte[] )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>position->Int32</tt>
 <br />
@@ -431,27 +472,27 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
-method <tt>write( value:Byte )->this</tt>
+method <tt>write( value:Byte )</tt>
 <br />
-method <tt>write_real64( value:Real64 )->this</tt>
+method <tt>write_real64( value:Real64 )</tt>
 <br />
-method <tt>write_real32( value:Real32 )->this</tt>
+method <tt>write_real32( value:Real32 )</tt>
 <br />
-method <tt>write_int64( value:Int64 )->this</tt>
+method <tt>write_int64( value:Int64 )</tt>
 <br />
-method <tt>write_int64x( value:Int64 )->this</tt>
+method <tt>write_int64x( value:Int64 )</tt>
 <br />
-method <tt>write_int32( value:Int32 )->this</tt>
+method <tt>write_int32( value:Int32 )</tt>
 <br />
-method <tt>write_int32x( value:Int32 )->this</tt>
+method <tt>write_int32x( value:Int32 )</tt>
 <br />
-method <tt>write_byte( value:Byte )->this [macro]</tt>
+method <tt>write_byte( value:Byte ) [macro]</tt>
 <br />
 method <tt>write_bytes( data:Byte[], index=0:Int32, count=null:Int32? )</tt>
 <br />
-method <tt>write_logical( value:Logical )->this</tt>
+method <tt>write_logical( value:Logical )</tt>
 <br />
-method <tt>write_string( value:String )->this</tt>
+method <tt>write_string( value:String )</tt>
 <br />
 === class BufferedDataWriter : DataWriter ===
 property <tt>buffer : Byte[]</tt>
@@ -462,7 +503,7 @@ method <tt>init( buffer )</tt>
 <br />
 method <tt>clear->BufferedDataWriter</tt>
 <br />
-method <tt>write( list:Byte[] )->this</tt>
+method <tt>write( list:Byte[] )</tt>
 <br />
 == Date.rogue ==
 === class Date( year:Int32, month:Int32, day:Int32 ) [compound] ===
@@ -559,6 +600,10 @@ method <tt>plus( years=0:Int32, months=0:Int32, weeks=0:Int32, days=0:Int32,</tt
 <br />
 method <tt>minus( years=0:Int32, months=0:Int32, weeks=0:Int32, days=0:Int32,</tt>
 <br />
+method <tt>operator+( interval:TimeInterval )->DateTime</tt>
+<br />
+method <tt>operator-( interval:TimeInterval )->DateTime</tt>
+<br />
 method <tt>operator-( other:DateTime )->TimeInterval</tt>
 <br />
 method <tt>operator<( other:DateTime )->Logical</tt>
@@ -626,6 +671,11 @@ method <tt>init( index:Int32, limit:Int32 )</tt>
 <br />
 === class IOError : Error; ===
 === class SyntaxError : Error; ===
+=== class InvalidFormatError : Error ===
+method <tt>init( name:String, value:String )</tt>
+<br />
+=== class OverflowError : Error; ===
+=== class DivideByZeroError( message="Illegal division by zero." ) : Error; ===
 == File.rogue ==
 === class File ===
 global method <tt>absolute_filepath( filepath:String )->String</tt>
@@ -654,9 +704,13 @@ global method <tt>ends_with_separator( filepath:String )->Logical</tt>
 <br />
 global method <tt>ensure_ends_with_separator( filepath:String )->String</tt>
 <br />
+global method <tt>esc( filepath:String )->String</tt>
+<br />
 global method <tt>exists( filepath:String )->Logical</tt>
 <br />
-global method <tt>expand_filepath( filepath:String )->String</tt>
+global method <tt>expand_filepath( filepath:String )->String [deprecated]</tt>
+<br />
+global method <tt>expand_path( filepath:String )->String</tt>
 <br />
 global method <tt>extension( filepath:String )->String</tt>
 <br />
@@ -698,9 +752,9 @@ global method <tt>load_as_bytes( filepath:String )->Byte[]</tt>
 <br />
 global method <tt>load_as_string( filepath:String, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
-global method <tt>matches_wildcard_pattern( filepath:String, pattern:String )->Logical</tt>
+global method <tt>matches_wildcard_pattern( filepath:String, pattern:String, &ignore_case )->Logical</tt>
 <br />
-global method <tt>_matches_wildcard_pattern( filepath:String, f0:Int32, fcount:Int32, pattern:String, p0:Int32, pcount:Int32 )->Logical</tt>
+global method <tt>_matches_wildcard_pattern( filepath:String, f0:Int32, fcount:Int32, pattern:String, p0:Int32, pcount:Int32,</tt>
 <br />
 global method <tt>options->FileOptions</tt>
 <br />
@@ -713,6 +767,8 @@ global method <tt>path( filepath:String )->String</tt>
 global method <tt>print_writer( filepath:String )->PrintWriter</tt>
 <br />
 global method <tt>reader( filepath:String )->FileReader</tt>
+<br />
+global method <tt>rebuilder( filepath:String )->LineRebuilder</tt>
 <br />
 global method <tt>rewrite( filepath:String, mappings:Table<<String,String>> )</tt>
 <br />
@@ -770,15 +826,13 @@ method <tt>crc32->Int32</tt>
 <br />
 method <tt>create_folder->Logical</tt>
 <br />
+method <tt>delete->Logical</tt>
+<br />
 method <tt>ends_with_separator->Logical</tt>
 <br />
 method <tt>ensure_ends_with_separator->this</tt>
 <br />
-method <tt>delete->Logical</tt>
-<br />
-method <tt>has_byte_order_mark->Logical</tt>
-<br />
-method <tt>is_different_than( other_filepath:String )->Logical</tt>
+method <tt>esc->String</tt>
 <br />
 method <tt>exists->Logical</tt>
 <br />
@@ -789,6 +843,10 @@ method <tt>filename->String</tt>
 method <tt>fix_slashes->String</tt>
 <br />
 method <tt>folder->String</tt>
+<br />
+method <tt>has_byte_order_mark->Logical</tt>
+<br />
+method <tt>is_different_than( other_filepath:String )->Logical</tt>
 <br />
 method <tt>is_folder->Logical</tt>
 <br />
@@ -806,7 +864,7 @@ method <tt>load_as_bytes->Byte[]</tt>
 <br />
 method <tt>load_as_string( encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
 <br />
-method <tt>matches_wildcard_pattern( pattern:String )->Logical</tt>
+method <tt>matches_wildcard_pattern( pattern:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>parent( level=1:Int32 )->String</tt>
 <br />
@@ -815,6 +873,8 @@ method <tt>path->String</tt>
 method <tt>print_writer->PrintWriter</tt>
 <br />
 method <tt>reader->FileReader</tt>
+<br />
+method <tt>rebuilder->LineRebuilder</tt>
 <br />
 method <tt>rename( new_filepath:String )->Logical [macro]</tt>
 <br />
@@ -912,7 +972,7 @@ method <tt>init( _filepath:String )</tt>
 <br />
 method <tt>on_cleanup</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>fp->Int64 [macro]</tt>
 <br />
@@ -945,9 +1005,9 @@ method <tt>init( _filepath:String, append=false:Logical )</tt>
 <br />
 method <tt>on_cleanup</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>fp->Int64 [macro]</tt>
 <br />
@@ -959,13 +1019,13 @@ method <tt>seek( pos:Int32 )->this</tt>
 <br />
 method <tt>seek_end()->this</tt>
 <br />
-method <tt>write( ch:Byte )->this</tt>
+method <tt>write( ch:Byte )</tt>
 <br />
-method <tt>write( bytes:Byte[] )->this</tt>
+method <tt>write( bytes:Byte[] )</tt>
 <br />
-method <tt>write( data:String )->this</tt>
+method <tt>write( data:String )</tt>
 <br />
-method <tt>write( builder:StringBuilder )->this</tt>
+method <tt>write( builder:StringBuilder )</tt>
 <br />
 === class FDReader : Reader&lt;&lt;Byte&gt;&gt; ===
 global method <tt>stderr->FDReader</tt>
@@ -988,7 +1048,7 @@ method <tt>on_cleanup</tt>
 <br />
 method <tt>buffer_more->Logical</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>is_open->Logical</tt>
 <br />
@@ -1013,17 +1073,17 @@ method <tt>init( fd, auto_close=true )</tt>
 <br />
 method <tt>on_cleanup</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
-method <tt>write( ch:Byte )->this</tt>
+method <tt>write( ch:Byte )</tt>
 <br />
-method <tt>write( bytes:Byte[] )->this</tt>
+method <tt>write( bytes:Byte[] )</tt>
 <br />
-method <tt>write( data:String )->this</tt>
+method <tt>write( data:String )</tt>
 <br />
-method <tt>write( builder:StringBuilder )->this</tt>
+method <tt>write( builder:StringBuilder )</tt>
 <br />
 === class FilePattern( pattern:String ) [compound] ===
 method <tt>matches( st:String )->Logical</tt>
@@ -1049,9 +1109,11 @@ property <tt>results           = String[]</tt>
 <br />
 property <tt>callback          : Function(String)</tt>
 <br />
-method <tt>init( folder, pattern, options )</tt>
+method <tt>init( folder, pattern=null, options )</tt>
 <br />
 method <tt>collect( filename:String )</tt>
+<br />
+method <tt>fix( pattern:String )->String</tt>
 <br />
 == Files.rogue ==
 === class Files ===
@@ -1110,6 +1172,8 @@ method <tt>call_exit_functions [essential]</tt>
 method <tt>flush( buffer:StringBuilder )</tt>
 <br />
 method <tt>on_exit( fn:(Function) )</tt>
+<br />
+global method <tt>on_control_c( signum:Int32 ) [essential]</tt>
 <br />
 == Introspection.rogue ==
 === class Introspector ===
@@ -1191,17 +1255,19 @@ method <tt>to->Value</tt>
 <br />
 == JSON.rogue ==
 === class JSON ===
-global method <tt>load( file:File )->Value</tt>
+global method <tt>load( file:File, &suppress_error=true )->Value</tt>
 <br />
-global method <tt>load_list( file:File )->Value</tt>
+global method <tt>load_list( file:File, &suppress_error=true )->Value</tt>
 <br />
-global method <tt>load_table( file:File )->Value</tt>
+global method <tt>load_table( file:File, &suppress_error=true )->Value</tt>
 <br />
-global method <tt>parse( json:String )->Value</tt>
+global method <tt>parse( file:File, &suppress_error=true )->Value</tt>
 <br />
-global method <tt>parse_list( json:String )->ValueList</tt>
+global method <tt>parse( json:String, &suppress_error=true )->Value</tt>
 <br />
-global method <tt>parse_table( json:String )->ValueTable</tt>
+global method <tt>parse_list( json:String, &suppress_error=true )->ValueList</tt>
+<br />
+global method <tt>parse_table( json:String, &suppress_error=true )->ValueTable</tt>
 <br />
 global method <tt>save( value:Value, file:File, &formatted, &omit_commas )->Logical</tt>
 <br />
@@ -1210,6 +1276,8 @@ global method <tt>save( value:Value, file:File, &formatted, &omit_commas )->Logi
 property <tt>reader : Scanner</tt>
 <br />
 method <tt>init( json:String )</tt>
+<br />
+method <tt>init( file:File )</tt>
 <br />
 method <tt>init( reader )</tt>
 <br />
@@ -1241,7 +1309,9 @@ method <tt>read->Character</tt>
 <br />
 method <tt>consume_spaces</tt>
 <br />
-method <tt>consume_spaces_and_eols</tt>
+method <tt>consume_whitespace</tt>
+<br />
+method <tt>consume_whitespace_and_eols</tt>
 <br />
 == LineReader.rogue ==
 === class LineReader : Reader&lt;&lt;String&gt;&gt; ===
@@ -1261,13 +1331,13 @@ method <tt>init( file:File )</tt>
 <br />
 method <tt>init( string:String )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
 method <tt>peek->String</tt>
 <br />
-method <tt>prepare_next->String</tt>
+method <tt>prepare_next->Logical</tt>
 <br />
 method <tt>read->String</tt>
 <br />
@@ -1276,6 +1346,28 @@ method <tt>reset->this</tt>
 method <tt>seek( n:Int32 )->this</tt>
 <br />
 method <tt>to->String[]</tt>
+<br />
+== LineRebuilder.rogue ==
+=== class LineRebuilder : LineReader, BufferedPrintWriter&lt;&lt;builder&gt;&gt; ===
+property <tt>file      : File</tt>
+<br />
+property <tt>auto_save = true</tt>
+<br />
+property <tt>_next     : String</tt>
+<br />
+method <tt>init( file )</tt>
+<br />
+method <tt>init( string:String )</tt>
+<br />
+method <tt>close</tt>
+<br />
+method <tt>flush( buffer:StringBuilder )</tt>
+<br />
+method <tt>has_another->Logical</tt>
+<br />
+method <tt>save</tt>
+<br />
+method <tt>to->String</tt>
 <br />
 == List.rogue ==
 === class GenericList [abstract] ===
@@ -1316,22 +1408,6 @@ method <tt>contains( other:$DataType[] )->Logical</tt>
 <br />
 method <tt>count( query:(Function($DataType)->Logical) )->Int32</tt>
 <br />
-method <tt>ensure_capacity( desired_capacity:Int32 )->this</tt>
-<br />
-method <tt>expand( additional_count:Int32 )->this</tt>
-<br />
-method <tt>expand_to_count( minimum_count:Int32 )->this</tt>
-<br />
-method <tt>expand_to_include( index:Int32 )->this</tt>
-<br />
-method <tt>first->$DataType</tt>
-<br />
-method <tt>first( query:(Function($DataType)->Logical) )->$DataType?</tt>
-<br />
-method <tt>from( i1:Int32 )->ListReader<<$DataType>></tt>
-<br />
-method <tt>from( i1:Int32, i2:Int32 )->ListReader<<$DataType>></tt>
-<br />
 method <tt>dim( n:Int32 )</tt>
 <br />
 method <tt>dim( n:Int32, fn:Function()->$DataType )</tt>
@@ -1348,11 +1424,27 @@ method <tt>discarding( discard_if:(Function($DataType)->Logical) )->$DataType[]<
 <br />
 method <tt>discard_from( index:Int32 )->this</tt>
 <br />
+method <tt>ensure_capacity( desired_capacity:Int32 )->this</tt>
+<br />
+method <tt>expand( additional_count:Int32 )->this</tt>
+<br />
+method <tt>expand_to_count( minimum_count:Int32 )->this</tt>
+<br />
+method <tt>expand_to_include( index:Int32 )->this</tt>
+<br />
 method <tt>filter( keep_if:(Function($DataType)->Logical) )->this</tt>
 <br />
 method <tt>filtered( keep_if:(Function($DataType)->Logical) )->$DataType[]</tt>
 <br />
 method <tt>find( query:(Function($DataType)->Logical) )->$DataType?</tt>
+<br />
+method <tt>first->$DataType</tt>
+<br />
+method <tt>first( query:(Function($DataType)->Logical) )->$DataType?</tt>
+<br />
+method <tt>from( i1:Int32 )->ListIterator<<$DataType>></tt>
+<br />
+method <tt>from( i1:Int32, i2:Int32 )->ListIterator<<$DataType>></tt>
 <br />
 method <tt>get( index:Int32 )->$DataType [essential macro]</tt>
 <br />
@@ -1369,6 +1461,8 @@ method <tt>insert( other:$DataType[], before_index=0:Int32 )->this</tt>
 method <tt>insertion_sort( compare_fn:(Function($DataType,$DataType)->Logical) )->this</tt>
 <br />
 method <tt>is_empty->Logical</tt>
+<br />
+method <tt>iterator->ListIterator<<$DataType>></tt>
 <br />
 method <tt>join( separator="\n":String )->String</tt>
 <br />
@@ -1482,6 +1576,19 @@ method <tt>_set_element( index:Int32, new_value:$DataType ) [essential]</tt>
 <br />
 method <tt>_get_base_address()->IntPtr [essential]</tt>
 <br />
+=== class ListIterator&lt;&lt;$DataType&gt;&gt;( list:($DataType[]), position=0:Int32, limit=-1:Int32 ) [compound] ===
+method <tt>has_another->Logical</tt>
+<br />
+method <tt>peek->$DataType</tt>
+<br />
+method <tt>read->$DataType [mutating]</tt>
+<br />
+method <tt>read_another->$DataType? [mutating]</tt>
+<br />
+method <tt>to->$DataType[]</tt>
+<br />
+method <tt>to_list->$DataType[]</tt>
+<br />
 === class ListReader&lt;&lt;$DataType&gt;&gt; : Reader&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list       : $DataType[]</tt>
 <br />
@@ -1512,13 +1619,13 @@ property <tt>position : Int32</tt>
 <br />
 method <tt>init( list )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>seek( pos:Int32 )->this</tt>
 <br />
 method <tt>seek_end()->this</tt>
 <br />
-method <tt>write( value:$DataType )->this</tt>
+method <tt>write( value:$DataType )</tt>
 <br />
 global method <tt>create( file:File )->Byte[]</tt>
 <br />
@@ -1537,7 +1644,7 @@ method <tt>to_hex_string( &uppercase, &lowercase )->String</tt>
 method <tt>join( separator="\n":String )->String</tt>
 <br />
 === class GenericListRewriter [abstract]; ===
-=== class ListRewriter&lt;&lt;$DataType&gt;&gt; : GenericListRewriter ===
+=== class ListRewriter&lt;&lt;$DataType&gt;&gt; : GenericListRewriter, Writer&lt;&lt;$DataType&gt;&gt; ===
 global property <tt>pool [threadLocal] : GenericListRewriter[]</tt>
 <br />
 property <tt>list        : $DataType[]</tt>
@@ -1556,7 +1663,7 @@ method <tt>has_another->Logical</tt>
 <br />
 method <tt>on_use->this</tt>
 <br />
-method <tt>on_end_use</tt>
+method <tt>on_end_use( err:Exception )->Exception</tt>
 <br />
 method <tt>peek( lookahead=0:Int32 )->$DataType</tt>
 <br />
@@ -1564,7 +1671,7 @@ method <tt>read->$DataType</tt>
 <br />
 method <tt>reset( new_list=null:$DataType[] )->this</tt>
 <br />
-method <tt>write( value:$DataType )->this</tt>
+method <tt>write( value:$DataType )</tt>
 <br />
 == ListLookupTable.rogue ==
 === class ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt; : Table&lt;&lt;$KeyType,$ValueType[]&gt;&gt; ===
@@ -2275,6 +2382,8 @@ method <tt>clamped_high( high:Character )->Character</tt>
 <br />
 method <tt>digit_count->Int32</tt>
 <br />
+method <tt>equals( other:Character, &ignore_case )->Logical</tt>
+<br />
 method <tt>hash_code->Int32</tt>
 <br />
 method <tt>introspector->Introspector</tt>
@@ -2435,13 +2544,9 @@ method <tt>to->Value</tt>
 === class PrintWriter [aspect] ===
 global method <tt>create( writer:Writer<<Byte>> )->PrintWriter</tt>
 <br />
-method <tt>close->this                                         [abstract]</tt>
+method <tt>close         [abstract]</tt>
 <br />
-method <tt>flush->this                                         [abstract]</tt>
-<br />
-method <tt>on_use->this</tt>
-<br />
-method <tt>on_end_use( err:Exception )->Exception</tt>
+method <tt>flush         [abstract]</tt>
 <br />
 method <tt>print( value:Byte )->this                           [abstract]</tt>
 <br />
@@ -2487,12 +2592,16 @@ method <tt>println( value:Object )->this                       [abstract]</tt>
 <br />
 method <tt>println( value:String )->this                       [abstract]</tt>
 <br />
+method <tt>println( text:String, wrap:Logical )</tt>
+<br />
+method <tt>println( text:String, wrap:Int32 )</tt>
+<br />
 === class BufferedPrintWriter&lt;&lt;$buffer&gt;&gt; : PrintWriter [aspect] ===
 property <tt>$buffer = StringBuilder()</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>flush( buffer:StringBuilder ) [abstract]</tt>
 <br />
@@ -2545,7 +2654,7 @@ property <tt>output : Writer<<Byte>></tt>
 <br />
 method <tt>init( output )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>flush( buffer:StringBuilder )</tt>
 <br />
@@ -2567,6 +2676,8 @@ property <tt>exit_code     : Int32</tt>
 <br />
 property <tt>is_blocking   : Logical</tt>
 <br />
+property <tt>result        : ProcessResult</tt>
+<br />
 global method <tt>create( cmd:String, &readable, &writable, &is_blocking, &inherit_environment, &env )->Process</tt>
 <br />
 global method <tt>create( args:String[], &readable, &writable, &is_blocking, &inherit_environment, &env )->Process</tt>
@@ -2577,7 +2688,7 @@ global method <tt>run( args:String[], &inherit_environment, &env, &writable )->P
 <br />
 global method <tt>run( process:Process )->ProcessResult</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>error_bytes->Byte[]</tt>
 <br />
@@ -2639,7 +2750,7 @@ property <tt>fd_reader : FDReader</tt>
 <br />
 method <tt>init( process, fd:Int32 )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
@@ -2687,7 +2798,7 @@ property <tt>|#endif</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>fill_buffer->Logical</tt>
 <br />
@@ -2712,11 +2823,11 @@ property <tt>|#endif</tt>
 <br />
 method <tt>init</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>close_pipe->this</tt>
+method <tt>close_pipe</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>seek( pos:Int32 )->this</tt>
 <br />
@@ -2724,9 +2835,9 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
-method <tt>write( value:Byte )->this</tt>
+method <tt>write( value:Byte )</tt>
 <br />
-method <tt>write( list:Byte[] )->this</tt>
+method <tt>write( list:Byte[] )</tt>
 <br />
 === class ProcessResult ===
 property <tt>exit_code     : Int32</tt>
@@ -2812,7 +2923,7 @@ method <tt>to->String</tt>
 === class Reader&lt;&lt;$DataType&gt;&gt; [aspect] ===
 property <tt>position : Int32</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>has_another->Logical [abstract]</tt>
 <br />
@@ -2891,6 +3002,8 @@ method <tt>consume_id( text:String )->Logical</tt>
 method <tt>consume_eols->Logical</tt>
 <br />
 method <tt>consume_spaces->Logical</tt>
+<br />
+method <tt>consume_whitespace->Logical</tt>
 <br />
 method <tt>convert_crlf_to_newline</tt>
 <br />
@@ -3008,7 +3121,7 @@ global method <tt>create( remote_address:String, port:Int32 )->Socket</tt>
 <br />
 global method <tt>create( socket_id:Int32 )->Socket</tt>
 <br />
-method <tt>close->this [abstract]</tt>
+method <tt>close  [abstract]</tt>
 <br />
 method <tt>remote_ip->String</tt>
 <br />
@@ -3031,7 +3144,7 @@ global method <tt>create( port:Int32 )->ServerSocket</tt>
 <br />
 method <tt>accept_connection->Socket [abstract]</tt>
 <br />
-method <tt>close->this               [abstract]</tt>
+method <tt>close                     [abstract]</tt>
 <br />
 method <tt>is_listening->Logical     [abstract]</tt>
 <br />
@@ -3070,7 +3183,7 @@ method <tt>init( @socket_id )</tt>
 <br />
 method <tt>handle_connection</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>is_closed->Logical</tt>
 <br />
@@ -3105,7 +3218,7 @@ method <tt>init( @port )</tt>
 <br />
 method <tt>accept_connection->BasicSocket</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>is_listening->Logical</tt>
 <br />
@@ -3145,9 +3258,9 @@ property <tt>write_buffer = Byte[]</tt>
 <br />
 method <tt>init( socket )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>reset->this</tt>
 <br />
@@ -3157,9 +3270,9 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
-method <tt>write( value:Byte )->this</tt>
+method <tt>write( value:Byte )</tt>
 <br />
-method <tt>write( list:Byte[] )->this</tt>
+method <tt>write( list:Byte[] )</tt>
 <br />
 == Sort.rogue ==
 === class BubbleSort&lt;&lt;$DataType&gt;&gt; ===
@@ -3300,7 +3413,7 @@ method <tt>contains( substring:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>contains_at( substring:String, at_index:Int32, &ignore_case )->Logical</tt>
 <br />
-method <tt>contains_pattern( pattern:String )->Logical</tt>
+method <tt>contains_pattern( pattern:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>count->Int32</tt>
 <br />
@@ -3316,13 +3429,15 @@ method <tt>ends_with( other:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>equals( other:String, &ignore_case )->Logical</tt>
 <br />
-method <tt>extract_string( format:String )->String</tt>
+method <tt>extract_string( format:String, &ignore_case )->String</tt>
 <br />
-method <tt>extract_strings( format:String )->String[]</tt>
+method <tt>extract_strings( format:String, &ignore_case )->String[]</tt>
 <br />
-method <tt>extract_strings( format:String, result:String[] )->Logical</tt>
+method <tt>extract_strings( format:String, results:String[], &ignore_case )->String[]</tt>
 <br />
-method <tt>_extraction_point( i0:Int32, remaining_count:Int32, format:String, f0:Int32, fcount:Int32, found_match:Logical,</tt>
+method <tt>_extract_strings( i0:Int32, remaining_count:Int32, format:String, f0:Int32, fcount:Int32,</tt>
+<br />
+method <tt>_pattern_match_count( i0:Int32, remaining_count:Int32, format:String, f0:Int32, fcount:Int32,</tt>
 <br />
 method <tt>from( i1:Int32 )->String</tt>
 <br />
@@ -3352,9 +3467,11 @@ method <tt>is_number->Logical</tt>
 <br />
 method <tt>is_real->Logical</tt>
 <br />
+method <tt>iterator->StringIterator</tt>
+<br />
 method <tt>join( substrings:String[] )->String</tt>
 <br />
-method <tt>join( substrings:Reader<<String>> )->String</tt>
+method <tt>join( substrings:ListIterator<<String>> )->String</tt>
 <br />
 method <tt>last->Character</tt>
 <br />
@@ -3372,9 +3489,9 @@ method <tt>locate_last( ch:Character, starting_index=null:Int32?, &ignore_case )
 <br />
 method <tt>locate_last( other:String, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
-method <tt>locate_pattern( pattern:String, i1=0:Int32 )->Span?</tt>
+method <tt>locate_pattern( pattern:String, i1=0:Int32, &ignore_case )->Span?</tt>
 <br />
-method <tt>matches_pattern( pattern:String )->Logical</tt>
+method <tt>matches_pattern( pattern:String, &ignore_case )->Logical</tt>
 <br />
 method <tt>operator+( value:Byte )->String</tt>
 <br />
@@ -3412,7 +3529,7 @@ method <tt>replacing( look_for:Character, replace_with:String, &ignore_case )->S
 <br />
 method <tt>replacing( look_for:String, replace_with:String, &ignore_case )->String</tt>
 <br />
-method <tt>replacing_pattern( search_pattern:String, replacement_pattern:String )->String</tt>
+method <tt>replacing_pattern( search_pattern:String, replacement_pattern:String, parens="()":String )->String</tt>
 <br />
 method <tt>reversed->String</tt>
 <br />
@@ -3428,6 +3545,8 @@ method <tt>split( separator:String, &ignore_case )->String[]</tt>
 <br />
 method <tt>split->String[]</tt>
 <br />
+method <tt>substring( i1:Int32 )->String</tt>
+<br />
 method <tt>substring( i1:Int32, n:Int32 )->String</tt>
 <br />
 method <tt>substring( span:Span )->String</tt>
@@ -3438,9 +3557,9 @@ method <tt>to->Byte[]</tt>
 <br />
 method <tt>to->Character[]</tt>
 <br />
-method <tt>to->Int32</tt>
+method <tt>to->Int32( base=10:Int32 )</tt>
 <br />
-method <tt>to->Int64</tt>
+method <tt>to->Int64( base=10:Int32 )</tt>
 <br />
 method <tt>to->Object</tt>
 <br />
@@ -3473,6 +3592,21 @@ method <tt>word_wrap( width:Int32, allow_break_after=null:String )->String[]</tt
 method <tt>word_wrap( width:Int32, buffer:StringBuilder, allow_break_after=null:String )->StringBuilder</tt>
 <br />
 method <tt>word_wrapped( width:Int32, allow_break_after=null:String )->String</tt>
+<br />
+=== class StringIterator( string:String, position:Int32, count:Int32 ) [compound] ===
+global method <tt>create( string:String )->StringIterator</tt>
+<br />
+method <tt>has_another->Logical</tt>
+<br />
+method <tt>has_another( n:Int32 )->Logical</tt>
+<br />
+method <tt>peek->Character</tt>
+<br />
+method <tt>read->Character [mutating]</tt>
+<br />
+method <tt>read_another->Character? [mutating]</tt>
+<br />
+method <tt>to->String</tt>
 <br />
 === class StringReader : Reader&lt;&lt;Character&gt;&gt; ===
 property <tt>position   : Int32</tt>
@@ -3535,7 +3669,7 @@ method <tt>capacity->Int32</tt>
 <br />
 method <tt>clear->this [essential]</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>consolidated->String</tt>
 <br />
@@ -3543,7 +3677,7 @@ method <tt>contains( ch:Character )->Logical</tt>
 <br />
 method <tt>discard_from( index:Int32 )</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>get( index:Int32 )->Character</tt>
 <br />
@@ -3627,6 +3761,8 @@ method <tt>remove_last->Character</tt>
 <br />
 method <tt>reserve( additional_bytes:Int32 )->this [essential]</tt>
 <br />
+method <tt>reverse</tt>
+<br />
 method <tt>round_off_work_bytes</tt>
 <br />
 method <tt>scan_work_bytes->Real64</tt>
@@ -3639,9 +3775,9 @@ method <tt>to->Real64</tt>
 <br />
 method <tt>to->String</tt>
 <br />
-method <tt>write( byte:Byte )->this</tt>
+method <tt>write( byte:Byte )</tt>
 <br />
-method <tt>write( buffer:StringBuilder )->this</tt>
+method <tt>write( buffer:StringBuilder )</tt>
 <br />
 === class StringBuilderPool ===
 property <tt>available = StringBuilder[]</tt>
@@ -3737,7 +3873,7 @@ method <tt>count( query:(Function(Value)->Logical) )->Int32</tt>
 <br />
 method <tt>discard( query:(Function(TableEntry<<$KeyType,$ValueType>>)->Logical) )</tt>
 <br />
-method <tt>entries( list=null:TableEntry<<$KeyType,$ValueType>>[] )->TableEntry<<$KeyType,$ValueType>>[]</tt>
+method <tt>entries->TableEntriesIterator<<$KeyType,$ValueType>></tt>
 <br />
 method <tt>is_empty->Logical</tt>
 <br />
@@ -3753,7 +3889,7 @@ method <tt>get( key:$KeyType, default_value:$ValueType )->$ValueType</tt>
 <br />
 method <tt>get( query:(Function($ValueType)->Logical) )->$ValueType[]</tt>
 <br />
-method <tt>keys( list=null:$KeyType[] )->$KeyType[]</tt>
+method <tt>keys->TableKeysIterator<<$KeyType,$ValueType>></tt>
 <br />
 method <tt>locate( query:(Function($ValueType)->Logical) )->$KeyType[]</tt>
 <br />
@@ -3771,6 +3907,8 @@ method <tt>remove( query:(Function($ValueType)->Logical) )->$ValueType[]</tt>
 <br />
 method <tt>remove( entry:TableEntry<<$KeyType,$ValueType>> )->TableEntry<<$KeyType,$ValueType>></tt>
 <br />
+method <tt>remove_at( index:Int32 )->$ValueType</tt>
+<br />
 method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
 <br />
 method <tt>set_sort_function( @sort_function )->this</tt>
@@ -3785,13 +3923,7 @@ method <tt>to->Value</tt>
 <br />
 method <tt>unpack( values:Value )</tt>
 <br />
-method <tt>values( list=null:$ValueType[] )->$ValueType[]</tt>
-<br />
-method <tt>reader->TableReader<<$KeyType,$ValueType>></tt>
-<br />
-method <tt>key_reader->TableKeyReader<<$KeyType,$ValueType>></tt>
-<br />
-method <tt>value_reader->TableValueReader<<$KeyType,$ValueType>></tt>
+method <tt>values->TableValuesIterator<<$KeyType,$ValueType>></tt>
 <br />
 method <tt>_adjust_entry_order( entry:TableEntry<<$KeyType,$ValueType>> )</tt>
 <br />
@@ -3822,44 +3954,38 @@ method <tt>_1->$KeyType</tt>
 <br />
 method <tt>_2->$ValueType</tt>
 <br />
-=== class TableReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt; ===
-property <tt>table     : Table<<$KeyType,$ValueType>></tt>
-<br />
-property <tt>cur_entry : TableEntry<<$KeyType,$ValueType>></tt>
-<br />
-method <tt>init (table)</tt>
-<br />
+=== class TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
 <br />
-method <tt>peek->TableEntry<<$KeyType,$ValueType>></tt>
+method <tt>read->TableEntry<<$KeyType,$ValueType>> [mutating]</tt>
 <br />
-method <tt>read->TableEntry<<$KeyType,$ValueType>></tt>
+method <tt>read_another->TableEntry<<$KeyType,$ValueType>>? [mutating]</tt>
 <br />
-=== class TableKeyReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;$KeyType&gt;&gt; ===
-property <tt>table     : Table<<$KeyType,$ValueType>></tt>
+method <tt>to->TableEntry<<$KeyType,$ValueType>>[]</tt>
 <br />
-property <tt>cur_entry : TableEntry<<$KeyType,$ValueType>></tt>
+method <tt>to_list->TableEntry<<$KeyType,$ValueType>>[]</tt>
 <br />
-method <tt>init (table)</tt>
-<br />
+=== class TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
 <br />
-method <tt>peek->$KeyType</tt>
+method <tt>read->$KeyType [mutating]</tt>
 <br />
-method <tt>read->$KeyType</tt>
+method <tt>read_another->$KeyType? [mutating]</tt>
 <br />
-=== class TableValueReader&lt;&lt;$KeyType,$ValueType&gt;&gt; : Reader&lt;&lt;$ValueType&gt;&gt; ===
-property <tt>table     : Table<<$KeyType,$ValueType>></tt>
+method <tt>to->$KeyType[]</tt>
 <br />
-property <tt>cur_entry : TableEntry<<$KeyType,$ValueType>></tt>
+method <tt>to_list->$KeyType[]</tt>
 <br />
-method <tt>init (table)</tt>
-<br />
+=== class TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
 <br />
-method <tt>peek->$ValueType</tt>
+method <tt>read->$ValueType [mutating]</tt>
 <br />
-method <tt>read->$ValueType</tt>
+method <tt>read_another->$ValueType? [mutating]</tt>
+<br />
+method <tt>to->$ValueType[]</tt>
+<br />
+method <tt>to_list->$ValueType[]</tt>
 <br />
 === class StringTable&lt;&lt;$ValueType&gt;&gt; : Table&lt;&lt;String,$ValueType&gt;&gt; ===
 method <tt>contains( key:StringBuilder )->Logical</tt>
@@ -4605,7 +4731,7 @@ method <tt>return_type->TypeInfo</tt>
 <br />
 method <tt>parameter_name( index:Int32 )->String [essential]</tt>
 <br />
-method <tt>parameter_type( index:Int32 )->TypeInfo</tt>
+method <tt>parameter_type( index:Int32 )->TypeInfo [essential]</tt>
 <br />
 method <tt>signature->String</tt>
 <br />
@@ -4701,7 +4827,7 @@ property <tt>next        : Character?</tt>
 <br />
 method <tt>init( byte_reader )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
 method <tt>has_another->Logical</tt>
 <br />
@@ -4720,9 +4846,9 @@ property <tt>byte_writer : Writer<<Byte>></tt>
 <br />
 method <tt>init( byte_writer )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>reset->this</tt>
 <br />
@@ -4732,7 +4858,7 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
-method <tt>write( value:Character )->this</tt>
+method <tt>write( value:Character )</tt>
 <br />
 === class UTF8ByteToCharacterWriter : Writer&lt;&lt;Byte&gt;&gt; ===
 property <tt>character_writer : Writer<<Character>></tt>
@@ -4741,9 +4867,9 @@ property <tt>bytes = Byte[](4)</tt>
 <br />
 method <tt>init( character_writer )</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>reset->this</tt>
 <br />
@@ -4753,7 +4879,7 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
-method <tt>write( value:Byte )->this</tt>
+method <tt>write( value:Byte )</tt>
 <br />
 == UUID.rogue ==
 === class UUID ===
@@ -4814,6 +4940,8 @@ method <tt>add( value:Value )->this</tt>
 method <tt>add( other:Value[] )->this</tt>
 <br />
 method <tt>add_all( other:Value )->this</tt>
+<br />
+method <tt>at( index:Int32 )->Value</tt>
 <br />
 method <tt>clear->this</tt>
 <br />
@@ -4905,7 +5033,7 @@ method <tt>is_table->Logical</tt>
 <br />
 method <tt>is_undefined->Logical</tt>
 <br />
-method <tt>keys->String[]</tt>
+method <tt>keys->TableKeysIterator<<String,Value>></tt>
 <br />
 method <tt>last->Value</tt>
 <br />
@@ -5096,6 +5224,8 @@ method <tt>to_json( &formatted, &omit_commas )->String</tt>
 method <tt>to_json( buffer:StringBuilder, &formatted, &omit_commas )->StringBuilder</tt>
 <br />
 method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
+<br />
+method <tt>to_list<<$DataType>>->$DataType[]</tt>
 <br />
 method <tt>values( list=null:Value )->Value</tt>
 <br />
@@ -5552,7 +5682,11 @@ method <tt>init( data )</tt>
 <br />
 method <tt>cloned->ValueTable</tt>
 <br />
+method <tt>add_all( other:Value )->this</tt>
+<br />
 method <tt>apply( fn:Function(Value)->Value )->Value</tt>
+<br />
+method <tt>at( index:Int32 )->Value</tt>
 <br />
 method <tt>clear->this</tt>
 <br />
@@ -5588,7 +5722,7 @@ method <tt>is_empty->Logical</tt>
 <br />
 method <tt>is_table->Logical</tt>
 <br />
-method <tt>keys->String[]</tt>
+method <tt>keys->TableKeysIterator<<String,Value>></tt>
 <br />
 method <tt>last( query:(Function(Value)->Logical) )->Value</tt>
 <br />
@@ -5736,9 +5870,9 @@ method <tt>on_cleanup</tt>
 === class Writer&lt;&lt;$DataType&gt;&gt; [aspect] ===
 property <tt>position : Int32</tt>
 <br />
-method <tt>close->this</tt>
+method <tt>close</tt>
 <br />
-method <tt>flush->this</tt>
+method <tt>flush</tt>
 <br />
 method <tt>on_use->this</tt>
 <br />
@@ -5754,7 +5888,7 @@ method <tt>seek_end()->this</tt>
 <br />
 method <tt>skip( n:Int32 )->this</tt>
 <br />
-method <tt>write( value:$DataType )->this [abstract]</tt>
+method <tt>write( value:$DataType ) [abstract]</tt>
 <br />
-method <tt>write( list:$DataType[] )->this</tt>
+method <tt>write( list:$DataType[] )</tt>
 <br />
