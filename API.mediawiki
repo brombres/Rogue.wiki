@@ -1579,7 +1579,9 @@ method <tt>_get_base_address()->IntPtr [essential]</tt>
 === class ListIterator&lt;&lt;$DataType&gt;&gt;( list:($DataType[]), position=0:Int32, limit=-1:Int32 ) [compound] ===
 method <tt>has_another->Logical</tt>
 <br />
-method <tt>peek->$DataType</tt>
+method <tt>has_another( n:Int32 )->Logical</tt>
+<br />
+method <tt>peek( lookahead=0:Int32 )->$DataType</tt>
 <br />
 method <tt>read->$DataType [mutating]</tt>
 <br />
@@ -1672,18 +1674,6 @@ method <tt>read->$DataType</tt>
 method <tt>reset( new_list=null:$DataType[] )->this</tt>
 <br />
 method <tt>write( value:$DataType )</tt>
-<br />
-== ListLookupTable.rogue ==
-=== class ListLookupTable&lt;&lt;$KeyType,$ValueType&gt;&gt; : Table&lt;&lt;$KeyType,$ValueType[]&gt;&gt; ===
-method <tt>add( other:ListLookupTable<<$KeyType,$ValueType>> )->ListLookupTable<<$KeyType,$ValueType>></tt>
-<br />
-method <tt>cloned->ListLookupTable<<$KeyType,$ValueType>></tt>
-<br />
-method <tt>contains( key:$KeyType )->Logical</tt>
-<br />
-method <tt>remove( key:$KeyType, value:$ValueType )->$ValueType</tt>
-<br />
-method <tt>set( key:$KeyType, value:$ValueType )->this</tt>
 <br />
 == LookupList.rogue ==
 === class StringLookupList : LookupList&lt;&lt;String&gt;&gt; ===
@@ -2240,7 +2230,7 @@ method <tt>or_larger( other:Int64 )->Int64</tt>
 <br />
 method <tt>or_smaller( other:Int64 )->Int64</tt>
 <br />
-method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:StringBuilder )->StringBuilder</tt>
+method <tt>print_in_power2_base( base:Int32, digits=16:Int32, buffer:PrintWriter )->PrintWriter</tt>
 <br />
 method <tt>progress( a:Int64, b:Int64 )->Real64</tt>
 <br />
@@ -2410,7 +2400,7 @@ method <tt>or_larger( other:Character )->Character</tt>
 <br />
 method <tt>or_smaller( other:Character )->Character</tt>
 <br />
-method <tt>print_escaped_ascii( builder:StringBuilder, additional_characters_to_escape="":String )</tt>
+method <tt>print_escaped_ascii( writer:PrintWriter, additional_characters_to_escape="":String )</tt>
 <br />
 method <tt>required_bit_count->Int32</tt>
 <br />
@@ -2870,9 +2860,11 @@ method <tt>init</tt>
 <br />
 method <tt>init( seed:Int64 )</tt>
 <br />
-method <tt>advance_state()->Int64</tt>
+method <tt>_advance_state()->Int64</tt>
 <br />
 method <tt>reset( state )</tt>
+<br />
+method <tt>chance( p:Real64 )->Logical</tt>
 <br />
 method <tt>gaussian->Real64</tt>
 <br />
@@ -3169,7 +3161,7 @@ property <tt>writer           = BasicSocketWriter( this )</tt>
 <br />
 property <tt>printer          = PrintWriter( writer )</tt>
 <br />
-property <tt>$if (not target("Web"))</tt>
+property <tt>$if (USING_THREADS)</tt>
 <br />
 property <tt>mutex            = Mutex()</tt>
 <br />
@@ -3529,6 +3521,8 @@ method <tt>replacing( look_for:Character, replace_with:String, &ignore_case )->S
 <br />
 method <tt>replacing( look_for:String, replace_with:String, &ignore_case )->String</tt>
 <br />
+method <tt>replacing_at( index:Int32, n:Int32, replace_with:String )->String</tt>
+<br />
 method <tt>replacing_pattern( search_pattern:String, replacement_pattern:String, parens="()":String )->String</tt>
 <br />
 method <tt>reversed->String</tt>
@@ -3670,6 +3664,10 @@ method <tt>capacity->Int32</tt>
 method <tt>clear->this [essential]</tt>
 <br />
 method <tt>close</tt>
+<br />
+method <tt>compare_to( st:String )->Int32</tt>
+<br />
+method <tt>compare_to( other:StringBuilder )->Int32</tt>
 <br />
 method <tt>consolidated->String</tt>
 <br />
@@ -3957,6 +3955,10 @@ method <tt>_2->$ValueType</tt>
 === class TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
 <br />
+method <tt>peek->TableEntry<<$KeyType,$ValueType>></tt>
+<br />
+method <tt>peek( lookahead:Int32 )->TableEntry<<$KeyType,$ValueType>></tt>
+<br />
 method <tt>read->TableEntry<<$KeyType,$ValueType>> [mutating]</tt>
 <br />
 method <tt>read_another->TableEntry<<$KeyType,$ValueType>>? [mutating]</tt>
@@ -3968,6 +3970,10 @@ method <tt>to_list->TableEntry<<$KeyType,$ValueType>>[]</tt>
 === class TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
 <br />
+method <tt>peek->$KeyType</tt>
+<br />
+method <tt>peek( lookahead:Int32 )->$KeyType</tt>
+<br />
 method <tt>read->$KeyType [mutating]</tt>
 <br />
 method <tt>read_another->$KeyType? [mutating]</tt>
@@ -3978,6 +3984,10 @@ method <tt>to_list->$KeyType[]</tt>
 <br />
 === class TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
+<br />
+method <tt>peek->$ValueType</tt>
+<br />
+method <tt>peek( lookahead:Int32 )->$ValueType</tt>
 <br />
 method <tt>read->$ValueType [mutating]</tt>
 <br />
@@ -5503,6 +5513,8 @@ method <tt>to_json( buffer:StringBuilder, flags=0:Int32 )->StringBuilder</tt>
 method <tt>is_object->Logical</tt>
 <br />
 method <tt>package->Value</tt>
+<br />
+method <tt>operator==( other:Value )->Logical</tt>
 <br />
 method <tt>to->Logical</tt>
 <br />
