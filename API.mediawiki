@@ -119,6 +119,8 @@ method <tt>has_another->Logical</tt>
 <br />
 method <tt>has_another( nbits:Int32 )->Logical</tt>
 <br />
+method <tt>peek->Byte</tt>
+<br />
 method <tt>peek( nbits:Int32 )->Int32</tt>
 <br />
 method <tt>read->Byte</tt>
@@ -676,6 +678,28 @@ method <tt>init( name:String, value:String )</tt>
 <br />
 === class OverflowError : Error; ===
 === class DivideByZeroError( message="Illegal division by zero." ) : Error; ===
+== ExtendedASCIIReader.rogue ==
+=== class ExtendedASCIIReader : Reader&lt;&lt;Character&gt;&gt; ===
+property <tt>byte_reader : Reader<<Byte>></tt>
+<br />
+property <tt>next        : Character?</tt>
+<br />
+method <tt>init( byte_reader )</tt>
+<br />
+method <tt>close</tt>
+<br />
+method <tt>has_another->Logical</tt>
+<br />
+method <tt>peek->Character</tt>
+<br />
+method <tt>read->Character</tt>
+<br />
+method <tt>reset->this</tt>
+<br />
+method <tt>seek( pos:Int32 )->this</tt>
+<br />
+method <tt>skip( n:Int32 )->this</tt>
+<br />
 == File.rogue ==
 === class File ===
 global method <tt>absolute_filepath( filepath:String )->String</tt>
@@ -788,13 +812,15 @@ global method <tt>shell_escaped( filepath:String )->String</tt>
 <br />
 global method <tt>size( filepath:String )->Int64</tt>
 <br />
-global method <tt>sync_from( source_folder:String, dest_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
+global method <tt>sync_from( source_folder:String, dest_folder:String, &verbose, &keep_unused, &dry_run, &missing_only )->Int32</tt>
 <br />
-global method <tt>sync_from( source_files:Files, dest_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
+global method <tt>sync_from( source_files:Files, dest_folder:String, &verbose, &keep_unused, &dry_run, &missing_only )->Int32</tt>
 <br />
 global method <tt>timestamp( filepath:String )->Real64</tt>
 <br />
 global method <tt>touch( filepath:String )</tt>
+<br />
+global method <tt>with_destination( filepath:String, destination_filepath:String )->String</tt>
 <br />
 global method <tt>without_trailing_separator( filepath:String )->String</tt>
 <br />
@@ -892,13 +918,15 @@ method <tt>shell_escaped->String</tt>
 <br />
 method <tt>size->Int64</tt>
 <br />
-method <tt>sync_from( source_folder:String, &verbose, &keep_unused, &dry_run )->Int32</tt>
+method <tt>sync_from( source_folder:String, &verbose, &keep_unused, &dry_run, &missing_only )->Int32</tt>
 <br />
-method <tt>sync_from( source_files:Files, &verbose, &keep_unused, &dry_run )->Int32</tt>
+method <tt>sync_from( source_files:Files, &verbose, &keep_unused, &dry_run, &missing_only )->Int32</tt>
 <br />
 method <tt>timestamp->Real64</tt>
 <br />
 method <tt>touch</tt>
+<br />
+method <tt>with_destination( destination_filepath:String )->String</tt>
 <br />
 method <tt>without_trailing_separator->String</tt>
 <br />
@@ -1325,9 +1353,9 @@ property <tt>prev   : Character</tt>
 <br />
 method <tt>init( source )</tt>
 <br />
-method <tt>init( reader:Reader<<Byte>> )</tt>
+method <tt>init( reader:Reader<<Byte>>, encoding=StringEncoding.UTF8:StringEncoding )</tt>
 <br />
-method <tt>init( file:File )</tt>
+method <tt>init( file:File, encoding=StringEncoding.UTF8:StringEncoding )</tt>
 <br />
 method <tt>init( string:String )</tt>
 <br />
@@ -1928,6 +1956,8 @@ method <tt>init_object</tt>
 <br />
 method <tt>init</tt>
 <br />
+method <tt>description->String [nonAPI]</tt>
+<br />
 method <tt>hash_code->Int32</tt>
 <br />
 method <tt>introspector->Introspector [nonAPI]</tt>
@@ -2138,6 +2168,8 @@ method <tt>format( decimal_digits=null:Int32? )->String</tt>
 method <tt>format( fmt:String )->String</tt>
 <br />
 method <tt>fractional_part->Real32</tt>
+<br />
+method <tt>hash_code->Int32</tt>
 <br />
 method <tt>integer_bits->Int32</tt>
 <br />
@@ -3481,6 +3513,14 @@ method <tt>locate_last( ch:Character, starting_index=null:Int32?, &ignore_case )
 <br />
 method <tt>locate_last( other:String, starting_index=null:Int32?, &ignore_case )->Int32?</tt>
 <br />
+method <tt>locate_nth( ch:Character, n:Int32, optional_i1=null:Int32?, &ignore_case )->Int32?</tt>
+<br />
+method <tt>locate_nth( other:String, n:Int32, optional_i1=null:Int32?, &ignore_case )->Int32?</tt>
+<br />
+method <tt>locate_nth_last( ch:Character, n:Int32, optional_i1=null:Int32?, &ignore_case )->Int32?</tt>
+<br />
+method <tt>locate_nth_last( other:String, n:Int32, optional_i1=null:Int32?, &ignore_case )->Int32?</tt>
+<br />
 method <tt>locate_pattern( pattern:String, i1=0:Int32, &ignore_case )->Span?</tt>
 <br />
 method <tt>matches_pattern( pattern:String, &ignore_case )->Logical</tt>
@@ -3566,6 +3606,8 @@ method <tt>to->Value</tt>
 method <tt>to_lowercase->String</tt>
 <br />
 method <tt>to_escaped_ascii( additional_characters_to_escape="":String )->String</tt>
+<br />
+method <tt>to_plain_ascii->String</tt>
 <br />
 method <tt>to_uppercase->String</tt>
 <br />
