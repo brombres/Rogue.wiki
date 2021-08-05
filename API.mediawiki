@@ -774,7 +774,7 @@ global method <tt>_listing( folder:String, collector:Function(String) )</tt>
 <br />
 global method <tt>load_as_bytes( filepath:String )->Byte[]</tt>
 <br />
-global method <tt>load_as_string( filepath:String, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
+global method <tt>load_as_string( filepath:String, encoding=StringEncoding.AUTODETECT:StringEncoding )->String</tt>
 <br />
 global method <tt>matches_wildcard_pattern( filepath:String, pattern:String, &ignore_case )->Logical</tt>
 <br />
@@ -888,7 +888,7 @@ method <tt>listing( filepattern=null:FilePattern, options:FileOptions )->String[
 <br />
 method <tt>load_as_bytes->Byte[]</tt>
 <br />
-method <tt>load_as_string( encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
+method <tt>load_as_string( encoding=StringEncoding.AUTODETECT:StringEncoding )->String</tt>
 <br />
 method <tt>matches_wildcard_pattern( pattern:String, &ignore_case )->Logical</tt>
 <br />
@@ -1353,9 +1353,9 @@ property <tt>prev   : Character</tt>
 <br />
 method <tt>init( source )</tt>
 <br />
-method <tt>init( reader:Reader<<Byte>>, encoding=StringEncoding.UTF8:StringEncoding )</tt>
+method <tt>init( reader:Reader<<Byte>>, encoding=StringEncoding.AUTODETECT:StringEncoding )</tt>
 <br />
-method <tt>init( file:File, encoding=StringEncoding.UTF8:StringEncoding )</tt>
+method <tt>init( file:File, encoding=StringEncoding.AUTODETECT:StringEncoding )</tt>
 <br />
 method <tt>init( string:String )</tt>
 <br />
@@ -1615,9 +1615,9 @@ method <tt>read->$DataType [mutating]</tt>
 <br />
 method <tt>read_another->$DataType? [mutating]</tt>
 <br />
-method <tt>to->$DataType[]</tt>
+method <tt>to->$DataType[]( result=null:$DataType[] )</tt>
 <br />
-method <tt>to_list->$DataType[]</tt>
+method <tt>to_list( result=null:$DataType[] )->$DataType[]</tt>
 <br />
 === class ListReader&lt;&lt;$DataType&gt;&gt; : Reader&lt;&lt;$DataType&gt;&gt; ===
 property <tt>list       : $DataType[]</tt>
@@ -1979,6 +1979,8 @@ method <tt>unpack( values:Value ) [nonAPI]</tt>
 == Optional.rogue ==
 === class Optional&lt;&lt;$DataType&gt;&gt;( value:$DataType, exists=true:Logical ) [compound] ===
 global method <tt>create->$DataType?</tt>
+<br />
+method <tt>required_value->$DataType</tt>
 <br />
 method <tt>to->String</tt>
 <br />
@@ -3029,8 +3031,6 @@ method <tt>consume_spaces->Logical</tt>
 <br />
 method <tt>consume_whitespace->Logical</tt>
 <br />
-method <tt>convert_crlf_to_newline</tt>
-<br />
 method <tt>has_another->Logical</tt>
 <br />
 method <tt>has_another( n:Int32 )->Logical</tt>
@@ -3337,9 +3337,9 @@ method <tt>to->String</tt>
 == routine compare_versions_extract_part( v:String, part:Int32 )-&gt;Int32 ==
 == String.rogue ==
 === class String ===
-global method <tt>create( bytes:Byte[], encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
+global method <tt>create( bytes:Byte[], encoding=StringEncoding.AUTODETECT:StringEncoding )->String</tt>
 <br />
-global method <tt>create( bytes:Byte[], i1:Int32, count:Int32, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
+global method <tt>create( bytes:Byte[], i1:Int32, count:Int32 )->String</tt>
 <br />
 global method <tt>create( characters:Character[] )->String</tt>
 <br />
@@ -3347,7 +3347,7 @@ global method <tt>create( characters:StringBuilder )->String</tt>
 <br />
 global method <tt>create( characters:StringBuilder, i1:Int32, count:Int32 )->String</tt>
 <br />
-global method <tt>create( file:File, encoding=StringEncoding.UTF8:StringEncoding )->String</tt>
+global method <tt>create( file:File, encoding=StringEncoding.AUTODETECT:StringEncoding )->String</tt>
 <br />
 global method <tt>create( value:Value )->String</tt>
 <br />
@@ -3622,6 +3622,14 @@ method <tt>up_to_first( st:String, &ignore_case )->String</tt>
 method <tt>up_to_last( ch:Character, &ignore_case )->String</tt>
 <br />
 method <tt>up_to_last( st:String, &ignore_case )->String</tt>
+<br />
+method <tt>with_trailing( ch:Character )->String</tt>
+<br />
+method <tt>with_trailing( text:String )->String</tt>
+<br />
+method <tt>without_trailing( ch:Character )->String</tt>
+<br />
+method <tt>without_trailing( text:String )->String</tt>
 <br />
 method <tt>word_wrap( width:Int32, allow_break_after=null:String )->String[]</tt>
 <br />
@@ -4005,9 +4013,9 @@ method <tt>read->TableEntry<<$KeyType,$ValueType>> [mutating]</tt>
 <br />
 method <tt>read_another->TableEntry<<$KeyType,$ValueType>>? [mutating]</tt>
 <br />
-method <tt>to->TableEntry<<$KeyType,$ValueType>>[]</tt>
+method <tt>to->TableEntry<<$KeyType,$ValueType>>[]( result=null:TableEntry<<$KeyType,$ValueType>>[] )</tt>
 <br />
-method <tt>to_list->TableEntry<<$KeyType,$ValueType>>[]</tt>
+method <tt>to_list( result=null:TableEntry<<$KeyType,$ValueType>>[] )->TableEntry<<$KeyType,$ValueType>>[]</tt>
 <br />
 === class TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
@@ -4020,9 +4028,9 @@ method <tt>read->$KeyType [mutating]</tt>
 <br />
 method <tt>read_another->$KeyType? [mutating]</tt>
 <br />
-method <tt>to->$KeyType[]</tt>
+method <tt>to->$KeyType[]( result=null:$KeyType[] )</tt>
 <br />
-method <tt>to_list->$KeyType[]</tt>
+method <tt>to_list( result=null:$KeyType[] )->$KeyType[]</tt>
 <br />
 === class TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;( cur:TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt; ) [compound] ===
 method <tt>has_another->Logical</tt>
@@ -4035,9 +4043,9 @@ method <tt>read->$ValueType [mutating]</tt>
 <br />
 method <tt>read_another->$ValueType? [mutating]</tt>
 <br />
-method <tt>to->$ValueType[]</tt>
+method <tt>to->$ValueType[]( result=null:$ValueType[] )</tt>
 <br />
-method <tt>to_list->$ValueType[]</tt>
+method <tt>to_list( result=null:$ValueType[] )->$ValueType[]</tt>
 <br />
 === class StringTable&lt;&lt;$ValueType&gt;&gt; : Table&lt;&lt;String,$ValueType&gt;&gt; ===
 method <tt>contains( key:StringBuilder )->Logical</tt>
