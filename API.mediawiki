@@ -3842,6 +3842,8 @@ global property <tt>executable_filepath    : String</tt>
 <br />
 global property <tt>environment            : SystemEnvironment</tt>
 <br />
+global method <tt>executable_filepath->String</tt>
+<br />
 global method <tt>exit( result_code=0:Int32 )</tt>
 <br />
 global method <tt>find_program( name:String )->String</tt>
