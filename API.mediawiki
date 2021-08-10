@@ -702,6 +702,8 @@ method <tt>skip( n:Int32 )->this</tt>
 <br />
 == File.rogue ==
 === class File ===
+global method <tt>abs( filepath:String )->String [macro]</tt>
+<br />
 global method <tt>absolute_filepath( filepath:String )->String</tt>
 <br />
 global method <tt>before_wildcard_pattern( filepath:String )->String</tt>
@@ -832,6 +834,8 @@ property <tt>filepath : String</tt>
 <br />
 method <tt>init( filepath:String )</tt>
 <br />
+method <tt>abs->String [macro]</tt>
+<br />
 method <tt>absolute_filepath->String</tt>
 <br />
 method <tt>before_wildcard_pattern->String</tt>
@@ -862,6 +866,8 @@ method <tt>esc->String</tt>
 <br />
 method <tt>exists->Logical</tt>
 <br />
+method <tt>expand_path->String</tt>
+<br />
 method <tt>extension->String</tt>
 <br />
 method <tt>filename->String</tt>
@@ -891,6 +897,8 @@ method <tt>load_as_bytes->Byte[]</tt>
 method <tt>load_as_string( encoding=StringEncoding.AUTODETECT:StringEncoding )->String</tt>
 <br />
 method <tt>matches_wildcard_pattern( pattern:String, &ignore_case )->Logical</tt>
+<br />
+method <tt>operator/( path_segment:String )->File</tt>
 <br />
 method <tt>parent( level=1:Int32 )->String</tt>
 <br />
@@ -3380,6 +3388,8 @@ global method <tt>operator+( st:String, value:String )->String</tt>
 global method <tt>operator*( st:String, value:Int32 )->String</tt>
 <br />
 global method <tt>operator*( count:Int32, string:String )->String</tt>
+<br />
+global method <tt>operator/( prefix:String, suffix:String )->String</tt>
 <br />
 method <tt>cloned->String</tt>
 <br />
