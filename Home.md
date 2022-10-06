@@ -86,6 +86,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [native](Native-Code#Native-Properties)| Specifies a native property belonging to a class.
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
 [nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
+[[nativeType]] | Defines a datatype that can be used to pass native values of an arbitrary C type between Rogue and C.
 [necessary](contingent) | Conditional control change for the enclosing `contingent`.
 [new\<\<expression\>\>(args)](new) | Templated operator that uses the type of the template expression to create a new object.
 [[nextIteration]] | Proceeds to the next iteration of the current loop, skipping any remaining statements in the current iteration. Analogous to `continue` in C-family languages.
