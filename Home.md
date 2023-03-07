@@ -74,7 +74,7 @@ Link | Description
 [[local]] | Declares local variables.
 [$localDefine](Defines-and-Macros#Defines) | A define that is scope-limited to the remainder of the current file.
 [$localMacro](Defines-and-Macros#Macros) | A macro that is scope-limited to the remainder of the current file.
-localize | `localize x` is shorthand for `local x = x`. It's a more elegant way to cache a local copy of a property or method call.
+localize | `localize x` is shorthand for `local x = x`. It's a more elegant way to cache a local copy of a property or method call. Syntax: `localize var1 [, var2, ...]`
 [Logical](Primitives#Logical) | `true` or `false` (boolean).
 [loop/loop(n)/endLoop](loop)  | Simple loop structure for infinite loops and fixed count loops.
 [$lowercase(...)]($lowercase) | Meta-command that concatenates and converts one or more tokens into a literal lowercase string token.
