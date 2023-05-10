@@ -69,6 +69,7 @@ Marker         | nativeC Replacement | Description
 $this          | THIS                | Object self-reference.
 $property_name | THIS->property_name | Native property name.
 $local_name    | local_name_3        | Native local name.
+$TemplateParam | Template Arg        | Inserts a template parameter. For instance, if template `ABC<<$Type>>` is instanced with `ABC<<int>>`, then a method writing `native "$Type value;"` generates `native "int value;"`.
 $\<\<var_name\>\>  | RogueTypeName       | Evaluates to the C type name of the specified variable
 $\<\<TypeName\>\>  | RogueTypeName       | Evaluates to the C type name of the specified Rogue type
 
