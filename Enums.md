@@ -40,7 +40,7 @@
       ALPHA, BETA, GAMMA
     endEnum
 
-    local flags = Flags.ALPHA | Flags.GAMMA
+    local flags = Flags[ALPHA,GAMMA] # equivalent to: Flags.ALPHA | Flags.GAMMA
     trace flags.is_alpha  # true
     trace flags.is_beta   # false
     flags.is_alpha = false
