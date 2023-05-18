@@ -98,7 +98,7 @@ Operator | Description
 
 Operator | Description
 ---------|-------------------------
-`[...]`  | Indexed Access (AKA Element Access; `list[i] = x`). An *indexed get* `obj[i]` resolves to `obj.get(i)`. An *indexed set* `obj[i] = x` resolves to `obj.set(i,x)`.
+`[...]`  | Indexed Access (AKA Element Access; `list[i] = x`). An *indexed get* `obj[i]` resolves to `obj.get(i)`. An *indexed set* `obj[i] = x` resolves to `obj.set(i,x)`.<p>`list[i,j]` resolves to `list.get(i,j)` and `list[i,j] = k` resolves to `list.set(i,j,k)`.<p>When used with an `enum` that has the `[bitflags]` attribute, `EnumType[A,B]` is equivalent to `EnumType.A \| EnumType.B`, etcetera.
 
 # Logical Operators
 
