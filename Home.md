@@ -61,6 +61,7 @@ assert            | In `--debug mode`, `assert <expression>` throws an `Assertio
 [if/elseIf/else/endIf](if) | Standard conditional control structure.
 [if-local](if#If-Local)    | Similar to Swift's `if-let`.
 [[$include]]   | Includes the specified file as part of the project.
+[$includeFolder]($include#$includeFolder) | Recursively includes `.rogue` source files in a specified folder.
 [instanceOf](Operators#Type-Evaluation-Operators) | Type evaluation operator.
 \[insert\]    | [[Aspects]] and [[Augments]] can mark methods as `[insert]`, which merges them with any existing method in the target class.
 [$isCompound\<\<Type\>\>](Operators#Type-Evaluation-Operators) | Type evaluation operator.
