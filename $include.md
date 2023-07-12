@@ -1,7 +1,7 @@
 # Syntax
 
-    $include <Filepath> [folder optional]
-    $includeFolder <Path> [optional]
+    $include <Filepath> [api folder optional]
+    $includeFolder <Path> [api optional]
 
 Syntax                           | Description
 ---------------------------------|---------------------------------
@@ -12,6 +12,7 @@ Syntax                           | Description
 `$include Path [folder]`         | Recursively includes all `.rogue` files in the specified folder.
 `$includeFolder Path`            | Alternate syntax for `$include Path [folder]`.
 `$include Filepath [optional]`   | No error generated if filepath does not exist.
+`$include Filepath [api]`        | All elements of included file are designated `[api]`, preventing unused classes and methods from being culled during compilation and making them available to introspection.
 
 # Description
 - Immediately parses the specified source file.
