@@ -85,9 +85,10 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [module](Modules#module)      | Sets the module (namespace) that any following program elements will belong to.
 [mutating](Methods#Attributes) | Allows a compound method to alter properties of `this` compound.
 [NATIVE](Native-Code#NATIVE)  | Begins a native code [class](Classes#NATIVE) section.
-[native](Native-Code#Native-Properties)| Specifies a native property belonging to a class.
+[native "..."](Native-Code#Native-Properties) | Specifies a native property belonging to a class.
+[native(...)](Native-Code#Inline-Native) | An inline native expression.
 [nativeHeader](Native-Code#nativeHeader) | Arbitrary code written to the generated `.h` file.
-[nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file.
+[nativeCode](Native-Code#nativeCode)     | Arbitrary code written to the generated `.c` file (or `.cpp` etc.).
 [[nativeType]] | Defines a datatype that can be used to pass native values of an arbitrary C type between Rogue and C.
 [necessary](contingent) | Conditional control change for the enclosing `contingent`.
 [new\<\<expression\>\>(args)](new) | Templated operator that uses the type of the template expression to create a new object.
