@@ -56,6 +56,12 @@ If native code files are specified with relative paths, the path should be relat
     local result = 2 * native( "cos($rads)" )->Real64
       # Inlines a native expression
 
+    which (value)
+      case native("EnumType::Alpha")->LiteralInt32
+        # 'LiteralInt32' is a special case that designates the native code as resolving
+        # to a literal Int32, thereby allowing the 'which' to generate a more efficient
+        # 'switch' rather than a general 'if/elseIf' block.
+
 ## Description
 
 *Inline native* commands can be used to create native properties, statements, and expressions. In this way Rogue code can easily interoperate with C code.
