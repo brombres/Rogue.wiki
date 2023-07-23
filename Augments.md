@@ -2,7 +2,7 @@
 
     class XYZ<<$DataType>> ...
 
-    augment XYZ
+    augment XYZ [: BaseClassOrAspect, Aspect2, ...]
       # Modifies every template instance (XYZ<<Int32>>, XYZ<<String>>, etc.)
       PROPERTIES
         # Additional properties
