@@ -54,3 +54,43 @@ Enums are fast and efficient enumerated types. Underneath the hood they are impl
 Attribute    | Description
 -------------|---------------
 \[bitflags\] | Define category values as powers of two - `1, 2, 4, 8, ...` instead of `0, 1, 2, 3, ...`. A *bitflags* enum also defines bitwise operators `&`, `\|`, and `!` as well as access methods `is_x` for each category `X`.
+
+# Properties
+
+Property | Type    | Description
+---------|---------|-------------
+`value`  | `Int32` | The ordinal used to represent one of the enumerated categories.
+
+# Constructors
+
+Constructor        | Return Type   | Description
+-------------------|---------------|-------------
+*EnumType*(Int32)  | *EnumType*    | Creates an enumerated value from its ordinal.
+*EnumType*(String) | *EnumType*    | Creates an enumerated value from its String name.
+
+# Global Methods
+
+Method                       | Return Type   | Description
+-----------------------------|---------------|-------------
+categories()                 | *EnumType*[]  | Returns a list of every category defined in the enum.
+
+# Methods
+
+Method                       | Return Type   | Description
+-----------------------------|---------------|-------------
+name()                       | String        | Returns the name of the category.
+operator?()                  | Logical       | Returns true if the category's ordinal value is non-zero (`if (enum_value?) ...`).
+operator==(other:*EnumType*) | Logical       | Returns true if this enum's category matches the other (`if (enum_value == Category.ALPHA`).
+to-&gt;Int32                 | Int32         | Returns the category ordinal value.
+to-&gt;String                | String        | Returns the category name.
+
+# [bitflags] Methods
+
+Method                       | Return Type   | Description
+-----------------------------|---------------|-------------
+is\_*category*()             | Logical       | Replicated for each bitflag category. E.g. an "Attributes" `[bitflags]` enum with categories `BLOCKER` and `PUSHABLE` will have methods `is_blocker()` and `is_pushable()`.
+set\_is\_*category*(Logical) | nil           | Sets the desired category flag on an enum-type value. E.g. `set_is_blocker()`, `set_is_pushable()`.
+operator!()                  | *EnumType*    | Returns an enum containing the bitwise complement of the original ordinal value.
+operator&(other:*EnumType*)  | *EnumType*    | Returns the Bitwise-AND of two enums (`if ((attributes & layer_mask)?) ...`).
+operator\|(other:*EnumType*)  | *EnumType*    | Returns the Bitwise-OR of two enums.
+
