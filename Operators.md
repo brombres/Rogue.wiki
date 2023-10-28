@@ -134,8 +134,8 @@ Operator | Description
 
 Operator     | Description
 -------------|-------------------------
-`instanceOf` | `a instanceOf T` returns true if object or type `a` is type `T` or is a direct or indirect subclass of type `T`.
-`isType`     | `a isType T` returns true if object or type `a` is exactly type `T`. This is useful for evaluating template parameters and defined constants for code branching purposes.
+`instanceOf`<br>`not instanceOf` | `a instanceOf T` returns true if object or type `a` is type `T` or is a direct or indirect subclass of type `T`. `a not instanceOf T` is the logical inverse.
+`isType`<br>`not isType`     | `a isType T` returns true if object or type `a` is exactly type `T`. This is useful for evaluating template parameters and defined constants for code branching purposes. `a not isType T` is the logical inverse.
 `$isCompound`  | `$isCompound<<Type>>` evaluates to `true` if `Type` is a compound type. Note that enums count as compound types.
 `$isEnum`      | `$isEnum<<Type>>` evaluates to `true` if `Type` is an enum type.
 `$isPrimitive` | `$isPrimitive<<Type>>` evaluates to `true` if `Type` is a primitive type.
