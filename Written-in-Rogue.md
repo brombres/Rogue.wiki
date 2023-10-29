@@ -13,7 +13,7 @@ Name / Repo | Morlock Package Name | Description
 [Rogo](https://github.com/brombres/Rogo)         | brombres/rogo        | An imperative build system and build assistant. Note: automatically installed with Morlock.
 [SplitInput](https://github.com/brombres/SplitInput) | brombres/splitinput | Splits stdin or file input into separate lines using an arbitrary pattern as a split point.
 [SrcFix](https://github.com/brombres/SrcFix) | brombres/srcfix | Search and replace blocks of text across multiple files while preserving indentation.
-[VemeGen](https://github.com/brombres/VemeGen)   | brombres/vemegen     | Video meme maker - adds subtitles to videos using a scripting system (macOS only). Comes with "Hitler Reacts" template. Example: [Hitler Reacts: Outlast TV Show]()
+[VemeGen](https://github.com/brombres/VemeGen)   | brombres/vemegen     | Video meme maker - adds subtitles to videos using a scripting system (macOS only). Comes with "Hitler Reacts" template. Example: [Hitler Reacts: Outlast TV Show](https://youtu.be/MCWa5kp00Fg)
 [Vimage](https://github.com/brombres/Vimage)     | brombres/vimage      | An image viewer and editor with a Vim-like user interface.
 [WindowsMediaLibs](https://github.com/brombres/WindowsMediaLibs)        | brombres/windowsmedialibs | Precompiled versions of JPEG, PNG, and ZLIB media libraries for Windows with an accompanying `windowsmedialibs` program that prints out header and library linking information.
 [WordleBuddy](https://github.com/brombres/WordleBuddy) | brombres/wordlebuddy | Wordle solver.
