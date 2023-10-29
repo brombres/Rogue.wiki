@@ -20,7 +20,7 @@ Link | Description
 `instanceOf` `isType` `$isCompound` `$isPrimitive` `$isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
 `@[...]` | Creates a Value list using the same internal syntax as a JSON array.
-`@{...}` | Creates a Value table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Abe",last:"Pralle"}, id:1 }`).
+`@{...}` | Creates a Value table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Brom",last:"Bresenham"}, id:1 }`).
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
 [`<<TypeName>>`](Introspection#Literal-TypeInfo) | Returns the `TypeInfo` metaclass of the specified type name. Part of Rogue's [[Introspection]] (AKA Reflection) system.
@@ -54,7 +54,7 @@ assert            | In `--debug mode`, `assert <expression>` throws an `Assertio
 [[forEach]]    | A control structure to iterate over all the values in a collection or a numerical range.
 [Function](Functions) | Defines a function type.
 [function](Functions) | Defines a function.
-[Functors](Methods) | Convenience syntax that allows objects to be used like functions. If a class defines a `method call(...)`, then writing `obj(...)` translates into `obj.call(...)`. 
+[Functors](Methods) | Convenience syntax that allows objects to be used like functions. If a class defines a `method call(...)`, then writing `obj(...)` translates into `obj.call(...)`.
 [GLOBAL METHODS](Methods#GLOBAL-METHODS) | Begins a [class](Classes#Global-Methods) section that defines global methods (AKA static methods).
 [GLOBAL PROPERTIES](Classes#GLOBAL-PROPERTIES) | Begins a class section that defines global properties (AKA static properties).
 [$id(...)]($id) | Meta-command that concatenates and converts one or more tokens into an "identifier" token.

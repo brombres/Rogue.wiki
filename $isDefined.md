@@ -3,7 +3,7 @@
     $isDefined(ID)
 
 # Description
-Evaluates to `true` if the specified ID has been defined with [`$define`](https://github.com/AbePralle/R2/wiki/Defines-and-Macros#Defines) or [`$localDefine`](https://github.com/AbePralle/R2/wiki/Defines-and-Macros#Defines), or `false` if not.
+Evaluates to `true` if the specified ID has been defined with [`$define`](https://github.com/brombres/Rogue/wiki/Defines-and-Macros#Defines) or [`$localDefine`](https://github.com/brombres/Rogue/wiki/Defines-and-Macros#Defines), or `false` if not.
 
 # Example
 

@@ -78,10 +78,10 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
           return fn(first,last)
     endClass
 
-    local name = Name("Abe", "Pralle")
+    local name = Name("Brom", "Bresenham")
 
     println name
-    # Abe Pralle
+    # Brom Bresenham
 
     println name->String( (f,l)=>"$, $"(l,f) )
-    # Pralle, Abe
+    # Bresenham, Brom

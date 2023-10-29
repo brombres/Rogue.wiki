@@ -9,11 +9,11 @@
           return "$ $"(first,last)
     endClass
 
-    local name = Name( "Abe", "Pralle" )
-    println name          # Abe Pralle
-    println name->String  # Abe Pralle (crashes if 'name' is null)
-    println "" + name     # Abe Pralle (or "null" if 'name' is null)
-    println %name         # Name(Abe,Pralle) (or "null")
+    local name = Name( "Brom", "Bresenham" )
+    println name          # Brom Bresenham
+    println name->String  # Brom Bresenham (crashes if 'name' is null)
+    println "" + name     # Brom Bresenham (or "null" if 'name' is null)
+    println %name         # Name(Brom,Bresenham) (or "null")
 
 # Description
 
