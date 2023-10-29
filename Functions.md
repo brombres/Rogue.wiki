@@ -29,11 +29,16 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
     # Single-line generic function (must be used as an arg)
     (param1,param2) => single; line; commands
 
-    # Specialized function with value capture.
+    # Specialized function with explicit value capture.
     function(...)->ReturnType with (a,b=x,c=3,THIS=this) ...
 
-    # Generic function with value capture.
-    (params...) with (values) => ...
+    # Generic function with explicit value capture.
+    local x = 3
+    (params...) with (x) => println(x)
+
+    # Generic function with implicit value capture.
+    local x = 3
+    (params...) => println(x)
 
     # Implicit Single Arg Function (turns expression into a generic function)
     $.name == "Alpha"
