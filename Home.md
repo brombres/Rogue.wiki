@@ -1,6 +1,6 @@
-# Syntax
+# [Syntax](Syntax)
 
-Here is an indexed list of [Rogue syntax](Syntax).
+An indexed list of Rogue syntax.
 
 # Examples
 
