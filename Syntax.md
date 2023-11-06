@@ -21,6 +21,7 @@ Link | Description
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
 `@[...]` | Creates a Value list using the same internal syntax as a JSON array.
 `@{...}` | Creates a Value table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Brom",last:"Bresenham"}, id:1 }`).
+`&flag_param`, `&named_param=<value>`     | This is the method argument and parameter syntax used for [Named Arguments](Named-Arguments).
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
 [`<<TypeName>>`](Introspection#Literal-TypeInfo) | Returns the `TypeInfo` metaclass of the specified type name. Part of Rogue's [[Introspection]] (AKA Reflection) system.
