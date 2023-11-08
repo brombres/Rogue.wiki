@@ -5,7 +5,7 @@
     $exists<<object.method(args)>>
 
 # Description
-Templated meta-command the evaluates to `true` or `false` depending on whether the enclosed *access commmand* is valid. Valid access commands are `TypeName`, `Constructor(...)`, and `object.access(...)`.
+Templated meta-command that evaluates to `true` or `false` depending on whether the enclosed *access commmand* is valid. Valid access commands are `TypeName`, `Constructor(...)`, and `object.access(...)`.
 
 This can be paired with a standard `if` or `elseIf` to perform conditional compilation, as `if` bodies are discarded without being resolved if the condition evaluates to `false`. Particularly useful with templated definitions.
 
