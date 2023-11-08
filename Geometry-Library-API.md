@@ -1,0 +1,1492 @@
+<a name="Geometry"><h1>Geometry</h1></a>
+
+## Anchor.rogue
+<a name="class-Anchor-OBcompoundCB"><h3>class Anchor [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
+<tr>
+<td>operator*( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+anchor * size -&gt; delta (or the anchor position within the area (0,0,size))Anchor.TOP_LEFT     * Display.size -&gt; IntXY(0,0)Anchor.BOTTOM_RIGHT * Display.size -&gt; Display.size</td></tr>
+<tr>
+<td>operator*( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+size * anchor -&gt; delta (or the anchor position within the area (0,0,size))Display.size * Anchor.TOP_LEFT     -&gt; IntXY(0,0)Display.size * Anchor.BOTTOM_RIGHT -&gt; Display.size</td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Anchor&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Box.rogue
+<a name="class-Box-OBcompoundCB"><h3>class Box [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( corners:<a href="Geometry-Library-API#class-Corners-compound">Corners</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( existing:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Copy constructor. Boxes are immutable so this just returns the samebox, but provided to ensure that Box(B) == B.</td></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, width:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( width:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, width:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>from_corners( top_left:<a href="Geometry-Library-API#class-XY-compound">XY</a>, bottom_right:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bottom()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>bottom_left()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>bottom_right()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>center()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>height()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>left()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>right()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::IntBox>>()</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Box&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::Quad>>()</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>top()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>top_left()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>top_right()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>width()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>x()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>x1()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>x2()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>y()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>y1()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>y2()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>at( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>at( proportional_position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>at( u:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, v:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>at_random( [gen=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>bottommost( height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>cell( grid_index:<a href="Geometry-Library-API#class-XY-compound">XY</a>, grid_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Example:<br>&nbsp;&nbsp;at( XY(i,j), XY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
+<tr>
+<td>clamped( enclosing:<a href="Geometry-Library-API#class-Box-compound">Box</a>, &shrink_to_fit )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Clamps this box to the enclosing box</td></tr>
+<tr>
+<td>contains( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>contains( pos:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>cropped( delta:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>cropped( left:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, top:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, right:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, bottom:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>expanded( delta:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>expanded( left:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, top:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, right:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, bottom:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>intersection( rhs:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="#class-OptionalDataType-compound">Box?</a></td><td>
+Returns the intersection of this box with another box.</td></tr>
+<tr>
+<td>intersects( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>leftmost( width:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator&( rhs:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator+( offset:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator-( offset:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator|( rhs:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Returns the union of this box with another box.</td></tr>
+<tr>
+<td>positioned_within( enclosing:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>relative_to( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Returns box of this.size that is positioned relative to its original positionas an origin.<br><br>For example, if XY(640,480) is the center of the screen, then:- Box(640,480,100,100) places the top-left corner of the box on (640,480)- Box(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480)- Box(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480)</td></tr>
+<tr>
+<td>rightmost( width:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>subset( subset_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>subset_x( new_width:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>subset_y( new_height:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>topmost( height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>with_height( new_height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>with_position( new_position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>with_size( new_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>with_width( new_width:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+</table>
+
+
+## Circle.rogue
+<a name="class-Circle-OBcompoundCB"><h3>class Circle [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, radius:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>radius</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Circle&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>contains( point:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( other:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
+<td>operator+( delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
+<td>operator-( delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Corners.rogue
+<a name="class-Corners-OBcompoundCB"><h3>class Corners [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Corners-compound">Corners</a></td><td></td></tr>
+<tr>
+<td>create( top_left:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, bottom_right:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-Corners-compound">Corners</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bottom_right</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>top_left</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::Box>>()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Corners&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Corners-compound">Corners</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Ellipse.rogue
+<a name="class-Ellipse-OBcompoundCB"><h3>class Ellipse [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-Ellipse-compound">Ellipse</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Ellipse&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Ellipse-compound">Ellipse</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## IntBox.rogue
+<a name="class-IntBox-OBcompoundCB"><h3>class IntBox [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( corners:<a href="Geometry-Library-API#class-Corners-compound">Corners</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>create( existing:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
+Copy constructor. Boxes are immutable so this just returns the samebox, but provided to ensure that IntBox(B) == B.</td></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>create( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>create( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>create( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>from_corners( top_left:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, bottom_right:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bottom()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>bottom_left()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>bottom_right()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>center()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>height()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>left()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>right()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::Box>>()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;IntBox&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::Quad>>()</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>top()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>top_left()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>top_right()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>width()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x1()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x2()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y1()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y2()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>at( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>at( proportional_position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>at( u:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, v:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>at_random( [gen=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>bottommost( height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>cell( grid_index:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, grid_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
+Example:<br>&nbsp;&nbsp;at( IntXY(i,j), IntXY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
+<tr>
+<td>clamped( enclosing:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, &shrink_to_fit )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
+Clamps this box to the enclosing box</td></tr>
+<tr>
+<td>contains( other:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>contains( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>cropped( delta:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>cropped( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, top:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bottom:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>expanded( delta:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>expanded( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, top:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bottom:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>intersection( rhs:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td>
+Returns the intersection of this box with another box.</td></tr>
+<tr>
+<td>intersects( other:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>leftmost( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator&( rhs:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator+( offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator-( offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator|( rhs:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
+Returns the union of this box with another box.</td></tr>
+<tr>
+<td>positioned_within( enclosing:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>relative_to( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
+Returns box of this.size that is positioned relative to its original positionas an origin.<br><br>For example, if IntXY(640,480) is the center of the screen, then:- IntBox(640,480,100,100) places the top-left corner of the box on (640,480)- IntBox(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480)- IntBox(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480)</td></tr>
+<tr>
+<td>rightmost( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>subset( subset_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>subset_x( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>subset_y( new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>topmost( height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>with_height( new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>with_position( new_position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>with_size( new_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<tr>
+<td>with_width( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+</table>
+
+
+## IntXY.rogue
+<a name="class-IntXY-OBcompoundCB"><h3>class IntXY [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>create( r:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>create( r:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>create( real_xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator+( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator+( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator-( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator-( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator^( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator^( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>x</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>abs()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>degrees()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>is_zero()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>magnitude()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>magnitude2()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>max()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>min()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>normal()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+Returns the normal of this vector.</td></tr>
+<tr>
+<td>normalized()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator-()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>product()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>radians()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
+<td>sign()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;IntXY&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::XY>>()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>xv()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>yv()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>yx()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>clamped( low:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, high:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>clamped_high( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>clamped_low( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>cross( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>distance_to( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>dot( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>max( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+Returns an IntXY containing the max X and the max Y of 'this' and 'other'.</td></tr>
+<tr>
+<td>min( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+Returns an IntXY containing the min X and the min Y of 'this' and 'other'.</td></tr>
+<tr>
+<td>operator<>( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>or_larger( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+Returns the largest X and the largest Y between this value and the other value.</td></tr>
+<tr>
+<td>or_smaller( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+Returns the smaller X and the smaller Y between this value and the other value.</td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+</table>
+
+
+## Line.rogue
+<a name="class-Line-OBcompoundCB"><h3>class Line [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>create( ax:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, ay:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bx:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, by:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>b</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>direction()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>normal()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>reversed()</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Line&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>at( p:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>operator+( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>operator-( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Line-compound">Line</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-LineOAOA$DataTypeCACA-OBcompoundCB"><h3>class Line<<$DataType>> [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:$DataType, b:$DataType )</td><td><a href="Geometry-Library-API#class-LineDataType-compound">Line&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>b</td><td>$DataType</td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Line&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-LineDataType-compound">Line&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## LineGenerator.rogue
+<a name="class-LineGenerator-OBcompoundCB"><h3>class LineGenerator [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-LineGenerator-compound">LineGenerator</a></td><td></td></tr>
+<tr>
+<td>create( line:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Geometry-Library-API#class-LineGenerator-compound">LineGenerator</a></td><td></td></tr>
+<tr>
+<td>create( x1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, x2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, step_x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, x_error:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, step_y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y_error:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, error:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_horizontal:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, has_another:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Geometry-Library-API#class-LineGenerator-compound">LineGenerator</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>error</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>has_another</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_horizontal</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>step_x</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>step_y</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x1</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x2</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>x_error</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y1</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y2</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>y_error</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>advance()</td><td></td><td></td></tr>
+<tr>
+<td>advance_x()</td><td></td><td></td></tr>
+<tr>
+<td>advance_y()</td><td></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>height()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>is_finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>read()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>steps_remaining()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::IntXY>>()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;LineGenerator&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>width()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-LineGenerator-compound">LineGenerator</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Quad.rogue
+<a name="class-Quad-OBcompoundCB"><h3>class Quad [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create()</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>create( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a>, c:<a href="Geometry-Library-API#class-XY-compound">XY</a>, d:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>create( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>b</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>c</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>d</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bounds()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>centroid()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::Box>>()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quad&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>contains( point:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( box:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( circle:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( line:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns true if this Quad quad and `line` intersect.</td></tr>
+<tr>
+<td>intersects( other:<a href="Geometry-Library-API#class-Quad-compound">Quad</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( triangle:<a href="Geometry-Library-API#class-Triangle-compound">Triangle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>operator+( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>operator-( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Quad-compound">Quad</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+</table>
+
+
+<a name="class-QuadOAOA$DataTypeCACA-OBcompoundCB"><h3>class Quad<<$DataType>> [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:$DataType, b:$DataType, c:$DataType, d:$DataType )</td><td><a href="Geometry-Library-API#class-QuadDataType-compound">Quad&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>b</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>c</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>d</td><td>$DataType</td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quad&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-QuadDataType-compound">Quad&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Triangle.rogue
+<a name="class-Triangle-OBcompoundCB"><h3>class Triangle [compound]</h3></a>
+
+
+[a,b,c] should be defined in clockwise order to ensure visibility
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a>, c:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>b</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>c</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>centroid()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Triangle&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>contains( point:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpawn.com/texts/pointinpoly/default.html<br></td></tr>
+<tr>
+<td>intersects( box:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( circle:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( line:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( other:<a href="Geometry-Library-API#class-Triangle-compound">Triangle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>intersects( quad:<a href="Geometry-Library-API#class-Quad-compound">Quad</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>operator*( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>operator+( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>operator-( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>operator/( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-Triangle-compound">Triangle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-Triangle-compound">Triangle</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TriangleOAOA$DataTypeCACA-OBcompoundCB"><h3>class Triangle<<$DataType>> [compound]</h3></a>
+
+
+[a,b,c] should be defined in clockwise order to ensure visibility
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:$DataType, b:$DataType, c:$DataType )</td><td><a href="Geometry-Library-API#class-TriangleDataType-compound">Triangle&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>b</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>c</td><td>$DataType</td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Triangle&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-TriangleDataType-compound">Triangle&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## XY.rogue
+<a name="class-XY-OBcompoundCB"><h3>class XY [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( n:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>create( r:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>create( r:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator%( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator*( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator+( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator-( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator/( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator^( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator^( a:<a href="Geometry-Library-API#class-XY-compound">XY</a>, b:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>x</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>y</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>abs()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>ceiling()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>degrees()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>floor()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>is_zero()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>magnitude()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>magnitude2()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>max()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>min()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>normal()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Returns the normal of this vector.</td></tr>
+<tr>
+<td>normalized()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator-()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>product()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>radians()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
+<td>sign()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;XY&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>xv()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>yv()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>yx()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>clamped( low:<a href="Geometry-Library-API#class-XY-compound">XY</a>, high:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>clamped_high( limit:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>clamped_low( limit:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>cross( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>distance_to( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>dot( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>max( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Returns an XY containing the max X and the max Y of 'this' and 'other'.</td></tr>
+<tr>
+<td>min( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Returns an XY containing the min X and the min Y of 'this' and 'other'.</td></tr>
+<tr>
+<td>operator<>( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>or_larger( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Returns the largest X and the largest Y between this value and the other value.</td></tr>
+<tr>
+<td>or_smaller( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Returns the smaller X and the smaller Y between this value and the other value.</td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+## XYZ.rogue
+<a name="class-DegreesXYZ-OBcompoundCB"><h3>class DegreesXYZ [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( value:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;DegreesXYZ&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::RadiansXYZ>>()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::XYZ>>()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-RadiansXYZ-OBcompoundCB"><h3>class RadiansXYZ [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( value:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::DegreesXYZ>>()</td><td><a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RadiansXYZ&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::XYZ>>()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-XYZ-OBcompoundCB"><h3>class XYZ [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [z=0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>x</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>y</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>z</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>magnitude()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>magnitude_squared()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>normalized()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator-()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::IntXY>>()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;XYZ&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::XY>>()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>cross( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>dot( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>operator%( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator%( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator*( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator*( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator+( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator+( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator-( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator-( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator/( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator/( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator<>( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator^( other:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator^( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+</table>
+
+
+## XYZW.rogue
+<a name="class-XYZW-OBcompoundCB"><h3>class XYZW [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create()</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<tr>
+<td>create( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, y:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [w=1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<tr>
+<td>create( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a>, z:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, w:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<tr>
+<td>create( xyz:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<tr>
+<td>create( xyz:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, w:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>w</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>x</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>y</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>z</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;XYZW&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::XY>>()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>to<<Geometry::XYZ>>()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Geometry-Library-API#class-XYZW-compound">XYZW</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+

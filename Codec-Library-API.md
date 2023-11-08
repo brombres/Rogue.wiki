@@ -1,0 +1,1693 @@
+<a name="Codec"><h1>Codec</h1></a>
+
+## BMP.rogue
+<a name="class-BMPBitField-OBcompoundCB"><h3>class BMPBitField [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( bitmask:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, left_shift_for_argb:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bitmask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>left_shift_for_argb</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bit_count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>bit_shift()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BMPBitField&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator<>( other:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>reader( next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td><a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BMPColorComponentReader"><h3>class BMPColorComponentReader</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bits</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a></td><td></td></tr>
+<tr>
+<td>shift</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( bitfield:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a>, next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, shift:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td></td><td></td></tr>
+<tr>
+<td>read( reader:<a href="IO-Library-API#class-BitReader">BitReader</a>, [argb=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BMPDecoder"><h3>class BMPDecoder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BMPReader"><h3>class BMPReader</h3></a>
+
+extends <a href="IO-Library-API#class-BitReader">BitReader</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bit_buffer</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>buffer_count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>input</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>read_int24_lh()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>read_int32_lh()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>read_uint16_lh()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="enum-BMPVersion"><h3>enum BMPVersion</h3></a>
+
+
+#### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>BITMAPCOREHEADER</td><td>12</td><td></td></tr>
+<tr>
+<td>OS22XBITMAPHEADER16</td><td>16</td><td></td></tr>
+<tr>
+<td>OS22XBITMAPHEADER64</td><td>64</td><td></td></tr>
+<tr>
+<td>BITMAPINFOHEADER</td><td>40</td><td></td></tr>
+<tr>
+<td>BITMAPV2INFOHEADER</td><td>52</td><td></td></tr>
+<tr>
+<td>BITMAPV3INFOHEADER</td><td>56</td><td></td></tr>
+<tr>
+<td>BITMAPV4HEADER</td><td>108</td><td></td></tr>
+<tr>
+<td>BITMAPV5HEADER</td><td>124</td><td></td></tr>
+</table>
+
+
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>categories</td><td><a href="#class-ListDataType">BMPVersion[]</a></td><td></td></tr>
+</table>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Codec-Library-API#enum-BMPVersion">BMPVersion</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#enum-BMPVersion">BMPVersion</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator<>( other:<a href="Codec-Library-API#enum-BMPVersion">BMPVersion</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#enum-BMPVersion">BMPVersion</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BMP-OBsingletonCB"><h3>class BMP [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+## CPR.rogue
+<a name="class-CPRCompressor"><h3>class CPRCompressor</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original_bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed_bytes = compressor.compress( original_bytes )<br>&nbsp;&nbsp;local percent_of_original = ((compressed_bytes.count*100.0)/original_bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent_of_original,compressed_bytes.count,original_bytes.count)<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>backlinks</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>counts</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>data</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>literals</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>max_jumps</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>max_length</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>most_recent</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>next_32_bits</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>offsets</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>output_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>compress( data:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>compress( data:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>compress( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>find_longest_prior_sequence( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>(Int32,Int32)</td><td></td></tr>
+<tr>
+<td>find_next_repeat_sequence( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>(Int32,Int32,Int32)</td><td></td></tr>
+<tr>
+<td>on_literal_sequence( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>on_repeat_sequence( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>post_process( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>post_process_counts( literals:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>post_process_literals( counts:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>post_process_offsets( offsets:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>sequence_length( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>write_section( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, writer:<a href="IO-Library-API#class-DataWriter">DataWriter</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-CPRDecompressor"><h3>class CPRDecompressor</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed_bytes = decompressor.decompress( compressed_bytes )<br>&nbsp;&nbsp;@trace decompressed_bytes == original_bytes<br>
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>decompress( data:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>decompress( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>preprocess( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>preprocess_counts( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>preprocess_literals( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>preprocess_offsets( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>read_stored_bytes( reader:<a href="IO-Library-API#class-DataReader">DataReader</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+## CRC32.rogue
+<a name="class-CRC---OBcompoundCB"><h3>class CRC32 [compound]</h3></a>
+
+
+USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(bytes)      # faster<br><br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br><br>&nbsp;&nbsp;local crc32 = CRC32()<br>&nbsp;&nbsp;crc32.add( bytes )              # faster<br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br>&nbsp;&nbsp;crc32.add( forEach in bytes )   # slower<br><br>&nbsp;&nbsp;println crc32-&gt;Int32<br>&nbsp;&nbsp;println crc32-&gt;String<br>
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>crc32_table</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+</table>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( [hash=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-CRC32-compound">CRC32</a></td><td></td></tr>
+<tr>
+<td>create( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Codec-Library-API#class-CRC32-compound">CRC32</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>hash</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;CRC32&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>add( byte:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>add( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#class-CRC32-compound">CRC32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Huffman.rogue
+<a name="class-HuffmanBuilder"><h3>class HuffmanBuilder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>byte_node_lookup</td><td><a href="#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
+<tr>
+<td>data</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>large_node_lookup</td><td><a href="#class-TableKeyTypeValueType">[Int32:HuffmanNode]</a></td><td></td></tr>
+<tr>
+<td>literal_bits</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>max_value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>min_value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>nodes</td><td><a href="#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
+<tr>
+<td>root</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>compression()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>construct()</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
+<tr>
+<td>deconstruct()</td><td></td><td></td></tr>
+<tr>
+<td>root()</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
+<tr>
+<td>size()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>add( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>add( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>add( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>add( values:<a href="#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>add( values:<a href="#class-ListDataType">Int32[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>register( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, node:<a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a> )</td><td></td><td>
+Only necessary if you want to pass in an extended HuffmanNodeto control reading and writing.</td></tr>
+<tr>
+<td>write( writer:<a href="IO-Library-API#class-BitWriter">BitWriter</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-HuffmanNode"><h3>class HuffmanNode</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bits</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>left</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
+<tr>
+<td>pattern</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( left:<a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a>, right:<a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( reader:<a href="IO-Library-API#class-BitReader">BitReader</a>, value_bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [pattern=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bits=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>init( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>assign_bit_patterns( [pattern=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bits=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>bit_size( literal_bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>collect_leaves( nodes:<a href="#class-ListDataType">HuffmanNode[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>read( reader:<a href="IO-Library-API#class-BitReader">BitReader</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>write( writer:<a href="IO-Library-API#class-BitWriter">BitWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write_definition( writer:<a href="IO-Library-API#class-BitWriter">BitWriter</a>, literal_bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-HuffmanReader"><h3>class HuffmanReader</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read_string( n )<br>&nbsp;&nbsp;local b = reader.read_string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>literal_bits</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>reader</td><td><a href="IO-Library-API#class-BitReader">BitReader</a></td><td></td></tr>
+<tr>
+<td>remaining</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>root</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( reader:<a href="IO-Library-API#class-BitReader">BitReader</a> )</td><td></td><td></td></tr>
+<tr>
+<td>close()</td><td></td><td></td></tr>
+<tr>
+<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>on_end_use()</td><td></td><td></td></tr>
+<tr>
+<td>on_use()</td><td><a href="Codec-Library-API#class-HuffmanReader">HuffmanReader</a></td><td></td></tr>
+<tr>
+<td>peek()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>queue_next()</td><td></td><td></td></tr>
+<tr>
+<td>read()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>read_another()</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>read_definition()</td><td></td><td></td></tr>
+<tr>
+<td>reset()</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Int32[]>>()</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>read( buffer:<a href="#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>read( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>read( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td>
+Read values and store them into the given file</td></tr>
+<tr>
+<td>read_bytes( [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>read_string( [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-HuffmanWriter"><h3>class HuffmanWriter</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">class Writer<<$DataType>> [aspect]</a>
+General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to_utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output_bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>buffer</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>builder</td><td><a href="Codec-Library-API#class-HuffmanBuilder">HuffmanBuilder</a></td><td></td></tr>
+<tr>
+<td>granularity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+The proportions of most-frequent and least-frequent bytes can change overthe course of a dataset so HuffmanWriter buffers values and checks every'granularity' number of values for a worsening compression ratio andwrites out the buffer using the best chunk size. 'granularity' isautomatically adjusted by write(Byte[]) and write(Int32[]) to be 1/256thof the total data size.<br><br>In other words, if granularity is set to 1024 then the compression ratiowill be evaluated at buffer sizes 1024, 2048, 3072, etc. If the compressionratio improves for 2048 and 3072 but gets worse for 4096, 3072 values will bewritten out and a new Huffman Tree will be created with the remaining 1024 bytes.</td></tr>
+<tr>
+<td>output_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>prev_compression</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>writer</td><td><a href="IO-Library-API#class-BitWriter">BitWriter</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( output_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( writer:<a href="IO-Library-API#class-BitWriter">BitWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( writer:<a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a> )</td><td></td><td></td></tr>
+<tr>
+<td>close()</td><td></td><td></td></tr>
+<tr>
+<td>flush()</td><td></td><td></td></tr>
+<tr>
+<td>on_cleanup()</td><td></td><td></td></tr>
+<tr>
+<td>on_use()</td><td><a href="Codec-Library-API#class-HuffmanWriter">HuffmanWriter</a></td><td></td></tr>
+<tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>reset()</td><td></td><td></td></tr>
+<tr>
+<td>seek_end()</td><td></td><td></td></tr>
+<tr>
+<td>write_buffered_chunk()</td><td></td><td></td></tr>
+<tr>
+<td>adjust_granularity( total_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+Optional</td></tr>
+<tr>
+<td>on_end_use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
+<tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write( values:<a href="#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
+</table>
+
+
+## JPEG.rogue
+<a name="class-JPEGDecoder"><h3>class JPEGDecoder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>encoded_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>error_handler</td><td><a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a></td><td></td></tr>
+<tr>
+<td>image_height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>image_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>image_size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, &make_power_of_two )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+</table>
+
+
+<a name="class-JPEGEncoder"><h3>class JPEGEncoder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>error_handler</td><td><a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>encode( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+<a name="class-JPEGErrorHandler-OBcompoundCB"><h3>class JPEGErrorHandler [compound]</h3></a>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;JPEGErrorHandler&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## JSON.rogue
+<a name="class-JSON"><h3>class JSON</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>load( file:<a href="FileIO-Library-API#class-File-compound">File</a>, error_log:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>parse( file:<a href="FileIO-Library-API#class-File-compound">File</a>, error_log:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>parse( json:<a href="Core-Library-API#class-String">String</a>, error_log:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>save( value:<a href="Core-Library-API#class-Value-compound">Value</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, formatted:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, omit_commas:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-JSONParseError"><h3>class JSONParseError</h3></a>
+
+extends <a href="Core-Library-API#class-Error">Error</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>message</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>stack_trace</td><td><a href="Core-Library-API#class-StackTrace">StackTrace</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( message:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-JSONParser"><h3>class JSONParser</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>reader</td><td><a href="IO-Library-API#class-Scanner">Scanner</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( json:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( reader:<a href="IO-Library-API#class-Scanner">Scanner</a> )</td><td></td><td></td></tr>
+<tr>
+<td>consume_spaces()</td><td></td><td></td></tr>
+<tr>
+<td>consume_whitespace()</td><td></td><td></td></tr>
+<tr>
+<td>consume_whitespace_and_eols()</td><td></td><td></td></tr>
+<tr>
+<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>next_is_identifier()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>parse_hex_quad()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<tr>
+<td>parse_identifier()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>parse_number()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>parse_string()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>parse_value()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>peek()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<tr>
+<td>read()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<tr>
+<td>consume( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>next_is( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>parse_list( [open_ch='[':<a href="Core-Library-API#class-Character-primitive">Character</a>], [close_ch=']':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>parse_table( [open_ch='{':<a href="Core-Library-API#class-Character-primitive">Character</a>], [close_ch='}':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+## PNG.rogue
+<a name="class-PNGDecoder"><h3>class PNGDecoder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>image_height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>image_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>reader</td><td><a href="#class-ListReaderDataType">ListReader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>image_size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, &make_power_of_two )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+</table>
+
+
+<a name="class-PNGEncoder"><h3>class PNGEncoder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>encoded_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>encode( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+## SHA.rogue
+<a name="class-SHA-OBsingletonCB"><h3>class SHA [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+EXAMPLE USAGE<br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha256( "" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855<br><br>&nbsp;&nbsp;println SHA.sha256( "hello world" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# B94D27B9934D3E08A52E52D7DA7DABFAC484EFE37A5380EE9088F7ACE2EFCDE9<br><br>&nbsp;&nbsp;println SHA.sha256( Byte[][...] )<br>&nbsp;&nbsp;println SHA.sha256( File(...) )<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>k</td><td><a href="#class-ListDataType">Int32[]</a></td><td>
+Round constants(first 32 bits of the fractional parts of the cube roots of the first 64 primes 2..311)</td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>sha256( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>sha256( data_reader:<a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, byte_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Note 1: All variables are 32 bit unsigned integers and addition is calculated modulo 232Note 2: For each round, there is one round constant k[i] and one entry in the message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;schedule array w[i], 0 ≤ i ≤ 63<br>Note 3: The compression function uses 8 working variables, a through hNote 4: Big-endian convention is used when expressing the constants in this pseudocode,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and when parsing message block data from bytes to words, for example,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the first word of the input message "abc" after padding is 0x61626380<br></td></tr>
+<tr>
+<td>sha256( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>sha256( st:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-SHA---DataReader"><h3>class SHA256DataReader</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>byte_position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>bytes_remaining</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>data</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>data_count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>next_result</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>padding</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( data:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( data:<a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, data_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+Pre-processing (Padding)begin with the original message of length L bitsappend a single '1' bitappend K '0' bits, where K is the minimum number &gt;= 0 such that L + 1 + K + 64 is a multiple of 512append L as a 64-bit big-endian integer, making the total post-processed length a multiple of 512 bitssuch that the bits in the message are [L data bits, 1, K zero bits, L in 64 bits] = k*512 total bits</td></tr>
+<tr>
+<td>close()</td><td></td><td></td></tr>
+<tr>
+<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>on_end_use()</td><td></td><td></td></tr>
+<tr>
+<td>on_use()</td><td><a href="Codec-Library-API#class-SHA256DataReader">SHA256DataReader</a></td><td></td></tr>
+<tr>
+<td>peek()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>prepare_next_result()</td><td></td><td></td></tr>
+<tr>
+<td>read()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>read_byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>reset()</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Int32[]>>()</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>read( buffer:<a href="#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+</table>
+
+
+## UTF16String.rogue
+<a name="class-UTF--String"><h3>class UTF16String</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">class Poolable [aspect]</a>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>data</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>init( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( utf16_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( wchar_data:<a href="StandardMacros-Library-API#class-RogueWordPointer-compound">RogueWordPointer</a> )</td><td></td><td></td></tr>
+<tr>
+<td>on_return_to_pool()</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+## ValueCompressor.rogue
+<a name="class-ValueIDLookupTable"><h3>class ValueIDLookupTable</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>id_list</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( info:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<tr>
+<td>get( index_string:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ValueIDTableBuilder"><h3>class ValueIDTableBuilder</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>id_list</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>id_table</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>get( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+## WAV.rogue
+<a name="class-WAV"><h3>class WAV</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bit_depth</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>channels</td><td><a href="#class-ListDataType">WAVChannel[]</a></td><td></td></tr>
+<tr>
+<td>error</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>format</td><td><a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a></td><td></td></tr>
+<tr>
+<td>page_align</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>sample_rate</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( format:<a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a>, bit_depth:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, sample_rate:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>create_channel()</td><td><a href="Codec-Library-API#class-WAVChannel">WAVChannel</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>validate()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>save( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-WAVChannel"><h3>class WAVChannel</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>samples</td><td><a href="#class-ListDataType">Real32[]</a></td><td></td></tr>
+<tr>
+<td>wav</td><td><a href="Codec-Library-API#class-WAV">WAV</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( wav:<a href="Codec-Library-API#class-WAV">WAV</a> )</td><td></td><td></td></tr>
+<tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>add( sample:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
+<tr>
+<td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>read( reader:<a href="IO-Library-API#class-DataReader">DataReader</a> )</td><td></td><td></td></tr>
+<tr>
+<td>write( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, writer:<a href="IO-Library-API#class-DataWriter">DataWriter</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-WAVDecoder-OBsingletonCB"><h3>class WAVDecoder [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.htmlhttp://tiny.systems/software/soundProgrammer/WavFormatDocs.pdf
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>reader</td><td><a href="IO-Library-API#class-DataReader">DataReader</a></td><td></td></tr>
+<tr>
+<td>wav</td><td><a href="Codec-Library-API#class-WAV">WAV</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>read_another_chunk()</td><td></td><td></td></tr>
+<tr>
+<td>decode( reader:<a href="IO-Library-API#class-DataReader">DataReader</a>, wav:<a href="Codec-Library-API#class-WAV">WAV</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>id_to_string( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-WAVEncoder-OBsingletonCB"><h3>class WAVEncoder [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>encode( wav:<a href="Codec-Library-API#class-WAV">WAV</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>encoded_size( wav:<a href="Codec-Library-API#class-WAV">WAV</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="enum-WAVFormat"><h3>enum WAVFormat</h3></a>
+
+
+#### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>PCM</td><td>1</td><td></td></tr>
+<tr>
+<td>IEEE_FLOAT</td><td>3</td><td></td></tr>
+<tr>
+<td>ALAW</td><td>6</td><td>
+8-bit ITU-T G.711 A-law</td></tr>
+<tr>
+<td>MULAW</td><td>7</td><td>
+8-bit ITU-T G.711 µ-law</td></tr>
+<tr>
+<td>EXTENSIBLE</td><td>65534</td><td>
+Determined by SubFormat</td></tr>
+</table>
+
+
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>categories</td><td><a href="#class-ListDataType">WAVFormat[]</a></td><td></td></tr>
+</table>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>exists()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## XML.rogue
+<a name="enum-XMLNodeType"><h3>enum XMLNodeType</h3></a>
+
+
+#### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>ELEMENT</td><td>0</td><td>
+has a name and possibly attributes and child nodes</td></tr>
+<tr>
+<td>LIST</td><td>1</td><td>
+unnamed element with no attributes, just children</td></tr>
+<tr>
+<td>TEXT</td><td>2</td><td>
+a text node with no attributes or children</td></tr>
+<tr>
+<td>START_TAG</td><td>3</td><td>
+intermediate type</td></tr>
+<tr>
+<td>END_TAG</td><td>4</td><td>
+intermediate type</td></tr>
+</table>
+
+
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>categories</td><td><a href="#class-ListDataType">XMLNodeType[]</a></td><td></td></tr>
+</table>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-XML"><h3>class XML</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>next_column</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>next_filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next_line</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>list()</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>create( content:<a href="Core-Library-API#class-String">String</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>create( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>create( filepath:<a href="Core-Library-API#class-String">String</a>, content:<a href="Core-Library-API#class-String">String</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>element( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>set_position( filepath:<a href="Core-Library-API#class-String">String</a>, line:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, column:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>text( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>attributes</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+<tr>
+<td>children</td><td><a href="Collection-Library-API#class-XML">XML[]</a></td><td></td></tr>
+<tr>
+<td>column</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>line</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>type</td><td><a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( type:<a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>content()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+'children' returns a list of XML nodes but 'content' returns them in string form</td></tr>
+<tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>is_list()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_text()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>add( child:<a href="Codec-Library-API#class-XML">XML</a> )</td><td></td><td></td></tr>
+<tr>
+<td>find( fn:Function(XML)-&gt;Logical )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>get( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>insert( child:<a href="Codec-Library-API#class-XML">XML</a>, [before_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>is_element( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_end_tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_start_tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>set( name:<a href="Core-Library-API#class-String">String</a>, value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>( &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>write( builder:<a href="Core-Library-API#class-String">String</a>, &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-XMLNodifier"><h3>class XMLNodifier</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>nodes</td><td><a href="Collection-Library-API#class-XML">XML[]</a></td><td></td></tr>
+<tr>
+<td>preformatted</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>scanner</td><td><a href="Codec-Library-API#class-XMLScanner">XMLScanner</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>discard_comment()</td><td></td><td></td></tr>
+<tr>
+<td>nodify_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>tokenize_end_tag()</td><td></td><td></td></tr>
+<tr>
+<td>tokenize_tag()</td><td></td><td></td></tr>
+<tr>
+<td>tokenize_text()</td><td></td><td></td></tr>
+<tr>
+<td>consume_whitespace( builder:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>nodify( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-XML">XML[]</a></td><td></td></tr>
+<tr>
+<td>nodify( filepath:<a href="Core-Library-API#class-String">String</a>, content:<a href="Core-Library-API#class-String">String</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-XML">XML[]</a></td><td></td></tr>
+</table>
+
+
+<a name="class-XMLParser"><h3>class XMLParser</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>default_standalone_tags</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>standalone_tags</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>configure_standalone_tags()</td><td></td><td></td></tr>
+<tr>
+<td>add_standalone_tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
+name example: image</td></tr>
+<tr>
+<td>collapse_nodes( nodes:<a href="Collection-Library-API#class-XML">XML[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>parse( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<tr>
+<td>parse( filepath:<a href="Core-Library-API#class-String">String</a>, content:<a href="Core-Library-API#class-String">String</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+</table>
+
+
+<a name="class-XMLScanner"><h3>class XMLScanner</h3></a>
+
+extends <a href="IO-Library-API#class-Scanner">Scanner</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>column</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>data</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<tr>
+<td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>line</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>source</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>spaces_per_tab</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( filepath:<a href="Core-Library-API#class-String">String</a>, content:<a href="Core-Library-API#class-String">String</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>consume_whitespace()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>scan_lowercase_id()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>consume_end_tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>next_is_end_tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## Zip.rogue
+<a name="class-Zip"><h3>class Zip</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+NOTES<br>&nbsp;&nbsp;Uses kuba-- zip 0.2.4<br>&nbsp;&nbsp;https://github.com/kuba--/zip<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>compression</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+0 (uncompressed) to 9 (maximum compression)</td></tr>
+<tr>
+<td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>mode</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally)</td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( zipfile:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=Zip.COMPRESSION_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>close()</td><td></td><td></td></tr>
+<tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>on_cleanup()</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Core-Library-API#class-String">String</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<tr>
+<td>add( file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
+<tr>
+<td>add( files:<a href="FileIO-Library-API#class-Files">Files</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
+<tr>
+<td>extract( folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose )</td><td></td><td></td></tr>
+<tr>
+<td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td></td></tr>
+<tr>
+<td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td>
+Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "*.txt" ) -&gt; result count 0+<br></td></tr>
+<tr>
+<td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td></td></tr>
+<tr>
+<td>open( zipfile:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=Zip.COMPRESSION_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [new_mode=Zip.CLOSED:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>remove( list:<a href="#class-ListDataType">ZipEntry[]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>remove( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>remove( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set_compression( new_compression:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set_mode( new_mode:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-ZipEntry-OBcompoundCB"><h3>class ZipEntry [compound]</h3></a>
+
+
+#### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( zip:<a href="Codec-Library-API#class-Zip">Zip</a>, name:<a href="Core-Library-API#class-String">String</a>, is_folder:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, size:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, crc32:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>crc32</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>is_folder</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>zip</td><td><a href="Codec-Library-API#class-Zip">Zip</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>extract_bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>extract_string()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ZipEntry&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>extract( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>extract( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+

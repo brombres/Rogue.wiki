@@ -1,0 +1,1064 @@
+<a name="Utility"><h1>Utility</h1></a>
+
+## Clipboard.rogue
+<a name="class-Clipboard-OBsingletonCB"><h3>class Clipboard [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bitmap()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<tr>
+<td>set_bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-LinuxClipboard-OBsingletonCB"><h3>class LinuxClipboard [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+Implemented with assistance from:- https://stackoverflow.com/a/27995840/135791- https://stackoverflow.com/questions/18695934/error-cant-open-display-null-when-using-xclip-to-copy-ssh-public-key- https://emacs.stackexchange.com/questions/39019/xclip-hangs-shell-command
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bitmap( [type="png":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<tr>
+<td>set_bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td></td></tr>
+<tr>
+<td>temp_file( [extension="png":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+</table>
+
+
+<a name="class-MacOSClipboard-OBsingletonCB"><h3>class MacOSClipboard [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bitmap()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<tr>
+<td>set_bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-WindowsClipboard-OBsingletonCB"><h3>class WindowsClipboard [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>open()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>bitmap( existing_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<tr>
+<td>set_bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
+Adapted from https://stackoverflow.com/a/66401824/135791</td></tr>
+</table>
+
+
+## Epilog.rogue
+<a name="class-Epilog-OBsingletonCB"><h3>class Epilog [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">class PrintWriter [aspect]</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">class BufferedPrintWriter<<$buffer>> [aspect]</a>
+Epilog is a PrintWriter log that stores all output in memory or in a file,optionally echoing to standard output. If the output is not stored toa file then all collected output is printed on program termination(including CTRL+C but not including an uncaught exception).<br><br>USAGE<br>&nbsp;&nbsp;uses Utility/Epilog<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.configure( File("Log.txt"), &amp;echo )  # optional<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.println "XYZ"<br>&nbsp;&nbsp;...<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>buffer</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>echo</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>file</td><td><a href="#class-OptionalDataType-compound">File?</a></td><td></td></tr>
+<tr>
+<td>history</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>is_finished</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>writer</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>close()</td><td></td><td></td></tr>
+<tr>
+<td>flush()</td><td></td><td></td></tr>
+<tr>
+<td>indent()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>on_finish()</td><td></td><td></td></tr>
+<tr>
+<td>println()</td><td></td><td></td></tr>
+<tr>
+<td>configure( file:<a href="#class-OptionalDataType-compound">File?</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set_indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+</table>
+
+
+## Expression.rogue
+<a name="class-AddExpression"><h3>class AddExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BinaryExpression"><h3>class BinaryExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-Expression">Expression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( left:<a href="Utility-Library-API#class-Expression">Expression</a>, right:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-DivideExpression"><h3>class DivideExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ExpressionParser-OBsingletonCB"><h3>class ExpressionParser [singleton]</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>id_lookup</td><td>Function(String)-&gt;Expression</td><td></td></tr>
+<tr>
+<td>scanner</td><td><a href="IO-Library-API#class-Scanner">Scanner</a></td><td></td></tr>
+<tr>
+<td>symbols</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<tr>
+<td>token_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Value&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>tokens</td><td><a href="#class-ListDataType">Value[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>next_is_identifier()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>next_is_number()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>parse_add_sub()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_expression()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_mul_div_mod()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_post_unary()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_pow()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_pre_unary()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_term()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>scan_identifier()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>scan_number()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>tokenize()</td><td></td><td></td></tr>
+<tr>
+<td>tokenize_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>consume( symbol:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>must_consume( symbol:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_add_sub( left:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_identifier( id:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_mul_div_mod( left:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_post_unary( operand:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>parse_pow( left:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+<a name="class-Expression"><h3>class Expression</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ModuloExpression"><h3>class ModuloExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-MultiplyExpression"><h3>class MultiplyExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-NegateExpression"><h3>class NegateExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-UnaryExpression">UnaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>operand</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-NumberExpression"><h3>class NumberExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-Expression">Expression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-PowerExpression"><h3>class PowerExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-SubtractExpression"><h3>class SubtractExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>left</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-UnaryExpression"><h3>class UnaryExpression</h3></a>
+
+extends <a href="Utility-Library-API#class-Expression">Expression</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>operand</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( operand:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td></td><td></td></tr>
+<tr>
+<td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+## FilePatcher.rogue
+<a name="class-FileDiff"><h3>class FileDiff</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>hunks</td><td><a href="#class-ListDataType">FileDiffHunk[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( diff:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>apply( lines:<a href="Collection-Library-API#class-String">String[]</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffAddLine"><h3>class FileDiffAddLine</h3></a>
+
+extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffContextLine"><h3>class FileDiffContextLine</h3></a>
+
+extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffHunk"><h3>class FileDiffHunk</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>first_line_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>last_line_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>lines</td><td><a href="#class-ListDataType">FileDiffLine[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( first_line_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>contains( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffLine"><h3>class FileDiffLine</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffRemoveLine"><h3>class FileDiffRemoveLine</h3></a>
+
+extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FilePatcher"><h3>class FilePatcher</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>file</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<tr>
+<td>is_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>lines</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>is_empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>add( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>apply( diff:<a href="Utility-Library-API#class-FileDiff">FileDiff</a> )</td><td></td><td></td></tr>
+<tr>
+<td>contains( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>delete( line_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>insert( text:<a href="Core-Library-API#class-String">String</a>, [before_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>locate( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>locate_last( text:<a href="Core-Library-API#class-String">String</a>, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>locate_last_pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>locate_pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<tr>
+<td>replace( old_string:<a href="Core-Library-API#class-String">String</a>, new_string:<a href="Core-Library-API#class-String">String</a>, &first, &last )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>replace_line( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>replace_line( old_line_pattern:<a href="Core-Library-API#class-String">String</a>, new_line:<a href="Core-Library-API#class-String">String</a>, &all )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>save( new_file:<a href="#class-OptionalDataType-compound">File?</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## GitIgnorePatcher.rogue
+<a name="class-GitIgnoreLine"><h3>class GitIgnoreLine</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>is_new</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>pattern</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( pattern:<a href="Core-Library-API#class-String">String</a>, is_new:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-GitIgnorePatcher"><h3>class GitIgnorePatcher</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS_Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "*.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "*~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>file</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<tr>
+<td>is_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>sections</td><td><a href="#class-TableKeyTypeValueType">[String:GitIgnoreSection]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>add( section_name:<a href="Core-Library-API#class-String">String</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns false if all lines in 'pattern' are already in the .gitignore</td></tr>
+<tr>
+<td>print_new_entries( [prefix="":<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns false if the .gitfile did not contain the pattern.</td></tr>
+<tr>
+<td>save( save_as:<a href="#class-OptionalDataType-compound">File?</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns false on error.</td></tr>
+</table>
+
+
+<a name="class-GitIgnoreSection"><h3>class GitIgnoreSection</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>is_new</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>lines</td><td><a href="#class-ListDataType">GitIgnoreLine[]</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>removals</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( name:<a href="Core-Library-API#class-String">String</a>, is_new:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>is_modified()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>add( pattern:<a href="Core-Library-API#class-String">String</a>, &is_new )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns false if pattern is already present.</td></tr>
+<tr>
+<td>contains( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print( builder:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print_new_entries( prefix:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+## TextDocFormatter.rogue
+<a name="class-TextDocFormatter"><h3>class TextDocFormatter</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+Word-wraps text while preserving indentation levels.
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>cur_indent</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>cur_line</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>max_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>result</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>tab_spaces</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>tab_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+Used for word wrap line length calculations. Leading tabs are preservedbut internal tabs are converted to this many spaces.</td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>output_cur_line()</td><td></td><td></td></tr>
+<tr>
+<td>format( text:<a href="Core-Library-API#class-String">String</a>, [max_width=80:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &console_width_limited=true )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>indent_length( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>leading_indent( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+## Timer.rogue
+<a name="class-Timer"><h3>class Timer</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>counting_down</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>start_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>stop_time</td><td><a href="#class-OptionalDataType-compound">Real64?</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( &stopped )</td><td></td><td></td></tr>
+<tr>
+<td>init( duration:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, &stopped )</td><td></td><td></td></tr>
+<tr>
+<td>elapsed()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>elapsed_ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>is_expired()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_running()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_stopped()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>restart()</td><td></td><td></td></tr>
+<tr>
+<td>start()</td><td></td><td>
+Starts if currently stopped; otherwise no effect.</td></tr>
+<tr>
+<td>stop()</td><td></td><td>
+Stops if currently running; otherwise no effect.</td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator+( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
+Increase the elapsed interval of this stopwatch.</td></tr>
+<tr>
+<td>operator-( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
+Decrease the elapsed interval of this stopwatch.</td></tr>
+</table>
+
+
+## UUID.rogue
+<a name="class-UUID"><h3>class UUID</h3></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>as_string</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+## ValueListPool.rogue
+<a name="class-ValueListPool-OBsingletonCB"><h3>class ValueListPool [singleton]</h3></a>
+
+extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Value&gt;&gt;</a>
+
+
+USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/ValueListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = ValueListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>available</td><td><a href="#class-ListDataType">Value[]</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>on_use()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>on_end_use( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+</table>
+
+
+## VersionNumber.rogue
+<a name="class-VersionNumber-OBcompoundCB"><h3>class VersionNumber [compound]</h3></a>
+
+
+#### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( version:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a></td><td></td></tr>
+</table>
+
+
+#### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>version</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+#### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>is_compatible_with( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_compatible_with( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns true if all parts of the shorter version are equal to the correspondingparts of the longer version.<br><br>Examples<br>&nbsp;&nbsp;VersionNumber("3").is_compatible_with("3.2")   -&gt; true<br>&nbsp;&nbsp;VersionNumber("3.1").is_compatible_with("3.2") -&gt; false<br></td></tr>
+<tr>
+<td>operator<>( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>operator<>( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+Compares two multipart versions and returns:<br>&nbsp;&nbsp;-1 if this &lt; other<br>&nbsp;&nbsp;&nbsp;0 if this = other<br>&nbsp;&nbsp;&nbsp;1 if this &gt; other<br><br>Each version can have any number of parts; mismatched numbers of parts are allowed."Missing" parts are treated as 0.<br><br>No allocations are made to perform the comparison.<br><br>Examples:<br><br>&nbsp;&nbsp;compare_versions("1.0",   "1.0.0") -&gt;  0<br>&nbsp;&nbsp;compare_versions("1.0",   "1.0.1") -&gt; -1<br>&nbsp;&nbsp;compare_versions("1.10.0","1.2.3") -&gt;  1<br></td></tr>
+<tr>
+<td>operator==( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>part( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+</table>
+
+
