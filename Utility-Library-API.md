@@ -778,7 +778,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS_Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "*.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "*~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
+EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS&#95;Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
 #### Properties
 
 <table>
@@ -1049,12 +1049,12 @@ USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.ca
 <td>is_compatible_with( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_compatible_with( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if all parts of the shorter version are equal to the correspondingparts of the longer version.<br><br>Examples<br>&nbsp;&nbsp;VersionNumber("3").is_compatible_with("3.2")   -&gt; true<br>&nbsp;&nbsp;VersionNumber("3.1").is_compatible_with("3.2") -&gt; false<br></td></tr>
+Returns true if all parts of the shorter version are equal to the correspondingparts of the longer version.<br><br>Examples<br>&nbsp;&nbsp;VersionNumber("3").is&#95;compatible&#95;with("3.2")   -&gt; true<br>&nbsp;&nbsp;VersionNumber("3.1").is&#95;compatible&#95;with("3.2") -&gt; false<br></td></tr>
 <tr>
 <td>operator<>( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>operator<>( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Compares two multipart versions and returns:<br>&nbsp;&nbsp;-1 if this &lt; other<br>&nbsp;&nbsp;&nbsp;0 if this = other<br>&nbsp;&nbsp;&nbsp;1 if this &gt; other<br><br>Each version can have any number of parts; mismatched numbers of parts are allowed."Missing" parts are treated as 0.<br><br>No allocations are made to perform the comparison.<br><br>Examples:<br><br>&nbsp;&nbsp;compare_versions("1.0",   "1.0.0") -&gt;  0<br>&nbsp;&nbsp;compare_versions("1.0",   "1.0.1") -&gt; -1<br>&nbsp;&nbsp;compare_versions("1.10.0","1.2.3") -&gt;  1<br></td></tr>
+Compares two multipart versions and returns:<br>&nbsp;&nbsp;-1 if this &lt; other<br>&nbsp;&nbsp;&nbsp;0 if this = other<br>&nbsp;&nbsp;&nbsp;1 if this &gt; other<br><br>Each version can have any number of parts; mismatched numbers of parts are allowed."Missing" parts are treated as 0.<br><br>No allocations are made to perform the comparison.<br><br>Examples:<br><br>&nbsp;&nbsp;compare&#95;versions("1.0",   "1.0.0") -&gt;  0<br>&nbsp;&nbsp;compare&#95;versions("1.0",   "1.0.1") -&gt; -1<br>&nbsp;&nbsp;compare&#95;versions("1.10.0","1.2.3") -&gt;  1<br></td></tr>
 <tr>
 <td>operator==( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>

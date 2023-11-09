@@ -106,7 +106,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
 <td>init( color_mode:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-color_mode<br>&nbsp;&nbsp;COLOR_240, COLOR_16, GRAY_24, or GRAY_4<br>&nbsp;&nbsp;Windows is limited to COLOR_16 and GRAY_4<br></td></tr>
+color_mode<br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;4<br>&nbsp;&nbsp;Windows is limited to COLOR&#95;16 and GRAY&#95;4<br></td></tr>
 </table>
 
 
@@ -528,7 +528,7 @@ Returns null on End-Of-Input</td></tr>
 <td>set_cursor( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>set_immediate_mode( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td>
-setting==true: turn off echo and line buffer, turn on mouse events.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Must call has_another_event / read_event / peek_event<br></td></tr>
+setting==true: turn off echo and line buffer, turn on mouse events.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Must call has&#95;another&#95;event / read&#95;event / peek&#95;event<br></td></tr>
 <tr>
 <td>set_indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -544,7 +544,7 @@ setting==true: turn off echo and line buffer, turn on mouse events.<br>&nbsp;&nb
 <a name="class-ConsoleCursor-OBcompoundCB"><h3>class ConsoleCursor [compound]</h3></a>
 
 
-API<br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor += (delta_x,delta_y)<br>&nbsp;&nbsp;Console.cursor.save_position<br>&nbsp;&nbsp;Console.cursor.restore_position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
+API<br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
 #### Global Properties
 
 <table>
@@ -1021,7 +1021,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG_WHITE&gt;&gt;<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;BG_RED&gt;&gt;<br>&nbsp;&nbsp;println "Hello World!"<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;RESET&gt;&gt;<br><br>OR<br>&nbsp;&nbsp;ConsoleStyle.set( ConsoleStyle.FG_WHITE )<br>&nbsp;&nbsp;...<br>
+USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;BG&#95;RED&gt;&gt;<br>&nbsp;&nbsp;println "Hello World!"<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;RESET&gt;&gt;<br><br>OR<br>&nbsp;&nbsp;ConsoleStyle.set( ConsoleStyle.FG&#95;WHITE )<br>&nbsp;&nbsp;...<br>
 #### Properties
 
 <table>

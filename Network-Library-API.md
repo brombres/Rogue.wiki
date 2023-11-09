@@ -75,7 +75,7 @@ extends <a href="Network-Library-API#class-Socket">Socket</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init( remote_address:<a href="Core-Library-API#class-String">String</a>, port:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-$if (USING_THREADS)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thread( this=&gt;handle_connection )<br>$else</td></tr>
+$if (USING_THREADS)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thread( this=&gt;handle&#95;connection )<br>$else</td></tr>
 <tr>
 <td>init( socket_id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Internal use - used by BasicServerSocket</td></tr>

@@ -534,7 +534,7 @@ x_yz: amount that x is sheared proportional to changes in y and zy_xz: amount th
 Returns a transformation matrix that will position a [0,0 1x1] coordinate boxin 2DX space - everything is in 2D except for the Z coordinate that is appliedat the end to move the image closer to (z &gt; 0) or farther away from (z &lt; 0) the camera.</td></tr>
 <tr>
 <td>transform( size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Performs a partial 2D transform for size and anchor. The typical fulltranform set for a [0,0 1x1] box in the order they'd be pushed ona transform stack:<br><br>&nbsp;&nbsp;translate( position )<br>&nbsp;&nbsp;rotate_z( rotation )<br>&nbsp;&nbsp;scale( size )                   # peformed by this method<br>&nbsp;&nbsp;translate( -anchor.position )   # peformed by this method<br><br>Use transform(position,size,anchor,rotation) to perform all transforms at oncein 2DX space. Use this method combined with other transforms if other transformationsare needed, such as rotation around the x or y axis.</td></tr>
+Performs a partial 2D transform for size and anchor. The typical fulltranform set for a [0,0 1x1] box in the order they'd be pushed ona transform stack:<br><br>&nbsp;&nbsp;translate( position )<br>&nbsp;&nbsp;rotate&#95;z( rotation )<br>&nbsp;&nbsp;scale( size )                   # peformed by this method<br>&nbsp;&nbsp;translate( -anchor.position )   # peformed by this method<br><br>Use transform(position,size,anchor,rotation) to perform all transforms at oncein 2DX space. Use this method combined with other transforms if other transformationsare needed, such as rotation around the x or y axis.</td></tr>
 <tr>
 <td>translate( delta:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -866,7 +866,7 @@ Returns the smallest number of radians necessary to get from thisangle to the sp
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-This random number generator produces evenly distributedpseudo-random values.<br><br>You may create a Random object with a 'seed' value; generatorscreated with the same seed always return the same sequence of randomnumbers. If a seed is not specified then the current System.time_msis used.<br><br>Underneath, the Random operates on a 48-bit integer using the linearcongruence formula with the "drand48" parameters:<br><br>&nbsp;&nbsp;next = (a * prev + c) mod (2^48)<br><br>Where a=0x5DEECE66D, c=11, and bits 31:0 of'next' are retrieved with each read call.
+This random number generator produces evenly distributedpseudo-random values.<br><br>You may create a Random object with a 'seed' value; generatorscreated with the same seed always return the same sequence of randomnumbers. If a seed is not specified then the current System.time_msis used.<br><br>Underneath, the Random operates on a 48-bit integer using the linearcongruence formula with the "drand48" parameters:<br><br>&nbsp;&nbsp;next = (a &#42; prev + c) mod (2^48)<br><br>Where a=0x5DEECE66D, c=11, and bits 31:0 of'next' are retrieved with each read call.
 #### Properties
 
 <table>
@@ -926,7 +926,7 @@ Creates a XYZW compound with randomized (x,y,z,w) values,each in the range (0.0,
 Has a proportional chance 'p' to return true (0 &lt; p &lt; 1.0).Example:<br>&nbsp;&nbsp;Random.chance(0.75)  # returns true 75% of the time statistically speaking.<br></td></tr>
 <tr>
 <td>int32( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns an evenly distributed random integer inthe range [0,limit) - includes 0 but does not include limit.<br><br>Example:<br>&nbsp;&nbsp;println( random_Int32(100) )  #prints a number 0..99<br></td></tr>
+Returns an evenly distributed random integer inthe range [0,limit) - includes 0 but does not include limit.<br><br>Example:<br>&nbsp;&nbsp;println( random&#95;Int32(100) )  #prints a number 0..99<br></td></tr>
 <tr>
 <td>int32( low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns a random integer between low and high, inclusive.</td></tr>

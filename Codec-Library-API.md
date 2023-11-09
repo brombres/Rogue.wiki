@@ -214,7 +214,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original_bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed_bytes = compressor.compress( original_bytes )<br>&nbsp;&nbsp;local percent_of_original = ((compressed_bytes.count*100.0)/original_bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent_of_original,compressed_bytes.count,original_bytes.count)<br>
+USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed&#95;bytes = compressor.compress( original&#95;bytes )<br>&nbsp;&nbsp;local percent&#95;of&#95;original = ((compressed&#95;bytes.count&#42;100.0)/original&#95;bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent&#95;of&#95;original,compressed&#95;bytes.count,original&#95;bytes.count)<br>
 #### Properties
 
 <table>
@@ -282,7 +282,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original_bytes = Byte[]
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed_bytes = decompressor.decompress( compressed_bytes )<br>&nbsp;&nbsp;@trace decompressed_bytes == original_bytes<br>
+USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed&#95;bytes = decompressor.decompress( compressed&#95;bytes )<br>&nbsp;&nbsp;@trace decompressed&#95;bytes == original&#95;bytes<br>
 #### Methods
 
 <table>
@@ -476,7 +476,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read_string( n )<br>&nbsp;&nbsp;local b = reader.read_string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
+General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read&#95;string( n )<br>&nbsp;&nbsp;local b = reader.read&#95;string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
 #### Properties
 
 <table>
@@ -557,7 +557,7 @@ Read values and store them into the given file</td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to_utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output_bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
+General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to&#95;utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output&#95;bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
 #### Properties
 
 <table>
@@ -1612,7 +1612,7 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally)</td></tr>
 <td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td></td></tr>
 <tr>
 <td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td>
-Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "*.txt" ) -&gt; result count 0+<br></td></tr>
+Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "&#42;.txt" ) -&gt; result count 0+<br></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td></td></tr>
 <tr>
