@@ -1699,7 +1699,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 # Wiring.rogue
-<a name="routine-wiringOAOA$TypeCACAOPCP"><h2>routine wiring<<$Type>>()</h2></a>
+<a name="routine-wiringOAOA$TypeCACAOPCP"><h2>wiring<<$Type>>()</h2></a>
 
 
 

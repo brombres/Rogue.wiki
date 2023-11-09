@@ -45,7 +45,7 @@ extends <a href="Core-Library-API#class-Boxed">Boxed</a>
 
 
 # Dim.rogue
-<a name="routine-DimOAOA$DataTypeCACAOP-n-Int---CP"><h2>routine Dim<<$DataType>>( n:Int32 )</h2></a>
+<a name="routine-DimOAOA$DataTypeCACAOP-n-Int---CP"><h2>Dim<<$DataType>>( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</h2></a>
 
 
 
