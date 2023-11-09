@@ -1,12 +1,10 @@
-<a name="Introspection"><h1>Introspection</h1></a>
-
-## MethodInfo.rogue
-<a name="class-MethodInfo"><h3>class MethodInfo</h3></a>
+# MethodInfo.rogue
+<a name="class-MethodInfo"><h2>class MethodInfo</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -15,7 +13,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -32,7 +30,7 @@ context<br>&nbsp;&nbsp;The context object to call the method on.<br><br>args<br>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -57,7 +55,7 @@ context<br>&nbsp;&nbsp;The context object to call the method on.<br><br>args<br>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -78,10 +76,10 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-<a name="class-ParameterInfo-OBcompoundCB"><h3>class ParameterInfo [compound]</h3></a>
+<a name="class-ParameterInfo-OBcompoundCB"><h2>class ParameterInfo [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -90,7 +88,7 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -101,7 +99,7 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -122,11 +120,11 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-## PropertyInfo.rogue
-<a name="class-PropertyInfo-OBcompoundCB"><h3>class PropertyInfo [compound]</h3></a>
+# PropertyInfo.rogue
+<a name="class-PropertyInfo-OBcompoundCB"><h2>class PropertyInfo [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -144,7 +142,7 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -159,7 +157,7 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -186,13 +184,13 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 </table>
 
 
-## TypeInfo.rogue
-<a name="class-TypeInfo"><h3>class TypeInfo</h3></a>
+# TypeInfo.rogue
+<a name="class-TypeInfo"><h2>class TypeInfo</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -207,7 +205,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -234,7 +232,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -277,10 +275,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-TypeInfoIterator-OBcompoundCB"><h3>class TypeInfoIterator [compound]</h3></a>
+<a name="class-TypeInfoIterator-OBcompoundCB"><h2>class TypeInfoIterator [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -289,7 +287,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -298,7 +296,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

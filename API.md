@@ -1,5 +1,5 @@
 # Contents
-- <a href="Codec-Library-API#Codec">Codec</a>
+- <a href="Codec-Library-API#">Codec</a>
     - BMP.rogue
       - <a href="Codec-Library-API#class-BMPBitField-OBcompoundCB">class BMPBitField [compound]</a>
       - <a href="Codec-Library-API#class-BMPColorComponentReader">class BMPColorComponentReader</a>
@@ -51,7 +51,7 @@
     - Zip.rogue
       - <a href="Codec-Library-API#class-Zip">class Zip</a>
       - <a href="Codec-Library-API#class-ZipEntry-OBcompoundCB">class ZipEntry [compound]</a>
-- <a href="Collection-Library-API#Collection">Collection</a>
+- <a href="Collection-Library-API#">Collection</a>
     - List.rogue
       - <a href="Collection-Library-API#class-ByteOBCB">class Byte[]</a>
       - <a href="Collection-Library-API#class-ListOAOA$DataTypeCACA">class List<<$DataType>></a>
@@ -100,7 +100,7 @@
     - Wiring.rogue
       - <a href="Collection-Library-API#routine-wiringOAOA$TypeCACAOPCP">routine wiring<<$Type>>()</a>
       - <a href="Collection-Library-API#class-WiringManager-OBsingletonCB">class WiringManager [singleton]</a>
-- <a href="Console-Library-API#Console">Console</a>
+- <a href="Console-Library-API#">Console</a>
     - ANSIBitmap.rogue
       - <a href="Console-Library-API#class-ANSIBitmap">class ANSIBitmap</a>
     - ANSIColor.rogue
@@ -142,7 +142,7 @@
       - <a href="Console-Library-API#class-CurrentCharacterStyle">class CurrentCharacterStyle</a>
       - <a href="Console-Library-API#class-StyledCharacter-OBcompoundCB">class StyledCharacter [compound]</a>
       - <a href="Console-Library-API#class-TextCanvas">class TextCanvas</a>
-- <a href="Control-Library-API#Control">Control</a>
+- <a href="Control-Library-API#">Control</a>
     - Action.rogue
       - <a href="Control-Library-API#class-Action">class Action</a>
     - EasedValue.rogue
@@ -156,7 +156,7 @@
       - <a href="Control-Library-API#class-StateCallWithProgressOAOA$ExtendedTypeCACA">class StateCallWithProgress<<$ExtendedType>></a>
       - <a href="Control-Library-API#class-StateWaitOAOA$ExtendedTypeCACA">class StateWait<<$ExtendedType>></a>
       - <a href="Control-Library-API#class-StateWaitForOAOA$ExtendedTypeCACA">class StateWaitFor<<$ExtendedType>></a>
-- <a href="Core-Library-API#Core">Core</a>
+- <a href="Core-Library-API#">Core</a>
     - Boxed.rogue
       - <a href="Core-Library-API#class-Boxed">class Boxed</a>
       - <a href="Core-Library-API#class-BoxedOAOA$DataTypeCACA">class Boxed<<$DataType>></a>
@@ -237,7 +237,7 @@
     - WorkList.rogue
       - <a href="Core-Library-API#class-WorkListOAOA$DataType-$CategoryCACA-OBsingletonCB">class WorkList<<$DataType,$Category>> [singleton]</a>
       - <a href="Core-Library-API#class-WorkListOAOA$DataTypeCACA-OBsingletonCB">class WorkList<<$DataType>> [singleton]</a>
-- <a href="DateTime-Library-API#DateTime">DateTime</a>
+- <a href="DateTime-Library-API#">DateTime</a>
     - Date.rogue
       - <a href="DateTime-Library-API#class-Date-OBcompoundCB">class Date [compound]</a>
       - <a href="DateTime-Library-API#class-DateInterval-OBcompoundCB">class DateInterval [compound]</a>
@@ -247,7 +247,7 @@
       - <a href="DateTime-Library-API#class-TimeInterval-OBcompoundCB">class TimeInterval [compound]</a>
     - Timestamp.rogue
       - <a href="DateTime-Library-API#class-Timestamp-OBcompoundCB">class Timestamp [compound]</a>
-- <a href="FileIO-Library-API#FileIO">FileIO</a>
+- <a href="FileIO-Library-API#">FileIO</a>
     - File.rogue
       - <a href="FileIO-Library-API#class-File-OBcompoundCB">class File [compound]</a>
     - FileDescriptorIO.rogue
@@ -266,7 +266,7 @@
       - <a href="FileIO-Library-API#class-FileWriter">class FileWriter</a>
     - MutexFile.rogue
       - <a href="FileIO-Library-API#class-MutexFile">class MutexFile</a>
-- <a href="Geometry-Library-API#Geometry">Geometry</a>
+- <a href="Geometry-Library-API#">Geometry</a>
     - Anchor.rogue
       - <a href="Geometry-Library-API#class-Anchor-OBcompoundCB">class Anchor [compound]</a>
     - Box.rogue
@@ -300,7 +300,7 @@
       - <a href="Geometry-Library-API#class-XYZ-OBcompoundCB">class XYZ [compound]</a>
     - XYZW.rogue
       - <a href="Geometry-Library-API#class-XYZW-OBcompoundCB">class XYZW [compound]</a>
-- <a href="Graphics-Library-API#Graphics">Graphics</a>
+- <a href="Graphics-Library-API#">Graphics</a>
     - Bitmap.rogue
       - <a href="Graphics-Library-API#class-AlphaBitmapBlitFn">class AlphaBitmapBlitFn</a>
       - <a href="Graphics-Library-API#class-AlphaFillBitmapBlitFn">class AlphaFillBitmapBlitFn</a>
@@ -317,7 +317,7 @@
       - <a href="Graphics-Library-API#class-FreeTypeFace">class FreeTypeFace</a>
     - HSV.rogue
       - <a href="Graphics-Library-API#class-HSV-OBcompoundCB">class HSV [compound]</a>
-- <a href="Introspection-Library-API#Introspection">Introspection</a>
+- <a href="Introspection-Library-API#">Introspection</a>
     - MethodInfo.rogue
       - <a href="Introspection-Library-API#class-MethodInfo">class MethodInfo</a>
       - <a href="Introspection-Library-API#class-ParameterInfo-OBcompoundCB">class ParameterInfo [compound]</a>
@@ -326,7 +326,7 @@
     - TypeInfo.rogue
       - <a href="Introspection-Library-API#class-TypeInfo">class TypeInfo</a>
       - <a href="Introspection-Library-API#class-TypeInfoIterator-OBcompoundCB">class TypeInfoIterator [compound]</a>
-- <a href="IO-Library-API#IO">IO</a>
+- <a href="IO-Library-API#">IO</a>
     - BitIO.rogue
       - <a href="IO-Library-API#class-BitReader">class BitReader</a>
       - <a href="IO-Library-API#class-BitWriter">class BitWriter</a>
@@ -364,7 +364,7 @@
       - <a href="IO-Library-API#class-UTF-Reader">class UTF8Reader</a>
     - Writer.rogue
       - <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">class Writer<<$DataType>> [aspect]</a>
-- <a href="Math-Library-API#Math">Math</a>
+- <a href="Math-Library-API#">Math</a>
     - Averager.rogue
       - <a href="Math-Library-API#class-AveragerOAOA$DataTypeCACA-OBcompoundCB">class Averager<<$DataType>> [compound]</a>
     - AxisAngle.rogue
@@ -389,7 +389,7 @@
       - <a href="Math-Library-API#class-Radians-OBcompoundCB">class Radians [compound]</a>
     - Random.rogue
       - <a href="Math-Library-API#class-Random-OBsingletonCB">class Random [singleton]</a>
-- <a href="Network-Library-API#Network">Network</a>
+- <a href="Network-Library-API#">Network</a>
     - Sockets.rogue
       - <a href="Network-Library-API#class-BasicServerSocket">class BasicServerSocket</a>
       - <a href="Network-Library-API#class-BasicSocket">class BasicSocket</a>
@@ -397,11 +397,11 @@
       - <a href="Network-Library-API#class-BasicSocketWriter">class BasicSocketWriter</a>
       - <a href="Network-Library-API#class-ServerSocket">class ServerSocket</a>
       - <a href="Network-Library-API#class-Socket">class Socket</a>
-- <a href="Standard-Library-API#Standard">Standard</a>
+- <a href="Standard-Library-API#">Standard</a>
     - Standard.rogue
       - <a href="Standard-Library-API#routine-describeOP-value-Object-CP">routine describe( value:Object )</a>
       - <a href="Standard-Library-API#routine-recast-tupleOAOA$OldType-$NewTypeCACAOP-tuple-$OldType-CP">routine recast_tuple<<$OldType,$NewType>>( tuple:$OldType )</a>
-- <a href="StandardMacros-Library-API#StandardMacros">StandardMacros</a>
+- <a href="StandardMacros-Library-API#">StandardMacros</a>
     - StandardMacros.rogue
       - <a href="StandardMacros-Library-API#class-RogueCharacterPointer-OBcompoundCB">class RogueCharacterPointer [compound]</a>
       - <a href="StandardMacros-Library-API#class-RogueConstCharPointer-OBcompoundCB">class RogueConstCharPointer [compound]</a>
@@ -412,7 +412,7 @@
       - <a href="StandardMacros-Library-API#class-RogueRealPointer-OBcompoundCB">class RogueRealPointer [compound]</a>
       - <a href="StandardMacros-Library-API#class-RogueVoidPointer-OBcompoundCB">class RogueVoidPointer [compound]</a>
       - <a href="StandardMacros-Library-API#class-RogueWordPointer-OBcompoundCB">class RogueWordPointer [compound]</a>
-- <a href="UI-Library-API#UI">UI</a>
+- <a href="UI-Library-API#">UI</a>
     - ConditionalEntityCollector.rogue
       - <a href="UI-Library-API#class-ConditionalEntityCollectorOAOA$EntityTypeCACA-OBcompoundCB">class ConditionalEntityCollector<<$EntityType>> [compound]</a>
     - DirtyRegionTracker.rogue
@@ -491,7 +491,7 @@
     - UIWidget.rogue
       - <a href="UI-Library-API#enum-UIWidgetState">enum UIWidgetState</a>
       - <a href="UI-Library-API#class-UIWidget">class UIWidget</a>
-- <a href="Utility-Library-API#Utility">Utility</a>
+- <a href="Utility-Library-API#">Utility</a>
     - Clipboard.rogue
       - <a href="Utility-Library-API#class-Clipboard-OBsingletonCB">class Clipboard [singleton]</a>
       - <a href="Utility-Library-API#class-LinuxClipboard-OBsingletonCB">class LinuxClipboard [singleton]</a>

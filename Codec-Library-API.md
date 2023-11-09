@@ -1,10 +1,8 @@
-<a name="Codec"><h1>Codec</h1></a>
-
-## BMP.rogue
-<a name="class-BMPBitField-OBcompoundCB"><h3>class BMPBitField [compound]</h3></a>
+# BMP.rogue
+<a name="class-BMPBitField-OBcompoundCB"><h2>class BMPBitField [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -13,7 +11,7 @@
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -24,7 +22,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -47,12 +45,12 @@
 </table>
 
 
-<a name="class-BMPColorComponentReader"><h3>class BMPColorComponentReader</h3></a>
+<a name="class-BMPColorComponentReader"><h2>class BMPColorComponentReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -65,7 +63,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -78,12 +76,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-BMPDecoder"><h3>class BMPDecoder</h3></a>
+<a name="class-BMPDecoder"><h2>class BMPDecoder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -92,12 +90,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-BMPReader"><h3>class BMPReader</h3></a>
+<a name="class-BMPReader"><h2>class BMPReader</h2></a>
 
 extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -112,7 +110,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -125,10 +123,10 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-<a name="enum-BMPVersion"><h3>enum BMPVersion</h3></a>
+<a name="enum-BMPVersion"><h2>enum BMPVersion</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -151,7 +149,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -160,7 +158,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -171,7 +169,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -180,7 +178,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -203,19 +201,19 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 </table>
 
 
-<a name="class-BMP-OBsingletonCB"><h3>class BMP [singleton]</h3></a>
+<a name="class-BMP-OBsingletonCB"><h2>class BMP [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-## CPR.rogue
-<a name="class-CPRCompressor"><h3>class CPRCompressor</h3></a>
+# CPR.rogue
+<a name="class-CPRCompressor"><h2>class CPRCompressor</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed&#95;bytes = compressor.compress( original&#95;bytes )<br>&nbsp;&nbsp;local percent&#95;of&#95;original = ((compressed&#95;bytes.count&#42;100.0)/original&#95;bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent&#95;of&#95;original,compressed&#95;bytes.count,original&#95;bytes.count)<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -242,7 +240,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = By
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -277,13 +275,13 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = By
 </table>
 
 
-<a name="class-CPRDecompressor"><h3>class CPRDecompressor</h3></a>
+<a name="class-CPRDecompressor"><h2>class CPRDecompressor</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed&#95;bytes = decompressor.decompress( compressed&#95;bytes )<br>&nbsp;&nbsp;@trace decompressed&#95;bytes == original&#95;bytes<br>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -304,12 +302,12 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecom
 </table>
 
 
-## CRC32.rogue
-<a name="class-CRC---OBcompoundCB"><h3>class CRC32 [compound]</h3></a>
+# CRC32.rogue
+<a name="class-CRC---OBcompoundCB"><h2>class CRC32 [compound]</h2></a>
 
 
 USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(bytes)      # faster<br><br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br><br>&nbsp;&nbsp;local crc32 = CRC32()<br>&nbsp;&nbsp;crc32.add( bytes )              # faster<br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br>&nbsp;&nbsp;crc32.add( forEach in bytes )   # slower<br><br>&nbsp;&nbsp;println crc32-&gt;Int32<br>&nbsp;&nbsp;println crc32-&gt;String<br>
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -318,7 +316,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(byt
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -329,7 +327,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(byt
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -338,7 +336,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(byt
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -359,13 +357,13 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(byt
 </table>
 
 
-## Huffman.rogue
-<a name="class-HuffmanBuilder"><h3>class HuffmanBuilder</h3></a>
+# Huffman.rogue
+<a name="class-HuffmanBuilder"><h2>class HuffmanBuilder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -388,7 +386,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -420,12 +418,12 @@ Only necessary if you want to pass in an extended HuffmanNodeto control reading 
 </table>
 
 
-<a name="class-HuffmanNode"><h3>class HuffmanNode</h3></a>
+<a name="class-HuffmanNode"><h2>class HuffmanNode</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -444,7 +442,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -471,13 +469,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-HuffmanReader"><h3>class HuffmanReader</h3></a>
+<a name="class-HuffmanReader"><h2>class HuffmanReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read&#95;string( n )<br>&nbsp;&nbsp;local b = reader.read&#95;string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -496,7 +494,7 @@ General-purpose Huffman decoder. Reads a byte stream and decompresses values on 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -552,13 +550,13 @@ Read values and store them into the given file</td></tr>
 </table>
 
 
-<a name="class-HuffmanWriter"><h3>class HuffmanWriter</h3></a>
+<a name="class-HuffmanWriter"><h2>class HuffmanWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to&#95;utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output&#95;bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -580,7 +578,7 @@ The proportions of most-frequent and least-frequent bytes can change overthe cou
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -632,13 +630,13 @@ Optional</td></tr>
 </table>
 
 
-## JPEG.rogue
-<a name="class-JPEGDecoder"><h3>class JPEGDecoder</h3></a>
+# JPEG.rogue
+<a name="class-JPEGDecoder"><h2>class JPEGDecoder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -653,7 +651,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -664,12 +662,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-JPEGEncoder"><h3>class JPEGEncoder</h3></a>
+<a name="class-JPEGEncoder"><h2>class JPEGEncoder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -678,7 +676,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -687,10 +685,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-JPEGErrorHandler-OBcompoundCB"><h3>class JPEGErrorHandler [compound]</h3></a>
+<a name="class-JPEGErrorHandler-OBcompoundCB"><h2>class JPEGErrorHandler [compound]</h2></a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -705,13 +703,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## JSON.rogue
-<a name="class-JSON"><h3>class JSON</h3></a>
+# JSON.rogue
+<a name="class-JSON"><h2>class JSON</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -726,12 +724,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-JSONParseError"><h3>class JSONParseError</h3></a>
+<a name="class-JSONParseError"><h2>class JSONParseError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -742,7 +740,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -751,12 +749,12 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-<a name="class-JSONParser"><h3>class JSONParser</h3></a>
+<a name="class-JSONParser"><h2>class JSONParser</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -765,7 +763,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -810,13 +808,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## PNG.rogue
-<a name="class-PNGDecoder"><h3>class PNGDecoder</h3></a>
+# PNG.rogue
+<a name="class-PNGDecoder"><h2>class PNGDecoder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -829,7 +827,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -840,12 +838,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-PNGEncoder"><h3>class PNGEncoder</h3></a>
+<a name="class-PNGEncoder"><h2>class PNGEncoder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -854,7 +852,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -863,14 +861,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## SHA.rogue
-<a name="class-SHA-OBsingletonCB"><h3>class SHA [singleton]</h3></a>
+# SHA.rogue
+<a name="class-SHA-OBsingletonCB"><h2>class SHA [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 EXAMPLE USAGE<br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha256( "" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855<br><br>&nbsp;&nbsp;println SHA.sha256( "hello world" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# B94D27B9934D3E08A52E52D7DA7DABFAC484EFE37A5380EE9088F7ACE2EFCDE9<br><br>&nbsp;&nbsp;println SHA.sha256( Byte[][...] )<br>&nbsp;&nbsp;println SHA.sha256( File(...) )<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -880,7 +878,7 @@ Round constants(first 32 bits of the fractional parts of the cube roots of the f
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -896,12 +894,12 @@ Note 1: All variables are 32 bit unsigned integers and addition is calculated mo
 </table>
 
 
-<a name="class-SHA---DataReader"><h3>class SHA256DataReader</h3></a>
+<a name="class-SHA---DataReader"><h2>class SHA256DataReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -922,7 +920,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -964,13 +962,13 @@ Pre-processing (Padding)begin with the original message of length L bitsappend a
 </table>
 
 
-## UTF16String.rogue
-<a name="class-UTF--String"><h3>class UTF16String</h3></a>
+# UTF16String.rogue
+<a name="class-UTF--String"><h2>class UTF16String</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -979,7 +977,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -998,13 +996,13 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 </table>
 
 
-## ValueCompressor.rogue
-<a name="class-ValueIDLookupTable"><h3>class ValueIDLookupTable</h3></a>
+# ValueCompressor.rogue
+<a name="class-ValueIDLookupTable"><h2>class ValueIDLookupTable</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1013,7 +1011,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1024,12 +1022,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ValueIDTableBuilder"><h3>class ValueIDTableBuilder</h3></a>
+<a name="class-ValueIDTableBuilder"><h2>class ValueIDTableBuilder</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1040,7 +1038,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1049,13 +1047,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## WAV.rogue
-<a name="class-WAV"><h3>class WAV</h3></a>
+# WAV.rogue
+<a name="class-WAV"><h2>class WAV</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1074,7 +1072,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1093,12 +1091,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-WAVChannel"><h3>class WAVChannel</h3></a>
+<a name="class-WAVChannel"><h2>class WAVChannel</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1109,7 +1107,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1128,13 +1126,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-WAVDecoder-OBsingletonCB"><h3>class WAVDecoder [singleton]</h3></a>
+<a name="class-WAVDecoder-OBsingletonCB"><h2>class WAVDecoder [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.htmlhttp://tiny.systems/software/soundProgrammer/WavFormatDocs.pdf
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1145,7 +1143,7 @@ http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.htmlhttp://tiny.s
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1158,12 +1156,12 @@ http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.htmlhttp://tiny.s
 </table>
 
 
-<a name="class-WAVEncoder-OBsingletonCB"><h3>class WAVEncoder [singleton]</h3></a>
+<a name="class-WAVEncoder-OBsingletonCB"><h2>class WAVEncoder [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1174,10 +1172,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="enum-WAVFormat"><h3>enum WAVFormat</h3></a>
+<a name="enum-WAVFormat"><h2>enum WAVFormat</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -1197,7 +1195,7 @@ Determined by SubFormat</td></tr>
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1206,7 +1204,7 @@ Determined by SubFormat</td></tr>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1217,7 +1215,7 @@ Determined by SubFormat</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1226,7 +1224,7 @@ Determined by SubFormat</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1249,11 +1247,11 @@ Determined by SubFormat</td></tr>
 </table>
 
 
-## XML.rogue
-<a name="enum-XMLNodeType"><h3>enum XMLNodeType</h3></a>
+# XML.rogue
+<a name="enum-XMLNodeType"><h2>enum XMLNodeType</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -1275,7 +1273,7 @@ intermediate type</td></tr>
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1284,7 +1282,7 @@ intermediate type</td></tr>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1295,7 +1293,7 @@ intermediate type</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1304,7 +1302,7 @@ intermediate type</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1325,12 +1323,12 @@ intermediate type</td></tr>
 </table>
 
 
-<a name="class-XML"><h3>class XML</h3></a>
+<a name="class-XML"><h2>class XML</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1343,7 +1341,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1364,7 +1362,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1385,7 +1383,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1429,12 +1427,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-XMLNodifier"><h3>class XMLNodifier</h3></a>
+<a name="class-XMLNodifier"><h2>class XMLNodifier</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1447,7 +1445,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1472,12 +1470,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-XMLParser"><h3>class XMLParser</h3></a>
+<a name="class-XMLParser"><h2>class XMLParser</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1486,7 +1484,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1495,7 +1493,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1515,12 +1513,12 @@ name example: image</td></tr>
 </table>
 
 
-<a name="class-XMLScanner"><h3>class XMLScanner</h3></a>
+<a name="class-XMLScanner"><h2>class XMLScanner</h2></a>
 
 extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1543,7 +1541,7 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1560,14 +1558,14 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 </table>
 
 
-## Zip.rogue
-<a name="class-Zip"><h3>class Zip</h3></a>
+# Zip.rogue
+<a name="class-Zip"><h2>class Zip</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 NOTES<br>&nbsp;&nbsp;Uses kuba-- zip 0.2.4<br>&nbsp;&nbsp;https://github.com/kuba--/zip<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1582,7 +1580,7 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally)</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1630,10 +1628,10 @@ Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<b
 </table>
 
 
-<a name="class-ZipEntry-OBcompoundCB"><h3>class ZipEntry [compound]</h3></a>
+<a name="class-ZipEntry-OBcompoundCB"><h2>class ZipEntry [compound]</h2></a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1642,7 +1640,7 @@ Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<b
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1651,7 +1649,7 @@ Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<b
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1668,7 +1666,7 @@ Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<b
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

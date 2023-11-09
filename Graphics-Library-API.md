@@ -1,12 +1,10 @@
-<a name="Graphics"><h1>Graphics</h1></a>
-
-## Bitmap.rogue
-<a name="class-AlphaBitmapBlitFn"><h3>class AlphaBitmapBlitFn</h3></a>
+# Bitmap.rogue
+<a name="class-AlphaBitmapBlitFn"><h2>class AlphaBitmapBlitFn</h2></a>
 
 extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -15,12 +13,12 @@ extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
 </table>
 
 
-<a name="class-AlphaFillBitmapBlitFn"><h3>class AlphaFillBitmapBlitFn</h3></a>
+<a name="class-AlphaFillBitmapBlitFn"><h2>class AlphaFillBitmapBlitFn</h2></a>
 
 extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -29,7 +27,7 @@ extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -40,12 +38,12 @@ extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
 </table>
 
 
-<a name="class-Bitmap"><h3>class Bitmap</h3></a>
+<a name="class-Bitmap"><h2>class Bitmap</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -56,7 +54,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -86,7 +84,7 @@ Creates a bitmap that uses the raw bytes as pixel values so that a chunk ofdata 
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -103,7 +101,7 @@ Creates a bitmap that uses the raw bytes as pixel values so that a chunk ofdata 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -252,12 +250,12 @@ Returns a bitmap that has been resized to the specified width.The aspect ratio i
 </table>
 
 
-<a name="class-BitmapBlitFn"><h3>class BitmapBlitFn</h3></a>
+<a name="class-BitmapBlitFn"><h2>class BitmapBlitFn</h2></a>
 
 extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -268,7 +266,7 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -277,10 +275,10 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-<a name="enum-BitmapEncodingType"><h3>enum BitmapEncodingType</h3></a>
+<a name="enum-BitmapEncodingType"><h2>enum BitmapEncodingType</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -299,7 +297,7 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -308,7 +306,7 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -319,7 +317,7 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -328,7 +326,7 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -349,13 +347,13 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 </table>
 
 
-## BitmapFont.rogue
-<a name="class-BitmapFont"><h3>class BitmapFont</h3></a>
+# BitmapFont.rogue
+<a name="class-BitmapFont"><h2>class BitmapFont</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -372,7 +370,7 @@ Format. kerning[] is indexed into from the "prev_ch" BitmapFontCharacterInfo.<br
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -403,11 +401,11 @@ Caller should next populate font info with calls to add(BitmapFontCharacterInfo)
 </table>
 
 
-<a name="class-BitmapFontCharacterInfo-OBcompoundCB"><h3>class BitmapFontCharacterInfo [compound]</h3></a>
+<a name="class-BitmapFontCharacterInfo-OBcompoundCB"><h2>class BitmapFontCharacterInfo [compound]</h2></a>
 
 
 kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -416,7 +414,7 @@ kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -433,7 +431,7 @@ kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -448,11 +446,11 @@ kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 </table>
 
 
-## Color.rogue
-<a name="class-Color-OBcompoundCB"><h3>class Color [compound]</h3></a>
+# Color.rogue
+<a name="class-Color-OBcompoundCB"><h2>class Color [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -465,7 +463,7 @@ kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -474,7 +472,7 @@ kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -527,14 +525,14 @@ kerning<br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 </table>
 
 
-## FreeType.rogue
-<a name="class-FreeTypeCharacter"><h3>class FreeTypeCharacter</h3></a>
+# FreeType.rogue
+<a name="class-FreeTypeCharacter"><h2>class FreeTypeCharacter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Drawing algorithm:<br><br>local cursor_x, cursor_y : Int32local prev_ch : CharacterforEach (ch in text)<br>&nbsp;&nbsp;local info = character&#95;info[ch]<br>&nbsp;&nbsp;if (info)<br>&nbsp;&nbsp;&nbsp;&nbsp;cursor&#95;x += info.offset&#95;x<br>&nbsp;&nbsp;&nbsp;&nbsp;if (prev&#95;ch)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (kerning)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local k1 = kerning.find(prev&#95;ch)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (k1)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local k2 = kerning.find(ch)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (k2) cursor&#95;x += k2.value<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;info.bitmap.blit( destination&#95;bitmap, cursor&#95;x+info.offset&#95;x, cursor&#95;y )<br>&nbsp;&nbsp;&nbsp;&nbsp;cursor&#95;x += info.advance&#95;x<br>&nbsp;&nbsp;&nbsp;&nbsp;prev&#95;ch = ch<br>&nbsp;&nbsp;endIf<br>endForEach
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -549,7 +547,7 @@ Drawing algorithm:<br><br>local cursor_x, cursor_y : Int32local prev_ch : Charac
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -564,13 +562,13 @@ Drawing algorithm:<br><br>local cursor_x, cursor_y : Int32local prev_ch : Charac
 </table>
 
 
-<a name="class-FreeTypeFace"><h3>class FreeTypeFace</h3></a>
+<a name="class-FreeTypeFace"><h2>class FreeTypeFace</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Example<br><br>uses Graphics<br><br>local face_name = which{ System.is_linux:"Garuda" || "Arial" }local face = FreeTypeFace( face_name, 64 )assert facelocal characters = Character[]characters.add( forEach in 32..126 )local info = face.render( characters )local total_w = 0total_w += (forEach in info).bitmap.widthlocal atlas = Bitmap(total_w,face.height)local x = 0forEach (ch in info)<br>&nbsp;&nbsp;ch.bitmap.blit( atlas, x, 0 )<br>&nbsp;&nbsp;x += ch.bitmap.width<br>endForEachatlas.save_as_png( File("Font.png") )
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -581,7 +579,7 @@ Example<br><br>uses Graphics<br><br>local face_name = which{ System.is_linux:"Ga
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -608,7 +606,7 @@ zero or negative</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -634,11 +632,11 @@ zero or negative</td></tr>
 </table>
 
 
-## HSV.rogue
-<a name="class-HSV-OBcompoundCB"><h3>class HSV [compound]</h3></a>
+# HSV.rogue
+<a name="class-HSV-OBcompoundCB"><h2>class HSV [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -650,7 +648,7 @@ Creates a HSV compound from the given Color compound.</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -663,7 +661,7 @@ Creates a HSV compound from the given Color compound.</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

@@ -1,12 +1,10 @@
-<a name="IO"><h1>IO</h1></a>
-
-## BitIO.rogue
-<a name="class-BitReader"><h3>class BitReader</h3></a>
+# BitIO.rogue
+<a name="class-BitReader"><h2>class BitReader</h2></a>
 
 extends <a href="IO-Library-API#class-DataReader">DataReader</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -21,7 +19,7 @@ extends <a href="IO-Library-API#class-DataReader">DataReader</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -42,12 +40,12 @@ extends <a href="IO-Library-API#class-DataReader">DataReader</a>
 </table>
 
 
-<a name="class-BitWriter"><h3>class BitWriter</h3></a>
+<a name="class-BitWriter"><h2>class BitWriter</h2></a>
 
 extends <a href="IO-Library-API#class-DataWriter">DataWriter</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -65,7 +63,7 @@ Only non-null when used with certain constructors</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -78,13 +76,13 @@ Only non-null when used with certain constructors</td></tr>
 </table>
 
 
-## DataIO.rogue
-<a name="class-DataReader"><h3>class DataReader</h3></a>
+# DataIO.rogue
+<a name="class-DataReader"><h2>class DataReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -95,7 +93,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -171,12 +169,12 @@ Reads a variable-length encoded value that is stored in 1..10 bytes.Encoded valu
 </table>
 
 
-<a name="class-DataWriter"><h3>class DataWriter</h3></a>
+<a name="class-DataWriter"><h2>class DataWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -186,7 +184,7 @@ See read_int64x for format notes.</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -200,7 +198,7 @@ Only non-null when used with certain constructors</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -274,13 +272,13 @@ See read_int64x for format notes.</td></tr>
 </table>
 
 
-## ExtendedASCIIReader.rogue
-<a name="class-ExtendedASCIIReader"><h3>class ExtendedASCIIReader</h3></a>
+# ExtendedASCIIReader.rogue
+<a name="class-ExtendedASCIIReader"><h2>class ExtendedASCIIReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -293,7 +291,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -328,13 +326,13 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-## LineReader.rogue
-<a name="class-LineReader"><h3>class LineReader</h3></a>
+# LineReader.rogue
+<a name="class-LineReader"><h2>class LineReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -349,7 +347,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -392,13 +390,13 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-## PrintWriter.rogue
-<a name="class-BufferedPrintWriter"><h3>class BufferedPrintWriter</h3></a>
+# PrintWriter.rogue
+<a name="class-BufferedPrintWriter"><h2>class BufferedPrintWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -409,7 +407,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -470,10 +468,10 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-<a name="class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB"><h3>class BufferedPrintWriter<<$buffer>> [aspect]</h3></a>
+<a name="class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB"><h2>class BufferedPrintWriter<<$buffer>> [aspect]</h2></a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -482,7 +480,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -541,10 +539,10 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-<a name="class-PrintWriter-OBaspectCB"><h3>class PrintWriter [aspect]</h3></a>
+<a name="class-PrintWriter-OBaspectCB"><h2>class PrintWriter [aspect]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -553,7 +551,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -610,11 +608,11 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-## Reader.rogue
-<a name="class-ReaderOAOA$DataTypeCACA-OBaspectCB"><h3>class Reader<<$DataType>> [aspect]</h3></a>
+# Reader.rogue
+<a name="class-ReaderOAOA$DataTypeCACA-OBaspectCB"><h2>class Reader<<$DataType>> [aspect]</h2></a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -623,7 +621,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -656,13 +654,13 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-## Scanner.rogue
-<a name="class-Scanner"><h3>class Scanner</h3></a>
+# Scanner.rogue
+<a name="class-Scanner"><h2>class Scanner</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -683,7 +681,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -801,10 +799,10 @@ Returns true if number string contains a decimal point or an exponent</td></tr>
 </table>
 
 
-<a name="class-ScannerLocation-OBcompoundCB"><h3>class ScannerLocation [compound]</h3></a>
+<a name="class-ScannerLocation-OBcompoundCB"><h2>class ScannerLocation [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -813,7 +811,7 @@ Returns true if number string contains a decimal point or an exponent</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -826,7 +824,7 @@ Returns true if number string contains a decimal point or an exponent</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -841,13 +839,13 @@ Returns true if number string contains a decimal point or an exponent</td></tr>
 </table>
 
 
-## ScanPattern.rogue
-<a name="class-AnyCharacterScanPattern"><h3>class AnyCharacterScanPattern</h3></a>
+# ScanPattern.rogue
+<a name="class-AnyCharacterScanPattern"><h2>class AnyCharacterScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -860,12 +858,12 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-<a name="class-LiteralStringScanPattern"><h3>class LiteralStringScanPattern</h3></a>
+<a name="class-LiteralStringScanPattern"><h2>class LiteralStringScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -874,7 +872,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -887,12 +885,12 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-<a name="class-LowHighSetScanPattern"><h3>class LowHighSetScanPattern</h3></a>
+<a name="class-LowHighSetScanPattern"><h2>class LowHighSetScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -905,7 +903,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -919,12 +917,12 @@ e.g.: _A-Za-z0-9 -&gt; __AZaz09</td></tr>
 </table>
 
 
-<a name="class-OneOrMoreScanPattern"><h3>class OneOrMoreScanPattern</h3></a>
+<a name="class-OneOrMoreScanPattern"><h2>class OneOrMoreScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -933,7 +931,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -946,13 +944,13 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-<a name="class-ScanPattern"><h3>class ScanPattern</h3></a>
+<a name="class-ScanPattern"><h2>class ScanPattern</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 A regex-like class.<br><br>A Scanner can:- consume(pattern:ScanPattern,[optional-buffer:String])-&gt;Logical- next_is(pattern:ScanPattern)-&gt;Logical<br><br>Special characters:<br>&nbsp;&nbsp;{...} - Defines a subgroup which can contain any pattern elements<br>&nbsp;&nbsp;[...] - Defines a set of characters, only one of which needs match<br>&nbsp;&nbsp;.     - Wild card, matches any character<br>&nbsp;&nbsp;&#42;     - zero or more of the preceding<br>&nbsp;&nbsp;+     - one or more of the preceding<br>&nbsp;&nbsp;?     - preceding is optional (zero or one occurrence)<br><br>Example scan patterns:- Match a typical identifier or variable name:<br>&nbsp;&nbsp;ScanPattern( "[&#95;a-zA-Z][&#95;a-zA-Z0-9]&#42;" )<br><br>- Match a simple integer or real number:<br>&nbsp;&nbsp;ScanPattern( "[0-9]+{\\.[0-9]&#42;}?" )<br><br>local pattern = ScanPattern( scan-pattern )<br>&nbsp;&nbsp;# scan-pattern  = sequence [allowed-count] | set [allowed-count] | "{" scan-pattern "}"<br>&nbsp;&nbsp;# sequence      = [literal-character | "\" literal&#95;character | "."] [allowed-count]<br>&nbsp;&nbsp;# allowed-count = ["&#42;" | "+" | "?"]<br>&nbsp;&nbsp;# set           = "[" [single-character | L-H]+ "]"<br>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -963,7 +961,7 @@ A regex-like class.<br><br>A Scanner can:- consume(pattern:ScanPattern,[optional
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -974,12 +972,12 @@ A regex-like class.<br><br>A Scanner can:- consume(pattern:ScanPattern,[optional
 </table>
 
 
-<a name="class-ScanPatternList"><h3>class ScanPatternList</h3></a>
+<a name="class-ScanPatternList"><h2>class ScanPatternList</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -988,7 +986,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1003,12 +1001,12 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-<a name="class-ScanPatternParser-OBsingletonCB"><h3>class ScanPatternParser [singleton]</h3></a>
+<a name="class-ScanPatternParser-OBsingletonCB"><h2>class ScanPatternParser [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1025,7 +1023,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1038,12 +1036,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ScanPatternRoot"><h3>class ScanPatternRoot</h3></a>
+<a name="class-ScanPatternRoot"><h2>class ScanPatternRoot</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1052,7 +1050,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1066,12 +1064,12 @@ Ensure that a zero-length match doesn't return 'true'</td></tr>
 </table>
 
 
-<a name="class-SinglesSetScanPattern"><h3>class SinglesSetScanPattern</h3></a>
+<a name="class-SinglesSetScanPattern"><h2>class SinglesSetScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1084,7 +1082,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1097,12 +1095,12 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-<a name="class-ZeroOrMoreScanPattern"><h3>class ZeroOrMoreScanPattern</h3></a>
+<a name="class-ZeroOrMoreScanPattern"><h2>class ZeroOrMoreScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1111,7 +1109,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1124,12 +1122,12 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-<a name="class-ZeroOrOneScanPattern"><h3>class ZeroOrOneScanPattern</h3></a>
+<a name="class-ZeroOrOneScanPattern"><h2>class ZeroOrOneScanPattern</h2></a>
 
 extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1138,7 +1136,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1151,13 +1149,13 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 </table>
 
 
-## UTF8.rogue
-<a name="class-CharacterToUTF-ByteWriter"><h3>class CharacterToUTF8ByteWriter</h3></a>
+# UTF8.rogue
+<a name="class-CharacterToUTF-ByteWriter"><h2>class CharacterToUTF8ByteWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1168,7 +1166,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1199,12 +1197,12 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-<a name="class-UTF-ByteToCharacterWriter"><h3>class UTF8ByteToCharacterWriter</h3></a>
+<a name="class-UTF-ByteToCharacterWriter"><h2>class UTF8ByteToCharacterWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1217,7 +1215,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1248,12 +1246,12 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-<a name="class-UTF-Reader"><h3>class UTF8Reader</h3></a>
+<a name="class-UTF-Reader"><h2>class UTF8Reader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1266,7 +1264,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1301,11 +1299,11 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-## Writer.rogue
-<a name="class-WriterOAOA$DataTypeCACA-OBaspectCB"><h3>class Writer<<$DataType>> [aspect]</h3></a>
+# Writer.rogue
+<a name="class-WriterOAOA$DataTypeCACA-OBaspectCB"><h2>class Writer<<$DataType>> [aspect]</h2></a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1314,7 +1312,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

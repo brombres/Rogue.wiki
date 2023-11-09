@@ -1,10 +1,8 @@
-<a name="UI"><h1>UI</h1></a>
-
-## ConditionalEntityCollector.rogue
-<a name="class-ConditionalEntityCollectorOAOA$EntityTypeCACA-OBcompoundCB"><h3>class ConditionalEntityCollector<<$EntityType>> [compound]</h3></a>
+# ConditionalEntityCollector.rogue
+<a name="class-ConditionalEntityCollectorOAOA$EntityTypeCACA-OBcompoundCB"><h2>class ConditionalEntityCollector<<$EntityType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -13,7 +11,7 @@
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -26,7 +24,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -45,13 +43,13 @@
 </table>
 
 
-## DirtyRegionTracker.rogue
-<a name="class-DirtyRegionTracker"><h3>class DirtyRegionTracker</h3></a>
+# DirtyRegionTracker.rogue
+<a name="class-DirtyRegionTracker"><h2>class DirtyRegionTracker</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -72,12 +70,12 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 </table>
 
 
-<a name="class-SimpleDirtyRegionTracker"><h3>class SimpleDirtyRegionTracker</h3></a>
+<a name="class-SimpleDirtyRegionTracker"><h2>class SimpleDirtyRegionTracker</h2></a>
 
 extends <a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -86,7 +84,7 @@ extends <a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -103,13 +101,13 @@ extends <a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a>
 </table>
 
 
-## Drawable2D.rogue
-<a name="class-Drawable-D"><h3>class Drawable2D</h3></a>
+# Drawable2D.rogue
+<a name="class-Drawable-D"><h2>class Drawable2D</h2></a>
 
 extends <a href="UI-Library-API#class-Entity">Entity</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -145,7 +143,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -256,13 +254,13 @@ Find the last child that contains 'pos'.</td></tr>
 </table>
 
 
-## DynamicProperty.rogue
-<a name="class-AlignmentProperty"><h3>class AlignmentProperty</h3></a>
+# DynamicProperty.rogue
+<a name="class-AlignmentProperty"><h2>class AlignmentProperty</h2></a>
 
 extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -273,7 +271,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -286,12 +284,12 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-<a name="class-DynamicProperties-OBsingletonCB"><h3>class DynamicProperties [singleton]</h3></a>
+<a name="class-DynamicProperties-OBsingletonCB"><h2>class DynamicProperties [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -316,12 +314,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-DynamicProperty"><h3>class DynamicProperty</h3></a>
+<a name="class-DynamicProperty"><h2>class DynamicProperty</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -330,7 +328,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -355,12 +353,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-FontProperty"><h3>class FontProperty</h3></a>
+<a name="class-FontProperty"><h2>class FontProperty</h2></a>
 
 extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -371,7 +369,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -384,12 +382,12 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-<a name="class-ResizeCallbackProperty"><h3>class ResizeCallbackProperty</h3></a>
+<a name="class-ResizeCallbackProperty"><h2>class ResizeCallbackProperty</h2></a>
 
 extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -400,7 +398,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -413,12 +411,12 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-<a name="class-WeightProperty"><h3>class WeightProperty</h3></a>
+<a name="class-WeightProperty"><h2>class WeightProperty</h2></a>
 
 extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -429,7 +427,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -444,13 +442,13 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 </table>
 
 
-## Entity.rogue
-<a name="class-Entity"><h3>class Entity</h3></a>
+# Entity.rogue
+<a name="class-Entity"><h2>class Entity</h2></a>
 
 extends <a href="#class-NodeExtendedNodeType">Node&lt;&lt;Entity&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -477,7 +475,7 @@ extends <a href="#class-NodeExtendedNodeType">Node&lt;&lt;Entity&gt;&gt;</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -627,11 +625,11 @@ Send input events to children in reverse order because the top layer comes last<
 </table>
 
 
-## EntityCollector.rogue
-<a name="class-EntityCollectorOAOA$EntityTypeCACA-OBcompoundCB"><h3>class EntityCollector<<$EntityType>> [compound]</h3></a>
+# EntityCollector.rogue
+<a name="class-EntityCollectorOAOA$EntityTypeCACA-OBcompoundCB"><h2>class EntityCollector<<$EntityType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -640,7 +638,7 @@ Send input events to children in reverse order because the top layer comes last<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -651,7 +649,7 @@ Send input events to children in reverse order because the top layer comes last<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -670,13 +668,13 @@ Send input events to children in reverse order because the top layer comes last<
 </table>
 
 
-## Event.rogue
-<a name="class-Event"><h3>class Event</h3></a>
+# Event.rogue
+<a name="class-Event"><h2>class Event</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -689,7 +687,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -708,12 +706,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-KeyEvent"><h3>class KeyEvent</h3></a>
+<a name="class-KeyEvent"><h2>class KeyEvent</h2></a>
 
 extends <a href="UI-Library-API#class-Event">Event</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -737,7 +735,7 @@ if keycode == Keycode.UNICODE then 'syscode' contains unicode value</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -770,12 +768,12 @@ if keycode == Keycode.UNICODE then 'syscode' contains unicode value</td></tr>
 </table>
 
 
-<a name="class-PointerEvent"><h3>class PointerEvent</h3></a>
+<a name="class-PointerEvent"><h2>class PointerEvent</h2></a>
 
 extends <a href="UI-Library-API#class-Event">Event</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -799,7 +797,7 @@ When a touch event in progress is interrupted then a RELEASE event is sentwith .
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -848,12 +846,12 @@ When a touch event in progress is interrupted then a RELEASE event is sentwith .
 </table>
 
 
-<a name="class-ScrollEvent"><h3>class ScrollEvent</h3></a>
+<a name="class-ScrollEvent"><h2>class ScrollEvent</h2></a>
 
 extends <a href="UI-Library-API#class-Event">Event</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -878,7 +876,7 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum.If t
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -893,13 +891,13 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum.If t
 </table>
 
 
-<a name="class-ScrollRate"><h3>class ScrollRate</h3></a>
+<a name="class-ScrollRate"><h2>class ScrollRate</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 macOS with Magic Mouse or trackpad:- Tracks 0.25 seconds of continuous-gesture scroll data and accelerates<br>&nbsp;&nbsp;the scroll deltas to allow behavior similar to built-in OS scrolling.<br><br>Other OS or input device:- Scales each scroll delta by 'base_scale' with no acceleration.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -918,7 +916,7 @@ macOS with Magic Mouse or trackpad:- Tracks 0.25 seconds of continuous-gesture s
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -934,12 +932,12 @@ Returns the scaled or accelerated scroll-delta.</td></tr>
 </table>
 
 
-<a name="class-TextEvent"><h3>class TextEvent</h3></a>
+<a name="class-TextEvent"><h2>class TextEvent</h2></a>
 
 extends <a href="UI-Library-API#class-Event">Event</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -956,7 +954,7 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -979,13 +977,13 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 </table>
 
 
-## Keyboard.rogue
-<a name="class-Keyboard-OBsingletonCB"><h3>class Keyboard [singleton]</h3></a>
+# Keyboard.rogue
+<a name="class-Keyboard-OBsingletonCB"><h2>class Keyboard [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -994,7 +992,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1016,12 +1014,12 @@ Clears the key_pressed array - used when window focus is lost and regained</td><
 </table>
 
 
-<a name="class-Keycode"><h3>class Keycode</h3></a>
+<a name="class-Keycode"><h2>class Keycode</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1036,7 +1034,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1048,11 +1046,11 @@ keycode, is_shifted</td></tr>
 </table>
 
 
-## Placement2D.rogue
-<a name="class-Placement-D-OBcompoundCB"><h3>class Placement2D [compound]</h3></a>
+# Placement2D.rogue
+<a name="class-Placement-D-OBcompoundCB"><h2>class Placement2D [compound]</h2></a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1069,7 +1067,7 @@ keycode, is_shifted</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1086,13 +1084,13 @@ keycode, is_shifted</td></tr>
 </table>
 
 
-## Pointer.rogue
-<a name="class-Pointer-OBsingletonCB"><h3>class Pointer [singleton]</h3></a>
+# Pointer.rogue
+<a name="class-Pointer-OBsingletonCB"><h2>class Pointer [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1105,7 +1103,7 @@ of active presses</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1118,13 +1116,13 @@ of active presses</td></tr>
 </table>
 
 
-## UI.rogue
-<a name="class-UI"><h3>class UI</h3></a>
+# UI.rogue
+<a name="class-UI"><h2>class UI</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1133,7 +1131,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1181,7 +1179,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1241,13 +1239,13 @@ Must update before layout so that new components created in update() can bemeasu
 </table>
 
 
-## UIBorder.rogue
-<a name="class-UIBorder"><h3>class UIBorder</h3></a>
+# UIBorder.rogue
+<a name="class-UIBorder"><h2>class UIBorder</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1291,7 +1289,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1316,13 +1314,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIComponent.rogue
-<a name="class-UIComponent"><h3>class UIComponent</h3></a>
+# UIComponent.rogue
+<a name="class-UIComponent"><h2>class UIComponent</h2></a>
 
 extends <a href="UI-Library-API#class-Drawable2D">Drawable2D</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1358,7 +1356,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1439,13 +1437,13 @@ Normally called on the top-level UI but can also be called on a nested component
 </table>
 
 
-## UIContent.rogue
-<a name="class-UIContent"><h3>class UIContent</h3></a>
+# UIContent.rogue
+<a name="class-UIContent"><h2>class UIContent</h2></a>
 
 extends <a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1490,7 +1488,7 @@ Extra pixels between lines</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1571,13 +1569,13 @@ Extra pixels between lines</td></tr>
 </table>
 
 
-## UIFiller.rogue
-<a name="class-UIFiller"><h3>class UIFiller</h3></a>
+# UIFiller.rogue
+<a name="class-UIFiller"><h2>class UIFiller</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1588,7 +1586,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1624,7 +1622,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1635,13 +1633,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIFlowLayout.rogue
-<a name="class-UIFlowLayout"><h3>class UIFlowLayout</h3></a>
+# UIFlowLayout.rogue
+<a name="class-UIFlowLayout"><h2>class UIFlowLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1682,7 +1680,7 @@ Extra pixels between lines</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1705,13 +1703,13 @@ Extra pixels between lines</td></tr>
 </table>
 
 
-## UIFont.rogue
-<a name="class-UIFont"><h3>class UIFont</h3></a>
+# UIFont.rogue
+<a name="class-UIFont"><h2>class UIFont</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1720,7 +1718,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1747,14 +1745,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## UIHorizontalLayout.rogue
-<a name="class-UIGeneratedHorizontalLayout"><h3>class UIGeneratedHorizontalLayout</h3></a>
+# UIHorizontalLayout.rogue
+<a name="class-UIGeneratedHorizontalLayout"><h2>class UIGeneratedHorizontalLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a>
 
 
 Special subclass for operator overrides
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1790,7 +1788,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1803,12 +1801,12 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-<a name="class-UIHorizontalLayout"><h3>class UIHorizontalLayout</h3></a>
+<a name="class-UIHorizontalLayout"><h2>class UIHorizontalLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1844,7 +1842,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1863,13 +1861,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UILabel.rogue
-<a name="class-UILabel"><h3>class UILabel</h3></a>
+# UILabel.rogue
+<a name="class-UILabel"><h2>class UILabel</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1907,7 +1905,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1928,13 +1926,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UILayout.rogue
-<a name="class-UILayout"><h3>class UILayout</h3></a>
+# UILayout.rogue
+<a name="class-UILayout"><h2>class UILayout</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1977,7 +1975,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2013,7 +2011,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2024,13 +2022,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIList.rogue
-<a name="class-UIList"><h3>class UIList</h3></a>
+# UIList.rogue
+<a name="class-UIList"><h2>class UIList</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2066,7 +2064,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2085,13 +2083,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIScrollView.rogue
-<a name="class-UIScrollView"><h3>class UIScrollView</h3></a>
+# UIScrollView.rogue
+<a name="class-UIScrollView"><h2>class UIScrollView</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2133,7 +2131,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2196,13 +2194,13 @@ UIScrollView consumes any original press event in preparation for dragging.If a 
 </table>
 
 
-## UIScrollViewController.rogue
-<a name="class-StandardUIScrollViewController"><h3>class StandardUIScrollViewController</h3></a>
+# UIScrollViewController.rogue
+<a name="class-StandardUIScrollViewController"><h2>class StandardUIScrollViewController</h2></a>
 
 extends <a href="UI-Library-API#class-UIScrollViewController">UIScrollViewController</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2247,7 +2245,7 @@ extends <a href="UI-Library-API#class-UIScrollViewController">UIScrollViewContro
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2278,12 +2276,12 @@ extends <a href="UI-Library-API#class-UIScrollViewController">UIScrollViewContro
 </table>
 
 
-<a name="class-UIScrollViewController"><h3>class UIScrollViewController</h3></a>
+<a name="class-UIScrollViewController"><h2>class UIScrollViewController</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2292,7 +2290,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2327,13 +2325,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## UISpacer.rogue
-<a name="class-UISpacer"><h3>class UISpacer</h3></a>
+# UISpacer.rogue
+<a name="class-UISpacer"><h2>class UISpacer</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2344,7 +2342,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2380,7 +2378,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2391,14 +2389,14 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIStackLayout.rogue
-<a name="class-UIGeneratedStackLayout"><h3>class UIGeneratedStackLayout</h3></a>
+# UIStackLayout.rogue
+<a name="class-UIGeneratedStackLayout"><h2>class UIGeneratedStackLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a>
 
 
 Special subclass for operator overrides
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2434,7 +2432,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2447,13 +2445,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-<a name="class-UIStackLayout"><h3>class UIStackLayout</h3></a>
+<a name="class-UIStackLayout"><h2>class UIStackLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
 Base class UIComponent implements stack layout, so this class just formalizesthat inherited functionality as a UILayout.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2489,7 +2487,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2500,13 +2498,13 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UITableLayout.rogue
-<a name="class-UITableColumnInfo"><h3>class UITableColumnInfo</h3></a>
+# UITableLayout.rogue
+<a name="class-UITableColumnInfo"><h2>class UITableColumnInfo</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2520,12 +2518,12 @@ computed</td></tr>
 </table>
 
 
-<a name="class-UITableEmptyCell"><h3>class UITableEmptyCell</h3></a>
+<a name="class-UITableEmptyCell"><h2>class UITableEmptyCell</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2561,7 +2559,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2572,12 +2570,12 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-<a name="class-UITableLayout"><h3>class UITableLayout</h3></a>
+<a name="class-UITableLayout"><h2>class UITableLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2623,7 +2621,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2692,12 +2690,12 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-<a name="class-UITableRowInfo"><h3>class UITableRowInfo</h3></a>
+<a name="class-UITableRowInfo"><h2>class UITableRowInfo</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2710,13 +2708,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## UIText.rogue
-<a name="class-UIText"><h3>class UIText</h3></a>
+# UIText.rogue
+<a name="class-UIText"><h2>class UIText</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2754,7 +2752,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2789,14 +2787,14 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIVerticalLayout.rogue
-<a name="class-UIGeneratedVerticalLayout"><h3>class UIGeneratedVerticalLayout</h3></a>
+# UIVerticalLayout.rogue
+<a name="class-UIGeneratedVerticalLayout"><h2>class UIGeneratedVerticalLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a>
 
 
 Special subclass for operator overrides
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2832,7 +2830,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2845,12 +2843,12 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-<a name="class-UIVerticalLayout"><h3>class UIVerticalLayout</h3></a>
+<a name="class-UIVerticalLayout"><h2>class UIVerticalLayout</h2></a>
 
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2886,7 +2884,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2905,11 +2903,11 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-## UIWidget.rogue
-<a name="enum-UIWidgetState"><h3>enum UIWidgetState</h3></a>
+# UIWidget.rogue
+<a name="enum-UIWidgetState"><h2>enum UIWidgetState</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -2924,7 +2922,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2933,7 +2931,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2944,7 +2942,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2953,7 +2951,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2974,12 +2972,12 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-<a name="class-UIWidget"><h3>class UIWidget</h3></a>
+<a name="class-UIWidget"><h2>class UIWidget</h2></a>
 
 extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -3019,7 +3017,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

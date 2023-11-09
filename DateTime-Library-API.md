@@ -1,11 +1,9 @@
-<a name="DateTime"><h1>DateTime</h1></a>
-
-## Date.rogue
-<a name="class-Date-OBcompoundCB"><h3>class Date [compound]</h3></a>
+# Date.rogue
+<a name="class-Date-OBcompoundCB"><h2>class Date [compound]</h2></a>
 
 
 Uses algorithms from:<br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Gregorian-Calendar-Algorithm.html<br><br>January 1, 2000 is stored as year=2000, month=1, day=1
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -18,7 +16,7 @@ Uses algorithms from:<br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Greg
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -46,7 +44,7 @@ January-&gt;1, December-&gt;12<br>&nbsp;Accepts partial month names e.g. "Jan"<b
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -59,7 +57,7 @@ January-&gt;1, December-&gt;12<br>&nbsp;Accepts partial month names e.g. "Jan"<b
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -113,10 +111,10 @@ Format:<br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<
 </table>
 
 
-<a name="class-DateInterval-OBcompoundCB"><h3>class DateInterval [compound]</h3></a>
+<a name="class-DateInterval-OBcompoundCB"><h2>class DateInterval [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -131,7 +129,7 @@ Format:<br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -144,7 +142,7 @@ Format:<br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -165,11 +163,11 @@ Format:<br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<
 </table>
 
 
-## Time.rogue
-<a name="class-Time-OBcompoundCB"><h3>class Time [compound]</h3></a>
+# Time.rogue
+<a name="class-Time-OBcompoundCB"><h2>class Time [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -186,7 +184,7 @@ Format:<br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -195,7 +193,7 @@ Format:<br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -241,12 +239,12 @@ format<br>&nbsp;&nbsp;hh24  - hour in 24-hour format with possible leading 0<br>
 </table>
 
 
-## TimeInterval.rogue
-<a name="class-TimeInterval-OBcompoundCB"><h3>class TimeInterval [compound]</h3></a>
+# TimeInterval.rogue
+<a name="class-TimeInterval-OBcompoundCB"><h2>class TimeInterval [compound]</h2></a>
 
 
 This time interval can be broken down into days, hours, minutes, seconds, and milliseconds.Those values are all independent and precise.
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -260,7 +258,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -269,7 +267,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -302,11 +300,11 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 </table>
 
 
-## Timestamp.rogue
-<a name="class-Timestamp-OBcompoundCB"><h3>class Timestamp [compound]</h3></a>
+# Timestamp.rogue
+<a name="class-Timestamp-OBcompoundCB"><h2>class Timestamp [compound]</h2></a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -317,7 +315,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -344,7 +342,7 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -353,7 +351,7 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

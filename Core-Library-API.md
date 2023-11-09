@@ -1,12 +1,10 @@
-<a name="Core"><h1>Core</h1></a>
-
-## Boxed.rogue
-<a name="class-Boxed"><h3>class Boxed</h3></a>
+# Boxed.rogue
+<a name="class-Boxed"><h2>class Boxed</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -17,12 +15,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-BoxedOAOA$DataTypeCACA"><h3>class Boxed<<$DataType>></h3></a>
+<a name="class-BoxedOAOA$DataTypeCACA"><h2>class Boxed<<$DataType>></h2></a>
 
 extends <a href="Core-Library-API#class-Boxed">Boxed</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -31,7 +29,7 @@ extends <a href="Core-Library-API#class-Boxed">Boxed</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -46,18 +44,18 @@ extends <a href="Core-Library-API#class-Boxed">Boxed</a>
 </table>
 
 
-## Dim.rogue
-<a name="routine-DimOAOA$DataTypeCACAOP-n-Int---CP"><h3>routine Dim<<$DataType>>( n:Int32 )</h3></a>
+# Dim.rogue
+<a name="routine-DimOAOA$DataTypeCACAOP-n-Int---CP"><h2>routine Dim<<$DataType>>( n:Int32 )</h2></a>
 
 
 
-## Exception.rogue
-<a name="class-AssertionError"><h3>class AssertionError</h3></a>
+# Exception.rogue
+<a name="class-AssertionError"><h2>class AssertionError</h2></a>
 
 extends <a href="Core-Library-API#class-Exception">Exception</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -68,12 +66,12 @@ extends <a href="Core-Library-API#class-Exception">Exception</a>
 </table>
 
 
-<a name="class-Error"><h3>class Error</h3></a>
+<a name="class-Error"><h2>class Error</h2></a>
 
 extends <a href="Core-Library-API#class-Exception">Exception</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -84,12 +82,12 @@ extends <a href="Core-Library-API#class-Exception">Exception</a>
 </table>
 
 
-<a name="class-Exception"><h3>class Exception</h3></a>
+<a name="class-Exception"><h2>class Exception</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -98,7 +96,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -109,7 +107,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -124,12 +122,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-IOError"><h3>class IOError</h3></a>
+<a name="class-IOError"><h2>class IOError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -140,12 +138,12 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-<a name="class-OutOfBoundsError"><h3>class OutOfBoundsError</h3></a>
+<a name="class-OutOfBoundsError"><h2>class OutOfBoundsError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -156,7 +154,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -167,12 +165,12 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-<a name="class-UnsupportedOperationError"><h3>class UnsupportedOperationError</h3></a>
+<a name="class-UnsupportedOperationError"><h2>class UnsupportedOperationError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -183,7 +181,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -194,13 +192,13 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-## Global.rogue
-<a name="class-Global-OBsingletonCB"><h3>class Global [singleton]</h3></a>
+# Global.rogue
+<a name="class-Global-OBsingletonCB"><h2>class Global [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -214,7 +212,7 @@ Called by the native layer when the program is ending normally or exitingdue to 
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -231,7 +229,7 @@ Called by the native layer when the program is ending normally or exitingdue to 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -302,13 +300,13 @@ Called by the native layer when the program is ending normally or exitingdue to 
 </table>
 
 
-## MacOS.rogue
-<a name="class-MacOS-OBsingletonCB"><h3>class MacOS [singleton]</h3></a>
+# MacOS.rogue
+<a name="class-MacOS-OBsingletonCB"><h2>class MacOS [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -331,11 +329,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## Object.rogue
-<a name="class-Object"><h3>class Object</h3></a>
+# Object.rogue
+<a name="class-Object"><h2>class Object</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -344,7 +342,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -371,13 +369,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## ObjectPool.rogue
-<a name="class-ObjectPoolOAOA$DataTypeCACA-OBsingletonCB"><h3>class ObjectPool<<$DataType>> [singleton]</h3></a>
+# ObjectPool.rogue
+<a name="class-ObjectPoolOAOA$DataTypeCACA-OBsingletonCB"><h2>class ObjectPool<<$DataType>> [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -386,7 +384,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -398,11 +396,11 @@ override with desired object cleanup</td></tr>
 </table>
 
 
-## Optional.rogue
-<a name="class-OptionalOAOA$DataTypeCACA-OBcompoundCB"><h3>class Optional<<$DataType>> [compound]</h3></a>
+# Optional.rogue
+<a name="class-OptionalOAOA$DataTypeCACA-OBcompoundCB"><h2>class Optional<<$DataType>> [compound]</h2></a>
 
 incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalType</a>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -415,7 +413,7 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -426,7 +424,7 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -441,14 +439,14 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 </table>
 
 
-<a name="class-OptionalType-OBaspectCB"><h3>class OptionalType [aspect]</h3></a>
+<a name="class-OptionalType-OBaspectCB"><h2>class OptionalType [aspect]</h2></a>
 
 
-## Poolable.rogue
-<a name="class-Poolable-OBaspectCB"><h3>class Poolable [aspect]</h3></a>
+# Poolable.rogue
+<a name="class-Poolable-OBaspectCB"><h2>class Poolable [aspect]</h2></a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -457,11 +455,11 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 </table>
 
 
-## Primitives.rogue
-<a name="class-Byte-OBprimitiveCB"><h3>class Byte [primitive]</h3></a>
+# Primitives.rogue
+<a name="class-Byte-OBprimitiveCB"><h2>class Byte [primitive]</h2></a>
 
 incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -504,10 +502,10 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 </table>
 
 
-<a name="class-Character-OBprimitiveCB"><h3>class Character [primitive]</h3></a>
+<a name="class-Character-OBprimitiveCB"><h2>class Character [primitive]</h2></a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -558,10 +556,10 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 </table>
 
 
-<a name="class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB"><h3>class CommonPrimitiveMethods<<$DataType>> [aspect]</h3></a>
+<a name="class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB"><h2>class CommonPrimitiveMethods<<$DataType>> [aspect]</h2></a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -588,10 +586,10 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 </table>
 
 
-<a name="class-Int---OBprimitiveCB"><h3>class Int32 [primitive]</h3></a>
+<a name="class-Int---OBprimitiveCB"><h2>class Int32 [primitive]</h2></a>
 
 incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -654,10 +652,10 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 </table>
 
 
-<a name="class-Int---OBprimitiveCB"><h3>class Int64 [primitive]</h3></a>
+<a name="class-Int---OBprimitiveCB"><h2>class Int64 [primitive]</h2></a>
 
 incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -712,10 +710,10 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 </table>
 
 
-<a name="class-Logical-OBprimitiveCB"><h3>class Logical [primitive]</h3></a>
+<a name="class-Logical-OBprimitiveCB"><h2>class Logical [primitive]</h2></a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -730,10 +728,10 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 </table>
 
 
-<a name="class-PrimitiveFormat-OBcompoundCB"><h3>class PrimitiveFormat [compound]</h3></a>
+<a name="class-PrimitiveFormat-OBcompoundCB"><h2>class PrimitiveFormat [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -744,7 +742,7 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -767,7 +765,7 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -786,10 +784,10 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 </table>
 
 
-<a name="class-Real---OBprimitiveCB"><h3>class Real32 [primitive]</h3></a>
+<a name="class-Real---OBprimitiveCB"><h2>class Real32 [primitive]</h2></a>
 
 incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -871,10 +869,10 @@ Assumes this Real32 is a progress value in the 0.0 to 1.0 range.Returns the posi
 </table>
 
 
-<a name="class-Real---OBprimitiveCB"><h3>class Real64 [primitive]</h3></a>
+<a name="class-Real---OBprimitiveCB"><h2>class Real64 [primitive]</h2></a>
 
 incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -958,14 +956,14 @@ Assumes this Real64 is a progress value in the 0.0 to 1.0 range.Returns the posi
 </table>
 
 
-## Process.rogue
-<a name="class-PosixProcess"><h3>class PosixProcess</h3></a>
+# Process.rogue
+<a name="class-PosixProcess"><h2>class PosixProcess</h2></a>
 
 extends <a href="Core-Library-API#class-Process">Process</a>
 
 
 Mac/Linux version loosely based on:https://stackoverflow.com/questions/13893085/posix-spawnp-and-piping-child-output-to-a-string/27328610
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -990,7 +988,7 @@ Mac/Linux version loosely based on:https://stackoverflow.com/questions/13893085/
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1010,12 +1008,12 @@ Returns true if we should keep updating</td></tr>
 </table>
 
 
-<a name="class-PosixProcessReader"><h3>class PosixProcessReader</h3></a>
+<a name="class-PosixProcessReader"><h2>class PosixProcessReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1028,7 +1026,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1063,12 +1061,12 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-<a name="class-Process"><h3>class Process</h3></a>
+<a name="class-Process"><h2>class Process</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1085,7 +1083,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1110,7 +1108,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1143,12 +1141,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ProcessEchoer"><h3>class ProcessEchoer</h3></a>
+<a name="class-ProcessEchoer"><h2>class ProcessEchoer</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1169,7 +1167,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1182,12 +1180,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ProcessResult"><h3>class ProcessResult</h3></a>
+<a name="class-ProcessResult"><h2>class ProcessResult</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1204,7 +1202,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1223,13 +1221,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-WindowsProcess"><h3>class WindowsProcess</h3></a>
+<a name="class-WindowsProcess"><h2>class WindowsProcess</h2></a>
 
 extends <a href="Core-Library-API#class-Process">Process</a>
 
 
 Based on:https://msdn.microsoft.com/en-us/library/windows/desktop/ms682499(v=vs.85).aspx
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1259,7 +1257,7 @@ arg_string_utf16 must be kept for the duration of the process; allowing itto be 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1282,12 +1280,12 @@ Returns true if we should keep updating</td></tr>
 </table>
 
 
-<a name="class-WindowsProcessReader"><h3>class WindowsProcessReader</h3></a>
+<a name="class-WindowsProcessReader"><h2>class WindowsProcessReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1298,7 +1296,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1335,12 +1333,12 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-<a name="class-WindowsProcessWriter"><h3>class WindowsProcessWriter</h3></a>
+<a name="class-WindowsProcessWriter"><h2>class WindowsProcessWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1351,7 +1349,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1384,11 +1382,11 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-## Promise.rogue
-<a name="class-PromiseHandler-OBcompoundCB"><h3>class PromiseHandler [compound]</h3></a>
+# Promise.rogue
+<a name="class-PromiseHandler-OBcompoundCB"><h2>class PromiseHandler [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1397,7 +1395,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1408,7 +1406,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1423,10 +1421,10 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-<a name="enum-PromiseState"><h3>enum PromiseState</h3></a>
+<a name="enum-PromiseState"><h2>enum PromiseState</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -1439,7 +1437,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1448,7 +1446,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1459,7 +1457,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1468,7 +1466,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1489,12 +1487,12 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-<a name="class-Promise"><h3>class Promise</h3></a>
+<a name="class-Promise"><h2>class Promise</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1503,7 +1501,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1518,7 +1516,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1551,11 +1549,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## Range.rogue
-<a name="class-RangeDownToOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeDownTo<<$DataType>> [compound]</h3></a>
+# Range.rogue
+<a name="class-RangeDownToOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeDownTo<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1564,7 +1562,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1577,7 +1575,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1598,10 +1596,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeDownToGreaterThanOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeDownToGreaterThan<<$DataType>> [compound]</h3></a>
+<a name="class-RangeDownToGreaterThanOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeDownToGreaterThan<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1610,7 +1608,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1623,7 +1621,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1644,10 +1642,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeDownToGreaterThanIteratorOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeDownToGreaterThanIterator<<$DataType>> [compound]</h3></a>
+<a name="class-RangeDownToGreaterThanIteratorOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeDownToGreaterThanIterator<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1656,7 +1654,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1669,7 +1667,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1690,10 +1688,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeDownToIteratorOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeDownToIterator<<$DataType>> [compound]</h3></a>
+<a name="class-RangeDownToIteratorOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeDownToIterator<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1702,7 +1700,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1715,7 +1713,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1736,10 +1734,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeUpToOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeUpTo<<$DataType>> [compound]</h3></a>
+<a name="class-RangeUpToOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeUpTo<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1748,7 +1746,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1761,7 +1759,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1782,10 +1780,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeUpToIteratorOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeUpToIterator<<$DataType>> [compound]</h3></a>
+<a name="class-RangeUpToIteratorOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeUpToIterator<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1794,7 +1792,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1807,7 +1805,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1828,10 +1826,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeUpToLessThanOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeUpToLessThan<<$DataType>> [compound]</h3></a>
+<a name="class-RangeUpToLessThanOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeUpToLessThan<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1840,7 +1838,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1853,7 +1851,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1874,10 +1872,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-RangeUpToLessThanIteratorOAOA$DataTypeCACA-OBcompoundCB"><h3>class RangeUpToLessThanIterator<<$DataType>> [compound]</h3></a>
+<a name="class-RangeUpToLessThanIteratorOAOA$DataTypeCACA-OBcompoundCB"><h2>class RangeUpToLessThanIterator<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1886,7 +1884,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1899,7 +1897,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1920,11 +1918,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## Span.rogue
-<a name="class-Span-OBcompoundCB"><h3>class Span [compound]</h3></a>
+# Span.rogue
+<a name="class-Span-OBcompoundCB"><h2>class Span [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1933,7 +1931,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1944,7 +1942,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1963,13 +1961,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## StackTrace.rogue
-<a name="class-StackTrace"><h3>class StackTrace</h3></a>
+# StackTrace.rogue
+<a name="class-StackTrace"><h2>class StackTrace</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1978,7 +1976,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1997,10 +1995,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-StackTraceFrame-OBcompoundCB"><h3>class StackTraceFrame [compound]</h3></a>
+<a name="class-StackTraceFrame-OBcompoundCB"><h2>class StackTraceFrame [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2009,7 +2007,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2022,7 +2020,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2039,13 +2037,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## String.rogue
-<a name="class-String"><h3>class String</h3></a>
+# String.rogue
+<a name="class-String"><h2>class String</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2089,7 +2087,7 @@ Returns false if the string is null or empty; otherwise returns true.</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2118,7 +2116,7 @@ makes indexing easier if true</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2481,10 +2479,10 @@ Internal use.<br><br>Removes the last digit and rounds off preceding digits acco
 </table>
 
 
-<a name="class-StringIterator-OBcompoundCB"><h3>class StringIterator [compound]</h3></a>
+<a name="class-StringIterator-OBcompoundCB"><h2>class StringIterator [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2495,7 +2493,7 @@ Internal use.<br><br>Removes the last digit and rounds off preceding digits acco
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2508,7 +2506,7 @@ Internal use.<br><br>Removes the last digit and rounds off preceding digits acco
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2533,12 +2531,12 @@ Internal use.<br><br>Removes the last digit and rounds off preceding digits acco
 </table>
 
 
-<a name="class-StringReader"><h3>class StringReader</h3></a>
+<a name="class-StringReader"><h2>class StringReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2551,7 +2549,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2588,11 +2586,11 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-## StringEncoding.rogue
-<a name="enum-StringEncoding"><h3>enum StringEncoding</h3></a>
+# StringEncoding.rogue
+<a name="enum-StringEncoding"><h2>enum StringEncoding</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -2607,7 +2605,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2616,7 +2614,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2627,7 +2625,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2636,7 +2634,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2657,13 +2655,13 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-## StringPool.rogue
-<a name="class-StringPool-OBsingletonCB"><h3>class StringPool [singleton]</h3></a>
+# StringPool.rogue
+<a name="class-StringPool-OBsingletonCB"><h2>class StringPool [singleton]</h2></a>
 
 extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;String&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2672,13 +2670,13 @@ extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;String&g
 </table>
 
 
-## System.rogue
-<a name="class-System"><h3>class System</h3></a>
+# System.rogue
+<a name="class-System"><h2>class System</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2692,7 +2690,7 @@ Minus 1 so that initial time is not 0</td></tr>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2753,12 +2751,12 @@ Suspends execution of this program for the specified number of seconds.</td></tr
 </table>
 
 
-<a name="class-SystemEnvironment-OBsingletonCB"><h3>class SystemEnvironment [singleton]</h3></a>
+<a name="class-SystemEnvironment-OBsingletonCB"><h2>class SystemEnvironment [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2769,7 +2767,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2790,11 +2788,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## Value.rogue
-<a name="class-Value-OBcompoundCB"><h3>class Value [compound]</h3></a>
+# Value.rogue
+<a name="class-Value-OBcompoundCB"><h2>class Value [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -2839,7 +2837,7 @@ Convenience syntax: @{} is equivalent to Value.create_table()</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -2875,7 +2873,7 @@ Can't be mixed into the union due to GC constraints</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -3074,13 +3072,13 @@ If this value .is_table, returns the backing [String:Value] table; otherwise ret
 </table>
 
 
-## Windows.rogue
-<a name="class-Windows-OBsingletonCB"><h3>class Windows [singleton]</h3></a>
+# Windows.rogue
+<a name="class-Windows-OBsingletonCB"><h2>class Windows [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -3089,14 +3087,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## WorkList.rogue
-<a name="class-WorkListOAOA$DataType-$CategoryCACA-OBsingletonCB"><h3>class WorkList<<$DataType,$Category>> [singleton]</h3></a>
+# WorkList.rogue
+<a name="class-WorkListOAOA$DataType-$CategoryCACA-OBsingletonCB"><h2>class WorkList<<$DataType,$Category>> [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Multiple worklists can be used concurrently as long as they specify a different$Category as a template parameter. Example:<br><br>&nbsp;&nbsp;uses WorkList<br><br>&nbsp;&nbsp;use numbers = WorkList&lt;&lt;Int32&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;numbers.add( forEach in 1..10 )<br><br>&nbsp;&nbsp;&nbsp;&nbsp;use evens = WorkList&lt;&lt;Int32,Filtered&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (n in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (n % 2 == 0) evens.add( n )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endForEach<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@trace evens<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br><br>&nbsp;&nbsp;endUse<br><br>A WorkList without an explicit category uses category 'Default'.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -3111,7 +3109,7 @@ stack of previous content "frames"</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -3122,13 +3120,13 @@ stack of previous content "frames"</td></tr>
 </table>
 
 
-<a name="class-WorkListOAOA$DataTypeCACA-OBsingletonCB"><h3>class WorkList<<$DataType>> [singleton]</h3></a>
+<a name="class-WorkListOAOA$DataTypeCACA-OBsingletonCB"><h2>class WorkList<<$DataType>> [singleton]</h2></a>
 
 extends <a href="#class-WorkListDataTypeCategory-singleton">WorkList&lt;&lt;$DataType,Default&gt;&gt;</a>
 
 
 WorkList&lt;&lt;T&gt;&gt; provides an efficient alternative to allocating local listsof type T in frequent and/or recursive calls.<br><br>Internally WorkList uses only two lists: a current work list or "frame"and a "stack" list that saves content across recursive calls. The listsgrow as new "high-level watermark" capacity is required but they arenever freed.<br><br>Each time a WorkList&lt;&lt;T&gt;&gt; is 'use'd it saves any old work list contents,clears the list, and returns it as a new work list. On 'endUse' the currentwork list is cleared again and refilled with its previous contents.<br><br>EXAMPLE<br>&nbsp;&nbsp;method recurse&#95;in&#95;random&#95;directions<br>&nbsp;&nbsp;&nbsp;&nbsp;use dirs = WorkList&lt;&lt;Direction&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.add( Direction.UP, Direction.LEFT, Direction.DOWN, Direction.RIGHT )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.shuffle<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (dir in dirs) ...<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>

@@ -1,12 +1,10 @@
-<a name="Console"><h1>Console</h1></a>
-
-## ANSIBitmap.rogue
-<a name="class-ANSIBitmap"><h3>class ANSIBitmap</h3></a>
+# ANSIBitmap.rogue
+<a name="class-ANSIBitmap"><h2>class ANSIBitmap</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -19,7 +17,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -34,11 +32,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## ANSIColor.rogue
-<a name="class-ANSIColor-OBcompoundCB"><h3>class ANSIColor [compound]</h3></a>
+# ANSIColor.rogue
+<a name="class-ANSIColor-OBcompoundCB"><h2>class ANSIColor [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -47,7 +45,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -58,7 +56,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -73,12 +71,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ANSIColorLookup-OBsingletonCB"><h3>class ANSIColorLookup [singleton]</h3></a>
+<a name="class-ANSIColorLookup-OBsingletonCB"><h2>class ANSIColorLookup [singleton]</h2></a>
 
 extends <a href="Collection-Library-API#class-Byte">Byte[]</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -98,7 +96,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -110,12 +108,12 @@ color_mode<br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;
 </table>
 
 
-<a name="class-ANSIColors-OBsingletonCB"><h3>class ANSIColors [singleton]</h3></a>
+<a name="class-ANSIColors-OBsingletonCB"><h2>class ANSIColors [singleton]</h2></a>
 
 extends <a href="#class-ListDataType">ANSIColor[]</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -167,7 +165,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -176,11 +174,11 @@ Used by native code to determine sizeof($DataType)</td></tr>
 </table>
 
 
-## ANSIRGB.rogue
-<a name="class-ANSIRGB-OBcompoundCB"><h3>class ANSIRGB [compound]</h3></a>
+# ANSIRGB.rogue
+<a name="class-ANSIRGB-OBcompoundCB"><h2>class ANSIRGB [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -191,7 +189,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -204,7 +202,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -227,13 +225,13 @@ Used by native code to determine sizeof($DataType)</td></tr>
 </table>
 
 
-## CommandLineParser.rogue
-<a name="class-CommandLineParser"><h3>class CommandLineParser</h3></a>
+# CommandLineParser.rogue
+<a name="class-CommandLineParser"><h2>class CommandLineParser</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -264,7 +262,7 @@ Allows -- to turn off further option parsing</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -292,12 +290,12 @@ Changes the group that subsequent args are collected under</td></tr>
 </table>
 
 
-<a name="class-UnexpectedValueError"><h3>class UnexpectedValueError</h3></a>
+<a name="class-UnexpectedValueError"><h2>class UnexpectedValueError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -310,7 +308,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -319,12 +317,12 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-<a name="class-UnrecognizedOptionError"><h3>class UnrecognizedOptionError</h3></a>
+<a name="class-UnrecognizedOptionError"><h2>class UnrecognizedOptionError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -337,7 +335,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -346,12 +344,12 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-<a name="class-ValueExpectedError"><h3>class ValueExpectedError</h3></a>
+<a name="class-ValueExpectedError"><h2>class ValueExpectedError</h2></a>
 
 extends <a href="Core-Library-API#class-Error">Error</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -364,7 +362,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -373,13 +371,13 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 </table>
 
 
-## Console.rogue
-<a name="class-Console-OBsingletonCB"><h3>class Console [singleton]</h3></a>
+# Console.rogue
+<a name="class-Console-OBsingletonCB"><h2>class Console [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -416,7 +414,7 @@ StandardConsoleMode || ImmediateConsoleMode</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -540,12 +538,12 @@ setting==true: turn off echo and line buffer, turn on mouse events.<br>&nbsp;&nb
 </table>
 
 
-## ConsoleCursor.rogue
-<a name="class-ConsoleCursor-OBcompoundCB"><h3>class ConsoleCursor [compound]</h3></a>
+# ConsoleCursor.rogue
+<a name="class-ConsoleCursor-OBcompoundCB"><h2>class ConsoleCursor [compound]</h2></a>
 
 
 API<br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -554,7 +552,7 @@ API<br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Co
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -579,13 +577,13 @@ API<br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Co
 </table>
 
 
-## ConsoleErrorPrinter.rogue
-<a name="class-ConsoleErrorPrinter"><h3>class ConsoleErrorPrinter</h3></a>
+# ConsoleErrorPrinter.rogue
+<a name="class-ConsoleErrorPrinter"><h2>class ConsoleErrorPrinter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -594,7 +592,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -655,11 +653,11 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-## ConsoleEvent.rogue
-<a name="class-ConsoleEvent-OBcompoundCB"><h3>class ConsoleEvent [compound]</h3></a>
+# ConsoleEvent.rogue
+<a name="class-ConsoleEvent-OBcompoundCB"><h2>class ConsoleEvent [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -668,7 +666,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -681,7 +679,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -712,10 +710,10 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-<a name="enum-ConsoleEventType"><h3>enum ConsoleEventType</h3></a>
+<a name="enum-ConsoleEventType"><h2>enum ConsoleEventType</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -736,7 +734,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -745,7 +743,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -756,7 +754,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -765,7 +763,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -786,10 +784,10 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-<a name="enum-UnixConsoleMouseEventType"><h3>enum UnixConsoleMouseEventType</h3></a>
+<a name="enum-UnixConsoleMouseEventType"><h2>enum UnixConsoleMouseEventType</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -812,7 +810,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -821,7 +819,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -832,7 +830,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -841,7 +839,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -862,13 +860,13 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 </table>
 
 
-## ConsoleMode.rogue
-<a name="class-ConsoleMode"><h3>class ConsoleMode</h3></a>
+# ConsoleMode.rogue
+<a name="class-ConsoleMode"><h2>class ConsoleMode</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -877,7 +875,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -902,12 +900,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ImmediateConsoleMode"><h3>class ImmediateConsoleMode</h3></a>
+<a name="class-ImmediateConsoleMode"><h2>class ImmediateConsoleMode</h2></a>
 
 extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -923,7 +921,7 @@ All keyboard and mouse events get turned into ConsoleEvents and queued here</td>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -962,12 +960,12 @@ Disable mouse events</td></tr>
 </table>
 
 
-<a name="class-StandardConsoleMode"><h3>class StandardConsoleMode</h3></a>
+<a name="class-StandardConsoleMode"><h2>class StandardConsoleMode</h2></a>
 
 extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -976,7 +974,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -997,10 +995,10 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 </table>
 
 
-<a name="class-WindowsInputRecord-OBcompoundCB"><h3>class WindowsInputRecord [compound]</h3></a>
+<a name="class-WindowsInputRecord-OBcompoundCB"><h2>class WindowsInputRecord [compound]</h2></a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1015,14 +1013,14 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 </table>
 
 
-## ConsoleStyle.rogue
-<a name="class-ConsoleStyle-OBsingletonCB"><h3>class ConsoleStyle [singleton]</h3></a>
+# ConsoleStyle.rogue
+<a name="class-ConsoleStyle-OBsingletonCB"><h2>class ConsoleStyle [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;BG&#95;RED&gt;&gt;<br>&nbsp;&nbsp;println "Hello World!"<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;RESET&gt;&gt;<br><br>OR<br>&nbsp;&nbsp;ConsoleStyle.set( ConsoleStyle.FG&#95;WHITE )<br>&nbsp;&nbsp;...<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1123,7 +1121,7 @@ USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1155,13 +1153,13 @@ Returns the full escape sequence activating the given code.Example: println Cons
 </table>
 
 
-## ConsoleUI.rogue
-<a name="class-ConsoleUI"><h3>class ConsoleUI</h3></a>
+# ConsoleUI.rogue
+<a name="class-ConsoleUI"><h2>class ConsoleUI</h2></a>
 
 extends <a href="UI-Library-API#class-UI">UI</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1174,7 +1172,7 @@ extends <a href="UI-Library-API#class-UI">UI</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1238,7 +1236,7 @@ for dirty rectangle tracking</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1290,13 +1288,13 @@ Only called when e is a pointer or scroll event</td></tr>
 </table>
 
 
-## ConsoleUICanvas.rogue
-<a name="class-ConsoleUICanvas-OBsingletonCB"><h3>class ConsoleUICanvas [singleton]</h3></a>
+# ConsoleUICanvas.rogue
+<a name="class-ConsoleUICanvas-OBsingletonCB"><h2>class ConsoleUICanvas [singleton]</h2></a>
 
 extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1323,13 +1321,13 @@ extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 </table>
 
 
-## ConsoleUIFont.rogue
-<a name="class-ConsoleUIFont-OBsingletonCB"><h3>class ConsoleUIFont [singleton]</h3></a>
+# ConsoleUIFont.rogue
+<a name="class-ConsoleUIFont-OBsingletonCB"><h2>class ConsoleUIFont [singleton]</h2></a>
 
 extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1348,7 +1346,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1371,11 +1369,11 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 </table>
 
 
-## TextCanvas.rogue
-<a name="class-CharacterStyle-OBcompoundCB"><h3>class CharacterStyle [compound]</h3></a>
+# TextCanvas.rogue
+<a name="class-CharacterStyle-OBcompoundCB"><h2>class CharacterStyle [compound]</h2></a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1388,7 +1386,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1397,7 +1395,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1410,7 +1408,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1443,12 +1441,12 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 </table>
 
 
-<a name="class-CurrentCharacterStyle"><h3>class CurrentCharacterStyle</h3></a>
+<a name="class-CurrentCharacterStyle"><h2>class CurrentCharacterStyle</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1457,7 +1455,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1570,10 +1568,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-StyledCharacter-OBcompoundCB"><h3>class StyledCharacter [compound]</h3></a>
+<a name="class-StyledCharacter-OBcompoundCB"><h2>class StyledCharacter [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1584,7 +1582,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1595,7 +1593,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1610,13 +1608,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-TextCanvas"><h3>class TextCanvas</h3></a>
+<a name="class-TextCanvas"><h2>class TextCanvas</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 A 2D canvas of styled console text.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1643,7 +1641,7 @@ A 2D canvas of styled console text.
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

@@ -1,10 +1,8 @@
-<a name="Geometry"><h1>Geometry</h1></a>
-
-## Anchor.rogue
-<a name="class-Anchor-OBcompoundCB"><h3>class Anchor [compound]</h3></a>
+# Anchor.rogue
+<a name="class-Anchor-OBcompoundCB"><h2>class Anchor [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -19,7 +17,7 @@ size * anchor -&gt; delta (or the anchor position within the area (0,0,size))Dis
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -28,7 +26,7 @@ size * anchor -&gt; delta (or the anchor position within the area (0,0,size))Dis
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -43,11 +41,11 @@ size * anchor -&gt; delta (or the anchor position within the area (0,0,size))Dis
 </table>
 
 
-## Box.rogue
-<a name="class-Box-OBcompoundCB"><h3>class Box [compound]</h3></a>
+# Box.rogue
+<a name="class-Box-OBcompoundCB"><h2>class Box [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -73,7 +71,7 @@ Copy constructor. Boxes are immutable so this just returns the samebox, but prov
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -84,7 +82,7 @@ Copy constructor. Boxes are immutable so this just returns the samebox, but prov
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -216,11 +214,11 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-## Circle.rogue
-<a name="class-Circle-OBcompoundCB"><h3>class Circle [compound]</h3></a>
+# Circle.rogue
+<a name="class-Circle-OBcompoundCB"><h2>class Circle [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -229,7 +227,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -240,7 +238,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -267,11 +265,11 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-## Corners.rogue
-<a name="class-Corners-OBcompoundCB"><h3>class Corners [compound]</h3></a>
+# Corners.rogue
+<a name="class-Corners-OBcompoundCB"><h2>class Corners [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -282,7 +280,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -293,7 +291,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -310,11 +308,11 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-## Ellipse.rogue
-<a name="class-Ellipse-OBcompoundCB"><h3>class Ellipse [compound]</h3></a>
+# Ellipse.rogue
+<a name="class-Ellipse-OBcompoundCB"><h2>class Ellipse [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -323,7 +321,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -334,7 +332,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -349,11 +347,11 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-## IntBox.rogue
-<a name="class-IntBox-OBcompoundCB"><h3>class IntBox [compound]</h3></a>
+# IntBox.rogue
+<a name="class-IntBox-OBcompoundCB"><h2>class IntBox [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -379,7 +377,7 @@ Copy constructor. Boxes are immutable so this just returns the samebox, but prov
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -390,7 +388,7 @@ Copy constructor. Boxes are immutable so this just returns the samebox, but prov
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -522,11 +520,11 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-## IntXY.rogue
-<a name="class-IntXY-OBcompoundCB"><h3>class IntXY [compound]</h3></a>
+# IntXY.rogue
+<a name="class-IntXY-OBcompoundCB"><h2>class IntXY [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -589,7 +587,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -600,7 +598,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -682,11 +680,11 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-## Line.rogue
-<a name="class-Line-OBcompoundCB"><h3>class Line [compound]</h3></a>
+# Line.rogue
+<a name="class-Line-OBcompoundCB"><h2>class Line [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -697,7 +695,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -708,7 +706,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -743,10 +741,10 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-<a name="class-LineOAOA$DataTypeCACA-OBcompoundCB"><h3>class Line<<$DataType>> [compound]</h3></a>
+<a name="class-LineOAOA$DataTypeCACA-OBcompoundCB"><h2>class Line<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -755,7 +753,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -766,7 +764,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -781,11 +779,11 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-## LineGenerator.rogue
-<a name="class-LineGenerator-OBcompoundCB"><h3>class LineGenerator [compound]</h3></a>
+# LineGenerator.rogue
+<a name="class-LineGenerator-OBcompoundCB"><h2>class LineGenerator [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -798,7 +796,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -831,7 +829,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -864,11 +862,11 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-## Quad.rogue
-<a name="class-Quad-OBcompoundCB"><h3>class Quad [compound]</h3></a>
+# Quad.rogue
+<a name="class-Quad-OBcompoundCB"><h2>class Quad [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -881,7 +879,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -896,7 +894,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -946,10 +944,10 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 </table>
 
 
-<a name="class-QuadOAOA$DataTypeCACA-OBcompoundCB"><h3>class Quad<<$DataType>> [compound]</h3></a>
+<a name="class-QuadOAOA$DataTypeCACA-OBcompoundCB"><h2>class Quad<<$DataType>> [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -958,7 +956,7 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -973,7 +971,7 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -988,12 +986,12 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 </table>
 
 
-## Triangle.rogue
-<a name="class-Triangle-OBcompoundCB"><h3>class Triangle [compound]</h3></a>
+# Triangle.rogue
+<a name="class-Triangle-OBcompoundCB"><h2>class Triangle [compound]</h2></a>
 
 
 [a,b,c] should be defined in clockwise order to ensure visibility
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1002,7 +1000,7 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1015,7 +1013,7 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1061,11 +1059,11 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 </table>
 
 
-<a name="class-TriangleOAOA$DataTypeCACA-OBcompoundCB"><h3>class Triangle<<$DataType>> [compound]</h3></a>
+<a name="class-TriangleOAOA$DataTypeCACA-OBcompoundCB"><h2>class Triangle<<$DataType>> [compound]</h2></a>
 
 
 [a,b,c] should be defined in clockwise order to ensure visibility
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1074,7 +1072,7 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1087,7 +1085,7 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1102,11 +1100,11 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 </table>
 
 
-## XY.rogue
-<a name="class-XY-OBcompoundCB"><h3>class XY [compound]</h3></a>
+# XY.rogue
+<a name="class-XY-OBcompoundCB"><h2>class XY [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1159,7 +1157,7 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1170,7 +1168,7 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1254,11 +1252,11 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-## XYZ.rogue
-<a name="class-DegreesXYZ-OBcompoundCB"><h3>class DegreesXYZ [compound]</h3></a>
+# XYZ.rogue
+<a name="class-DegreesXYZ-OBcompoundCB"><h2>class DegreesXYZ [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1269,7 +1267,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1278,7 +1276,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1297,10 +1295,10 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-<a name="class-RadiansXYZ-OBcompoundCB"><h3>class RadiansXYZ [compound]</h3></a>
+<a name="class-RadiansXYZ-OBcompoundCB"><h2>class RadiansXYZ [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1311,7 +1309,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1320,7 +1318,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1339,10 +1337,10 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-<a name="class-XYZ-OBcompoundCB"><h3>class XYZ [compound]</h3></a>
+<a name="class-XYZ-OBcompoundCB"><h2>class XYZ [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1361,7 +1359,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1374,7 +1372,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1431,11 +1429,11 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-## XYZW.rogue
-<a name="class-XYZW-OBcompoundCB"><h3>class XYZW [compound]</h3></a>
+# XYZW.rogue
+<a name="class-XYZW-OBcompoundCB"><h2>class XYZW [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1456,7 +1454,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1471,7 +1469,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

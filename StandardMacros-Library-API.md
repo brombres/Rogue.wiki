@@ -1,10 +1,8 @@
-<a name="StandardMacros"><h1>StandardMacros</h1></a>
-
-## StandardMacros.rogue
-<a name="class-RogueCharacterPointer-OBcompoundCB"><h3>class RogueCharacterPointer [compound]</h3></a>
+# StandardMacros.rogue
+<a name="class-RogueCharacterPointer-OBcompoundCB"><h2>class RogueCharacterPointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -13,7 +11,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -30,10 +28,10 @@
 </table>
 
 
-<a name="class-RogueConstCharPointer-OBcompoundCB"><h3>class RogueConstCharPointer [compound]</h3></a>
+<a name="class-RogueConstCharPointer-OBcompoundCB"><h2>class RogueConstCharPointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -42,7 +40,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -59,10 +57,10 @@
 </table>
 
 
-<a name="class-RogueInt--Pointer-OBcompoundCB"><h3>class RogueInt32Pointer [compound]</h3></a>
+<a name="class-RogueInt--Pointer-OBcompoundCB"><h2>class RogueInt32Pointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -71,7 +69,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -88,10 +86,10 @@
 </table>
 
 
-<a name="class-RogueInt--Pointer-OBcompoundCB"><h3>class RogueInt64Pointer [compound]</h3></a>
+<a name="class-RogueInt--Pointer-OBcompoundCB"><h2>class RogueInt64Pointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -100,7 +98,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -117,10 +115,10 @@
 </table>
 
 
-<a name="class-RogueReal--Pointer-OBcompoundCB"><h3>class RogueReal32Pointer [compound]</h3></a>
+<a name="class-RogueReal--Pointer-OBcompoundCB"><h2>class RogueReal32Pointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -129,7 +127,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -146,10 +144,10 @@
 </table>
 
 
-<a name="class-RogueReal--Pointer-OBcompoundCB"><h3>class RogueReal64Pointer [compound]</h3></a>
+<a name="class-RogueReal--Pointer-OBcompoundCB"><h2>class RogueReal64Pointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -158,7 +156,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -175,10 +173,10 @@
 </table>
 
 
-<a name="class-RogueRealPointer-OBcompoundCB"><h3>class RogueRealPointer [compound]</h3></a>
+<a name="class-RogueRealPointer-OBcompoundCB"><h2>class RogueRealPointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -187,7 +185,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -204,10 +202,10 @@
 </table>
 
 
-<a name="class-RogueVoidPointer-OBcompoundCB"><h3>class RogueVoidPointer [compound]</h3></a>
+<a name="class-RogueVoidPointer-OBcompoundCB"><h2>class RogueVoidPointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -216,7 +214,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -233,10 +231,10 @@
 </table>
 
 
-<a name="class-RogueWordPointer-OBcompoundCB"><h3>class RogueWordPointer [compound]</h3></a>
+<a name="class-RogueWordPointer-OBcompoundCB"><h2>class RogueWordPointer [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -245,7 +243,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

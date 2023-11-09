@@ -1,12 +1,10 @@
-<a name="Network"><h1>Network</h1></a>
-
-## Sockets.rogue
-<a name="class-BasicServerSocket"><h3>class BasicServerSocket</h3></a>
+# Sockets.rogue
+<a name="class-BasicServerSocket"><h2>class BasicServerSocket</h2></a>
 
 extends <a href="Network-Library-API#class-ServerSocket">ServerSocket</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -19,7 +17,7 @@ extends <a href="Network-Library-API#class-ServerSocket">ServerSocket</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -41,12 +39,12 @@ Returns null if no connections are being attempted.</td></tr>
 </table>
 
 
-<a name="class-BasicSocket"><h3>class BasicSocket</h3></a>
+<a name="class-BasicSocket"><h2>class BasicSocket</h2></a>
 
 extends <a href="Network-Library-API#class-Socket">Socket</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -69,7 +67,7 @@ extends <a href="Network-Library-API#class-Socket">Socket</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -104,12 +102,12 @@ Internal use - used by BasicServerSocket</td></tr>
 </table>
 
 
-<a name="class-BasicSocketReader"><h3>class BasicSocketReader</h3></a>
+<a name="class-BasicSocketReader"><h2>class BasicSocketReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -124,7 +122,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -159,12 +157,12 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-<a name="class-BasicSocketWriter"><h3>class BasicSocketWriter</h3></a>
+<a name="class-BasicSocketWriter"><h2>class BasicSocketWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -177,7 +175,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -208,13 +206,13 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-<a name="class-ServerSocket"><h3>class ServerSocket</h3></a>
+<a name="class-ServerSocket"><h2>class ServerSocket</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Abstract base class of BasicServerSocket and SecureServerSocket
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -223,7 +221,7 @@ Abstract base class of BasicServerSocket and SecureServerSocket
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -240,13 +238,13 @@ Abstract base class of BasicServerSocket and SecureServerSocket
 </table>
 
 
-<a name="class-Socket"><h3>class Socket</h3></a>
+<a name="class-Socket"><h2>class Socket</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Abstract base class of BasicSocket and SecureSocket
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -258,7 +256,7 @@ Internal use only - used by BasicServerSocket.</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

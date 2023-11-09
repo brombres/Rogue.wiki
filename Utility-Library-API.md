@@ -1,12 +1,10 @@
-<a name="Utility"><h1>Utility</h1></a>
-
-## Clipboard.rogue
-<a name="class-Clipboard-OBsingletonCB"><h3>class Clipboard [singleton]</h3></a>
+# Clipboard.rogue
+<a name="class-Clipboard-OBsingletonCB"><h2>class Clipboard [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -17,13 +15,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-LinuxClipboard-OBsingletonCB"><h3>class LinuxClipboard [singleton]</h3></a>
+<a name="class-LinuxClipboard-OBsingletonCB"><h2>class LinuxClipboard [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Implemented with assistance from:- https://stackoverflow.com/a/27995840/135791- https://stackoverflow.com/questions/18695934/error-cant-open-display-null-when-using-xclip-to-copy-ssh-public-key- https://emacs.stackexchange.com/questions/39019/xclip-hangs-shell-command
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -36,12 +34,12 @@ Implemented with assistance from:- https://stackoverflow.com/a/27995840/135791- 
 </table>
 
 
-<a name="class-MacOSClipboard-OBsingletonCB"><h3>class MacOSClipboard [singleton]</h3></a>
+<a name="class-MacOSClipboard-OBsingletonCB"><h2>class MacOSClipboard [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -52,12 +50,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-WindowsClipboard-OBsingletonCB"><h3>class WindowsClipboard [singleton]</h3></a>
+<a name="class-WindowsClipboard-OBsingletonCB"><h2>class WindowsClipboard [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -71,14 +69,14 @@ Adapted from https://stackoverflow.com/a/66401824/135791</td></tr>
 </table>
 
 
-## Epilog.rogue
-<a name="class-Epilog-OBsingletonCB"><h3>class Epilog [singleton]</h3></a>
+# Epilog.rogue
+<a name="class-Epilog-OBsingletonCB"><h2>class Epilog [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 Epilog is a PrintWriter log that stores all output in memory or in a file,optionally echoing to standard output. If the output is not stored toa file then all collected output is printed on program termination(including CTRL+C but not including an uncaught exception).<br><br>USAGE<br>&nbsp;&nbsp;uses Utility/Epilog<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.configure( File("Log.txt"), &amp;echo )  # optional<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.println "XYZ"<br>&nbsp;&nbsp;...<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -97,7 +95,7 @@ Epilog is a PrintWriter log that stores all output in memory or in a file,option
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -162,13 +160,13 @@ Epilog is a PrintWriter log that stores all output in memory or in a file,option
 </table>
 
 
-## Expression.rogue
-<a name="class-AddExpression"><h3>class AddExpression</h3></a>
+# Expression.rogue
+<a name="class-AddExpression"><h2>class AddExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -179,7 +177,7 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -190,12 +188,12 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-<a name="class-BinaryExpression"><h3>class BinaryExpression</h3></a>
+<a name="class-BinaryExpression"><h2>class BinaryExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-Expression">Expression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -206,7 +204,7 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -219,12 +217,12 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 </table>
 
 
-<a name="class-DivideExpression"><h3>class DivideExpression</h3></a>
+<a name="class-DivideExpression"><h2>class DivideExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -235,7 +233,7 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -246,12 +244,12 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-<a name="class-ExpressionParser-OBsingletonCB"><h3>class ExpressionParser [singleton]</h3></a>
+<a name="class-ExpressionParser-OBsingletonCB"><h2>class ExpressionParser [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -268,7 +266,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -317,12 +315,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-Expression"><h3>class Expression</h3></a>
+<a name="class-Expression"><h2>class Expression</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -331,7 +329,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -340,12 +338,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-ModuloExpression"><h3>class ModuloExpression</h3></a>
+<a name="class-ModuloExpression"><h2>class ModuloExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -356,7 +354,7 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -367,12 +365,12 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-<a name="class-MultiplyExpression"><h3>class MultiplyExpression</h3></a>
+<a name="class-MultiplyExpression"><h2>class MultiplyExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -383,7 +381,7 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -394,12 +392,12 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-<a name="class-NegateExpression"><h3>class NegateExpression</h3></a>
+<a name="class-NegateExpression"><h2>class NegateExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-UnaryExpression">UnaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -408,7 +406,7 @@ extends <a href="Utility-Library-API#class-UnaryExpression">UnaryExpression</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -419,12 +417,12 @@ extends <a href="Utility-Library-API#class-UnaryExpression">UnaryExpression</a>
 </table>
 
 
-<a name="class-NumberExpression"><h3>class NumberExpression</h3></a>
+<a name="class-NumberExpression"><h2>class NumberExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-Expression">Expression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -433,7 +431,7 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -446,12 +444,12 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 </table>
 
 
-<a name="class-PowerExpression"><h3>class PowerExpression</h3></a>
+<a name="class-PowerExpression"><h2>class PowerExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -462,7 +460,7 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -473,12 +471,12 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-<a name="class-SubtractExpression"><h3>class SubtractExpression</h3></a>
+<a name="class-SubtractExpression"><h2>class SubtractExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -489,7 +487,7 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -500,12 +498,12 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
-<a name="class-UnaryExpression"><h3>class UnaryExpression</h3></a>
+<a name="class-UnaryExpression"><h2>class UnaryExpression</h2></a>
 
 extends <a href="Utility-Library-API#class-Expression">Expression</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -514,7 +512,7 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -527,13 +525,13 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 </table>
 
 
-## FilePatcher.rogue
-<a name="class-FileDiff"><h3>class FileDiff</h3></a>
+# FilePatcher.rogue
+<a name="class-FileDiff"><h2>class FileDiff</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -542,7 +540,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -555,12 +553,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-FileDiffAddLine"><h3>class FileDiffAddLine</h3></a>
+<a name="class-FileDiffAddLine"><h2>class FileDiffAddLine</h2></a>
 
 extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -571,7 +569,7 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -582,12 +580,12 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 </table>
 
 
-<a name="class-FileDiffContextLine"><h3>class FileDiffContextLine</h3></a>
+<a name="class-FileDiffContextLine"><h2>class FileDiffContextLine</h2></a>
 
 extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -598,7 +596,7 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -609,12 +607,12 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 </table>
 
 
-<a name="class-FileDiffHunk"><h3>class FileDiffHunk</h3></a>
+<a name="class-FileDiffHunk"><h2>class FileDiffHunk</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -627,7 +625,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -638,12 +636,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-FileDiffLine"><h3>class FileDiffLine</h3></a>
+<a name="class-FileDiffLine"><h2>class FileDiffLine</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -654,7 +652,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -665,12 +663,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-FileDiffRemoveLine"><h3>class FileDiffRemoveLine</h3></a>
+<a name="class-FileDiffRemoveLine"><h2>class FileDiffRemoveLine</h2></a>
 
 extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -681,7 +679,7 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -692,12 +690,12 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 </table>
 
 
-<a name="class-FilePatcher"><h3>class FilePatcher</h3></a>
+<a name="class-FilePatcher"><h2>class FilePatcher</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -710,7 +708,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -747,13 +745,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## GitIgnorePatcher.rogue
-<a name="class-GitIgnoreLine"><h3>class GitIgnoreLine</h3></a>
+# GitIgnorePatcher.rogue
+<a name="class-GitIgnoreLine"><h2>class GitIgnoreLine</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -764,7 +762,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -773,13 +771,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-<a name="class-GitIgnorePatcher"><h3>class GitIgnorePatcher</h3></a>
+<a name="class-GitIgnorePatcher"><h2>class GitIgnorePatcher</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS&#95;Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -792,7 +790,7 @@ EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -814,12 +812,12 @@ Returns false on error.</td></tr>
 </table>
 
 
-<a name="class-GitIgnoreSection"><h3>class GitIgnoreSection</h3></a>
+<a name="class-GitIgnoreSection"><h2>class GitIgnoreSection</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -834,7 +832,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -856,14 +854,14 @@ Returns false if pattern is already present.</td></tr>
 </table>
 
 
-## TextDocFormatter.rogue
-<a name="class-TextDocFormatter"><h3>class TextDocFormatter</h3></a>
+# TextDocFormatter.rogue
+<a name="class-TextDocFormatter"><h2>class TextDocFormatter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Word-wraps text while preserving indentation levels.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -883,7 +881,7 @@ Used for word wrap line length calculations. Leading tabs are preservedbut inter
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -898,13 +896,13 @@ Used for word wrap line length calculations. Leading tabs are preservedbut inter
 </table>
 
 
-## Timer.rogue
-<a name="class-Timer"><h3>class Timer</h3></a>
+# Timer.rogue
+<a name="class-Timer"><h2>class Timer</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -919,7 +917,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -956,13 +954,13 @@ Decrease the elapsed interval of this stopwatch.</td></tr>
 </table>
 
 
-## UUID.rogue
-<a name="class-UUID"><h3>class UUID</h3></a>
+# UUID.rogue
+<a name="class-UUID"><h2>class UUID</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -973,7 +971,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -984,14 +982,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## ValueListPool.rogue
-<a name="class-ValueListPool-OBsingletonCB"><h3>class ValueListPool [singleton]</h3></a>
+# ValueListPool.rogue
+<a name="class-ValueListPool-OBsingletonCB"><h2>class ValueListPool [singleton]</h2></a>
 
 extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Value&gt;&gt;</a>
 
 
 USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/ValueListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = ValueListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1000,7 +998,7 @@ USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.ca
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1011,11 +1009,11 @@ USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.ca
 </table>
 
 
-## VersionNumber.rogue
-<a name="class-VersionNumber-OBcompoundCB"><h3>class VersionNumber [compound]</h3></a>
+# VersionNumber.rogue
+<a name="class-VersionNumber-OBcompoundCB"><h2>class VersionNumber [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -1024,7 +1022,7 @@ USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.ca
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -1033,7 +1031,7 @@ USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.ca
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

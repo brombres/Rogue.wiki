@@ -1,10 +1,8 @@
-<a name="FileIO"><h1>FileIO</h1></a>
-
-## File.rogue
-<a name="class-File-OBcompoundCB"><h3>class File [compound]</h3></a>
+# File.rogue
+<a name="class-File-OBcompoundCB"><h2>class File [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -19,7 +17,7 @@
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -28,7 +26,7 @@
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -157,13 +155,13 @@ if ext is null or "":<br>&nbsp;&nbsp;Removes any current ".extension".<br>else<b
 </table>
 
 
-## FileDescriptorIO.rogue
-<a name="class-FDReader"><h3>class FDReader</h3></a>
+# FileDescriptorIO.rogue
+<a name="class-FDReader"><h2>class FDReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -174,7 +172,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -191,7 +189,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -233,12 +231,12 @@ Used by Process which needs to keep buffering from both the stdout and stderr of
 </table>
 
 
-<a name="class-FDWriter"><h3>class FDWriter</h3></a>
+<a name="class-FDWriter"><h2>class FDWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -247,7 +245,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -264,7 +262,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -299,11 +297,11 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-## FileListing.rogue
-<a name="enum-FileListingOption-OBbitflagsCB"><h3>enum FileListingOption [bitflags]</h3></a>
+# FileListing.rogue
+<a name="enum-FileListingOption-OBbitflagsCB"><h2>enum FileListingOption [bitflags]</h2></a>
 
 
-#### Categories
+### Categories
 
 <table>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
@@ -324,7 +322,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -333,7 +331,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -344,7 +342,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -353,7 +351,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -408,12 +406,12 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-<a name="class-FileListing"><h3>class FileListing</h3></a>
+<a name="class-FileListing"><h2>class FileListing</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -422,7 +420,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -445,7 +443,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -459,11 +457,11 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue"</td></tr>
 </table>
 
 
-## FilePattern.rogue
-<a name="class-FilePattern-OBcompoundCB"><h3>class FilePattern [compound]</h3></a>
+# FilePattern.rogue
+<a name="class-FilePattern-OBcompoundCB"><h2>class FilePattern [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -472,7 +470,7 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue"</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -481,7 +479,7 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue"</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -502,13 +500,13 @@ f0     - starting index in filepathfcount - remaining filepath countp0     - sta
 </table>
 
 
-## FileReader.rogue
-<a name="class-FileReader"><h3>class FileReader</h3></a>
+# FileReader.rogue
+<a name="class-FileReader"><h2>class FileReader</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -527,7 +525,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -574,14 +572,14 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 </table>
 
 
-## Files.rogue
-<a name="class-Files"><h3>class Files</h3></a>
+# Files.rogue
+<a name="class-Files"><h2>class Files</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Manages a set of filepath strings.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -592,7 +590,7 @@ Manages a set of filepath strings.
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -662,13 +660,13 @@ If 'if_newer' is not specified then files are copied if they are different.</td>
 </table>
 
 
-## FileWriter.rogue
-<a name="class-FileWriter"><h3>class FileWriter</h3></a>
+# FileWriter.rogue
+<a name="class-FileWriter"><h2>class FileWriter</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -683,7 +681,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -726,14 +724,14 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
-## MutexFile.rogue
-<a name="class-MutexFile"><h3>class MutexFile</h3></a>
+# MutexFile.rogue
+<a name="class-MutexFile"><h2>class MutexFile</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Useful when a re-entrant program needs a mutex - for example a CGI programthat is invoked multiple times concurrently.<br><br>USAGE<br>&nbsp;&nbsp;uses FileIO/MutexFile<br><br>&nbsp;&nbsp;use MutexFile("Mutex")<br>&nbsp;&nbsp;&nbsp;&nbsp;... # do other stuff<br>&nbsp;&nbsp;endUse<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -744,7 +742,7 @@ Useful when a re-entrant program needs a mutex - for example a CGI programthat i
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

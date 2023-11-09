@@ -1,12 +1,10 @@
-<a name="Control"><h1>Control</h1></a>
-
-## Action.rogue
-<a name="class-Action"><h3>class Action</h3></a>
+# Action.rogue
+<a name="class-Action"><h2>class Action</h2></a>
 
 extends <a href="#class-StateExtendedType">State&lt;&lt;Action&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -31,7 +29,7 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -40,13 +38,13 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-## EasedValue.rogue
-<a name="class-EasedValueOAOA$DataTypeCACA"><h3>class EasedValue<<$DataType>></h3></a>
+# EasedValue.rogue
+<a name="class-EasedValueOAOA$DataTypeCACA"><h2>class EasedValue<<$DataType>></h2></a>
 
 extends <a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -65,7 +63,7 @@ extends <a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -86,12 +84,12 @@ extends <a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&
 </table>
 
 
-<a name="class-TargetValueOAOA$DataTypeCACA"><h3>class TargetValue<<$DataType>></h3></a>
+<a name="class-TargetValueOAOA$DataTypeCACA"><h2>class TargetValue<<$DataType>></h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -100,7 +98,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -113,13 +111,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## ProgressFn.rogue
-<a name="class-ProgressFn"><h3>class ProgressFn</h3></a>
+# ProgressFn.rogue
+<a name="class-ProgressFn"><h2>class ProgressFn</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -196,13 +194,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-## State.rogue
-<a name="class-StateOAOA$ExtendedTypeCACA"><h3>class State<<$ExtendedType>></h3></a>
+# State.rogue
+<a name="class-StateOAOA$ExtendedTypeCACA"><h2>class State<<$ExtendedType>></h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -221,7 +219,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -246,7 +244,7 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -307,12 +305,12 @@ Finds the successor to this state, adjusts links if necessary, andreturns it or 
 </table>
 
 
-<a name="class-StateCallOAOA$ExtendedTypeCACA"><h3>class StateCall<<$ExtendedType>></h3></a>
+<a name="class-StateCallOAOA$ExtendedTypeCACA"><h2>class StateCall<<$ExtendedType>></h2></a>
 
 extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$ExtendedType&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -339,7 +337,7 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -350,12 +348,12 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-<a name="class-StateCallWithProgressOAOA$ExtendedTypeCACA"><h3>class StateCallWithProgress<<$ExtendedType>></h3></a>
+<a name="class-StateCallWithProgressOAOA$ExtendedTypeCACA"><h2>class StateCallWithProgress<<$ExtendedType>></h2></a>
 
 extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$ExtendedType&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -382,7 +380,7 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -393,12 +391,12 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-<a name="class-StateWaitOAOA$ExtendedTypeCACA"><h3>class StateWait<<$ExtendedType>></h3></a>
+<a name="class-StateWaitOAOA$ExtendedTypeCACA"><h2>class StateWait<<$ExtendedType>></h2></a>
 
 extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$ExtendedType&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -423,7 +421,7 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -432,12 +430,12 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-<a name="class-StateWaitForOAOA$ExtendedTypeCACA"><h3>class StateWaitFor<<$ExtendedType>></h3></a>
+<a name="class-StateWaitForOAOA$ExtendedTypeCACA"><h2>class StateWaitFor<<$ExtendedType>></h2></a>
 
 extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$ExtendedType&gt;&gt;</a>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -464,7 +462,7 @@ flag that assists when states finish outside of updated()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>

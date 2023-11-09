@@ -1,11 +1,9 @@
-<a name="Math"><h1>Math</h1></a>
-
-## Averager.rogue
-<a name="class-AveragerOAOA$DataTypeCACA-OBcompoundCB"><h3>class Averager<<$DataType>> [compound]</h3></a>
+# Averager.rogue
+<a name="class-AveragerOAOA$DataTypeCACA-OBcompoundCB"><h2>class Averager<<$DataType>> [compound]</h2></a>
 
 
 Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Math/Averager<br><br>&nbsp;&nbsp;local avg = Averager&lt;&lt;Int32&gt;&gt;()<br>&nbsp;&nbsp;avg.add( 48 )<br>&nbsp;&nbsp;avg.add( 49 )<br>&nbsp;&nbsp;avg.add( 51 )<br>&nbsp;&nbsp;avg.add( 52 )<br>&nbsp;&nbsp;@trace avg.sum      # 200<br>&nbsp;&nbsp;@trace avg.count    # 4<br>&nbsp;&nbsp;@trace avg.average  # 50.0<br>
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -16,7 +14,7 @@ Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -35,11 +33,11 @@ Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&
 </table>
 
 
-## AxisAngle.rogue
-<a name="class-AxisAngle-OBcompoundCB"><h3>class AxisAngle [compound]</h3></a>
+# AxisAngle.rogue
+<a name="class-AxisAngle-OBcompoundCB"><h2>class AxisAngle [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -50,7 +48,7 @@ Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -61,7 +59,7 @@ Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -76,12 +74,12 @@ Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&
 </table>
 
 
-## Best.rogue
-<a name="class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB"><h3>class Best<<$DataType,$ScoreType>> [compound]</h3></a>
+# Best.rogue
+<a name="class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB"><h2>class Best<<$DataType,$ScoreType>> [compound]</h2></a>
 
 
 Tracks the best (value,score) pair among all considered pairs.<br><br>EXAMPLE<br>&nbsp;&nbsp;# Find the index of the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Int32,Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br>&nbsp;&nbsp;# The comparison function (a,b) should return true when score 'a' is better than score 'b'.<br><br>&nbsp;&nbsp;forEach (value at i in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( i, value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: numbers[$] = $" (best.value,best.score)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -90,7 +88,7 @@ Tracks the best (value,score) pair among all considered pairs.<br><br>EXAMPLE<br
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -105,7 +103,7 @@ Tracks the best (value,score) pair among all considered pairs.<br><br>EXAMPLE<br
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -125,11 +123,11 @@ Returns 'true' if a new best value is stored.</td></tr>
 </table>
 
 
-<a name="class-BestOAOA$DataTypeCACA-OBcompoundCB"><h3>class Best<<$DataType>> [compound]</h3></a>
+<a name="class-BestOAOA$DataTypeCACA-OBcompoundCB"><h2>class Best<<$DataType>> [compound]</h2></a>
 
 
 Tracks the best value among all considered values.<br><br>EXAMPLE<br>&nbsp;&nbsp;# Find the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br><br>&nbsp;&nbsp;forEach (value in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: $" (best.value)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -138,7 +136,7 @@ Tracks the best value among all considered values.<br><br>EXAMPLE<br>&nbsp;&nbsp
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -151,7 +149,7 @@ Tracks the best value among all considered values.<br><br>EXAMPLE<br>&nbsp;&nbsp
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -171,14 +169,14 @@ Returns 'true' if a new best value is stored.</td></tr>
 </table>
 
 
-## BigInt.rogue
-<a name="class-BigInt"><h3>class BigInt</h3></a>
+# BigInt.rogue
+<a name="class-BigInt"><h2>class BigInt</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 Allows integers of any size to be represented and manipulated.BigInt operations are significantly slower than operations onprimitive Int32/Int64 types so BigInt objects should only beused when you require integers with more than 64 bits.<br><br>BigInt objects are immutable; operations produce new BigIntobjects as side effects instead of altering operands.<br><br>BigInt numbers are modeled using sign-magnitude; they are not2's complement and the sign cannot be directly changed througha bitwise operation (only incidentally, as when a negativenumber is AND'd with zero to produce a zero result).<br><br>BigInt values are stored as a series of unsigned 16-bitInt32 values.  Their total bit size (in multiples of 16) is onlywhat's necessary to represent a number's magnitude.<br><br>Similar to Java's BigInt class.<br><br>Examples:<br>&nbsp;&nbsp;println( BigInt(123456) ^ BigInt("1000101",2) )<br>&nbsp;&nbsp;println( "2^100 = $" (BigInt(2) ^ 100) )<br>
-#### Global Properties
+### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -205,7 +203,7 @@ Allows integers of any size to be represented and manipulated.BigInt operations 
 </table>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -222,7 +220,7 @@ Helper method for BigInt.sqrt()</td></tr>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -234,7 +232,7 @@ Helper method for BigInt.sqrt()</td></tr>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -337,10 +335,10 @@ fmt<br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with
 </table>
 
 
-<a name="class-BigIntDivideAndModResult-OBcompoundCB"><h3>class BigIntDivideAndModResult [compound]</h3></a>
+<a name="class-BigIntDivideAndModResult-OBcompoundCB"><h2>class BigIntDivideAndModResult [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -349,7 +347,7 @@ fmt<br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -360,7 +358,7 @@ fmt<br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -375,16 +373,16 @@ fmt<br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with
 </table>
 
 
-<a name="class-BigPrimes-OBsingletonCB"><h3>class BigPrimes [singleton]</h3></a>
+<a name="class-BigPrimes-OBsingletonCB"><h2>class BigPrimes [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-## Degrees.rogue
-<a name="class-Degrees-OBcompoundCB"><h3>class Degrees [compound]</h3></a>
+# Degrees.rogue
+<a name="class-Degrees-OBcompoundCB"><h2>class Degrees [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -397,7 +395,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -406,7 +404,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -470,17 +468,17 @@ Returns the smallest number of degrees necessary to get from thisangle to the sp
 </table>
 
 
-## Math.rogue
-<a name="class-Math"><h3>class Math</h3></a>
+# Math.rogue
+<a name="class-Math"><h2>class Math</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-## Matrix.rogue
-<a name="class-Matrix-OBcompoundCB"><h3>class Matrix [compound]</h3></a>
+# Matrix.rogue
+<a name="class-Matrix-OBcompoundCB"><h2>class Matrix [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -544,7 +542,7 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -583,7 +581,7 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -614,10 +612,10 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 </table>
 
 
-<a name="class-Matrix---OBcompoundCB"><h3>class Matrix32 [compound]</h3></a>
+<a name="class-Matrix---OBcompoundCB"><h2>class Matrix32 [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -626,7 +624,7 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -665,7 +663,7 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -682,12 +680,12 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 </table>
 
 
-## Quaternion.rogue
-<a name="class-Quaternion-OBcompoundCB"><h3>class Quaternion [compound]</h3></a>
+# Quaternion.rogue
+<a name="class-Quaternion-OBcompoundCB"><h2>class Quaternion [compound]</h2></a>
 
 
 Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -706,7 +704,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -721,7 +719,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -770,11 +768,11 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 </table>
 
 
-## Radians.rogue
-<a name="class-Radians-OBcompoundCB"><h3>class Radians [compound]</h3></a>
+# Radians.rogue
+<a name="class-Radians-OBcompoundCB"><h2>class Radians [compound]</h2></a>
 
 
-#### Global Methods
+### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -787,7 +785,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 </table>
 
 
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -796,7 +794,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
@@ -860,14 +858,14 @@ Returns the smallest number of radians necessary to get from thisangle to the sp
 </table>
 
 
-## Random.rogue
-<a name="class-Random-OBsingletonCB"><h3>class Random [singleton]</h3></a>
+# Random.rogue
+<a name="class-Random-OBsingletonCB"><h2>class Random [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 This random number generator produces evenly distributedpseudo-random values.<br><br>You may create a Random object with a 'seed' value; generatorscreated with the same seed always return the same sequence of randomnumbers. If a seed is not specified then the current System.time_msis used.<br><br>Underneath, the Random operates on a 48-bit integer using the linearcongruence formula with the "drand48" parameters:<br><br>&nbsp;&nbsp;next = (a &#42; prev + c) mod (2^48)<br><br>Where a=0x5DEECE66D, c=11, and bits 31:0 of'next' are retrieved with each read call.
-#### Properties
+### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
@@ -876,7 +874,7 @@ This random number generator produces evenly distributedpseudo-random values.<br
 </table>
 
 
-#### Methods
+### Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
