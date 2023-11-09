@@ -7,7 +7,7 @@
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( ancestor:<a href="UI-Library-API#class-Entity">Entity</a>, condition:Function($EntityType)-&gt;Logical, all:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
+<td>create( ancestor:<a href="UI-Library-API#class-Entity">Entity</a>, condition:Function($EntityType)-&gt;Logical, [all=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -634,7 +634,7 @@ Send input events to children in reverse order because the top layer comes last 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( ancestor:<a href="UI-Library-API#class-Entity">Entity</a>, all:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
+<td>create( ancestor:<a href="UI-Library-API#class-Entity">Entity</a>, [all=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -740,7 +740,7 @@ if keycode == Keycode.UNICODE then 'syscode' contains unicode value </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( keycode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, syscode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_press:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, is_repeat:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, [modifier_key_state=Keyboard.modifier_key_state:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>init( keycode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, syscode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [is_press=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_repeat=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [modifier_key_state=Keyboard.modifier_key_state:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-KeyEvent">KeyEvent</a></td><td></td></tr>
 <tr>
@@ -804,7 +804,7 @@ When a touch event in progress is interrupted then a RELEASE event is sent with 
 <tr>
 <td>init( existing:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( type:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, cancelled:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>init( type:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [cancelled=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-PointerEvent">PointerEvent</a></td><td></td></tr>
 <tr>
@@ -881,7 +881,7 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum. If 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, precise:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, in_progress:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, is_momentum:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, [density=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>init( delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, [precise=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [in_progress=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_momentum=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [density=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a></td><td></td></tr>
 <tr>
@@ -1036,7 +1036,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>keycode&#95;to&#95;unicode( keycode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_shift_pressed:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<td>keycode&#95;to&#95;unicode( keycode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [is_shift_pressed=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
 <td>unicode&#95;to&#95;keycode( unicode:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td>(Int32,Logical)</td><td>
 keycode, is_shifted </td></tr>
@@ -1411,7 +1411,7 @@ Each UIComponent (including UI) manages drawing all of its descendants down to a
 <tr>
 <td>split&#95;after( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
-<td>split&#95;h( max_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
+<td>split&#95;h( [max_width=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
 <td>text&#95;content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2765,7 +2765,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>split&#95;after( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
-<td>split&#95;h( max_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
+<td>split&#95;h( [max_width=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
 <td>text&#95;content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>

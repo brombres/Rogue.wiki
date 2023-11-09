@@ -826,7 +826,7 @@ Returns true for positive OR negative infinity </td></tr>
 <tr>
 <td>is&#95;NaN()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;string&#95;accurate&#95;at( decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;string&#95;accurate&#95;at( decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [buffer=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>lerp( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Assumes this Real32 is a progress value in the 0.0 to 1.0 range. Returns the position from 'a' to 'b' based on this progress. </td></tr>
@@ -911,7 +911,7 @@ Returns true for positive OR negative infinity </td></tr>
 <tr>
 <td>is&#95;NaN()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;string&#95;accurate&#95;at( decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;string&#95;accurate&#95;at( decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [buffer=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>lerp( a:<a href="Graphics-Library-API#class-Color-compound">Color</a>, b:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
@@ -987,9 +987,9 @@ Mac/Linux version loosely based on: https://stackoverflow.com/questions/13893085
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( args:<a href="Collection-Library-API#class-String">String[]</a>, &readable, &writable, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &env )</td><td></td><td></td></tr>
+<td>init( args:<a href="Collection-Library-API#class-String">String[]</a>, &readable, &writable, [is_blocking=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], &env )</td><td></td><td></td></tr>
 <tr>
-<td>init( cmd:<a href="Core-Library-API#class-String">String</a>, &readable, &writable, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &env )</td><td></td><td></td></tr>
+<td>init( cmd:<a href="Core-Library-API#class-String">String</a>, &readable, &writable, [is_blocking=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], &env )</td><td></td><td></td></tr>
 <tr>
 <td>finish()</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 <tr>
@@ -1065,13 +1065,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( args:<a href="Collection-Library-API#class-String">String[]</a>, readable:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, writable:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, env:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Process">Process</a></td><td></td></tr>
+<td>create( args:<a href="Collection-Library-API#class-String">String[]</a>, [readable=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [writable=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_blocking=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [env=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Process">Process</a></td><td></td></tr>
 <tr>
-<td>create( cmd:<a href="Core-Library-API#class-String">String</a>, readable:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, writable:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, env:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Process">Process</a></td><td></td></tr>
+<td>create( cmd:<a href="Core-Library-API#class-String">String</a>, [readable=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [writable=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_blocking=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [env=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Process">Process</a></td><td></td></tr>
 <tr>
-<td>run( args:<a href="Collection-Library-API#class-String">String[]</a>, env:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, writable:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
+<td>run( args:<a href="Collection-Library-API#class-String">String[]</a>, [env=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [writable=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [echo=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 <tr>
-<td>run( cmd:<a href="Core-Library-API#class-String">String</a>, env:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, writable:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
+<td>run( cmd:<a href="Core-Library-API#class-String">String</a>, [env=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [writable=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [echo=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 <tr>
 <td>run( process:<a href="Core-Library-API#class-Process">Process</a> )</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 </table>
@@ -1257,9 +1257,9 @@ arg_string_utf16 must be kept for the duration of the process; allowing it to be
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( args:<a href="Collection-Library-API#class-String">String[]</a>, &readable, &writable, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &env )</td><td></td><td></td></tr>
+<td>init( args:<a href="Collection-Library-API#class-String">String[]</a>, &readable, &writable, [is_blocking=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], &env )</td><td></td><td></td></tr>
 <tr>
-<td>init( cmd:<a href="Core-Library-API#class-String">String</a>, &readable, &writable, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &env )</td><td></td><td>
+<td>init( cmd:<a href="Core-Library-API#class-String">String</a>, &readable, &writable, [is_blocking=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], &env )</td><td></td><td>
 On Windows a cmd like:           "space separated.exe" "arg" Must be wrapped in extra quotes: ""space separated.exe" "arg"" </td></tr>
 <tr>
 <td>finish()</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
@@ -1436,7 +1436,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>resolver()</td><td>Function(Value)-&gt;Value</td><td></td></tr>
 <tr>
-<td>then( on_success:Function(Value)-&gt;Value, on_failure:Function(Exception)-&gt;Value )</td><td><a href="Core-Library-API#class-Promise">Promise</a></td><td></td></tr>
+<td>then( on_success:Function(Value)-&gt;Value, [on_failure=null:Function(Exception)-&gt;Value] )</td><td><a href="Core-Library-API#class-Promise">Promise</a></td><td></td></tr>
 </table>
 
 
@@ -2264,26 +2264,26 @@ Extracts multiple strings, each corresponding to a '$' marker in the format patt
 <tr>
 <td>leftmost( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>leftmost&#95;common&#95;substring&#95;count( other:<a href="Core-Library-API#class-String">String</a>, max_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>leftmost&#95;common&#95;substring&#95;count( other:<a href="Core-Library-API#class-String">String</a>, [max_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>locate( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, [optional_i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate( other:<a href="Core-Library-API#class-String">String</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( other:<a href="Core-Library-API#class-String">String</a>, [optional_i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, starting_index:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, [starting_index=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( other:<a href="Core-Library-API#class-String">String</a>, starting_index:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( other:<a href="Core-Library-API#class-String">String</a>, [starting_index=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;nth( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [optional_i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the left side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;nth( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [optional_i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the left side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;nth&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [optional_i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the right side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;nth&#95;last( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth&#95;last( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [optional_i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the right side (or optional first index), etc. </td></tr>
 <tr>
 <td>locate&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Span?</a></td><td>
@@ -2424,7 +2424,7 @@ Converts or strips any non-ASCII Unicode. - Converts letters with diacritical ma
 <td>trimmed()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Trim white spaces on both ends </td></tr>
 <tr>
-<td>unescaped( result:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>unescaped( [result=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Replaces Rogue escape sequences with the characters they represent. <br><br>\ch       -&gt; ch \b        -&gt; BACKSPACE (Character 8) \e        -&gt; ESCAPE    (Character 27) \f        -&gt; FORM FEED (Character 12) \n        -&gt; NEWLINE   (Character 10) \r        -&gt; RETURN    (Character 13) \t        -&gt; TAB       (Character 9) \v        -&gt; V-TAB     (Character 11) \0        -&gt; NULL      (Character 0) \xHH      -&gt; Character(0xHH) \uHHHH    -&gt; Character(0xHHHH) \[HHHHHH] -&gt; Character(0xHHHHHH)  (H can be 1-6 hex digits) </td></tr>
 <tr>
 <td>unleft( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
@@ -2459,10 +2459,10 @@ Like before_suffix() but removes multiple copies of the given character. </td></
 <td>without&#95;suffix( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Like before_suffix() but removes multiple copies of the given string. </td></tr>
 <tr>
-<td>word&#95;wrap( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, allow_break_after:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
+<td>word&#95;wrap( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [allow_break_after=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
 Returns a word-wrapped version of this string as a list of lines. Existing newlines characters will cause a new line to begin immediately.  Spaces immediately following existing newline characters are preserved. </td></tr>
 <tr>
-<td>word&#95;wrapped( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, allow_break_after:<a href="Core-Library-API#class-String">String</a>, [buffer=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>word&#95;wrapped( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [allow_break_after=null:<a href="Core-Library-API#class-String">String</a>], [buffer=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Prints a word-wrapped version of this string to the given String.  Existing newlines characters will cause a new line to begin immediately.  Spaces immediately following existing newline characters are preserved. </td></tr>
 </table>
 
@@ -2957,9 +2957,9 @@ If this value .is_table, returns the backing [String:Value] table; otherwise ret
 <tr>
 <td>last( query:Function(Value)-&gt;Logical )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>locate( value:<a href="Core-Library-API#class-Value-compound">Value</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( value:<a href="Core-Library-API#class-Value-compound">Value</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( value:<a href="Core-Library-API#class-Value-compound">Value</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( value:<a href="Core-Library-API#class-Value-compound">Value</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>operator!()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>

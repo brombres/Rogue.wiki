@@ -201,7 +201,7 @@ Multiplies the R,G,B components of each color by their current alpha value - so 
 <td>resize&#95;to( other:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
 Uses a custom algorithm inspired by Bresenham's line drawing algorithm. <br><br>Here's the essential idea of this algorithm. Say we want to resize a set of 10 pixels to be 7 pixels: <br><br>10 pixels 0 0 9 9 0 0 9 9 0 0 <br><br>Mathmatically make 7 copies of each of 10 pixels = 10 groups of 7 0000000 0000000 9999999 9999999 0000000 0000000 9999999 9999999 0000000 0000000 <br><br>Regroup as 7 groups of 10 0000000000 0000999999 9999999900 0000000000 0099999999 9999990000 0000000000 <br><br>Average out into 7 single pixels 0 5 7 0 7 5 0 </td></tr>
 <tr>
-<td>resize&#95;to&#95;fill( min_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, min_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, crop:<a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
+<td>resize&#95;to&#95;fill( min_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, min_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [crop=null:<a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>resize&#95;to&#95;fit( max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, max_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -381,9 +381,9 @@ Used by FreeTypeFace.to-&gt;BitmapFont </td></tr>
 <td>init( atlas:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Caller should next populate font info with calls to add(BitmapFontCharacterInfo) and modifications to .kerning </td></tr>
 <tr>
-<td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, characters:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, &ascii )</td><td></td><td></td></tr>
+<td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [characters=null:<a href="Core-Library-API#class-String">String</a>], &ascii )</td><td></td><td></td></tr>
 <tr>
-<td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, characters:<a href="Core-Library-API#class-String">String</a>, &ascii )</td><td></td><td></td></tr>
+<td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, characters:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, &ascii )</td><td></td><td></td></tr>
 <tr>
 <td>add( info:<a href="Graphics-Library-API#class-BitmapFontCharacterInfo-compound">BitmapFontCharacterInfo</a> )</td><td></td><td></td></tr>
 <tr>
@@ -576,9 +576,9 @@ Example <br><br>uses Graphics <br><br>local face_name = which{ System.is_linux:"
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( name:<a href="Core-Library-API#class-String">String</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, search_folders:<a href="Collection-Library-API#class-String">String[]</a> )</td><td><a href="Graphics-Library-API#class-FreeTypeFace">FreeTypeFace</a></td><td></td></tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [search_folders=null:<a href="Collection-Library-API#class-String">String[]</a>] )</td><td><a href="Graphics-Library-API#class-FreeTypeFace">FreeTypeFace</a></td><td></td></tr>
 <tr>
-<td>create( names:<a href="Collection-Library-API#class-String">String[]</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, search_folders:<a href="Collection-Library-API#class-String">String[]</a> )</td><td><a href="Graphics-Library-API#class-FreeTypeFace">FreeTypeFace</a></td><td></td></tr>
+<td>create( names:<a href="Collection-Library-API#class-String">String[]</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [search_folders=null:<a href="Collection-Library-API#class-String">String[]</a>] )</td><td><a href="Graphics-Library-API#class-FreeTypeFace">FreeTypeFace</a></td><td></td></tr>
 </table>
 
 

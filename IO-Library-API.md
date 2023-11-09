@@ -239,7 +239,7 @@ Only non-null when used with certain constructors </td></tr>
 <tr>
 <td>write&#95;byte( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
-<td>write&#95;bytes( data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
+<td>write&#95;bytes( data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>write&#95;int16( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Write 2 bytes in high-low order, e.g. 0x1234 -&gt; [12,34] </td></tr>
@@ -704,7 +704,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>consume( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>consume( pattern:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>consume( pattern:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a>, [buffer=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>consume( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -772,14 +772,14 @@ Zero-based </td></tr>
 <tr>
 <td>scan&#95;hex&#95;value( [digits=6:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &variable_length )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>scan&#95;identifier( [additional_characters="":<a href="Core-Library-API#class-String">String</a>], buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>scan&#95;identifier( [additional_characters="":<a href="Core-Library-API#class-String">String</a>], [buffer=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan&#95;int64( [base=10:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>scan&#95;number&#95;string( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns true if number string contains a decimal point or an exponent </td></tr>
 <tr>
-<td>scan&#95;string( open:<a href="Core-Library-API#class-Character-primitive">Character</a>, close:<a href="Core-Library-API#class-Character-primitive">Character</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>scan&#95;string( open:<a href="Core-Library-API#class-Character-primitive">Character</a>, close:<a href="Core-Library-API#class-Character-primitive">Character</a>, [buffer=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan&#95;string&#95;character( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -852,7 +852,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -879,7 +879,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( characters:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -911,7 +911,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <td>init( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
 e.g.: _A-Za-z0-9 -&gt; __AZaz09 </td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -938,7 +938,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( operand:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -969,7 +969,7 @@ A regex-like class. <br><br>A Scanner can: - consume(pattern:ScanPattern,[option
 <tr>
 <td>is&#95;next( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -996,7 +996,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>add( pattern:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1056,7 +1056,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( pattern:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Ensure that a zero-length match doesn't return 'true' </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -1088,7 +1088,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1115,7 +1115,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( operand:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1142,7 +1142,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( operand:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, [builder=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>

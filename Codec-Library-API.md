@@ -42,7 +42,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>reader( next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td><a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a></td><td></td></tr>
+<td>reader( [next=null:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a>] )</td><td><a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BMPBitField&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -73,9 +73,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( bitfield:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a>, next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td></td><td></td></tr>
+<td>init( bitfield:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a>, [next=null:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>init( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, shift:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td></td><td></td></tr>
+<td>init( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, shift:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [next=null:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>read( reader:<a href="IO-Library-API#class-BitReader">BitReader</a>, [argb=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
@@ -91,7 +91,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [bitmap=null:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>] )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 </table>
 
 
@@ -661,7 +661,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, &make_power_of_two )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [dest_bitmap=null:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>], &make_power_of_two )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
 <td>image&#95;size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 </table>
@@ -686,7 +686,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>encode( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>encode( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, [encoded_bytes=null:<a href="Collection-Library-API#class-Byte">Byte[]</a>], [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
 
 
@@ -719,13 +719,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>load( file:<a href="FileIO-Library-API#class-File-compound">File</a>, error_log:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>load( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [error_log=null:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>parse( file:<a href="FileIO-Library-API#class-File-compound">File</a>, error_log:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>parse( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [error_log=null:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>parse( json:<a href="Core-Library-API#class-String">String</a>, error_log:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>parse( json:<a href="Core-Library-API#class-String">String</a>, [error_log=null:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>save( value:<a href="Core-Library-API#class-Value-compound">Value</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, formatted:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, omit_commas:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>save( value:<a href="Core-Library-API#class-Value-compound">Value</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, [formatted=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [omit_commas=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -862,7 +862,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>encode( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>encode( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, [encoded_bytes=null:<a href="Collection-Library-API#class-Byte">Byte[]</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
 
 
@@ -1284,7 +1284,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>create( filepath:<a href="Core-Library-API#class-String">String</a>, content:<a href="Core-Library-API#class-String">String</a>, [line=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [column=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
 <tr>
-<td>element( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
+<td>element( [name=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
 <tr>
 <td>list()</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td></td></tr>
 <tr>
@@ -1320,7 +1320,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( type:<a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<td>init( type:<a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a>, [text=null:<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>add( child:<a href="Codec-Library-API#class-XML">XML</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1341,11 +1341,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;text()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;element( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;element( [name=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;end&#95;tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;end&#95;tag( [name=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;start&#95;tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;start&#95;tag( [name=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1595,15 +1595,15 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally) </td></tr
 <tr>
 <td>init( zipfile:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=Zip.COMPRESSION_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [compression=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Core-Library-API#class-String">String</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Core-Library-API#class-String">String</a>, [compression=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
+<td>add( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( files:<a href="FileIO-Library-API#class-Files">Files</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
+<td>add( files:<a href="FileIO-Library-API#class-Files">Files</a>, [compression=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>], &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>

@@ -89,7 +89,7 @@ Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>is&#95;valid&#95;filename&#95;character( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &any_os )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>listing( filepattern:<a href="Core-Library-API#class-OptionalDataType-compound">FilePattern?</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
+<td>listing( [filepattern=null:<a href="Core-Library-API#class-OptionalDataType-compound">FilePattern?</a>], &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
 Use the filepattern '**' for a recursive listing. </td></tr>
 <tr>
 <td>listing( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
@@ -677,7 +677,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( _filepath:<a href="Core-Library-API#class-String">String</a>, append:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>init( _filepath:<a href="Core-Library-API#class-String">String</a>, [append=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -693,7 +693,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>on&#95;end&#95;use( this_writer:<a href="FileIO-Library-API#class-FileWriter">FileWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>open( filepath:<a href="Core-Library-API#class-String">String</a>, append:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>open( filepath:<a href="Core-Library-API#class-String">String</a>, [append=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>

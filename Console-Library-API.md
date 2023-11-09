@@ -271,14 +271,14 @@ Allows -- to turn off further option parsing </td></tr>
 <tr>
 <td>alias( from_name:<a href="Core-Library-API#class-String">String</a>, to_name:<a href="Core-Library-API#class-String">String</a>, &require_value )</td><td></td><td></td></tr>
 <tr>
-<td>group( new_group_option:<a href="Core-Library-API#class-String">String</a>, new_group_name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
+<td>group( new_group_option:<a href="Core-Library-API#class-String">String</a>, [new_group_name=null:<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td>
 Changes the group that subsequent args are collected under </td></tr>
 <tr>
 <td>on&#95;unknown( unknown_handler:Function(CommandLineParser) )</td><td></td><td></td></tr>
 <tr>
 <td>on&#95;unknown( usage_callback:Function() )</td><td></td><td></td></tr>
 <tr>
-<td>option( name:<a href="Core-Library-API#class-String">String</a>, &require_value, &optional, &multi, default:<a href="Core-Library-API#class-Value-compound">Value</a>, &alias=null, &aliases=null )</td><td></td><td></td></tr>
+<td>option( name:<a href="Core-Library-API#class-String">String</a>, &require_value, &optional, &multi, [default=null:<a href="Core-Library-API#class-Value-compound">Value</a>], &alias=null, &aliases=null )</td><td></td><td></td></tr>
 <tr>
 <td>option( name:<a href="Core-Library-API#class-String">String</a>, handler:Function(CommandLineParser), &alias=null, &aliases=null, &require_value )</td><td></td><td></td></tr>
 <tr>
@@ -435,7 +435,7 @@ StandardConsoleMode || ImmediateConsoleMode </td></tr>
 <tr>
 <td>indent()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>input( prompt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>input( [prompt=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Returns null on End-Of-Input </td></tr>
 <tr>
 <td>mode()</td><td><a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a></td><td></td></tr>

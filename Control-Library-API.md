@@ -68,7 +68,7 @@ extends <a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( initial_value:$DataType, [duration=0.5:<a href="Core-Library-API#class-Real64-primitive">Real64</a>], [progress_fn=ProgressFn.QUADRATIC:Function(Real64)-&gt;Real64], duration_fn:Function($DataType)-&gt;Real64 )</td><td></td><td></td></tr>
+<td>init( initial_value:$DataType, [duration=0.5:<a href="Core-Library-API#class-Real64-primitive">Real64</a>], [progress_fn=ProgressFn.QUADRATIC:Function(Real64)-&gt;Real64], [duration_fn=null:Function($DataType)-&gt;Real64] )</td><td></td><td></td></tr>
 <tr>
 <td>init( initial_value:$DataType, duration_fn:Function($DataType)-&gt;Real64, [progress_fn=ProgressFn.QUADRATIC:Function(Real64)-&gt;Real64] )</td><td></td><td></td></tr>
 <tr>

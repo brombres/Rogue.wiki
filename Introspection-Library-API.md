@@ -24,7 +24,7 @@ args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <td>call&#95;object&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
 context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
-<td>create( method_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_global:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>create( method_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [is_global=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
 <td>init&#95;class()</td><td></td><td></td></tr>
 </table>
@@ -243,13 +243,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>create&#95;object&lt;&lt;$AsType&gt;&gt;()</td><td>$AsType</td><td></td></tr>
 <tr>
-<td>find&#95;global&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;global&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, [arg_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
 <td>find&#95;global&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>find&#95;method( method_list:<a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( method_list:<a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, [arg_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, [arg_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
 <td>find&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
@@ -319,9 +319,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TypeInfo[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&lt;&lt;TypeInfo[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 </table>
 
 

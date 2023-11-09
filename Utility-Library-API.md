@@ -61,7 +61,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>bitmap( existing_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>bitmap( [existing_bitmap=null:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>] )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
 <td>open()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -106,7 +106,7 @@ Epilog is a PrintWriter log that stores all output in memory or in a file, optio
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>configure( file:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>configure( [file=null:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>], [echo=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>flush()</td><td></td><td></td></tr>
 <tr>
@@ -256,7 +256,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<td>parse( command:<a href="Core-Library-API#class-String">String</a>, [id_lookup=null:Function(String)-&gt;Expression] )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 </table>
 
 
@@ -318,7 +318,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>parse&#95;term()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 <tr>
-<td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+<td>parse( command:<a href="Core-Library-API#class-String">String</a>, [id_lookup=null:Function(String)-&gt;Expression] )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 <tr>
 <td>parse&#95;add&#95;sub( left:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 <tr>
@@ -731,7 +731,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>locate( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( text:<a href="Core-Library-API#class-String">String</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( text:<a href="Core-Library-API#class-String">String</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>locate&#95;last&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
@@ -743,7 +743,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>replace&#95;line( old_line_pattern:<a href="Core-Library-API#class-String">String</a>, new_line:<a href="Core-Library-API#class-String">String</a>, &all )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>save( new_file:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>save( [new_file=null:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -769,7 +769,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( pattern:<a href="Core-Library-API#class-String">String</a>, is_new:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>init( pattern:<a href="Core-Library-API#class-String">String</a>, [is_new=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 </table>
 
 
@@ -808,7 +808,7 @@ Returns false if all lines in 'pattern' are already in the .gitignore </td></tr>
 <td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if the .gitfile did not contain the pattern. </td></tr>
 <tr>
-<td>save( save_as:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>save( [save_as=null:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>], &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false on error. </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -840,7 +840,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( name:<a href="Core-Library-API#class-String">String</a>, is_new:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>init( name:<a href="Core-Library-API#class-String">String</a>, [is_new=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>add( pattern:<a href="Core-Library-API#class-String">String</a>, &is_new )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if pattern is already present. </td></tr>

@@ -140,7 +140,7 @@ Expands the list if necessary to have at least 'minimum_count' elements. </td></
 <td>expand&#95;to&#95;include( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Expands the list if necessary to include the specified index. </td></tr>
 <tr>
-<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
+<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>filter( keep_if:Function($DataType)-&gt;Logical )</td><td></td><td></td></tr>
 <tr>
@@ -182,17 +182,17 @@ Expands the list if necessary to include the specified index. </td></tr>
 <tr>
 <td>last( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate( query:Function($DataType)-&gt;Logical, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate( value:$DataType, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( query:Function($DataType)-&gt;Logical, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( value:$DataType, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>map&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )</td><td><a href="Collection-Library-API#class-ListDataType">$ToType[]</a></td><td></td></tr>
 <tr>
@@ -212,7 +212,7 @@ Creates a new list containing 'n' concatenated copies of this list. Useful for c
 <td>permutation&#95;count()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 The permutation count is the factorial of the list size </td></tr>
 <tr>
-<td>permutation( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, output_list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
+<td>permutation( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, [output_list=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 n           - A value between 0 and (permutation_count-1).  0 gives the <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original list and (permutation&#95;count-1) gives the list in<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reverse order.<br>output_list - A optional existing list to store the output permutation in. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Will be created dynamically if not passed in.<br></td></tr>
 <tr>
 <td>random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
@@ -286,7 +286,7 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>writer()</td><td><a href="Collection-Library-API#class-ListWriterDataType">ListWriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>zero( [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
+<td>zero( [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td></td><td></td></tr>
 </table>
 
 
@@ -338,9 +338,9 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$DataType[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;$DataType[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -1498,9 +1498,9 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 </table>
 
 
@@ -1586,9 +1586,9 @@ previous entry in order </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$KeyType[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$KeyType[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
 </table>
 
 
@@ -1639,9 +1639,9 @@ previous entry in order </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$ValueType[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$ValueType[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 </table>
 
 
