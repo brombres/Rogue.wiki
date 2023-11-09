@@ -142,7 +142,7 @@ Copy constructor. Boxes are immutable so this just returns the same box, but pro
 <td>bottommost( height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>cell( grid_index:<a href="Geometry-Library-API#class-XY-compound">XY</a>, grid_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
-Example: <br>&nbsp;&nbsp;at( XY(i,j), XY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
+Example: <br>&nbsp;&nbsp;cell( XY(i,j), XY(3,3) ) returns the bounds of one of the following grid cells<br>&nbsp;&nbsp;depending on the values of (i,j):<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
 <tr>
 <td>clamped( enclosing:<a href="Geometry-Library-API#class-Box-compound">Box</a>, &shrink_to_fit )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
 Clamps this box to the enclosing box </td></tr>

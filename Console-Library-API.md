@@ -283,10 +283,6 @@ Changes the group that subsequent args are collected under </td></tr>
 <td>option( name:<a href="Core-Library-API#class-String">String</a>, handler:Function(CommandLineParser), &alias=null, &aliases=null, &require_value )</td><td></td><td></td></tr>
 <tr>
 <td>parse( args:<a href="Collection-Library-API#class-String">String[]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
-<tr>
-<td>_extract_name( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>_handle( arg:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -376,7 +372,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>, <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 ### Properties
 
 <table>
@@ -409,8 +405,6 @@ StandardConsoleMode || ImmediateConsoleMode </td></tr>
 <td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>windows_in_quick_edit_mode</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>_input_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
 
 
@@ -533,8 +527,6 @@ setting==true: turn off echo and line buffer, turn on mouse events. <br>&nbsp;&n
 <td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_fill_input_buffer( [minimum=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -582,7 +574,7 @@ API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;C
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 ### Properties
 
 <table>
@@ -893,10 +885,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>read()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
 <td>read_event()</td><td><a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a></td><td></td></tr>
-<tr>
-<td>_on_enter()</td><td></td><td></td></tr>
-<tr>
-<td>_on_exit()</td><td></td><td></td></tr>
 </table>
 
 
@@ -941,22 +929,6 @@ Only reports on character input events, ignoring pointer events. Use has_another
 <td>read()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
 <td>read_event()</td><td><a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a></td><td></td></tr>
-<tr>
-<td>_fill_event_queue()</td><td></td><td></td></tr>
-<tr>
-<td>_fill_event_queue_unix()</td><td></td><td></td></tr>
-<tr>
-<td>_fill_event_queue_unix_process_next()</td><td></td><td></td></tr>
-<tr>
-<td>_fill_event_queue_windows()</td><td></td><td>
-Used only for Windows and only in immediate mode </td></tr>
-<tr>
-<td>_fill_event_queue_windows_process_next()</td><td></td><td></td></tr>
-<tr>
-<td>_on_exit()</td><td></td><td>
-Disable mouse events </td></tr>
-<tr>
-<td>_fill_event_queue_windows_process_next( record:<a href="Console-Library-API#class-WindowsInputRecord-compound">WindowsInputRecord</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1316,8 +1288,6 @@ extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 <td>style</td><td><a href="Console-Library-API#class-CurrentCharacterStyle">CurrentCharacterStyle</a></td><td></td></tr>
 <tr>
 <td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_is_flushing</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -1612,7 +1582,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 A 2D canvas of styled console text. 
 ### Properties
 
@@ -1636,8 +1606,6 @@ A 2D canvas of styled console text.
 <td>style</td><td><a href="Console-Library-API#class-CurrentCharacterStyle">CurrentCharacterStyle</a></td><td></td></tr>
 <tr>
 <td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_is_flushing</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 

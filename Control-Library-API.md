@@ -300,8 +300,6 @@ Finds the successor to this state, adjusts links if necessary, and returns it or
 <td>change_state( new_state:$ExtendedType )</td><td></td><td></td></tr>
 <tr>
 <td>insert_next( state:$ExtendedType )</td><td></td><td></td></tr>
-<tr>
-<td>_handle_finish()</td><td></td><td></td></tr>
 </table>
 
 

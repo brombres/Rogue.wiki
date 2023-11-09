@@ -214,9 +214,6 @@ Allows integers of any size to be represented and manipulated. BigInt operations
 <tr>
 <td>create( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
 Creates a BigInt object out of an Int64 value.  If 'n' is 0..15 then a pre-defined BigInt object will be returned instead. </td></tr>
-<tr>
-<td>_sqrt( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
-Helper method for BigInt.sqrt() </td></tr>
 </table>
 
 
@@ -330,8 +327,6 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <td>to<<Rogue::String>>( &binary, &hex )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to<<Rogue::String>>( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>_to_int64()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 </table>
 
 
@@ -962,9 +957,6 @@ Returns a XYZ compound with an evenly distributed random real number in the rang
 <tr>
 <td>xyzw( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td>
 Returns a XYZW compound with an evenly distributed random real number in the range (low,high) exclusive (does not include low or high). for each of the (x,y,z,w) values. </td></tr>
-<tr>
-<td>_advance_state()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Calculates the next raw random integer. </td></tr>
 </table>
 
 

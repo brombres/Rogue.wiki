@@ -74,7 +74,7 @@ Adapted from https://stackoverflow.com/a/66401824/135791 </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 Epilog is a PrintWriter log that stores all output in memory or in a file, optionally echoing to standard output. If the output is not stored to a file then all collected output is printed on program termination (including CTRL+C but not including an uncaught exception). <br><br>USAGE <br>&nbsp;&nbsp;uses Utility/Epilog<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.configure( File("Log.txt"), &amp;echo )  # optional<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.println "XYZ"<br>&nbsp;&nbsp;...<br>
 ### Properties
 

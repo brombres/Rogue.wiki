@@ -160,7 +160,7 @@ if ext is null or "": <br>&nbsp;&nbsp;Removes any current ".extension".<br>else 
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Global Methods
 
 <table>
@@ -235,7 +235,7 @@ Used by Process which needs to keep buffering from both the stdout and stderr of
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Global Methods
 
 <table>
@@ -411,15 +411,6 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>_listing( folder:<a href="FileIO-Library-API#class-File-compound">File</a>, collector:Function(String) )</td><td></td><td></td></tr>
-</table>
-
-
 ### Properties
 
 <table>
@@ -494,9 +485,6 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 Determines whether or not the given filepath matches the given semi-Unix/Dos-style 'wildcard pattern'.  'pattern' is a regular text string that may contain the following special characters: <br><br>*    - Matches any number of characters but does not match '/' **   - Matches any number of characters including slashes ***/ - Matches any number of characters and a slash or else nothing. ?  - Matches any one character except '/' <br><br>Note: A filepath with a ./ prefix is checked with and without the prefix. </td></tr>
 <tr>
 <td>operator==( other:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>_matches( filepath:<a href="Core-Library-API#class-String">String</a>, f0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, pattern:<a href="Core-Library-API#class-String">String</a>, p0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, pcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-f0     - starting index in filepath fcount - remaining filepath count p0     - starting index in pattern pcount - remaining pattern count </td></tr>
 </table>
 
 
@@ -505,7 +493,7 @@ f0     - starting index in filepath fcount - remaining filepath count p0     - s
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -665,7 +653,7 @@ If 'if_newer' is not specified then files are copied if they are different. </td
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>

@@ -3,7 +3,7 @@
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
 ### Global Methods
 
 <table>
@@ -59,7 +59,7 @@ Returns a string of hexadecimal digit pairs encoding each byte. Uppercase by def
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -346,7 +346,7 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -406,7 +406,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>
@@ -453,7 +453,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -487,7 +487,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -525,7 +525,7 @@ A better version of join() for String lists </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -1330,8 +1330,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>save( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set( column:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, row:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_reindex()</td><td></td><td></td></tr>
 </table>
 
 
@@ -1340,7 +1338,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableType</a>
+incorporates <a href="#class-TableType-OBaspectCB">TableType</a>
 ### Properties
 
 <table>
@@ -1443,15 +1441,6 @@ Returns the list of values that pass the query function while removing them from
 <td>sort( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical )</td><td></td><td></td></tr>
 <tr>
 <td>sorted( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical )</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>_grow()</td><td></td><td>
-Grow by a factor of two </td></tr>
-<tr>
-<td>_adjust_entry_order( entry:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_place_entry_in_order( entry:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_unlink( entry:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1540,10 +1529,6 @@ previous entry in order </td></tr>
 <td>init( _key:$KeyType, _value:$ValueType, _hash:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>_1()</td><td>$KeyType</td><td></td></tr>
-<tr>
-<td>_2()</td><td>$ValueType</td><td></td></tr>
 </table>
 
 
@@ -1673,33 +1658,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_binary_sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, start:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_count_and_order_run( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_gallop_left( key:$DataType, list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, base:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, len:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, hint:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_gallop_right( key:$DataType, list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, base:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, len:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, hint:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_merge_at( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_merge_collapse( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_merge_force_collapse( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_merge_high( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, base1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, len1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, base2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, len2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_merge_low( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, base1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, len1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, base2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, len2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>_min_run_length( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_reverse_range( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 </table>
 
 
 # Wiring.rogue
-<a name="routine-wiringOAOA$TypeCACAOPCP"><h2>wiring<<$Type>>()</h2></a>
+<a name="routine-wiringOAOA$TypeCACAOPCP"><h2>routine wiring<<$Type>>()</h2></a>
 
 
 

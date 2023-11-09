@@ -627,8 +627,6 @@ zero or negative </td></tr>
 <td>render( new_characters:<a href="#class-ListDataType">FreeTypeCharacter[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to<<Graphics::BitmapFont>>( font:<a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a> )</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
-<tr>
-<td>_ensure_strict_height_limit( characters:<a href="#class-ListDataType">FreeTypeCharacter[]</a> )</td><td></td><td></td></tr>
 </table>
 
 

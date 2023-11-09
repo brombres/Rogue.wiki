@@ -48,7 +48,7 @@
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>
 ### Methods
 
 <table>
@@ -925,10 +925,6 @@ macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture 
 <tr>
 <td>add( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
 Returns the scaled or accelerated scroll-delta. </td></tr>
-<tr>
-<td>_process<<$history,$xy,$acceleration>>( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>_same_direction( v1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, v2:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -1442,7 +1438,7 @@ Normally called on the top-level UI but can also be called on a nested component
 
 extends <a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 ### Properties
 
 <table>
@@ -2675,18 +2671,6 @@ for dirty rectangle tracking </td></tr>
 <td>update_subcomponent_placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
 <td>update_subcomponent_widths( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_advance_next_empty()</td><td></td><td></td></tr>
-<tr>
-<td>_column_width( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, i:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
-<tr>
-<td>_row_height( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
-<tr>
-<td>_set_span_shadow( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, w:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, h:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_spanned_height( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>_spanned_width( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -2780,10 +2764,6 @@ for dirty rectangle tracking </td></tr>
 <td>split_after( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
 <td>split_h( max_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>_extended_description( table:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_split_at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 </table>
 
 

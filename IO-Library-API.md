@@ -81,7 +81,7 @@ Only non-null when used with certain constructors </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -173,7 +173,7 @@ Reads a variable-length encoded value that is stored in 1..10 bytes. Encoded val
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Global Methods
 
 <table>
@@ -277,7 +277,7 @@ See read_int64x for format notes. </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -331,7 +331,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -395,7 +395,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 ### Properties
 
 <table>
@@ -470,7 +470,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 
 <a name="class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB"><h2>class BufferedPrintWriter<<$buffer>> [aspect]</h2></a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>
 ### Properties
 
 <table>
@@ -659,7 +659,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1031,8 +1031,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>charset_to_scan_pattern( charset:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="IO-Library-API#class-ScanPattern">ScanPattern</a></td><td></td></tr>
 <tr>
 <td>parse( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="IO-Library-API#class-ScanPattern">ScanPattern</a></td><td></td></tr>
-<tr>
-<td>_flush()</td><td></td><td></td></tr>
 </table>
 
 
@@ -1154,7 +1152,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1201,7 +1199,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1250,7 +1248,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>

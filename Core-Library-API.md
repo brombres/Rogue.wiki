@@ -45,7 +45,7 @@ extends <a href="Core-Library-API#class-Boxed">Boxed</a>
 
 
 # Dim.rogue
-<a name="routine-DimOAOA$DataTypeCACAOP-n-Int---CP"><h2>Dim<<$DataType>>( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</h2></a>
+<a name="routine-DimOAOA$DataTypeCACAOP-n-Int---CP"><h2>routine Dim<<$DataType>>( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</h2></a>
 
 
 
@@ -197,7 +197,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 ### Global Methods
 
 <table>
@@ -333,15 +333,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <a name="class-Object"><h2>class Object</h2></a>
 
 
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>__type_name( type_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-</table>
-
-
 ### Methods
 
 <table>
@@ -399,7 +390,7 @@ override with desired object cleanup </td></tr>
 # Optional.rogue
 <a name="class-OptionalOAOA$DataTypeCACA-OBcompoundCB"><h2>class Optional<<$DataType>> [compound]</h2></a>
 
-incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalType</a>
+incorporates <a href="#class-OptionalType-OBaspectCB">OptionalType</a>
 ### Global Methods
 
 <table>
@@ -458,7 +449,7 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 # Primitives.rogue
 <a name="class-Byte-OBprimitiveCB"><h2>class Byte [primitive]</h2></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -588,7 +579,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 
 <a name="class-Int---OBprimitiveCB"><h2>class Int32 [primitive]</h2></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -654,7 +645,7 @@ Returns the progress of this number along the interval from a to b. Examples: <b
 
 <a name="class-Int---OBprimitiveCB"><h2>class Int64 [primitive]</h2></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -786,7 +777,7 @@ Returns the progress of this number along the interval from a to b. Examples: <b
 
 <a name="class-Real---OBprimitiveCB"><h2>class Real32 [primitive]</h2></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -871,7 +862,7 @@ Assumes this Real32 is a progress value in the 0.0 to 1.0 range. Returns the pos
 
 <a name="class-Real---OBprimitiveCB"><h2>class Real64 [primitive]</h2></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -1012,7 +1003,7 @@ Returns true if we should keep updating </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1284,7 +1275,7 @@ Returns true if we should keep updating </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1337,7 +1328,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>
@@ -2042,7 +2033,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>
+incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>
 ### Global Methods
 
 <table>
@@ -2469,13 +2460,6 @@ Returns a word-wrapped version of this string as a list of lines. Existing newli
 <tr>
 <td>word_wrapped( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, allow_break_after:<a href="Core-Library-API#class-String">String</a>, [buffer=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Prints a word-wrapped version of this string to the given String.  Existing newlines characters will cause a new line to begin immediately.  Spaces immediately following existing newline characters are preserved. </td></tr>
-<tr>
-<td>_round_off()</td><td></td><td>
-Internal use. <br><br>Removes the last digit and rounds off preceding digits accordingly. <br><br>Requires: this mutable String contains a real number (and only a real number) in the form [0-9]*.[0-9]+ </td></tr>
-<tr>
-<td>_extract_strings( i0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, remaining_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, format:<a href="Core-Library-API#class-String">String</a>, f0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, results:<a href="Collection-Library-API#class-String">String[]</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>_pattern_match_count( i0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, remaining_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, format:<a href="Core-Library-API#class-String">String</a>, f0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -2535,7 +2519,7 @@ Internal use. <br><br>Removes the last digit and rounds off preceding digits acc
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -2746,8 +2730,6 @@ Returns the executable filepath of the given program or else null. Uses 'where' 
 Suspends execution of this program for the specified number of seconds. </td></tr>
 <tr>
 <td>sleep_ms( ms:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>_add_command_line_argument( arg:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 </table>
 
 

@@ -234,8 +234,6 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>to<<Rogue::String>>( format:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 format <br>&nbsp;&nbsp;hh24  - hour in 24-hour format with possible leading 0<br>&nbsp;&nbsp;hh12  - hour in 12-hour format with possible leading 0<br>&nbsp;&nbsp;hh    - same as hh24<br>&nbsp;&nbsp;h24   - hour in 24-hour format without any leading 0<br>&nbsp;&nbsp;h12   - hour in 12-hour format without any leading 0<br>&nbsp;&nbsp;h     - same as h24<br>&nbsp;&nbsp;mm    - minutes with possible leading 0<br>&nbsp;&nbsp;m     - minutes without any leading 0<br>&nbsp;&nbsp;ss    - seconds with possible leading 0<br>&nbsp;&nbsp;s     - seconds without any leading 0<br>&nbsp;&nbsp;ms    - 3-digit milliseconds with possible leading 0's<br>&nbsp;&nbsp;ampm  - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AMPM  - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am/pm - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AM/PM - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am    - same as ampm<br>&nbsp;&nbsp;pm    - same as ampm<br>&nbsp;&nbsp;AM    - same as AMPM<br>&nbsp;&nbsp;PM    - same as AMPM<br></td></tr>
-<tr>
-<td>_replace_hours_12( text:<a href="Core-Library-API#class-String">String</a>, find:<a href="Core-Library-API#class-String">String</a>, h:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
