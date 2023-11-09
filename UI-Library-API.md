@@ -50,7 +50,7 @@
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">class Poolable [aspect]</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 #### Methods
 
 <table>
@@ -1444,7 +1444,7 @@ Normally called on the top-level UI but can also be called on a nested component
 
 extends <a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">class PrintWriter [aspect]</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">class BufferedPrintWriter<<$buffer>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 #### Properties
 
 <table>

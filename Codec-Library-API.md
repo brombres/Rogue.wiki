@@ -475,7 +475,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read_string( n )<br>&nbsp;&nbsp;local b = reader.read_string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
 #### Properties
 
@@ -556,7 +556,7 @@ Read values and store them into the given file</td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">class Writer<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to_utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output_bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
 #### Properties
 
@@ -900,7 +900,7 @@ Note 1: All variables are 32 bit unsigned integers and addition is calculated mo
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 #### Properties
 
 <table>
@@ -969,7 +969,7 @@ Pre-processing (Padding)begin with the original message of length L bitsappend a
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">class Poolable [aspect]</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 #### Properties
 
 <table>

@@ -199,7 +199,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">class PrintWriter [aspect]</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">class BufferedPrintWriter<<$buffer>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 #### Global Methods
 
 <table>
@@ -401,7 +401,7 @@ override with desired object cleanup</td></tr>
 ## Optional.rogue
 <a name="class-OptionalOAOA$DataTypeCACA-OBcompoundCB"><h3>class Optional<<$DataType>> [compound]</h3></a>
 
-incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">class OptionalType [aspect]</a>
+incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalType</a>
 #### Global Methods
 
 <table>
@@ -460,7 +460,7 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">class Opti
 ## Primitives.rogue
 <a name="class-Byte-OBprimitiveCB"><h3>class Byte [primitive]</h3></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">class CommonPrimitiveMethods<<$DataType>> [aspect]</a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 #### Methods
 
 <table>
@@ -590,7 +590,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 
 <a name="class-Int---OBprimitiveCB"><h3>class Int32 [primitive]</h3></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">class CommonPrimitiveMethods<<$DataType>> [aspect]</a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 #### Methods
 
 <table>
@@ -656,7 +656,7 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 
 <a name="class-Int---OBprimitiveCB"><h3>class Int64 [primitive]</h3></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">class CommonPrimitiveMethods<<$DataType>> [aspect]</a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 #### Methods
 
 <table>
@@ -788,7 +788,7 @@ Returns the progress of this number along the interval from a to b.Examples:<br>
 
 <a name="class-Real---OBprimitiveCB"><h3>class Real32 [primitive]</h3></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">class CommonPrimitiveMethods<<$DataType>> [aspect]</a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 #### Methods
 
 <table>
@@ -873,7 +873,7 @@ Assumes this Real32 is a progress value in the 0.0 to 1.0 range.Returns the posi
 
 <a name="class-Real---OBprimitiveCB"><h3>class Real64 [primitive]</h3></a>
 
-incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">class CommonPrimitiveMethods<<$DataType>> [aspect]</a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 #### Methods
 
 <table>
@@ -1014,7 +1014,7 @@ Returns true if we should keep updating</td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 #### Properties
 
 <table>
@@ -1286,7 +1286,7 @@ Returns true if we should keep updating</td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 #### Properties
 
 <table>
@@ -1339,7 +1339,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">c
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">class Writer<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 #### Properties
 
 <table>
@@ -2044,7 +2044,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">class Poolable [aspect]</a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">class PrintWriter [aspect]</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>
 #### Global Methods
 
 <table>
@@ -2537,7 +2537,7 @@ Internal use.<br><br>Removes the last digit and rounds off preceding digits acco
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">class Reader<<$DataType>> [aspect]</a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 #### Properties
 
 <table>
