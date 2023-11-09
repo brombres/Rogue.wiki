@@ -1,7 +1,7 @@
 # Action.rogue
 <a name="class-Action"><h2>class Action</h2></a>
 
-extends <a href="#class-StateExtendedType">State&lt;&lt;Action&gt;&gt;</a>
+extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;Action&gt;&gt;</a>
 
 
 ### Properties

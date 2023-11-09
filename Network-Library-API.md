@@ -92,13 +92,13 @@ Internal use - used by BasicServerSocket </td></tr>
 <tr>
 <td>output()</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
-<td>reader()</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>reader()</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>remote&#95;ip()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>socket&#95;id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>writer()</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>writer()</td><td><a href="IO-Library-API#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -273,13 +273,13 @@ Internal use only - used by BasicServerSocket. </td></tr>
 <tr>
 <td>output()</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
-<td>reader()</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>reader()</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>remote&#95;ip()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>socket&#95;id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>writer()</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>writer()</td><td><a href="IO-Library-API#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 </table>
 
 

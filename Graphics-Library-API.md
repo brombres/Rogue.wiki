@@ -95,7 +95,7 @@ Creates a bitmap that uses the raw bytes as pixel values so that a chunk of data
 <tr>
 <td>is_premultiplied_alpha</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>pixels</td><td><a href="#class-ListDataType">Color[]</a></td><td></td></tr>
+<td>pixels</td><td><a href="Collection-Library-API#class-ListDataType">Color[]</a></td><td></td></tr>
 <tr>
 <td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
@@ -110,11 +110,11 @@ Creates a bitmap that uses the raw bytes as pixel values so that a chunk of data
 <tr>
 <td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, [color=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, pixels:<a href="#class-ListDataType">Color[]</a> )</td><td></td><td></td></tr>
+<td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, pixels:<a href="Collection-Library-API#class-ListDataType">Color[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, pixels:<a href="#class-ListDataType">Color[]</a> )</td><td></td><td></td></tr>
+<td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, pixels:<a href="Collection-Library-API#class-ListDataType">Color[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>add&#95;rows( rows:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [color=0:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td></td><td></td></tr>
 <tr>
@@ -190,22 +190,22 @@ Multiplies the R,G,B components of each color by their current alpha value - so 
 <tr>
 <td>reframe( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [anchor=Anchor.TOP_LEFT:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>], [pad_color=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>reset( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [color=Color(0):<a href="#class-OptionalDataType-compound">Color?</a>] )</td><td></td><td></td></tr>
+<td>reset( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [color=Color(0):<a href="Core-Library-API#class-OptionalDataType-compound">Color?</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>resize( new_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
 <td>resize( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize&#95;add&#95;row( src_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, multiplier:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, resize_row_buffer:<a href="#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
+<td>resize&#95;add&#95;row( src_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, multiplier:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, resize_row_buffer:<a href="Collection-Library-API#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>resize&#95;to( other:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
 Uses a custom algorithm inspired by Bresenham's line drawing algorithm. <br><br>Here's the essential idea of this algorithm. Say we want to resize a set of 10 pixels to be 7 pixels: <br><br>10 pixels 0 0 9 9 0 0 9 9 0 0 <br><br>Mathmatically make 7 copies of each of 10 pixels = 10 groups of 7 0000000 0000000 9999999 9999999 0000000 0000000 9999999 9999999 0000000 0000000 <br><br>Regroup as 7 groups of 10 0000000000 0000999999 9999999900 0000000000 0099999999 9999990000 0000000000 <br><br>Average out into 7 single pixels 0 5 7 0 7 5 0 </td></tr>
 <tr>
-<td>resize&#95;to&#95;fill( min_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, min_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, crop:<a href="#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
+<td>resize&#95;to&#95;fill( min_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, min_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, crop:<a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
 <tr>
 <td>resize&#95;to&#95;fit( max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, max_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize&#95;write&#95;row( dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, dest_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, resize_row_buffer:<a href="#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
+<td>resize&#95;write&#95;row( dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, dest_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, resize_row_buffer:<a href="Collection-Library-API#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>resized( new_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
@@ -231,7 +231,7 @@ Returns a bitmap that has been resized to the specified width. The aspect ratio 
 <tr>
 <td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>split( tiles_wide:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, tiles_high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="#class-ListDataType">Bitmap[]</a></td><td></td></tr>
+<td>split( tiles_wide:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, tiles_high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListDataType">Bitmap[]</a></td><td></td></tr>
 <tr>
 <td>swap&#95;red&#95;and&#95;blue()</td><td></td><td></td></tr>
 <tr>
@@ -302,7 +302,7 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">BitmapEncodingType[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">BitmapEncodingType[]</a></td><td></td></tr>
 </table>
 
 
@@ -361,11 +361,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>atlas</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
 Font strip </td></tr>
 <tr>
-<td>characters</td><td><a href="#class-ListDataType">BitmapFontCharacterInfo[]</a></td><td></td></tr>
+<td>characters</td><td><a href="Collection-Library-API#class-ListDataType">BitmapFontCharacterInfo[]</a></td><td></td></tr>
 <tr>
 <td>height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>kerning</td><td><a href="#class-ListDataType">Int32[]</a></td><td>
+<td>kerning</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td>
 Format. kerning[] is indexed into from the "prev_ch" BitmapFontCharacterInfo. <br><br>&nbsp;&nbsp;[count&#95;x,next1,offset1,next2,offset2,..., count&#95;y,next1,offset1,...]<br><br>Conceptual equivalent: <br>&nbsp;&nbsp;local prev&#95;ch = ... : Character<br>&nbsp;&nbsp;local cur&#95;ch = ...  : Character<br>&nbsp;&nbsp;if (kerning and kerning.contains(prev&#95;ch) and kerning[prev&#95;ch].contains(cur&#95;ch))<br>&nbsp;&nbsp;&nbsp;&nbsp;cursor&#95;x += kerning[prev&#95;ch][cur&#95;ch]<br>&nbsp;&nbsp;endIf<br><br>Actual use of kerning data structure: <br>&nbsp;&nbsp;local prev&#95;ch = ... : BitmapFontCharacterInfo<br>&nbsp;&nbsp;local cur&#95;ch = ...  : BitmapFontCharacterInfo<br>&nbsp;&nbsp;local i = prev&#95;ch.kerning&#95;index<br>&nbsp;&nbsp;if (i)<br>&nbsp;&nbsp;&nbsp;&nbsp;local n = kerning[i]<br>&nbsp;&nbsp;&nbsp;&nbsp;++i<br>&nbsp;&nbsp;&nbsp;&nbsp;loop n<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (kerning[i] == prev&#95;ch.character)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cursor&#95;x += kerning[i+1]<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;escapeLoop<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i += 2<br>&nbsp;&nbsp;&nbsp;&nbsp;endLoop<br>&nbsp;&nbsp;endIf<br></td></tr>
 </table>
 
@@ -381,7 +381,7 @@ Used by FreeTypeFace.to-&gt;BitmapFont </td></tr>
 <td>init( atlas:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Caller should next populate font info with calls to add(BitmapFontCharacterInfo) and modifications to .kerning </td></tr>
 <tr>
-<td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, characters:<a href="#class-ListDataType">Character[]</a>, &ascii )</td><td></td><td></td></tr>
+<td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, characters:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, &ascii )</td><td></td><td></td></tr>
 <tr>
 <td>init( font_name:<a href="Core-Library-API#class-String">String</a>, pixel_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, characters:<a href="Core-Library-API#class-String">String</a>, &ascii )</td><td></td><td></td></tr>
 <tr>
@@ -395,7 +395,7 @@ Caller should next populate font info with calls to add(BitmapFontCharacterInfo)
 <tr>
 <td>draw( text:<a href="Core-Library-API#class-String">String</a>, dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [anchor=Anchor.TOP_LEFT:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>], [blit_fn=BitmapBlitFn.ALPHA:<a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>get( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="#class-OptionalDataType-compound">BitmapFontCharacterInfo?</a></td><td></td></tr>
+<td>get( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">BitmapFontCharacterInfo?</a></td><td></td></tr>
 <tr>
 <td>measure( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 </table>
@@ -441,7 +441,7 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-BitmapFontCharacterInfo-compound">BitmapFontCharacterInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BitmapFontCharacterInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BitmapFontCharacterInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -514,7 +514,7 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 <tr>
 <td>red&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Color&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Color&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -587,7 +587,7 @@ Example <br><br>uses Graphics <br><br>local face_name = which{ System.is_linux:"
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>characters</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
+<td>characters</td><td><a href="Collection-Library-API#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
 <td>data</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -601,7 +601,7 @@ height we send FT to get height </td></tr>
 <td>height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 requested pixel height </td></tr>
 <tr>
-<td>kerning</td><td><a href="#class-TableKeyTypeValueType">[Character:[Character:Int32]]</a></td><td>
+<td>kerning</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[Character:[Character:Int32]]</a></td><td>
 if (kerning and kerning.contains(prev_ch) and kerning[prev_ch].contains(cur_ch)) <br>&nbsp;&nbsp;cursor += kerning[prev&#95;ch][cur&#95;ch]<br>endIf </td></tr>
 <tr>
 <td>max_offset</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
@@ -621,11 +621,11 @@ zero or negative </td></tr>
 <tr>
 <td>atlas()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>render&#95;ascii()</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
+<td>render&#95;ascii()</td><td><a href="Collection-Library-API#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
-<td>render( characters:<a href="#class-ListDataType">Character[]</a> )</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
+<td>render( characters:<a href="Collection-Library-API#class-ListDataType">Character[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
-<td>render( new_characters:<a href="#class-ListDataType">FreeTypeCharacter[]</a> )</td><td></td><td></td></tr>
+<td>render( new_characters:<a href="Collection-Library-API#class-ListDataType">FreeTypeCharacter[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;BitmapFont&gt;&gt;()</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
 <tr>
@@ -675,7 +675,7 @@ Creates a HSV compound from the given Color compound. </td></tr>
 <tr>
 <td>to&lt;&lt;Color&gt;&gt;()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>

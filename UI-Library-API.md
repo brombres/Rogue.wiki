@@ -31,13 +31,13 @@
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>on&#95;use()</td><td><a href="#class-ListDataType">$EntityType[]</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">$EntityType[]</a></td><td></td></tr>
 <tr>
-<td>on&#95;end&#95;use( list:<a href="#class-ListDataType">$EntityType[]</a> )</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -64,9 +64,9 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 <tr>
 <td>on&#95;return&#95;to&#95;pool()</td><td></td><td></td></tr>
 <tr>
-<td>on&#95;use()</td><td><a href="#class-ListDataType">IntBox[]</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">IntBox[]</a></td><td></td></tr>
 <tr>
-<td>on&#95;end&#95;use( list:<a href="#class-ListDataType">IntBox[]</a> )</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use( list:<a href="Collection-Library-API#class-ListDataType">IntBox[]</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -80,7 +80,7 @@ extends <a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>dirty_bounds</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>dirty_bounds</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
 </table>
 
 
@@ -97,7 +97,7 @@ extends <a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a>
 <tr>
 <td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>on&#95;use()</td><td><a href="#class-ListDataType">IntBox[]</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">IntBox[]</a></td><td></td></tr>
 </table>
 
 
@@ -164,7 +164,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>bounds()</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
-<td>clip()</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>clip()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
 <tr>
 <td>contains( drawable:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -218,7 +218,7 @@ Find the last child that contains 'pos'. </td></tr>
 <tr>
 <td>set&#95;bounds( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;clip( clip_bounds:<a href="#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
+<td>set&#95;clip( clip_bounds:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;draw&#95;order( new_draw_order:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -278,7 +278,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 <tr>
 <td>init( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
 <tr>
-<td>alignment()</td><td><a href="#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<td>alignment()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
 <td>set&#95;alignment( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
 </table>
@@ -333,9 +333,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>alignment()</td><td><a href="#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<td>alignment()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
-<td>font()</td><td><a href="#class-OptionalDataType-compound">UIFont?</a></td><td></td></tr>
+<td>font()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">UIFont?</a></td><td></td></tr>
 <tr>
 <td>has&#95;weight()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -376,7 +376,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 <tr>
 <td>init( value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
 <tr>
-<td>font()</td><td><a href="#class-OptionalDataType-compound">UIFont?</a></td><td></td></tr>
+<td>font()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">UIFont?</a></td><td></td></tr>
 <tr>
 <td>set&#95;font( value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
 </table>
@@ -445,7 +445,7 @@ extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
 # Entity.rogue
 <a name="class-Entity"><h2>class Entity</h2></a>
 
-extends <a href="#class-NodeExtendedNodeType">Node&lt;&lt;Entity&gt;&gt;</a>
+extends <a href="Collection-Library-API#class-NodeExtendedNodeType">Node&lt;&lt;Entity&gt;&gt;</a>
 
 
 ### Properties
@@ -505,9 +505,9 @@ Returns an EntityCollector that can be 'use'd to obtain a list of descendent ent
 <tr>
 <td>collect&lt;&lt;$EntityType&gt;&gt;( condition:Function($EntityType)-&gt;Logical, &all )</td><td><a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>collect&#95;children&lt;&lt;$EntityType&gt;&gt;( list:<a href="#class-ListDataType">$EntityType[]</a>, &all )</td><td></td><td></td></tr>
+<td>collect&#95;children&lt;&lt;$EntityType&gt;&gt;( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a>, &all )</td><td></td><td></td></tr>
 <tr>
-<td>collect&#95;children&lt;&lt;$EntityType&gt;&gt;( list:<a href="#class-ListDataType">$EntityType[]</a>, condition:Function($EntityType)-&gt;Logical, &all )</td><td></td><td></td></tr>
+<td>collect&#95;children&lt;&lt;$EntityType&gt;&gt;( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a>, condition:Function($EntityType)-&gt;Logical, &all )</td><td></td><td></td></tr>
 <tr>
 <td>dead()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -656,13 +656,13 @@ Send input events to children in reverse order because the top layer comes last 
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>on&#95;use()</td><td><a href="#class-ListDataType">$EntityType[]</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">$EntityType[]</a></td><td></td></tr>
 <tr>
-<td>on&#95;end&#95;use( list:<a href="#class-ListDataType">$EntityType[]</a> )</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;EntityCollector&lt;&lt;$EntityType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;EntityCollector&lt;&lt;$EntityType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -911,9 +911,9 @@ macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture 
 <tr>
 <td>delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>history_x</td><td><a href="#class-ListDataType">ScrollEvent[]</a></td><td></td></tr>
+<td>history_x</td><td><a href="Collection-Library-API#class-ListDataType">ScrollEvent[]</a></td><td></td></tr>
 <tr>
-<td>history_y</td><td><a href="#class-ListDataType">ScrollEvent[]</a></td><td></td></tr>
+<td>history_y</td><td><a href="Collection-Library-API#class-ListDataType">ScrollEvent[]</a></td><td></td></tr>
 </table>
 
 
@@ -985,7 +985,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>key_pressed</td><td><a href="#class-ListDataType">Logical[]</a></td><td></td></tr>
+<td>key_pressed</td><td><a href="Collection-Library-API#class-ListDataType">Logical[]</a></td><td></td></tr>
 </table>
 
 
@@ -1023,9 +1023,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>shifted_keycode_to_unicode</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>unicode_to_keycode</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>unicode_to_keycode</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
-<td>unicode_to_shift_state</td><td><a href="#class-ListDataType">Logical[]</a></td><td></td></tr>
+<td>unicode_to_shift_state</td><td><a href="Collection-Library-API#class-ListDataType">Logical[]</a></td><td></td></tr>
 <tr>
 <td>unshifted_keycode_to_unicode</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1075,7 +1075,7 @@ keycode, is_shifted </td></tr>
 <tr>
 <td>operator==( other:<a href="UI-Library-API#class-Placement2D-compound">Placement2D</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Placement2D&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Placement2D&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1092,10 +1092,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>position</td><td><a href="#class-OptionalDataType-compound">IntXY?</a></td><td>
+<td>position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntXY?</a></td><td>
 of most recently active press (may be still active) </td></tr>
 <tr>
-<td>positions</td><td><a href="#class-ListDataType">IntXY[]</a></td><td>
+<td>positions</td><td><a href="Collection-Library-API#class-ListDataType">IntXY[]</a></td><td>
 of active presses </td></tr>
 </table>
 
@@ -1105,7 +1105,7 @@ of active presses </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>closest&#95;pointer&#95;index( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>closest&#95;pointer&#95;index( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>on( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1137,7 +1137,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <tr>
 <td>attributes</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>clip</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1187,7 +1187,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>clear&#95;focus()</td><td></td><td></td></tr>
 <tr>
-<td>clip()</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>clip()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
 <tr>
 <td>contains( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1225,7 +1225,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>set&#95;bounds( value:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;clip( clip:<a href="#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
+<td>set&#95;clip( clip:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
 <tr>
 <td>update()</td><td></td><td>
 Must update before layout so that new components created in update() can be measured in update_layout() </td></tr>
@@ -1299,9 +1299,9 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>measure&#95;height( container_height:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;width( container_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>update&#95;layout&#95;height( container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1387,13 +1387,13 @@ Each UIComponent (including UI) manages drawing all of its descendants down to a
 <tr>
 <td>is&#95;ui&#95;component()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;height( container_height:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;width( container_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>operator+( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
@@ -1411,7 +1411,7 @@ Each UIComponent (including UI) manages drawing all of its descendants down to a
 <tr>
 <td>split&#95;after( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
-<td>split&#95;h( max_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
+<td>split&#95;h( max_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
 <td>text&#95;content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1424,13 +1424,13 @@ Normally called on the top-level UI but can also be called on a nested component
 <tr>
 <td>update&#95;layout&#95;width( container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>update&#95;subcomponent&#95;placement( container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1562,7 +1562,7 @@ Extra pixels between lines </td></tr>
 <tr>
 <td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1688,15 +1688,15 @@ Extra pixels between lines </td></tr>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
-<td>justify( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>justify( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>measure&#95;height( container_height:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1849,13 +1849,13 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1916,9 +1916,9 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>measure&#95;height( container_height:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;width( container_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>on&#95;draw()</td><td></td><td></td></tr>
 </table>
@@ -2073,11 +2073,11 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -2188,7 +2188,7 @@ UIScrollView consumes any original press event in preparation for dragging. If a
 <tr>
 <td>top&#95;offset()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -2215,7 +2215,7 @@ extends <a href="UI-Library-API#class-UIScrollViewController">UIScrollViewContro
 <tr>
 <td>drag_delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>drag_deltas</td><td><a href="#class-ListDataType">IntXY[]</a></td><td></td></tr>
+<td>drag_deltas</td><td><a href="Collection-Library-API#class-ListDataType">IntXY[]</a></td><td></td></tr>
 <tr>
 <td>drag_pos</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
@@ -2233,7 +2233,7 @@ extends <a href="UI-Library-API#class-UIScrollViewController">UIScrollViewContro
 <tr>
 <td>scroll_rate</td><td><a href="UI-Library-API#class-ScrollRate">ScrollRate</a></td><td></td></tr>
 <tr>
-<td>scrolling_to</td><td><a href="#class-OptionalDataType-compound">XY?</a></td><td></td></tr>
+<td>scrolling_to</td><td><a href="Core-Library-API#class-OptionalDataType-compound">XY?</a></td><td></td></tr>
 <tr>
 <td>tracks_bottom</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -2509,7 +2509,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>fixed_width</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>fixed_width</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>weight</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -2584,9 +2584,9 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <tr>
 <td>attributes</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>cell_span</td><td><a href="#class-ListDataType">IntXY[]</a></td><td></td></tr>
+<td>cell_span</td><td><a href="Collection-Library-API#class-ListDataType">IntXY[]</a></td><td></td></tr>
 <tr>
-<td>columns</td><td><a href="#class-ListDataType">UITableColumnInfo[]</a></td><td></td></tr>
+<td>columns</td><td><a href="Collection-Library-API#class-ListDataType">UITableColumnInfo[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -2615,7 +2615,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
 <tr>
-<td>rows</td><td><a href="#class-ListDataType">UITableRowInfo[]</a></td><td></td></tr>
+<td>rows</td><td><a href="Collection-Library-API#class-ListDataType">UITableRowInfo[]</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -2648,15 +2648,15 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>get( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
-<td>index&#95;of( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>index&#95;of( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;height( container_height:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;width( container_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>resize( new_columns:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_rows:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -2670,11 +2670,11 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>span( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -2688,7 +2688,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>fixed_height</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>fixed_height</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -2765,7 +2765,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>split&#95;after( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
-<td>split&#95;h( max_width:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
+<td>split&#95;h( max_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
 <tr>
 <td>text&#95;content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -2878,13 +2878,13 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="#class-ListDataType">UIComponent[]</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -3002,7 +3002,7 @@ for dirty rectangle tracking </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">UIWidgetState[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">UIWidgetState[]</a></td><td></td></tr>
 </table>
 
 

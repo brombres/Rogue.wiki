@@ -140,7 +140,7 @@ Expands the list if necessary to have at least 'minimum_count' elements. </td></
 <td>expand&#95;to&#95;include( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Expands the list if necessary to include the specified index. </td></tr>
 <tr>
-<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
+<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
 <tr>
 <td>filter( keep_if:Function($DataType)-&gt;Logical )</td><td></td><td></td></tr>
 <tr>
@@ -182,19 +182,19 @@ Expands the list if necessary to include the specified index. </td></tr>
 <tr>
 <td>last( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate( query:Function($DataType)-&gt;Logical, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( query:Function($DataType)-&gt;Logical, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate( value:$DataType, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( value:$DataType, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( query:Function($DataType)-&gt;Logical, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( query:Function($DataType)-&gt;Logical, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( value:$DataType, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( value:$DataType, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>map&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )</td><td><a href="#class-ListDataType">$ToType[]</a></td><td></td></tr>
+<td>map&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )</td><td><a href="Collection-Library-API#class-ListDataType">$ToType[]</a></td><td></td></tr>
 <tr>
 <td>modified( fn:Function($DataType)-&gt;$DataType )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -286,7 +286,7 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>writer()</td><td><a href="Collection-Library-API#class-ListWriterDataType">ListWriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>zero( [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
+<td>zero( [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -334,7 +334,7 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ListIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ListIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -483,7 +483,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>get( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>get( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 </table>
 
 
@@ -570,7 +570,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 # ListLookupTable.rogue
 <a name="class-ListLookupTableOAOA$KeyType-$ValueTypeCACA"><h2>class ListLookupTable<<$KeyType,$ValueType>></h2></a>
 
-extends <a href="#class-TableKeyTypeValueType">[$KeyType:$ValueType[]]</a>
+extends <a href="Collection-Library-API#class-TableKeyTypeValueType">[$KeyType:$ValueType[]]</a>
 
 
 ### Description
@@ -582,17 +582,17 @@ A table with $KeyType keys and lists of $ValueType as values.
 <tr>
 <td>bin_mask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>bins</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;[]</a></td><td></td></tr>
+<td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>cur_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
+<td>cur_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>cur_entry_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>first_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
+<td>first_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>last_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
+<td>last_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>sort_function</td><td>Function(TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;)-&gt;Logical</td><td>
 Optional function which, if defined, is used to place each entry into the correct position as entries are added or redefined. </td></tr>
@@ -663,7 +663,7 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ListRewriter&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ListRewriter&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -775,7 +775,7 @@ Discards (detaches) any node in this tree that match the query. fn(node) should 
 <tr>
 <td>last&#95;sibling()</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
-<td>locate( child:$ExtendedNodeType )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate( child:$ExtendedNodeType )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 Returns 0-based index of child in this node's children or else null. </td></tr>
 <tr>
 <td>node&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -843,15 +843,15 @@ Returns (head,tail) </td></tr>
 <tr>
 <td>read()</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">$ExtendedNodeType?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$ExtendedNodeType?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$ExtendedNodeType[]&gt;&gt;()</td><td><a href="#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$ExtendedNodeType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&#95;list()</td><td><a href="#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
+<td>to&#95;list()</td><td><a href="Collection-Library-API#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
 </table>
 
 
@@ -898,7 +898,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 # Set.rogue
 <a name="class-SetOAOA$DataTypeCACA"><h2>class Set<<$DataType>></h2></a>
 
-extends <a href="#class-TableKeyTypeValueType">[$DataType:$DataType]</a>
+extends <a href="Collection-Library-API#class-TableKeyTypeValueType">[$DataType:$DataType]</a>
 
 
 ### Properties
@@ -908,17 +908,17 @@ extends <a href="#class-TableKeyTypeValueType">[$DataType:$DataType]</a>
 <tr>
 <td>bin_mask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>bins</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;[]</a></td><td></td></tr>
+<td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>cur_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
+<td>cur_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>cur_entry_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>first_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
+<td>first_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>last_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
+<td>last_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>sort_function</td><td>Function(TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;,TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;)-&gt;Logical</td><td>
 Optional function which, if defined, is used to place each entry into the correct position as entries are added or redefined. </td></tr>
@@ -1037,7 +1037,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>cells</td><td><a href="#class-ListDataType">Cell[]</a></td><td></td></tr>
+<td>cells</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 <tr>
 <td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1216,7 +1216,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>cells</td><td><a href="#class-ListDataType">Cell[]</a></td><td></td></tr>
+<td>cells</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 <tr>
 <td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1235,11 +1235,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>find( query:Function(Cell)-&gt;Logical )</td><td><a href="#class-OptionalDataType-compound">Cell?</a></td><td></td></tr>
+<td>find( query:Function(Cell)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Cell?</a></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-Cell">Cell</a></td><td></td></tr>
 <tr>
-<td>get( query:Function(Cell)-&gt;Logical )</td><td><a href="#class-ListDataType">Cell[]</a></td><td></td></tr>
+<td>get( query:Function(Cell)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 </table>
 
 
@@ -1271,7 +1271,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>cells</td><td><a href="#class-ListDataType">Cell[]</a></td><td></td></tr>
+<td>cells</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 <tr>
 <td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1302,9 +1302,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>columns</td><td><a href="#class-ListDataType">Column[]</a></td><td></td></tr>
+<td>columns</td><td><a href="Collection-Library-API#class-ListDataType">Column[]</a></td><td></td></tr>
 <tr>
-<td>rows</td><td><a href="#class-ListDataType">Row[]</a></td><td></td></tr>
+<td>rows</td><td><a href="Collection-Library-API#class-ListDataType">Row[]</a></td><td></td></tr>
 </table>
 
 
@@ -1356,7 +1356,7 @@ incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableTy
 <tr>
 <td>bin_mask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>bins</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1407,20 +1407,20 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>first()</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>first( query:Function($ValueType)-&gt;Logical )</td><td><a href="#class-OptionalDataType-compound">$ValueType?</a></td><td></td></tr>
+<td>first( query:Function($ValueType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$ValueType?</a></td><td></td></tr>
 <tr>
 <td>get( key:$KeyType )</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>get( key:$KeyType, default_value:$ValueType )</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>get( query:Function($ValueType)-&gt;Logical )</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>get( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>keys()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 Returns an iterator compound. </td></tr>
 <tr>
-<td>locate( query:Function($ValueType)-&gt;Logical )</td><td><a href="#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>locate( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1432,7 +1432,7 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>remove( key:$KeyType )</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>remove( query:Function($ValueType)-&gt;Logical )</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td>
+<td>remove( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td>
 Returns the list of values that pass the query function while removing them from this table. </td></tr>
 <tr>
 <td>remove&#95;at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ValueType</td><td></td></tr>
@@ -1447,7 +1447,7 @@ Returns the list of values that pass the query function while removing them from
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&#95;list()</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&#95;list()</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 <tr>
 <td>values()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 Returns an iterator compound. </td></tr>
@@ -1492,15 +1492,15 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>read()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( result:<a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 </table>
 
 
@@ -1580,15 +1580,15 @@ previous entry in order </td></tr>
 <tr>
 <td>read()</td><td>$KeyType</td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">$KeyType?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$KeyType?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$KeyType[]&gt;&gt;( result:<a href="#class-ListDataType">$KeyType[]</a> )</td><td><a href="#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$KeyType[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="#class-ListDataType">$KeyType[]</a> )</td><td><a href="#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
 </table>
 
 
@@ -1633,15 +1633,15 @@ previous entry in order </td></tr>
 <tr>
 <td>read()</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">$ValueType?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$ValueType?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$ValueType[]&gt;&gt;( result:<a href="#class-ListDataType">$ValueType[]</a> )</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$ValueType[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="#class-ListDataType">$ValueType[]</a> )</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 </table>
 
 
@@ -1658,7 +1658,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>gallop_threshold</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>runs</td><td><a href="#class-ListDataType">Span[]</a></td><td></td></tr>
+<td>runs</td><td><a href="Collection-Library-API#class-ListDataType">Span[]</a></td><td></td></tr>
 </table>
 
 
@@ -1686,7 +1686,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>wires</td><td><a href="#class-TableKeyTypeValueType">[String:Object]</a></td><td></td></tr>
+<td>wires</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:Object]</a></td><td></td></tr>
 </table>
 
 

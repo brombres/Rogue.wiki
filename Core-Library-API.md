@@ -219,7 +219,7 @@ Called by the native layer when the program is ending normally or exiting due to
 <tr>
 <td>error</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
-<td>exit_functions</td><td><a href="#class-ListDataType">(Function())[]</a></td><td></td></tr>
+<td>exit_functions</td><td><a href="Collection-Library-API#class-ListDataType">(Function())[]</a></td><td></td></tr>
 <tr>
 <td>global_output_buffer</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -426,7 +426,7 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;$DataType?&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;$DataType?&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -771,7 +771,7 @@ Returns the progress of this number along the interval from a to b. Examples: <b
 <tr>
 <td>subset( &n, &sign, &spaces, &zeros, &commas )</td><td><a href="Core-Library-API#class-PrimitiveFormat-compound">PrimitiveFormat</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PrimitiveFormat&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;PrimitiveFormat&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -966,17 +966,17 @@ Mac/Linux version loosely based on: https://stackoverflow.com/questions/13893085
 <tr>
 <td>error</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>error_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>error_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>exit_code</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>input_writer</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>input_writer</td><td><a href="IO-Library-API#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>is_blocking</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_finished</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>output_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>output_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>result</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 </table>
@@ -1086,17 +1086,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>error</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>error_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>error_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>exit_code</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>input_writer</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>input_writer</td><td><a href="IO-Library-API#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>is_blocking</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_finished</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>output_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>output_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>result</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 </table>
@@ -1149,13 +1149,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>error_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>error_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>error_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>output_buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>output_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>output_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>output_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>process</td><td><a href="Core-Library-API#class-Process">Process</a></td><td></td></tr>
 </table>
@@ -1234,17 +1234,17 @@ arg_string_utf16 must be kept for the duration of the process; allowing it to be
 <tr>
 <td>error</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>error_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>error_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>exit_code</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>input_writer</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>input_writer</td><td><a href="IO-Library-API#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>is_blocking</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_finished</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>output_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>output_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>process_created</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1399,7 +1399,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>error</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
-<td>handlers</td><td><a href="#class-ListDataType">PromiseHandler[]</a></td><td></td></tr>
+<td>handlers</td><td><a href="Collection-Library-API#class-ListDataType">PromiseHandler[]</a></td><td></td></tr>
 <tr>
 <td>result</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -1472,7 +1472,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-PromiseHandler-compound">PromiseHandler</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PromiseHandler&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;PromiseHandler&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1499,7 +1499,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">PromiseState[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">PromiseState[]</a></td><td></td></tr>
 </table>
 
 
@@ -1583,7 +1583,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeDownTo&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeDownTo&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1629,7 +1629,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeDownToGreaterThan&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeDownToGreaterThan&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1675,7 +1675,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeDownToGreaterThanIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeDownToGreaterThanIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1721,7 +1721,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeDownToIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeDownToIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1767,7 +1767,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeUpTo&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeUpTo&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1813,7 +1813,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeUpToIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeUpToIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1859,7 +1859,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeUpToLessThan&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeUpToLessThan&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1905,7 +1905,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;RangeUpToLessThanIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeUpToLessThanIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1950,7 +1950,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-Span-compound">Span</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Span&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Span&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1967,7 +1967,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>frames</td><td><a href="#class-ListDataType">StackTraceFrame[]</a></td><td></td></tr>
+<td>frames</td><td><a href="Collection-Library-API#class-ListDataType">StackTraceFrame[]</a></td><td></td></tr>
 </table>
 
 
@@ -2024,7 +2024,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-StackTraceFrame-compound">StackTraceFrame</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;StackTraceFrame&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;StackTraceFrame&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2045,7 +2045,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <tr>
 <td>create( data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [encoding=StringEncoding.AUTODETECT:<a href="Core-Library-API#enum-StringEncoding">StringEncoding</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>create( data:<a href="#class-ListDataType">Character[]</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>create( data:<a href="Collection-Library-API#class-ListDataType">Character[]</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>create( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2264,29 +2264,29 @@ Extracts multiple strings, each corresponding to a '$' marker in the format patt
 <tr>
 <td>leftmost( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>leftmost&#95;common&#95;substring&#95;count( other:<a href="Core-Library-API#class-String">String</a>, max_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>leftmost&#95;common&#95;substring&#95;count( other:<a href="Core-Library-API#class-String">String</a>, max_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>locate( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate( other:<a href="Core-Library-API#class-String">String</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( other:<a href="Core-Library-API#class-String">String</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, starting_index:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, starting_index:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( other:<a href="Core-Library-API#class-String">String</a>, starting_index:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( other:<a href="Core-Library-API#class-String">String</a>, starting_index:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;nth( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the left side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;nth( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the left side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;nth&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth&#95;last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the right side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;nth&#95;last( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate&#95;nth&#95;last( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 n=1 finds the first match from the right side (or optional first index), etc. </td></tr>
 <tr>
-<td>locate&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Span?</a></td><td>
+<td>locate&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &ignore_case )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Span?</a></td><td>
 EXAMPLE <br>&nbsp;&nbsp;"ab cd ef gh ij".locate&#95;pattern("cd $ gh") -&gt; Span(3,8)<br></td></tr>
 <tr>
 <td>matches&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
@@ -2396,7 +2396,7 @@ Splits this string into groups of size 'group_size'. Specify a negative to begin
 <tr>
 <td>to&lt;&lt;Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
@@ -2511,9 +2511,9 @@ Prints a word-wrapped version of this string to the given String.  Existing newl
 <tr>
 <td>read()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">Character?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Character?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;StringIterator&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;StringIterator&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -2560,7 +2560,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>read()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
@@ -2568,7 +2568,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -2598,7 +2598,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">StringEncoding[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">StringEncoding[]</a></td><td></td></tr>
 </table>
 
 
@@ -2646,7 +2646,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 # StringPool.rogue
 <a name="class-StringPool-OBsingletonCB"><h2>class StringPool [singleton]</h2></a>
 
-extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;String&gt;&gt;</a>
+extends <a href="Core-Library-API#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;String&gt;&gt;</a>
 
 
 ### Properties
@@ -2693,7 +2693,7 @@ Execution time in milliseconds. </td></tr>
 <tr>
 <td>exit( [result_code=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>find&#95;executable( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">File?</a></td><td>
+<td>find&#95;executable( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">File?</a></td><td>
 Returns the executable filepath of the given program or else null. Uses 'where' on Windows and 'which' on other platforms. </td></tr>
 <tr>
 <td>home&#95;folder()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -2747,7 +2747,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>definitions</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+<td>definitions</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
 <tr>
 <td>names</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 </table>
@@ -2762,7 +2762,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>definitions()</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+<td>definitions()</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2791,7 +2791,7 @@ Convenience syntax: @[] is equivalent to Value.create_list() </td></tr>
 <td>create&#95;table()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
 Convenience syntax: @{} is equivalent to Value.create_table() </td></tr>
 <tr>
-<td>create( value:<a href="#class-TableKeyTypeValueType">[String:Value]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>create( value:<a href="Collection-Library-API#class-TableKeyTypeValueType">[String:Value]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -2815,7 +2815,7 @@ Convenience syntax: @{} is equivalent to Value.create_table() </td></tr>
 <tr>
 <td>create( value:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>create( value:<a href="#class-ListDataType">Value[]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>create( value:<a href="Collection-Library-API#class-ListDataType">Value[]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -2868,13 +2868,13 @@ Can't be mixed into the union due to GC constraints </td></tr>
 <tr>
 <td>add&#95;all( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 <tr>
-<td>as&#95;list()</td><td><a href="#class-ListDataType">Value[]</a></td><td>
+<td>as&#95;list()</td><td><a href="Collection-Library-API#class-ListDataType">Value[]</a></td><td>
 If this value .is_list, returns the backing Value[] list; otherwise returns null. </td></tr>
 <tr>
 <td>as&#95;string()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 If this value .is_string, returns the backing String; otherwise returns null. <br><br>&nbsp;&nbsp;Value     | -&gt;String  |  .as&#95;string<br>&nbsp;&nbsp;----------|-----------|------------<br>&nbsp;&nbsp;null      | "null"    | null<br>&nbsp;&nbsp;undefined | ""        | null<br>&nbsp;&nbsp;"ABC"     | "ABC"     | ABC<br>&nbsp;&nbsp;[3,4]     | "[3,4]"   | null<br>&nbsp;&nbsp;{x:22}    | "{x:22}"  | null<br></td></tr>
 <tr>
-<td>as&#95;table()</td><td><a href="#class-TableKeyTypeValueType">[String:Value]</a></td><td>
+<td>as&#95;table()</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:Value]</a></td><td>
 If this value .is_table, returns the backing [String:Value] table; otherwise returns null. </td></tr>
 <tr>
 <td>clear()</td><td></td><td></td></tr>
@@ -2897,7 +2897,7 @@ If this value .is_table, returns the backing [String:Value] table; otherwise ret
 <tr>
 <td>ensure&#95;table( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>entries()</td><td><a href="#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;String,Value&gt;&gt;</a></td><td></td></tr>
+<td>entries()</td><td><a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;String,Value&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>first()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -2951,15 +2951,15 @@ If this value .is_table, returns the backing [String:Value] table; otherwise ret
 <tr>
 <td>is&#95;xyz()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>keys()</td><td><a href="#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;String,Value&gt;&gt;</a></td><td></td></tr>
+<td>keys()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;String,Value&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>last()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
 <td>last( query:Function(Value)-&gt;Logical )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>locate( value:<a href="Core-Library-API#class-Value-compound">Value</a>, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( value:<a href="Core-Library-API#class-Value-compound">Value</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( value:<a href="Core-Library-API#class-Value-compound">Value</a>, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( value:<a href="Core-Library-API#class-Value-compound">Value</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>operator!()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -3042,13 +3042,13 @@ If this value .is_table, returns the backing [String:Value] table; otherwise ret
 <tr>
 <td>to&#95;list&lt;&lt;$DataType&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&#95;optional&lt;&lt;$Type&gt;&gt;()</td><td><a href="#class-OptionalDataType-compound">$Type?</a></td><td></td></tr>
+<td>to&#95;optional&lt;&lt;$Type&gt;&gt;()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$Type?</a></td><td></td></tr>
 <tr>
 <td>to&#95;compatible&#95;values( other:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td>(Value,Value)</td><td></td></tr>
 <tr>
 <td>to&#95;json( &formatted, &omit_commas )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>values()</td><td><a href="#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;String,Value&gt;&gt;</a></td><td></td></tr>
+<td>values()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;String,Value&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>write&#95;json( builder:<a href="Core-Library-API#class-String">String</a>, &formatted, &omit_commas )</td><td></td><td></td></tr>
 <tr>
@@ -3089,7 +3089,7 @@ Multiple worklists can be used concurrently as long as they specify a different 
 <td>frame</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 current "frame" </td></tr>
 <tr>
-<td>sp_stack</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>sp_stack</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>stack</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 stack of previous content "frames" </td></tr>
@@ -3109,7 +3109,7 @@ stack of previous content "frames" </td></tr>
 
 <a name="class-WorkListOAOA$DataTypeCACA-OBsingletonCB"><h2>class WorkList<<$DataType>> [singleton]</h2></a>
 
-extends <a href="#class-WorkListDataTypeCategory-singleton">WorkList&lt;&lt;$DataType,Default&gt;&gt;</a>
+extends <a href="Core-Library-API#class-WorkListDataTypeCategory-singleton">WorkList&lt;&lt;$DataType,Default&gt;&gt;</a>
 
 
 ### Description
@@ -3122,7 +3122,7 @@ WorkList&lt;&lt;T&gt;&gt; provides an efficient alternative to allocating local 
 <td>frame</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 current "frame" </td></tr>
 <tr>
-<td>sp_stack</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>sp_stack</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>stack</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 stack of previous content "frames" </td></tr>

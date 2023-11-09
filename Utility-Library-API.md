@@ -87,7 +87,7 @@ Epilog is a PrintWriter log that stores all output in memory or in a file, optio
 <tr>
 <td>echo</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>file</td><td><a href="#class-OptionalDataType-compound">File?</a></td><td></td></tr>
+<td>file</td><td><a href="Core-Library-API#class-OptionalDataType-compound">File?</a></td><td></td></tr>
 <tr>
 <td>history</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -106,7 +106,7 @@ Epilog is a PrintWriter log that stores all output in memory or in a file, optio
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>configure( file:<a href="#class-OptionalDataType-compound">File?</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>configure( file:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>flush()</td><td></td><td></td></tr>
 <tr>
@@ -285,9 +285,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>symbols</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
-<td>token_reader</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Value&gt;&gt;</a></td><td></td></tr>
+<td>token_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Value&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>tokens</td><td><a href="#class-ListDataType">Value[]</a></td><td></td></tr>
+<td>tokens</td><td><a href="Collection-Library-API#class-ListDataType">Value[]</a></td><td></td></tr>
 </table>
 
 
@@ -538,7 +538,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>hunks</td><td><a href="#class-ListDataType">FileDiffHunk[]</a></td><td></td></tr>
+<td>hunks</td><td><a href="Collection-Library-API#class-ListDataType">FileDiffHunk[]</a></td><td></td></tr>
 </table>
 
 
@@ -578,7 +578,7 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 <tr>
 <td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -605,7 +605,7 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 <tr>
 <td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -623,7 +623,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>last_line_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>lines</td><td><a href="#class-ListDataType">FileDiffLine[]</a></td><td></td></tr>
+<td>lines</td><td><a href="Collection-Library-API#class-ListDataType">FileDiffLine[]</a></td><td></td></tr>
 </table>
 
 
@@ -661,7 +661,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -688,7 +688,7 @@ extends <a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a>
 <tr>
 <td>init( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>apply( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, line_rewriter:<a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;String&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -729,13 +729,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>locate( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( text:<a href="Core-Library-API#class-String">String</a>, i1:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( text:<a href="Core-Library-API#class-String">String</a>, i1:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;pattern( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>replace( old_string:<a href="Core-Library-API#class-String">String</a>, new_string:<a href="Core-Library-API#class-String">String</a>, &first, &last )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -743,7 +743,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>replace&#95;line( old_line_pattern:<a href="Core-Library-API#class-String">String</a>, new_line:<a href="Core-Library-API#class-String">String</a>, &all )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>save( new_file:<a href="#class-OptionalDataType-compound">File?</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>save( new_file:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -789,7 +789,7 @@ EXAMPLE <br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<b
 <tr>
 <td>is_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>sections</td><td><a href="#class-TableKeyTypeValueType">[String:GitIgnoreSection]</a></td><td></td></tr>
+<td>sections</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:GitIgnoreSection]</a></td><td></td></tr>
 </table>
 
 
@@ -808,7 +808,7 @@ Returns false if all lines in 'pattern' are already in the .gitignore </td></tr>
 <td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if the .gitfile did not contain the pattern. </td></tr>
 <tr>
-<td>save( save_as:<a href="#class-OptionalDataType-compound">File?</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>save( save_as:<a href="Core-Library-API#class-OptionalDataType-compound">File?</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false on error. </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -827,7 +827,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is_new</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>lines</td><td><a href="#class-ListDataType">GitIgnoreLine[]</a></td><td></td></tr>
+<td>lines</td><td><a href="Collection-Library-API#class-ListDataType">GitIgnoreLine[]</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -919,7 +919,7 @@ EXAMPLES <br><br>uses Utility/Timer <br><br>&nbsp;&nbsp;# Stopwatch mode<br>&nbs
 <tr>
 <td>start_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>stop_time</td><td><a href="#class-OptionalDataType-compound">Real64?</a></td><td></td></tr>
+<td>stop_time</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Real64?</a></td><td></td></tr>
 </table>
 
 
@@ -991,7 +991,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 # ValueListPool.rogue
 <a name="class-ValueListPool-OBsingletonCB"><h2>class ValueListPool [singleton]</h2></a>
 
-extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Value&gt;&gt;</a>
+extends <a href="Core-Library-API#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Value&gt;&gt;</a>
 
 
 ### Description
@@ -1001,7 +1001,7 @@ USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.c
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>available</td><td><a href="#class-ListDataType">Value[]</a></td><td></td></tr>
+<td>available</td><td><a href="Collection-Library-API#class-ListDataType">Value[]</a></td><td></td></tr>
 </table>
 
 
@@ -1061,7 +1061,7 @@ Compares two multipart versions and returns: <br>&nbsp;&nbsp;-1 if this &lt; oth
 <tr>
 <td>part( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>

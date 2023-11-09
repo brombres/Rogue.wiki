@@ -28,7 +28,7 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-AveragerDataType-compound">Averager&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -69,7 +69,7 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -119,7 +119,7 @@ Returns 'true' if a new best value is stored. </td></tr>
 <tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -166,7 +166,7 @@ Returns 'true' if a new best value is stored. </td></tr>
 <tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -201,7 +201,7 @@ Allows integers of any size to be represented and manipulated. BigInt operations
 <tr>
 <td>ten_e72</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>values</td><td><a href="#class-ListDataType">BigInt[]</a></td><td></td></tr>
+<td>values</td><td><a href="Collection-Library-API#class-ListDataType">BigInt[]</a></td><td></td></tr>
 <tr>
 <td>zero</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 </table>
@@ -226,7 +226,7 @@ Creates a BigInt object out of an Int64 value.  If 'n' is 0..15 then a pre-defin
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>data</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>data</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>sign_flag</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 1 or -1 </td></tr>
@@ -366,7 +366,7 @@ Returns -1, 0, or 1. </td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -457,7 +457,7 @@ Returns the smallest number of degrees necessary to get from this angle to the s
 <tr>
 <td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Radians&gt;&gt;()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
@@ -605,7 +605,7 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>to&lt;&lt;Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -673,7 +673,7 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -756,7 +756,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;RadiansXYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
 <tr>
@@ -850,7 +850,7 @@ Returns the smallest number of radians necessary to get from this angle to the s
 <tr>
 <td>to&lt;&lt;Degrees&gt;&gt;()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>

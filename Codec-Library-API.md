@@ -44,7 +44,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>reader( next:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a> )</td><td><a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BMPBitField&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BMPBitField&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -109,7 +109,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 <tr>
 <td>buffer_count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>input</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>input</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
@@ -159,7 +159,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">BMPVersion[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">BMPVersion[]</a></td><td></td></tr>
 </table>
 
 
@@ -219,7 +219,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = B
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>backlinks</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>backlinks</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>counts</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -231,9 +231,9 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = B
 <tr>
 <td>max_length</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>most_recent</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>most_recent</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
-<td>next_32_bits</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>next_32_bits</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>offsets</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -315,7 +315,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(by
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>crc32_table</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>crc32_table</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 </table>
 
 
@@ -354,7 +354,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(by
 <tr>
 <td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;CRC32&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;CRC32&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -371,11 +371,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>byte_node_lookup</td><td><a href="#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
+<td>byte_node_lookup</td><td><a href="Collection-Library-API#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
 <tr>
-<td>data</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>data</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
-<td>large_node_lookup</td><td><a href="#class-TableKeyTypeValueType">[Int32:HuffmanNode]</a></td><td></td></tr>
+<td>large_node_lookup</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[Int32:HuffmanNode]</a></td><td></td></tr>
 <tr>
 <td>literal_bits</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -383,7 +383,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>min_value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>nodes</td><td><a href="#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
+<td>nodes</td><td><a href="Collection-Library-API#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
 <tr>
 <td>root</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
 </table>
@@ -400,9 +400,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>add( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>add( values:<a href="#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
+<td>add( values:<a href="Collection-Library-API#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>add( values:<a href="#class-ListDataType">Int32[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>add( values:<a href="Collection-Library-API#class-ListDataType">Int32[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>compression()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -460,7 +460,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bit&#95;size( literal_bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>collect&#95;leaves( nodes:<a href="#class-ListDataType">HuffmanNode[]</a> )</td><td></td><td></td></tr>
+<td>collect&#95;leaves( nodes:<a href="Collection-Library-API#class-ListDataType">HuffmanNode[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read( reader:<a href="IO-Library-API#class-BitReader">BitReader</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -486,7 +486,7 @@ General-purpose Huffman decoder. Reads a byte stream and decompresses values on 
 <tr>
 <td>literal_bits</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>next</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -527,11 +527,11 @@ General-purpose Huffman decoder. Reads a byte stream and decompresses values on 
 <tr>
 <td>read()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>read&#95;definition()</td><td></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>read( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -548,7 +548,7 @@ Read values and store them into the given file </td></tr>
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -566,7 +566,7 @@ General-purpose Huffman encoder to compress Int32 values of any range, encoding 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>buffer</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>buffer</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>builder</td><td><a href="Codec-Library-API#class-HuffmanBuilder">HuffmanBuilder</a></td><td></td></tr>
 <tr>
@@ -596,7 +596,7 @@ The proportions of most-frequent and least-frequent bytes can change over the co
 <tr>
 <td>init( writer:<a href="IO-Library-API#class-BitWriter">BitWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( writer:<a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a> )</td><td></td><td></td></tr>
+<td>init( writer:<a href="IO-Library-API#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
 <td>adjust&#95;granularity( total_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Optional </td></tr>
@@ -631,7 +631,7 @@ Optional </td></tr>
 <tr>
 <td>write( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>write( values:<a href="#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
+<td>write( values:<a href="Collection-Library-API#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -702,7 +702,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;JPEGErrorHandler&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;JPEGErrorHandler&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -828,7 +828,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>image_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>reader</td><td><a href="#class-ListReaderDataType">ListReader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>reader</td><td><a href="Collection-Library-API#class-ListReaderDataType">ListReader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -879,7 +879,7 @@ EXAMPLE USAGE <br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha2
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>k</td><td><a href="#class-ListDataType">Int32[]</a></td><td>
+<td>k</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td>
 Round constants (first 32 bits of the fractional parts of the cube roots of the first 64 primes 2..311) </td></tr>
 </table>
 
@@ -891,7 +891,7 @@ Round constants (first 32 bits of the fractional parts of the cube roots of the 
 <tr>
 <td>sha256( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>sha256( data_reader:<a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, byte_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>sha256( data_reader:<a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, byte_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Note 1: All variables are 32 bit unsigned integers and addition is calculated modulo 232 Note 2: For each round, there is one round constant k[i] and one entry in the message <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;schedule array w[i], 0 ≤ i ≤ 63<br>Note 3: The compression function uses 8 working variables, a through h Note 4: Big-endian convention is used when expressing the constants in this pseudocode, <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and when parsing message block data from bytes to words, for example,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the first word of the input message "abc" after padding is 0x61626380<br></td></tr>
 <tr>
 <td>sha256( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -914,11 +914,11 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>bytes_remaining</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>data</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
+<td>data</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>data_count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>next_result</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>next_result</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>padding</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -933,7 +933,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>init( data:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( data:<a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, data_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>init( data:<a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, data_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 Pre-processing (Padding) begin with the original message of length L bits append a single '1' bit append K '0' bits, where K is the minimum number &gt;= 0 such that L + 1 + K + 64 is a multiple of 512 append L as a 64-bit big-endian integer, making the total post-processed length a multiple of 512 bits such that the bits in the message are [L data bits, 1, K zero bits, L in 64 bits] = k*512 total bits </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
@@ -954,7 +954,7 @@ Pre-processing (Padding) begin with the original message of length L bits append
 <tr>
 <td>read&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
@@ -962,7 +962,7 @@ Pre-processing (Padding) begin with the original message of length L bits append
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1066,7 +1066,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bit_depth</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>channels</td><td><a href="#class-ListDataType">WAVChannel[]</a></td><td></td></tr>
+<td>channels</td><td><a href="Collection-Library-API#class-ListDataType">WAVChannel[]</a></td><td></td></tr>
 <tr>
 <td>error</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1107,7 +1107,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>samples</td><td><a href="#class-ListDataType">Real32[]</a></td><td></td></tr>
+<td>samples</td><td><a href="Collection-Library-API#class-ListDataType">Real32[]</a></td><td></td></tr>
 <tr>
 <td>wav</td><td><a href="Codec-Library-API#class-WAV">WAV</a></td><td></td></tr>
 </table>
@@ -1207,7 +1207,7 @@ Determined by SubFormat </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">WAVFormat[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">WAVFormat[]</a></td><td></td></tr>
 </table>
 
 
@@ -1299,7 +1299,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>attributes</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+<td>attributes</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
 <tr>
 <td>children</td><td><a href="Collection-Library-API#class-XML">XML[]</a></td><td></td></tr>
 <tr>
@@ -1389,7 +1389,7 @@ intermediate type </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">XMLNodeType[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">XMLNodeType[]</a></td><td></td></tr>
 </table>
 
 
@@ -1496,7 +1496,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>standalone_tags</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+<td>standalone_tags</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
 </table>
 
 
@@ -1534,7 +1534,7 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>data</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>data</td><td><a href="Collection-Library-API#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
 <td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1595,15 +1595,15 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally) </td></tr
 <tr>
 <td>init( zipfile:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=Zip.COMPRESSION_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Core-Library-API#class-String">String</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, data:<a href="Core-Library-API#class-String">String</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
+<td>add( archive_filepath:<a href="Core-Library-API#class-String">String</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
+<td>add( file:<a href="FileIO-Library-API#class-File-compound">File</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>add( files:<a href="FileIO-Library-API#class-Files">Files</a>, compression:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
+<td>add( files:<a href="FileIO-Library-API#class-Files">Files</a>, compression:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>, &ignore_hidden=true, &verbose )</td><td></td><td></td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -1611,9 +1611,9 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally) </td></tr
 <tr>
 <td>extract( folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td></td></tr>
+<td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-ListDataType">ZipEntry[]</a></td><td></td></tr>
 <tr>
-<td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td>
+<td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Collection-Library-API#class-ListDataType">ZipEntry[]</a></td><td>
 Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "&#42;.txt" ) -&gt; result count 0+<br></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td></td></tr>
@@ -1622,7 +1622,7 @@ Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<
 <tr>
 <td>open( zipfile:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=Zip.COMPRESSION_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [new_mode=Zip.CLOSED:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>remove( list:<a href="#class-ListDataType">ZipEntry[]</a> )</td><td></td><td></td></tr>
+<td>remove( list:<a href="Collection-Library-API#class-ListDataType">ZipEntry[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>remove( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1691,7 +1691,7 @@ Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ZipEntry&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ZipEntry&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>

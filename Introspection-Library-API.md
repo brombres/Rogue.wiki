@@ -9,7 +9,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>method_table</td><td><a href="#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
+<td>method_table</td><td><a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
 </table>
 
 
@@ -45,7 +45,7 @@ context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <b
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>parameters</td><td><a href="#class-ListDataType">ParameterInfo[]</a></td><td></td></tr>
+<td>parameters</td><td><a href="Collection-Library-API#class-ListDataType">ParameterInfo[]</a></td><td></td></tr>
 <tr>
 <td>return_type_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -112,7 +112,7 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>parameter&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ParameterInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ParameterInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -176,7 +176,7 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>set&#95;value( new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -214,7 +214,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>class_data_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>global_methods</td><td><a href="#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
+<td>global_methods</td><td><a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
 <tr>
 <td>global_properties</td><td><a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a></td><td></td></tr>
 <tr>
@@ -222,7 +222,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>methods</td><td><a href="#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
+<td>methods</td><td><a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
 <tr>
 <td>module_name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -243,17 +243,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>create&#95;object&lt;&lt;$AsType&gt;&gt;()</td><td>$AsType</td><td></td></tr>
 <tr>
-<td>find&#95;global&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;global&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find&#95;global&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>find&#95;global&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>find&#95;method( method_list:<a href="#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( method_list:<a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>find&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>find&#95;property( property_list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>find&#95;property( property_list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
 <td>instance&#95;of( ancestor:<a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -267,7 +267,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;primitive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>read&#95;methods( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="#class-ListDataType">MethodInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read&#95;methods( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>read&#95;properties( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -313,15 +313,15 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>read()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">TypeInfo?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">TypeInfo?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TypeInfoIterator&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;TypeInfoIterator&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TypeInfo[]&gt;&gt;( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&lt;&lt;TypeInfo[]&gt;&gt;( result:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&#95;list( result:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a> )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 </table>
 
 

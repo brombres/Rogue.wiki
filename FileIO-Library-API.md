@@ -47,7 +47,7 @@ Returns true if this folder contains a file with the given pattern. </td></tr>
 <tr>
 <td>conventional&#95;filepath()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>copy&#95;to( destination:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_different, &if_newer, &dry_run, &verbose, &ignore_hidden )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>copy&#95;to( destination:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_different, &if_newer, &dry_run, &verbose, &ignore_hidden )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
 Copies a file or the contents of a folder to a specified file or folder. Returns the count of files copied or null on an error. </td></tr>
 <tr>
 <td>crc32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
@@ -89,7 +89,7 @@ Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>is&#95;valid&#95;filename&#95;character( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &any_os )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>listing( filepattern:<a href="#class-OptionalDataType-compound">FilePattern?</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
+<td>listing( filepattern:<a href="Core-Library-API#class-OptionalDataType-compound">FilePattern?</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
 Use the filepattern '**' for a recursive listing. </td></tr>
 <tr>
 <td>listing( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
@@ -136,7 +136,7 @@ Symlinks this File to the target file. Unix-style example: File("/usr/local/bin/
 <td>timestamp&#95;ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 Returns the last modified time. </td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;File&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;File&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -331,7 +331,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( folder_or_filepath:<a href="FileIO-Library-API#class-File-compound">File</a>, _pattern:<a href="#class-OptionalDataType-compound">FilePattern?</a>, options:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td></td><td></td></tr>
+<td>init( folder_or_filepath:<a href="FileIO-Library-API#class-File-compound">File</a>, _pattern:<a href="Core-Library-API#class-OptionalDataType-compound">FilePattern?</a>, options:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td></td><td></td></tr>
 <tr>
 <td>collect( filename:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -369,7 +369,7 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="#class-ListDataType">FileListingOption[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">FileListingOption[]</a></td><td></td></tr>
 </table>
 
 
@@ -482,7 +482,7 @@ Determines whether or not the given filepath matches the given semi-Unix/Dos-sty
 <tr>
 <td>operator==( other:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;FilePattern&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;FilePattern&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -575,7 +575,7 @@ Manages a set of filepath strings.
 <tr>
 <td>base_folder</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>filepath_set</td><td><a href="#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
+<td>filepath_set</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:String]</a></td><td></td></tr>
 </table>
 
 
@@ -610,19 +610,19 @@ Manages a set of filepath strings.
 <tr>
 <td>delete( &verbose, &dry_run )</td><td></td><td></td></tr>
 <tr>
-<td>filepaths()</td><td><a href="#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;String,String&gt;&gt;</a></td><td></td></tr>
+<td>filepaths()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;String,String&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>files()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
+<td>files()</td><td><a href="Collection-Library-API#class-ListDataType">File[]</a></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>newest&#95;timestamp&#95;ms()</td><td><a href="#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
+<td>newest&#95;timestamp&#95;ms()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
 <tr>
-<td>oldest&#95;timestamp()</td><td><a href="#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
+<td>oldest&#95;timestamp()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
 <tr>
 <td>relative&#95;filepaths()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
-<td>relative&#95;files()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
+<td>relative&#95;files()</td><td><a href="Collection-Library-API#class-ListDataType">File[]</a></td><td></td></tr>
 <tr>
 <td>relative&#95;filepath( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -641,7 +641,7 @@ Removes files from this listing but not from the filesystem - use delete() for t
 <td>sync&#95;to( dest_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose, &keep_unused, &dry_run, &missing_only, &if_newer )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 If 'if_newer' is not specified then files are copied if they are different. </td></tr>
 <tr>
-<td>to&lt;&lt;File[]&gt;&gt;()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
+<td>to&lt;&lt;File[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">File[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
