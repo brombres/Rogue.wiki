@@ -25,7 +25,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -51,7 +51,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 <td>add( hex:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to<<Rogue::String>>( hex:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string of hexadecimal digit pairs encoding each byte.Uppercase by default unless &amp;lowercase is specified.<br><br>Example:<br><br>&nbsp;&nbsp;println Byte[][0,127,160,255]-&gt;String(&amp;hex) # "007FA0FF"<br></td></tr>
+Returns a string of hexadecimal digit pairs encoding each byte. Uppercase by default unless &amp;lowercase is specified. <br><br>Example: <br><br>&nbsp;&nbsp;println Byte[][0,127,160,255]-&gt;String(&amp;hex) # "007FA0FF"<br></td></tr>
 </table>
 
 
@@ -72,7 +72,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td>$DataType</td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -108,7 +108,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 <td>on_return_to_pool()</td><td></td><td></td></tr>
 <tr>
 <td>permutation_count()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-The permutation count is the factorial of the list size</td></tr>
+The permutation count is the factorial of the list size </td></tr>
 <tr>
 <td>reader()</td><td><a href="Collection-Library-API#class-ListReaderDataType">ListReader&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -151,25 +151,25 @@ The permutation count is the factorial of the list size</td></tr>
 <td>dim( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>discard( discard_if:Function($DataType)-&gt;Logical )</td><td></td><td>
-Discards any item that passes the query function.</td></tr>
+Discards any item that passes the query function. </td></tr>
 <tr>
 <td>discard( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [n=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>discard_from( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>discarding( discard_if:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Returns a copy of the list without any item that passes the query function.</td></tr>
+Returns a copy of the list without any item that passes the query function. </td></tr>
 <tr>
 <td>ensure_capacity( desired_capacity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>expand( additional_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Adds 'additional_count' items to this list, each with the defaultvalue of null/0/false.</td></tr>
+Adds 'additional_count' items to this list, each with the default value of null/0/false. </td></tr>
 <tr>
 <td>expand_to_count( minimum_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Expands the list if necessary to have at least 'minimum_count' elements.</td></tr>
+Expands the list if necessary to have at least 'minimum_count' elements. </td></tr>
 <tr>
 <td>expand_to_include( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Expands the list if necessary to include the specified index.</td></tr>
+Expands the list if necessary to include the specified index. </td></tr>
 <tr>
 <td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
 <tr>
@@ -222,33 +222,33 @@ Expands the list if necessary to include the specified index.</td></tr>
 <td>modify( fn:Function($DataType)-&gt;$DataType )</td><td></td><td></td></tr>
 <tr>
 <td>operator*( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Creates a new list containing 'n' concatenated copies of this list.Useful for creating an array-style list. For example, a list of 256 0's: [0] * 256</td></tr>
+Creates a new list containing 'n' concatenated copies of this list. Useful for creating an array-style list. For example, a list of 256 0's: [0] * 256 </td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>permutation( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, output_list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-n           - A value between 0 and (permutation_count-1).  0 gives the<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original list and (permutation&#95;count-1) gives the list in<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reverse order.<br>output_list - A optional existing list to store the output permutation in.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Will be created dynamically if not passed in.<br></td></tr>
+n           - A value between 0 and (permutation_count-1).  0 gives the <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original list and (permutation&#95;count-1) gives the list in<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reverse order.<br>output_list - A optional existing list to store the output permutation in. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Will be created dynamically if not passed in.<br></td></tr>
 <tr>
 <td>random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
-Returns an element at random</td></tr>
+Returns an element at random </td></tr>
 <tr>
 <td>reduce<<$ToType>>( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;$ToType )</td><td>$ToType</td><td></td></tr>
 <tr>
 <td>remove( query:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Returns the list of items that pass the query function while removingthem from this list.</td></tr>
+Returns the list of items that pass the query function while removing them from this list. </td></tr>
 <tr>
 <td>remove( value:$DataType )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>remove_at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>remove_first( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Removes and returns the first item that satisfies the query function.</td></tr>
+Removes and returns the first item that satisfies the query function. </td></tr>
 <tr>
 <td>remove_last( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Removes and returns the first item that satisfies the query function.</td></tr>
+Removes and returns the first item that satisfies the query function. </td></tr>
 <tr>
 <td>remove_random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
-Removes and returns an element at randomIf list is empty, returns the default value for the type (0/false/null).</td></tr>
+Removes and returns an element at random If list is empty, returns the default value for the type (0/false/null). </td></tr>
 <tr>
 <td>reserve( additional_capacity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -257,10 +257,10 @@ Removes and returns an element at randomIf list is empty, returns the default va
 <td>reverse( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>rotate_left( w:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, h:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Treats this list as a 2D WxH set of data and rotates it 90º counter-clockwise.The data must then be accessed using HxW.</td></tr>
+Treats this list as a 2D WxH set of data and rotates it 90º counter-clockwise. The data must then be accessed using HxW. </td></tr>
 <tr>
 <td>rotate_right( w:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, h:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Treats this list as a 2D WxH set of data and rotates it 90º clockwise.The data must then be accessed using HxW.</td></tr>
+Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data must then be accessed using HxW. </td></tr>
 <tr>
 <td>set( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:$DataType )</td><td></td><td></td></tr>
 <tr>
@@ -466,7 +466,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a></td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -500,7 +500,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -514,10 +514,10 @@ Used by native code to determine sizeof($DataType)</td></tr>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>conjoin( [conjunction="and":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-["alpha","beta","gamma"].conjoin -&gt; "alpha, beta, and gamma"</td></tr>
+["alpha","beta","gamma"].conjoin -&gt; "alpha, beta, and gamma" </td></tr>
 <tr>
 <td>join( [separator="\n":<a href="Core-Library-API#class-String">String</a>], [output=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-A better version of join() for String lists</td></tr>
+A better version of join() for String lists </td></tr>
 </table>
 
 
@@ -538,7 +538,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -565,7 +565,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 extends <a href="#class-TableKeyTypeValueType">[$KeyType:$ValueType[]]</a>
 
 
-A table with $KeyType keys and lists of $ValueType as values.
+A table with $KeyType keys and lists of $ValueType as values. 
 ### Properties
 
 <table>
@@ -586,7 +586,7 @@ A table with $KeyType keys and lists of $ValueType as values.
 <td>last_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>sort_function</td><td>Function(TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;)-&gt;Logical</td><td>
-Optional function which, if defined, is used to place each entry into the correct positionas entries are added or redefined.</td></tr>
+Optional function which, if defined, is used to place each entry into the correct position as entries are added or redefined. </td></tr>
 </table>
 
 
@@ -750,7 +750,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>remove_last()</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
 <td>split()</td><td>(head:$ExtendedNodeType,tail:$ExtendedNodeType)</td><td>
-Returns (head,tail)</td></tr>
+Returns (head,tail) </td></tr>
 <tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -759,15 +759,15 @@ Returns (head,tail)</td></tr>
 <td>add_next( new_sibling:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
 <td>apply( fn:Function($ExtendedNodeType) )</td><td></td><td>
-Recursively traverse this node and all its children, calling fn(node) on each.</td></tr>
+Recursively traverse this node and all its children, calling fn(node) on each. </td></tr>
 <tr>
 <td>contains( node:$ExtendedNodeType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>detach( &preserve_next )</td><td>$ExtendedNodeType</td><td>
-Detaches this node from its current parent and all of its siblings.<br><br>preserve_next<br>&nbsp;&nbsp;When true, this node's 'next' is not cleared. Nodes that are the head<br>&nbsp;&nbsp;sibling of a list can be added as children; this flag is used internally<br>&nbsp;&nbsp;to making sure a node is detached while not accidentally removing all<br>&nbsp;&nbsp;successive nodes.<br></td></tr>
+Detaches this node from its current parent and all of its siblings. <br><br>preserve_next <br>&nbsp;&nbsp;When true, this node's 'next' is not cleared. Nodes that are the head<br>&nbsp;&nbsp;sibling of a list can be added as children; this flag is used internally<br>&nbsp;&nbsp;to making sure a node is detached while not accidentally removing all<br>&nbsp;&nbsp;successive nodes.<br></td></tr>
 <tr>
 <td>discard( fn:Function($ExtendedNodeType)-&gt;Logical )</td><td>$ExtendedNodeType</td><td>
-Discards (detaches) any node in this tree that match the query.fn(node) should return true to discard that node, false to keep it.Returns the original root or null if the root has been discarded.</td></tr>
+Discards (detaches) any node in this tree that match the query. fn(node) should return true to discard that node, false to keep it. Returns the original root or null if the root has been discarded. </td></tr>
 <tr>
 <td>dispatch_on<<$VisitorType>>( visitor:$VisitorType )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
@@ -780,7 +780,7 @@ Discards (detaches) any node in this tree that match the query.fn(node) should r
 <td>insert_next( new_sibling:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
 <td>locate( child:$ExtendedNodeType )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
-Returns 0-based index of child in this node's children or else null.</td></tr>
+Returns 0-based index of child in this node's children or else null. </td></tr>
 <tr>
 <td>remove( child:$ExtendedNodeType )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
@@ -857,15 +857,15 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>on( node:$ExtendedNodeType )</td><td>$ExtendedNodeType</td><td>
-Default handler - overload for specialized `node` types if desired.</td></tr>
+Default handler - overload for specialized `node` types if desired. </td></tr>
 <tr>
 <td>on_visit( node:$ExtendedNodeType )</td><td></td><td>
-Overload this method to handle extended node types</td></tr>
+Overload this method to handle extended node types </td></tr>
 <tr>
 <td>visit( node:$ExtendedNodeType )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
 <td>visit_children( node:$ExtendedNodeType )</td><td></td><td>
-Overload this method to handle extended node types if desired</td></tr>
+Overload this method to handle extended node types if desired </td></tr>
 </table>
 
 
@@ -912,7 +912,7 @@ extends <a href="#class-TableKeyTypeValueType">[$DataType:$DataType]</a>
 <td>last_entry</td><td><a href="#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>sort_function</td><td>Function(TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;,TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;)-&gt;Logical</td><td>
-Optional function which, if defined, is used to place each entry into the correct positionas entries are added or redefined.</td></tr>
+Optional function which, if defined, is used to place each entry into the correct position as entries are added or redefined. </td></tr>
 </table>
 
 
@@ -947,7 +947,7 @@ Optional function which, if defined, is used to place each entry into the correc
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Peforms a Cocktail Shaker Sort AKA bidirectional Bubble Sort. Useful to avoid doing extrawork when a list is nearly sorted and just needs a touch-up.
+Peforms a Cocktail Shaker Sort AKA bidirectional Bubble Sort. Useful to avoid doing extra work when a list is nearly sorted and just needs a touch-up. 
 ### Global Methods
 
 <table>
@@ -956,12 +956,12 @@ Peforms a Cocktail Shaker Sort AKA bidirectional Bubble Sort. Useful to avoid do
 <td>single_forward_pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>single_forward_pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns 'true' if any changes occur.</td></tr>
+Returns 'true' if any changes occur. </td></tr>
 <tr>
 <td>single_reverse_pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>single_reverse_pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns 'true' if any changes occur.</td></tr>
+Returns 'true' if any changes occur. </td></tr>
 <tr>
 <td>sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
@@ -1361,7 +1361,7 @@ incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableTy
 <td>last_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>sort_function</td><td>Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical</td><td>
-Optional function which, if defined, is used to place each entry into the correct positionas entries are added or redefined.</td></tr>
+Optional function which, if defined, is used to place each entry into the correct position as entries are added or redefined. </td></tr>
 </table>
 
 
@@ -1381,14 +1381,14 @@ Optional function which, if defined, is used to place each entry into the correc
 <td>cloned()</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>entries()</td><td><a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
-Returns an iterator compound.</td></tr>
+Returns an iterator compound. </td></tr>
 <tr>
 <td>first()</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>is_empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>keys()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
-Returns an iterator compound.</td></tr>
+Returns an iterator compound. </td></tr>
 <tr>
 <td>random()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1397,7 +1397,7 @@ Returns an iterator compound.</td></tr>
 <td>to_list()</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 <tr>
 <td>values()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
-Returns an iterator compound.</td></tr>
+Returns an iterator compound. </td></tr>
 <tr>
 <td>add( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1432,7 +1432,7 @@ Returns an iterator compound.</td></tr>
 <td>remove( key:$KeyType )</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>remove( query:Function($ValueType)-&gt;Logical )</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td>
-Returns the list of values that pass the query function while removingthem from this table.</td></tr>
+Returns the list of values that pass the query function while removing them from this table. </td></tr>
 <tr>
 <td>remove_at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ValueType</td><td></td></tr>
 <tr>
@@ -1445,7 +1445,7 @@ Returns the list of values that pass the query function while removingthem from 
 <td>sorted( compare_fn:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;,TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical )</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>_grow()</td><td></td><td>
-Grow by a factor of two</td></tr>
+Grow by a factor of two </td></tr>
 <tr>
 <td>_adjust_entry_order( entry:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1516,17 +1516,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>adjacent_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
-next entry in bin - same hash code after masking</td></tr>
+next entry in bin - same hash code after masking </td></tr>
 <tr>
 <td>hash</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>key</td><td>$KeyType</td><td></td></tr>
 <tr>
 <td>next_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
-next entry in order - could be totally different hash</td></tr>
+next entry in order - could be totally different hash </td></tr>
 <tr>
 <td>previous_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
-previous entry in order</td></tr>
+previous entry in order </td></tr>
 <tr>
 <td>value</td><td>$ValueType</td><td></td></tr>
 </table>

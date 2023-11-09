@@ -16,12 +16,12 @@ extends <a href="#class-StateExtendedType">State&lt;&lt;Action&gt;&gt;</a>
 <td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>exited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-flag that assists when states finish outside of updated()</td></tr>
+flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>next_state</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
 <td>prev_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-0 = not started</td></tr>
+0 = not started </td></tr>
 <tr>
 <td>progress_fn</td><td>Function(Real64)-&gt;Real64</td><td></td></tr>
 <tr>
@@ -231,12 +231,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>exited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-flag that assists when states finish outside of updated()</td></tr>
+flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>next_state</td><td>$ExtendedType</td><td></td></tr>
 <tr>
 <td>prev_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-0 = not started</td></tr>
+0 = not started </td></tr>
 <tr>
 <td>progress_fn</td><td>Function(Real64)-&gt;Real64</td><td></td></tr>
 <tr>
@@ -270,7 +270,7 @@ flag that assists when states finish outside of updated()</td></tr>
 <td>is_finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>last()</td><td>$ExtendedType</td><td>
-Returns the last state in this chain</td></tr>
+Returns the last state in this chain </td></tr>
 <tr>
 <td>make_indefinite()</td><td></td><td></td></tr>
 <tr>
@@ -285,7 +285,7 @@ Returns the last state in this chain</td></tr>
 <td>progress()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>start_next()</td><td>$ExtendedType</td><td>
-Finds the successor to this state, adjusts links if necessary, andreturns it or the result of a call to its updated().</td></tr>
+Finds the successor to this state, adjusts links if necessary, and returns it or the result of a call to its updated(). </td></tr>
 <tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -322,14 +322,14 @@ extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$Exte
 <td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>exited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-flag that assists when states finish outside of updated()</td></tr>
+flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>fn</td><td>Function()</td><td></td></tr>
 <tr>
 <td>next_state</td><td>$ExtendedType</td><td></td></tr>
 <tr>
 <td>prev_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-0 = not started</td></tr>
+0 = not started </td></tr>
 <tr>
 <td>progress_fn</td><td>Function(Real64)-&gt;Real64</td><td></td></tr>
 <tr>
@@ -365,14 +365,14 @@ extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$Exte
 <td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>exited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-flag that assists when states finish outside of updated()</td></tr>
+flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>fn</td><td>Function(Real64)</td><td></td></tr>
 <tr>
 <td>next_state</td><td>$ExtendedType</td><td></td></tr>
 <tr>
 <td>prev_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-0 = not started</td></tr>
+0 = not started </td></tr>
 <tr>
 <td>progress_fn</td><td>Function(Real64)-&gt;Real64</td><td></td></tr>
 <tr>
@@ -408,12 +408,12 @@ extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$Exte
 <td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>exited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-flag that assists when states finish outside of updated()</td></tr>
+flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>next_state</td><td>$ExtendedType</td><td></td></tr>
 <tr>
 <td>prev_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-0 = not started</td></tr>
+0 = not started </td></tr>
 <tr>
 <td>progress_fn</td><td>Function(Real64)-&gt;Real64</td><td></td></tr>
 <tr>
@@ -449,12 +449,12 @@ extends <a href="Control-Library-API#class-StateExtendedType">State&lt;&lt;$Exte
 <td>duration</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>exited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-flag that assists when states finish outside of updated()</td></tr>
+flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>next_state</td><td>$ExtendedType</td><td></td></tr>
 <tr>
 <td>prev_time</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-0 = not started</td></tr>
+0 = not started </td></tr>
 <tr>
 <td>progress_fn</td><td>Function(Real64)-&gt;Real64</td><td></td></tr>
 <tr>

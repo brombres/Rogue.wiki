@@ -21,10 +21,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>init_class()</td><td></td><td></td></tr>
 <tr>
 <td>call_global_method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
-args<br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
+args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
 <td>call_object_method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
-context<br>&nbsp;&nbsp;The context object to call the method on.<br><br>args<br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
+context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
 <td>create( method_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_global:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 </table>
@@ -69,10 +69,10 @@ context<br>&nbsp;&nbsp;The context object to call the method on.<br><br>args<br>
 <td>type_context()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
 <td>call( [context_or_args=undefined:<a href="Core-Library-API#class-Value-compound">Value</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
-Call this global or object method.<br><br>context_or_args<br>&nbsp;&nbsp;Global methods: a single arg, a @[list], or 'undefined'.<br>&nbsp;&nbsp;Object methods: call context<br></td></tr>
+Call this global or object method. <br><br>context_or_args <br>&nbsp;&nbsp;Global methods: a single arg, a @[list], or 'undefined'.<br>&nbsp;&nbsp;Object methods: call context<br></td></tr>
 <tr>
 <td>call( context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
-Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to call the method on.<br><br>args<br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
+Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 </table>
 
 
@@ -136,7 +136,7 @@ Call this object method.<br><br>context<br>&nbsp;&nbsp;The context object to cal
 <td>get_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
 <td>set_global_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td>
-&lt;Compiler will insert generated code here&gt;</td></tr>
+&lt;Compiler will insert generated code here&gt; </td></tr>
 <tr>
 <td>set_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 </table>

@@ -25,7 +25,7 @@ extends <a href="Network-Library-API#class-ServerSocket">ServerSocket</a>
 <td>init( port:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>accept_connection()</td><td><a href="Network-Library-API#class-BasicSocket">BasicSocket</a></td><td>
-Returns null if no connections are being attempted.</td></tr>
+Returns null if no connections are being attempted. </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -73,10 +73,10 @@ extends <a href="Network-Library-API#class-Socket">Socket</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init( remote_address:<a href="Core-Library-API#class-String">String</a>, port:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-$if (USING_THREADS)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thread( this=&gt;handle&#95;connection )<br>$else</td></tr>
+$if (USING_THREADS) <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thread( this=&gt;handle&#95;connection )<br>$else </td></tr>
 <tr>
 <td>init( socket_id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Internal use - used by BasicServerSocket</td></tr>
+Internal use - used by BasicServerSocket </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -211,7 +211,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Abstract base class of BasicServerSocket and SecureServerSocket
+Abstract base class of BasicServerSocket and SecureServerSocket 
 ### Global Methods
 
 <table>
@@ -243,7 +243,7 @@ Abstract base class of BasicServerSocket and SecureServerSocket
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Abstract base class of BasicSocket and SecureSocket
+Abstract base class of BasicSocket and SecureSocket 
 ### Global Methods
 
 <table>
@@ -252,7 +252,7 @@ Abstract base class of BasicSocket and SecureSocket
 <td>create( remote_address:<a href="Core-Library-API#class-String">String</a>, port:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Network-Library-API#class-Socket">Socket</a></td><td></td></tr>
 <tr>
 <td>create( socket_id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Network-Library-API#class-Socket">Socket</a></td><td>
-Internal use only - used by BasicServerSocket.</td></tr>
+Internal use only - used by BasicServerSocket. </td></tr>
 </table>
 
 

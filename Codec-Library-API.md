@@ -212,7 +212,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed&#95;bytes = compressor.compress( original&#95;bytes )<br>&nbsp;&nbsp;local percent&#95;of&#95;original = ((compressed&#95;bytes.count&#42;100.0)/original&#95;bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent&#95;of&#95;original,compressed&#95;bytes.count,original&#95;bytes.count)<br>
+USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed&#95;bytes = compressor.compress( original&#95;bytes )<br>&nbsp;&nbsp;local percent&#95;of&#95;original = ((compressed&#95;bytes.count&#42;100.0)/original&#95;bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent&#95;of&#95;original,compressed&#95;bytes.count,original&#95;bytes.count)<br>
 ### Properties
 
 <table>
@@ -280,7 +280,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = By
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed&#95;bytes = decompressor.decompress( compressed&#95;bytes )<br>&nbsp;&nbsp;@trace decompressed&#95;bytes == original&#95;bytes<br>
+USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed&#95;bytes = decompressor.decompress( compressed&#95;bytes )<br>&nbsp;&nbsp;@trace decompressed&#95;bytes == original&#95;bytes<br>
 ### Methods
 
 <table>
@@ -306,7 +306,7 @@ USAGE<br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecom
 <a name="class-CRC---OBcompoundCB"><h2>class CRC32 [compound]</h2></a>
 
 
-USAGE<br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(bytes)      # faster<br><br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br><br>&nbsp;&nbsp;local crc32 = CRC32()<br>&nbsp;&nbsp;crc32.add( bytes )              # faster<br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br>&nbsp;&nbsp;crc32.add( forEach in bytes )   # slower<br><br>&nbsp;&nbsp;println crc32-&gt;Int32<br>&nbsp;&nbsp;println crc32-&gt;String<br>
+USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(bytes)      # faster<br><br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br><br>&nbsp;&nbsp;local crc32 = CRC32()<br>&nbsp;&nbsp;crc32.add( bytes )              # faster<br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br>&nbsp;&nbsp;crc32.add( forEach in bytes )   # slower<br><br>&nbsp;&nbsp;println crc32-&gt;Int32<br>&nbsp;&nbsp;println crc32-&gt;String<br>
 ### Global Properties
 
 <table>
@@ -412,7 +412,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>add( values:<a href="#class-ListDataType">Int32[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>register( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, node:<a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a> )</td><td></td><td>
-Only necessary if you want to pass in an extended HuffmanNodeto control reading and writing.</td></tr>
+Only necessary if you want to pass in an extended HuffmanNode to control reading and writing. </td></tr>
 <tr>
 <td>write( writer:<a href="IO-Library-API#class-BitWriter">BitWriter</a> )</td><td></td><td></td></tr>
 </table>
@@ -474,7 +474,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read&#95;string( n )<br>&nbsp;&nbsp;local b = reader.read&#95;string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
+General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read&#95;string( n )<br>&nbsp;&nbsp;local b = reader.read&#95;string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
 ### Properties
 
 <table>
@@ -538,7 +538,7 @@ General-purpose Huffman decoder. Reads a byte stream and decompresses values on 
 <td>read( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>read( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td>
-Read values and store them into the given file</td></tr>
+Read values and store them into the given file </td></tr>
 <tr>
 <td>read_bytes( [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -555,7 +555,7 @@ Read values and store them into the given file</td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to&#95;utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output&#95;bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
+General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to&#95;utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output&#95;bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
 ### Properties
 
 <table>
@@ -566,7 +566,7 @@ General-purpose Huffman encoder to compress Int32 values of any range, encoding 
 <td>builder</td><td><a href="Codec-Library-API#class-HuffmanBuilder">HuffmanBuilder</a></td><td></td></tr>
 <tr>
 <td>granularity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-The proportions of most-frequent and least-frequent bytes can change overthe course of a dataset so HuffmanWriter buffers values and checks every'granularity' number of values for a worsening compression ratio andwrites out the buffer using the best chunk size. 'granularity' isautomatically adjusted by write(Byte[]) and write(Int32[]) to be 1/256thof the total data size.<br><br>In other words, if granularity is set to 1024 then the compression ratiowill be evaluated at buffer sizes 1024, 2048, 3072, etc. If the compressionratio improves for 2048 and 3072 but gets worse for 4096, 3072 values will bewritten out and a new Huffman Tree will be created with the remaining 1024 bytes.</td></tr>
+The proportions of most-frequent and least-frequent bytes can change over the course of a dataset so HuffmanWriter buffers values and checks every 'granularity' number of values for a worsening compression ratio and writes out the buffer using the best chunk size. 'granularity' is automatically adjusted by write(Byte[]) and write(Int32[]) to be 1/256th of the total data size. <br><br>In other words, if granularity is set to 1024 then the compression ratio will be evaluated at buffer sizes 1024, 2048, 3072, etc. If the compression ratio improves for 2048 and 3072 but gets worse for 4096, 3072 values will be written out and a new Huffman Tree will be created with the remaining 1024 bytes. </td></tr>
 <tr>
 <td>output_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -610,7 +610,7 @@ The proportions of most-frequent and least-frequent bytes can change overthe cou
 <td>write_buffered_chunk()</td><td></td><td></td></tr>
 <tr>
 <td>adjust_granularity( total_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Optional</td></tr>
+Optional </td></tr>
 <tr>
 <td>on_end_use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
@@ -867,14 +867,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-EXAMPLE USAGE<br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha256( "" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855<br><br>&nbsp;&nbsp;println SHA.sha256( "hello world" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# B94D27B9934D3E08A52E52D7DA7DABFAC484EFE37A5380EE9088F7ACE2EFCDE9<br><br>&nbsp;&nbsp;println SHA.sha256( Byte[][...] )<br>&nbsp;&nbsp;println SHA.sha256( File(...) )<br>
+EXAMPLE USAGE <br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha256( "" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855<br><br>&nbsp;&nbsp;println SHA.sha256( "hello world" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# B94D27B9934D3E08A52E52D7DA7DABFAC484EFE37A5380EE9088F7ACE2EFCDE9<br><br>&nbsp;&nbsp;println SHA.sha256( Byte[][...] )<br>&nbsp;&nbsp;println SHA.sha256( File(...) )<br>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>k</td><td><a href="#class-ListDataType">Int32[]</a></td><td>
-Round constants(first 32 bits of the fractional parts of the cube roots of the first 64 primes 2..311)</td></tr>
+Round constants (first 32 bits of the fractional parts of the cube roots of the first 64 primes 2..311) </td></tr>
 </table>
 
 
@@ -886,7 +886,7 @@ Round constants(first 32 bits of the fractional parts of the cube roots of the f
 <td>sha256( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>sha256( data_reader:<a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, byte_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Note 1: All variables are 32 bit unsigned integers and addition is calculated modulo 232Note 2: For each round, there is one round constant k[i] and one entry in the message<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;schedule array w[i], 0 ≤ i ≤ 63<br>Note 3: The compression function uses 8 working variables, a through hNote 4: Big-endian convention is used when expressing the constants in this pseudocode,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and when parsing message block data from bytes to words, for example,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the first word of the input message "abc" after padding is 0x61626380<br></td></tr>
+Note 1: All variables are 32 bit unsigned integers and addition is calculated modulo 232 Note 2: For each round, there is one round constant k[i] and one entry in the message <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;schedule array w[i], 0 ≤ i ≤ 63<br>Note 3: The compression function uses 8 working variables, a through h Note 4: Big-endian convention is used when expressing the constants in this pseudocode, <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and when parsing message block data from bytes to words, for example,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the first word of the input message "abc" after padding is 0x61626380<br></td></tr>
 <tr>
 <td>sha256( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -928,7 +928,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <td>init( data:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( data:<a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, data_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Pre-processing (Padding)begin with the original message of length L bitsappend a single '1' bitappend K '0' bits, where K is the minimum number &gt;= 0 such that L + 1 + K + 64 is a multiple of 512append L as a 64-bit big-endian integer, making the total post-processed length a multiple of 512 bitssuch that the bits in the message are [L data bits, 1, K zero bits, L in 64 bits] = k*512 total bits</td></tr>
+Pre-processing (Padding) begin with the original message of length L bits append a single '1' bit append K '0' bits, where K is the minimum number &gt;= 0 such that L + 1 + K + 64 is a multiple of 512 append L as a 64-bit big-endian integer, making the total post-processed length a multiple of 512 bits such that the bits in the message are [L data bits, 1, K zero bits, L in 64 bits] = k*512 total bits </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -1131,7 +1131,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.htmlhttp://tiny.systems/software/soundProgrammer/WavFormatDocs.pdf
+http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html http://tiny.systems/software/soundProgrammer/WavFormatDocs.pdf 
 ### Properties
 
 <table>
@@ -1185,13 +1185,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>IEEE_FLOAT</td><td>3</td><td></td></tr>
 <tr>
 <td>ALAW</td><td>6</td><td>
-8-bit ITU-T G.711 A-law</td></tr>
+8-bit ITU-T G.711 A-law </td></tr>
 <tr>
 <td>MULAW</td><td>7</td><td>
-8-bit ITU-T G.711 µ-law</td></tr>
+8-bit ITU-T G.711 µ-law </td></tr>
 <tr>
 <td>EXTENSIBLE</td><td>65534</td><td>
-Determined by SubFormat</td></tr>
+Determined by SubFormat </td></tr>
 </table>
 
 
@@ -1257,19 +1257,19 @@ Determined by SubFormat</td></tr>
 <tr><th>Category</th><th>Value</th><th>Description</th></tr>
 <tr>
 <td>ELEMENT</td><td>0</td><td>
-has a name and possibly attributes and child nodes</td></tr>
+has a name and possibly attributes and child nodes </td></tr>
 <tr>
 <td>LIST</td><td>1</td><td>
-unnamed element with no attributes, just children</td></tr>
+unnamed element with no attributes, just children </td></tr>
 <tr>
 <td>TEXT</td><td>2</td><td>
-a text node with no attributes or children</td></tr>
+a text node with no attributes or children </td></tr>
 <tr>
 <td>START_TAG</td><td>3</td><td>
-intermediate type</td></tr>
+intermediate type </td></tr>
 <tr>
 <td>END_TAG</td><td>4</td><td>
-intermediate type</td></tr>
+intermediate type </td></tr>
 </table>
 
 
@@ -1391,7 +1391,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>init( type:<a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>content()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-'children' returns a list of XML nodes but 'content' returns them in string form</td></tr>
+'children' returns a list of XML nodes but 'content' returns them in string form </td></tr>
 <tr>
 <td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1503,7 +1503,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>configure_standalone_tags()</td><td></td><td></td></tr>
 <tr>
 <td>add_standalone_tag( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
-name example: image</td></tr>
+name example: image </td></tr>
 <tr>
 <td>collapse_nodes( nodes:<a href="Collection-Library-API#class-XML">XML[]</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1564,19 +1564,19 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-NOTES<br>&nbsp;&nbsp;Uses kuba-- zip 0.2.4<br>&nbsp;&nbsp;https://github.com/kuba--/zip<br>
+NOTES <br>&nbsp;&nbsp;Uses kuba-- zip 0.2.4<br>&nbsp;&nbsp;https://github.com/kuba--/zip<br>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>compression</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-0 (uncompressed) to 9 (maximum compression)</td></tr>
+0 (uncompressed) to 9 (maximum compression) </td></tr>
 <tr>
 <td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>mode</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally)</td></tr>
+CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally) </td></tr>
 </table>
 
 
@@ -1610,7 +1610,7 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally)</td></tr>
 <td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td></td></tr>
 <tr>
 <td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="#class-ListDataType">ZipEntry[]</a></td><td>
-Examples:<br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "&#42;.txt" ) -&gt; result count 0+<br></td></tr>
+Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "&#42;.txt" ) -&gt; result count 0+<br></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td></td></tr>
 <tr>

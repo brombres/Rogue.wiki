@@ -42,7 +42,7 @@
 <td>crc32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>create_folder()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Creates the specified folder along with intermediate foldersif necessary.  Returns 'true' on success or if the filepathalready exists as a folder.  Returns 'false' on failure to</td></tr>
+Creates the specified folder along with intermediate folders if necessary.  Returns 'true' on success or if the filepath already exists as a folder.  Returns 'false' on failure to </td></tr>
 <tr>
 <td>delete()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -57,12 +57,12 @@ Creates the specified folder along with intermediate foldersif necessary.  Retur
 <td>filename()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>filepath_before_wildcards()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Example: alpha/beta/image*.png -&gt; alpha/beta</td></tr>
+Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>folder()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>folder_before_wildcards()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Example: alpha/beta/image*.png -&gt; alpha/beta</td></tr>
+Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>has_parent()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -85,7 +85,7 @@ Example: alpha/beta/image*.png -&gt; alpha/beta</td></tr>
 <td>split_filepath_and_extension()</td><td>(filepath:String,extension:String)</td><td></td></tr>
 <tr>
 <td>timestamp_ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Returns the last modified time.</td></tr>
+Returns the last modified time. </td></tr>
 <tr>
 <td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;File&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -94,30 +94,30 @@ Returns the last modified time.</td></tr>
 <td>without_extension()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>without_trailing_separator()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
-Removes trailing slash on anything except "/"</td></tr>
+Removes trailing slash on anything except "/" </td></tr>
 <tr>
 <td>appending( suffix:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
-"filename.png".appending("@2x") -&gt; "filename@2x.png""filename.png".appending(null) -&gt; "filename.png"</td></tr>
+"filename.png".appending("@2x") -&gt; "filename@2x.png" "filename.png".appending(null) -&gt; "filename.png" </td></tr>
 <tr>
 <td>common_folder( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>contains( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if this folder contains a file with the given pattern.</td></tr>
+Returns true if this folder contains a file with the given pattern. </td></tr>
 <tr>
 <td>copy_to( destination:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_different, &if_newer, &dry_run, &verbose, &ignore_hidden )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
-Copies a file or the contents of a folder to a specified file or folder.Returns the count of files copied or null on an error.</td></tr>
+Copies a file or the contents of a folder to a specified file or folder. Returns the count of files copied or null on an error. </td></tr>
 <tr>
 <td>is_newer_than( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_valid_filename_character( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &any_os )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>listing( filepattern:<a href="#class-OptionalDataType-compound">FilePattern?</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
-Use the filepattern '**' for a recursive listing.</td></tr>
+Use the filepattern '**' for a recursive listing. </td></tr>
 <tr>
 <td>listing( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
 <td>load_as_bytes( &discard_bom )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
-discard_bom<br>&nbsp;&nbsp;Discard the Byte Order Marker, if it exists.<br></td></tr>
+discard_bom <br>&nbsp;&nbsp;Discard the Byte Order Marker, if it exists.<br></td></tr>
 <tr>
 <td>load_as_string( [encoding=StringEncoding.AUTODETECT:<a href="Core-Library-API#enum-StringEncoding">StringEncoding</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -128,7 +128,7 @@ discard_bom<br>&nbsp;&nbsp;Discard the Byte Order Marker, if it exists.<br></td>
 <td>operator/( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if 'this' and 'other' both exist, are the same size, and have the same CRC32.</td></tr>
+Returns true if 'this' and 'other' both exist, are the same size, and have the same CRC32. </td></tr>
 <tr>
 <td>parent( [level=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
@@ -143,13 +143,13 @@ Returns true if 'this' and 'other' both exist, are the same size, and have the s
 <td>save( data:<a href="Core-Library-API#class-String">String</a>, &bom )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>symlink( target:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td>
-Symlinks this File to the target file.Unix-style example: File("/usr/local/bin/cmdlauncher").symlink(File("/opt/myapp/bin/cmd"))</td></tr>
+Symlinks this File to the target file. Unix-style example: File("/usr/local/bin/cmdlauncher").symlink(File("/opt/myapp/bin/cmd")) </td></tr>
 <tr>
 <td>with_destination( destination:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
-Uses console-style filename and folder rules to modify a source filepathgiven a destination filepath.<br><br>File( "folder1/filename1" ).with_destination( File("folder2/filename2") ) -&gt; "folder2/filename2"File( "folder1/filename1" ).with_destination( File("folder2") )           -&gt; "folder2/filename1"File( "folder1/filename1" ).with_destination( File("filename2") )         -&gt; "filename2"File( "filename1" ).with_destination( File("folder2/filename2") )         -&gt; "folder2/filename2"File( "filename1" ).with_destination( File("folder2") )                   -&gt; "folder2/filename1"File( "filename1" ).with_destination( File("filename2") )                 -&gt; "filename2"File( "folder1" ).with_destination( File("folder2/filename2") )           -&gt; "folder2/filename2"File( "folder1" ).with_destination( File("folder2") )                     -&gt; "folder2/folder1"File( "folder1" ).with_destination( File("filename2") )                   -&gt; "filename2" (folder1 renamed to filename2)<br><br>Definitions- path:     .exists and .is_folder- filename: not .exists or (.exists and not .is_folder)</td></tr>
+Uses console-style filename and folder rules to modify a source filepath given a destination filepath. <br><br>File( "folder1/filename1" ).with_destination( File("folder2/filename2") ) -&gt; "folder2/filename2" File( "folder1/filename1" ).with_destination( File("folder2") )           -&gt; "folder2/filename1" File( "folder1/filename1" ).with_destination( File("filename2") )         -&gt; "filename2" File( "filename1" ).with_destination( File("folder2/filename2") )         -&gt; "folder2/filename2" File( "filename1" ).with_destination( File("folder2") )                   -&gt; "folder2/filename1" File( "filename1" ).with_destination( File("filename2") )                 -&gt; "filename2" File( "folder1" ).with_destination( File("folder2/filename2") )           -&gt; "folder2/filename2" File( "folder1" ).with_destination( File("folder2") )                     -&gt; "folder2/folder1" File( "folder1" ).with_destination( File("filename2") )                   -&gt; "filename2" (folder1 renamed to filename2) <br><br>Definitions - path:     .exists and .is_folder - filename: not .exists or (.exists and not .is_folder) </td></tr>
 <tr>
 <td>with_extension( ext:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
-if ext is null or "":<br>&nbsp;&nbsp;Removes any current ".extension".<br>else<br>&nbsp;&nbsp;Removes any current ".extension" and adds ".$"(ext).<br></td></tr>
+if ext is null or "": <br>&nbsp;&nbsp;Removes any current ".extension".<br>else <br>&nbsp;&nbsp;Removes any current ".extension" and adds ".$"(ext).<br></td></tr>
 <tr>
 <td>writer( &append )</td><td><a href="FileIO-Library-API#class-FileWriter">FileWriter</a></td><td></td></tr>
 </table>
@@ -197,7 +197,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <td>init( fd:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [auto_close=true:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>buffer_more()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Used by Process which needs to keep buffering from both the stdout and stderr of a processto make sure the process doesn't get blocked.</td></tr>
+Used by Process which needs to keep buffering from both the stdout and stderr of a process to make sure the process doesn't get blocked. </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -453,7 +453,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>collect( filename:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>fix( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Without this fix, "**Alpha*" would not match "Source/Alpha.rogue"</td></tr>
+Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 </table>
 
 
@@ -491,12 +491,12 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue"</td></tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>matches( filepath:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Determines whether or not the given filepath matches the givensemi-Unix/Dos-style 'wildcard pattern'.  'pattern' is aregular text string that may contain the following specialcharacters:<br><br>*    - Matches any number of characters but does not match '/'**   - Matches any number of characters including slashes***/ - Matches any number of characters and a slash or else nothing.?  - Matches any one character except '/'<br><br>Note: A filepath with a ./ prefix is checked with and without the prefix.</td></tr>
+Determines whether or not the given filepath matches the given semi-Unix/Dos-style 'wildcard pattern'.  'pattern' is a regular text string that may contain the following special characters: <br><br>*    - Matches any number of characters but does not match '/' **   - Matches any number of characters including slashes ***/ - Matches any number of characters and a slash or else nothing. ?  - Matches any one character except '/' <br><br>Note: A filepath with a ./ prefix is checked with and without the prefix. </td></tr>
 <tr>
 <td>operator==( other:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>_matches( filepath:<a href="Core-Library-API#class-String">String</a>, f0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, pattern:<a href="Core-Library-API#class-String">String</a>, p0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, pcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-f0     - starting index in filepathfcount - remaining filepath countp0     - starting index in patternpcount - remaining pattern count</td></tr>
+f0     - starting index in filepath fcount - remaining filepath count p0     - starting index in pattern pcount - remaining pattern count </td></tr>
 </table>
 
 
@@ -578,7 +578,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Manages a set of filepath strings.
+Manages a set of filepath strings. 
 ### Properties
 
 <table>
@@ -644,19 +644,19 @@ Manages a set of filepath strings.
 <td>relative_filepath( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>remove( files:<a href="FileIO-Library-API#class-Files">Files</a> )</td><td></td><td>
-Removes files from this listing but not from the filesystem - use delete() for that.</td></tr>
+Removes files from this listing but not from the filesystem - use delete() for that. </td></tr>
 <tr>
 <td>remove( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td></td><td>
-Removes files from this listing but not from the filesystem - use delete() for that.</td></tr>
+Removes files from this listing but not from the filesystem - use delete() for that. </td></tr>
 <tr>
 <td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
-Removes files from this listing but not from the filesystem - use delete() for that.</td></tr>
+Removes files from this listing but not from the filesystem - use delete() for that. </td></tr>
 <tr>
 <td>remove( query:Function(String)-&gt;Logical )</td><td></td><td>
-Removes files from this listing but not from the filesystem - use delete() for that.</td></tr>
+Removes files from this listing but not from the filesystem - use delete() for that. </td></tr>
 <tr>
 <td>sync_to( dest_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose, &keep_unused, &dry_run, &missing_only, &if_newer )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-If 'if_newer' is not specified then files are copied if they are different.</td></tr>
+If 'if_newer' is not specified then files are copied if they are different. </td></tr>
 </table>
 
 
@@ -730,7 +730,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Useful when a re-entrant program needs a mutex - for example a CGI programthat is invoked multiple times concurrently.<br><br>USAGE<br>&nbsp;&nbsp;uses FileIO/MutexFile<br><br>&nbsp;&nbsp;use MutexFile("Mutex")<br>&nbsp;&nbsp;&nbsp;&nbsp;... # do other stuff<br>&nbsp;&nbsp;endUse<br>
+Useful when a re-entrant program needs a mutex - for example a CGI program that is invoked multiple times concurrently. <br><br>USAGE <br>&nbsp;&nbsp;uses FileIO/MutexFile<br><br>&nbsp;&nbsp;use MutexFile("Mutex")<br>&nbsp;&nbsp;&nbsp;&nbsp;... # do other stuff<br>&nbsp;&nbsp;endUse<br>
 ### Properties
 
 <table>

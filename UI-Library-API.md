@@ -125,7 +125,7 @@ extends <a href="UI-Library-API#class-Entity">Entity</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -173,7 +173,7 @@ for dirty rectangle tracking</td></tr>
 <td>draw()</td><td></td><td></td></tr>
 <tr>
 <td>draw_children()</td><td></td><td>
-Overridden in UIComponent.<br><br>Each UIComponent (including UI) manages drawing all of its descendants down to and includingother UIComponent objects but not descending into them. In other words, each UIComponent draws itsown descendants.</td></tr>
+Overridden in UIComponent. <br><br>Each UIComponent (including UI) manages drawing all of its descendants down to and including other UIComponent objects but not descending into them. In other words, each UIComponent draws its own descendants. </td></tr>
 <tr>
 <td>font()</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
 <tr>
@@ -214,7 +214,7 @@ Overridden in UIComponent.<br><br>Each UIComponent (including UI) manages drawin
 <td>dispatch_on_visit<<$VisitorType>>( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
 <td>find( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-Drawable2D">Drawable2D</a></td><td>
-Find the last child that contains 'pos'.</td></tr>
+Find the last child that contains 'pos'. </td></tr>
 <tr>
 <td>on_resize( callback:Function(Drawable2D) )</td><td></td><td></td></tr>
 <tr>
@@ -557,7 +557,7 @@ extends <a href="#class-NodeExtendedNodeType">Node&lt;&lt;Entity&gt;&gt;</a>
 <td>after( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>collect<<$EntityType>>( &all )</td><td><a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td>
-Returns an EntityCollector that can be 'use'd to obtain a listof descendent entities that are instanceOf $EntityType.<br><br>Parents will be placed in the list ahead of children.<br><br>Entities that are instanceOf UIComponent are collected but are not recursed intounless the &amp;all flag is used.<br><br>USAGE e.g.<br>&nbsp;&nbsp;use drawables = view.collect&lt;&lt;Drawable2D&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;forEach (drawable in drawables) ...<br>&nbsp;&nbsp;endUse<br></td></tr>
+Returns an EntityCollector that can be 'use'd to obtain a list of descendent entities that are instanceOf $EntityType. <br><br>Parents will be placed in the list ahead of children. <br><br>Entities that are instanceOf UIComponent are collected but are not recursed into unless the &amp;all flag is used. <br><br>USAGE e.g. <br>&nbsp;&nbsp;use drawables = view.collect&lt;&lt;Drawable2D&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;forEach (drawable in drawables) ...<br>&nbsp;&nbsp;endUse<br></td></tr>
 <tr>
 <td>collect<<$EntityType>>( condition:Function($EntityType)-&gt;Logical, &all )</td><td><a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -566,16 +566,16 @@ Returns an EntityCollector that can be 'use'd to obtain a listof descendent enti
 <td>collect_children<<$EntityType>>( list:<a href="#class-ListDataType">$EntityType[]</a>, condition:Function($EntityType)-&gt;Logical, &all )</td><td></td><td></td></tr>
 <tr>
 <td>dispatch( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last</td></tr>
+Send input events to children in reverse order because the top layer comes last </td></tr>
 <tr>
 <td>dispatch( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last</td></tr>
+Send input events to children in reverse order because the top layer comes last </td></tr>
 <tr>
 <td>dispatch( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last</td></tr>
+Send input events to children in reverse order because the top layer comes last </td></tr>
 <tr>
 <td>dispatch( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last</td></tr>
+Send input events to children in reverse order because the top layer comes last </td></tr>
 <tr>
 <td>dispatch_on<<$VisitorType>>( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
@@ -723,7 +723,7 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <td>is_repeat</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>keycode</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-if keycode == Keycode.UNICODE then 'syscode' contains unicode value</td></tr>
+if keycode == Keycode.UNICODE then 'syscode' contains unicode value </td></tr>
 <tr>
 <td>modifier_key_state</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -779,7 +779,7 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>cancelled</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-When a touch event in progress is interrupted then a RELEASE event is sentwith .cancelled==true.</td></tr>
+When a touch event in progress is interrupted then a RELEASE event is sent with .cancelled==true. </td></tr>
 <tr>
 <td>delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
@@ -861,14 +861,14 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <td>density</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>in_progress</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-macOS: in_progress means that either the finger is still resting on the Magic Mouse/trackpador that a "momentum scroll" is active. Either way scroll events are guaranteed to continueto be received until one where 'in_progress' is false.</td></tr>
+macOS: in_progress means that either the finger is still resting on the Magic Mouse/trackpad or that a "momentum scroll" is active. Either way scroll events are guaranteed to continue to be received until one where 'in_progress' is false. </td></tr>
 <tr>
 <td>is_consumed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_momentum</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>precise</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum.If this is true then is_progress and is_momentum are valid (and vice versa).</td></tr>
+True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum. If this is true then is_progress and is_momentum are valid (and vice versa). </td></tr>
 <tr>
 <td>refcount</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -896,7 +896,7 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum.If t
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-macOS with Magic Mouse or trackpad:- Tracks 0.25 seconds of continuous-gesture scroll data and accelerates<br>&nbsp;&nbsp;the scroll deltas to allow behavior similar to built-in OS scrolling.<br><br>Other OS or input device:- Scales each scroll delta by 'base_scale' with no acceleration.
+macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture scroll data and accelerates <br>&nbsp;&nbsp;the scroll deltas to allow behavior similar to built-in OS scrolling.<br><br>Other OS or input device: - Scales each scroll delta by 'base_scale' with no acceleration. 
 ### Properties
 
 <table>
@@ -924,7 +924,7 @@ macOS with Magic Mouse or trackpad:- Tracks 0.25 seconds of continuous-gesture s
 <td>init( [base_scale=5:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>add( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-Returns the scaled or accelerated scroll-delta.</td></tr>
+Returns the scaled or accelerated scroll-delta. </td></tr>
 <tr>
 <td>_process<<$history,$xy,$acceleration>>( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -998,7 +998,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>clear_pressed_keys()</td><td></td><td>
-Clears the key_pressed array - used when window focus is lost and regained</td></tr>
+Clears the key_pressed array - used when window focus is lost and regained </td></tr>
 <tr>
 <td>is_alt_pressed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1042,7 +1042,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>keycode_to_unicode( keycode:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_shift_pressed:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
 <td>unicode_to_keycode( unicode:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td>(Int32,Logical)</td><td>
-keycode, is_shifted</td></tr>
+keycode, is_shifted </td></tr>
 </table>
 
 
@@ -1096,10 +1096,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>position</td><td><a href="#class-OptionalDataType-compound">IntXY?</a></td><td>
-of most recently active press (may be still active)</td></tr>
+of most recently active press (may be still active) </td></tr>
 <tr>
 <td>positions</td><td><a href="#class-ListDataType">IntXY[]</a></td><td>
-of active presses</td></tr>
+of active presses </td></tr>
 </table>
 
 
@@ -1159,7 +1159,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1211,7 +1211,7 @@ for dirty rectangle tracking</td></tr>
 <td>request_redraw()</td><td></td><td></td></tr>
 <tr>
 <td>update()</td><td></td><td>
-Must update before layout so that new components created in update() can bemeasured in update_layout()</td></tr>
+Must update before layout so that new components created in update() can be measured in update_layout() </td></tr>
 <tr>
 <td>update_display_state()</td><td></td><td></td></tr>
 <tr>
@@ -1265,7 +1265,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>left</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1338,7 +1338,7 @@ extends <a href="UI-Library-API#class-Drawable2D">Drawable2D</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1366,7 +1366,7 @@ for dirty rectangle tracking</td></tr>
 <td>after_update_layout()</td><td></td><td></td></tr>
 <tr>
 <td>draw_children()</td><td></td><td>
-Each UIComponent (including UI) manages drawing all of its descendants down to and includingother UIComponent objects but not descending into them. In other words, each UIComponent draws itsown descendants.</td></tr>
+Each UIComponent (including UI) manages drawing all of its descendants down to and including other UIComponent objects but not descending into them. In other words, each UIComponent draws its own descendants. </td></tr>
 <tr>
 <td>expand_to_fill()</td><td></td><td></td></tr>
 <tr>
@@ -1395,7 +1395,7 @@ Each UIComponent (including UI) manages drawing all of its descendants down to a
 <td>text_content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>update_layout()</td><td></td><td>
-Normally called on the top-level UI but can also be called on a nested componentsuch as a UIScrollView.</td></tr>
+Normally called on the top-level UI but can also be called on a nested component such as a UIScrollView. </td></tr>
 <tr>
 <td>can_split_h( max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1465,10 +1465,10 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>line_spacing</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Extra pixels between lines</td></tr>
+Extra pixels between lines </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1604,7 +1604,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1659,10 +1659,10 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>line_spacing</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Extra pixels between lines</td></tr>
+Extra pixels between lines </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1751,7 +1751,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a>
 
 
-Special subclass for operator overrides
+Special subclass for operator overrides 
 ### Properties
 
 <table>
@@ -1770,7 +1770,7 @@ Special subclass for operator overrides
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1824,7 +1824,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1885,7 +1885,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1993,7 +1993,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2046,7 +2046,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2113,7 +2113,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2147,7 +2147,7 @@ for dirty rectangle tracking</td></tr>
 <td>after_update()</td><td></td><td></td></tr>
 <tr>
 <td>bottom_offset()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Result will be negative or zero.</td></tr>
+Result will be negative or zero. </td></tr>
 <tr>
 <td>content_height()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -2178,7 +2178,7 @@ Result will be negative or zero.</td></tr>
 <td>on( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>on_select( e_press:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a>, e_release:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td>
-UIScrollView consumes any original press event in preparation for dragging.If a release comes without turning into a drag, this pair of press/release eventsshould be dispatched to the appropriate subcomponent.</td></tr>
+UIScrollView consumes any original press event in preparation for dragging. If a release comes without turning into a drag, this pair of press/release events should be dispatched to the appropriate subcomponent. </td></tr>
 <tr>
 <td>on_select_background( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
@@ -2360,7 +2360,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2395,7 +2395,7 @@ for dirty rectangle tracking</td></tr>
 extends <a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a>
 
 
-Special subclass for operator overrides
+Special subclass for operator overrides 
 ### Properties
 
 <table>
@@ -2414,7 +2414,7 @@ Special subclass for operator overrides
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2450,7 +2450,7 @@ for dirty rectangle tracking</td></tr>
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
-Base class UIComponent implements stack layout, so this class just formalizesthat inherited functionality as a UILayout.
+Base class UIComponent implements stack layout, so this class just formalizes that inherited functionality as a UILayout. 
 ### Properties
 
 <table>
@@ -2469,7 +2469,7 @@ Base class UIComponent implements stack layout, so this class just formalizestha
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2514,7 +2514,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>weight</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-computed</td></tr>
+computed </td></tr>
 </table>
 
 
@@ -2541,7 +2541,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2599,7 +2599,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2732,7 +2732,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2793,7 +2793,7 @@ for dirty rectangle tracking</td></tr>
 extends <a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a>
 
 
-Special subclass for operator overrides
+Special subclass for operator overrides 
 ### Properties
 
 <table>
@@ -2812,7 +2812,7 @@ Special subclass for operator overrides
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2866,7 +2866,7 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2995,7 +2995,7 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>

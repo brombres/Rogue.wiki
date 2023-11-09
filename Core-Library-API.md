@@ -204,7 +204,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>call_exit_functions()</td><td></td><td>
-Called by the native layer when the program is ending normally or exitingdue to a System.exit(Int32) call.Ensure these functions won't be called multiple times</td></tr>
+Called by the native layer when the program is ending normally or exiting due to a System.exit(Int32) call. Ensure these functions won't be called multiple times </td></tr>
 <tr>
 <td>on_control_c( signum:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -392,7 +392,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>on_use()</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>on_end_use( object:$DataType )</td><td></td><td>
-override with desired object cleanup</td></tr>
+override with desired object cleanup </td></tr>
 </table>
 
 
@@ -611,7 +611,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>sqrt()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>th()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns Nst, Nnd, Nrd, Nth as appropriateExample:<br>&nbsp;&nbsp;local n = 23<br>&nbsp;&nbsp;println n.th  # 23rd<br></td></tr>
+Returns Nst, Nnd, Nrd, Nth as appropriate Example: <br>&nbsp;&nbsp;local n = 23<br>&nbsp;&nbsp;println n.th  # 23rd<br></td></tr>
 <tr>
 <td>to<<Rogue::Object>>()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
@@ -638,7 +638,7 @@ Returns Nst, Nnd, Nrd, Nth as appropriateExample:<br>&nbsp;&nbsp;local n = 23<br
 <td>print_power_of_2( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, digits:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
 <td>progress( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns the progress of this number along the interval from a to b.Examples:<br>&nbsp;&nbsp;2.progress(1,5) -&gt; 0.25<br>&nbsp;&nbsp;2.progress(5,1) -&gt; 0.75<br></td></tr>
+Returns the progress of this number along the interval from a to b. Examples: <br>&nbsp;&nbsp;2.progress(1,5) -&gt; 0.25<br>&nbsp;&nbsp;2.progress(5,1) -&gt; 0.75<br></td></tr>
 <tr>
 <td>rol( nbits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -687,7 +687,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>clamped_low( low:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a>, [bits=64:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt<br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optional "N"<br>&nbsp;&nbsp;but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum digits<br><br>&nbsp;&nbsp;'$' - Use base 16.<br>&nbsp;&nbsp;'%' - Use base 2.<br>&nbsp;&nbsp;'+' - Always add leading +/- sign in base 10.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number in base 10.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas in base 10.<br></td></tr>
+fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optional "N"<br>&nbsp;&nbsp;but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum digits<br><br>&nbsp;&nbsp;'$' - Use base 16.<br>&nbsp;&nbsp;'%' - Use base 2.<br>&nbsp;&nbsp;'+' - Always add leading +/- sign in base 10.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number in base 10.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas in base 10.<br></td></tr>
 <tr>
 <td>operator%( other:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
@@ -700,7 +700,7 @@ fmt<br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optio
 <td>print_power_of_2( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, digits:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
 <td>progress( a:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, b:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns the progress of this number along the interval from a to b.Examples:<br>&nbsp;&nbsp;1.progress(1,5) -&gt; 0.00<br>&nbsp;&nbsp;2.progress(1,5) -&gt; 0.25<br>&nbsp;&nbsp;3.progress(1,5) -&gt; 0.50<br>&nbsp;&nbsp;4.progress(1,5) -&gt; 0.75<br>&nbsp;&nbsp;5.progress(1,5) -&gt; 1.00<br>&nbsp;&nbsp;2.progress(5,1) -&gt; 0.75<br></td></tr>
+Returns the progress of this number along the interval from a to b. Examples: <br>&nbsp;&nbsp;1.progress(1,5) -&gt; 0.00<br>&nbsp;&nbsp;2.progress(1,5) -&gt; 0.25<br>&nbsp;&nbsp;3.progress(1,5) -&gt; 0.50<br>&nbsp;&nbsp;4.progress(1,5) -&gt; 0.75<br>&nbsp;&nbsp;5.progress(1,5) -&gt; 1.00<br>&nbsp;&nbsp;2.progress(5,1) -&gt; 0.75<br></td></tr>
 <tr>
 <td>rol( nbits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
@@ -817,7 +817,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>integer_bits()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>is_infinite()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true for positive OR negative infinity</td></tr>
+Returns true for positive OR negative infinity </td></tr>
 <tr>
 <td>is_NaN()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -840,7 +840,7 @@ Returns true for positive OR negative infinity</td></tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>atan2( x:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td>
-Equivalent to atan2(this,x)</td></tr>
+Equivalent to atan2(this,x) </td></tr>
 <tr>
 <td>clamped( low:<a href="Core-Library-API#class-Real32-primitive">Real32</a>, high:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
@@ -849,15 +849,15 @@ Equivalent to atan2(this,x)</td></tr>
 <td>clamped_low( low:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt<br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
+fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
 <td>is_string_accurate_at( decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>lerp( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Assumes this Real32 is a progress value in the 0.0 to 1.0 range.Returns the position from 'a' to 'b' based on this progress.</td></tr>
+Assumes this Real32 is a progress value in the 0.0 to 1.0 range. Returns the position from 'a' to 'b' based on this progress. </td></tr>
 <tr>
 <td>lerp( a:<a href="Core-Library-API#class-Real32-primitive">Real32</a>, b:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td>
-Assumes this Real32 is a progress value in the 0.0 to 1.0 range.Returns the position from 'a' to 'b' based on this progress.</td></tr>
+Assumes this Real32 is a progress value in the 0.0 to 1.0 range. Returns the position from 'a' to 'b' based on this progress. </td></tr>
 <tr>
 <td>operator%( other:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
@@ -902,7 +902,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>integer_bits()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>is_infinite()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true for positive OR negative infinity</td></tr>
+Returns true for positive OR negative infinity </td></tr>
 <tr>
 <td>is_NaN()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -925,7 +925,7 @@ Returns true for positive OR negative infinity</td></tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>atan2( x:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Equivalent to atan2(this,x)</td></tr>
+Equivalent to atan2(this,x) </td></tr>
 <tr>
 <td>clamped( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -934,17 +934,17 @@ Equivalent to atan2(this,x)</td></tr>
 <td>clamped_low( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt<br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
+fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
 <td>is_string_accurate_at( decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>lerp( a:<a href="Graphics-Library-API#class-Color-compound">Color</a>, b:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
 <td>lerp( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, b:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Assumes this Real64 is a progress value in the 0.0 to 1.0 range.Returns the position from 'a' to 'b' based on this progress.</td></tr>
+Assumes this Real64 is a progress value in the 0.0 to 1.0 range. Returns the position from 'a' to 'b' based on this progress. </td></tr>
 <tr>
 <td>lerp( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, b:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Assumes this Real64 is a progress value in the 0.0 to 1.0 range.Returns the position from 'a' to 'b' based on this progress.</td></tr>
+Assumes this Real64 is a progress value in the 0.0 to 1.0 range. Returns the position from 'a' to 'b' based on this progress. </td></tr>
 <tr>
 <td>operator%( other:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -962,7 +962,7 @@ Assumes this Real64 is a progress value in the 0.0 to 1.0 range.Returns the posi
 extends <a href="Core-Library-API#class-Process">Process</a>
 
 
-Mac/Linux version loosely based on:https://stackoverflow.com/questions/13893085/posix-spawnp-and-piping-child-output-to-a-string/27328610
+Mac/Linux version loosely based on: https://stackoverflow.com/questions/13893085/posix-spawnp-and-piping-child-output-to-a-string/27328610 
 ### Properties
 
 <table>
@@ -1004,7 +1004,7 @@ Mac/Linux version loosely based on:https://stackoverflow.com/questions/13893085/
 <td>launch( &readable, &writable, &env )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>update_io( &poll_blocks )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if we should keep updating</td></tr>
+Returns true if we should keep updating </td></tr>
 </table>
 
 
@@ -1226,14 +1226,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Process">Process</a>
 
 
-Based on:https://msdn.microsoft.com/en-us/library/windows/desktop/ms682499(v=vs.85).aspx
+Based on: https://msdn.microsoft.com/en-us/library/windows/desktop/ms682499(v=vs.85).aspx 
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>arg_string_utf16</td><td><a href="Codec-Library-API#class-UTF16String">UTF16String</a></td><td>
-arg_string_utf16 must be kept for the duration of the process; allowing itto be GC'd can crash the process</td></tr>
+arg_string_utf16 must be kept for the duration of the process; allowing it to be GC'd can crash the process </td></tr>
 <tr>
 <td>args</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
@@ -1265,7 +1265,7 @@ arg_string_utf16 must be kept for the duration of the process; allowing itto be 
 <td>init( args:<a href="Collection-Library-API#class-String">String[]</a>, &readable, &writable, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &env )</td><td></td><td></td></tr>
 <tr>
 <td>init( cmd:<a href="Core-Library-API#class-String">String</a>, &readable, &writable, is_blocking:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &env )</td><td></td><td>
-On Windows a cmd like:           "space separated.exe" "arg"Must be wrapped in extra quotes: ""space separated.exe" "arg""</td></tr>
+On Windows a cmd like:           "space separated.exe" "arg" Must be wrapped in extra quotes: ""space separated.exe" "arg"" </td></tr>
 <tr>
 <td>finish()</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
 <tr>
@@ -1274,7 +1274,7 @@ On Windows a cmd like:           "space separated.exe" "arg"Must be wrapped in e
 <td>on_cleanup()</td><td></td><td></td></tr>
 <tr>
 <td>update_io()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if we should keep updating</td></tr>
+Returns true if we should keep updating </td></tr>
 <tr>
 <td>launch( &readable, &writable, &env )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -2055,7 +2055,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>create( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>exists( string:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns false if the string is null or empty; otherwise returns true.</td></tr>
+Returns false if the string is null or empty; otherwise returns true. </td></tr>
 <tr>
 <td>operator*( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2095,13 +2095,13 @@ Returns false if the string is null or empty; otherwise returns true.</td></tr>
 <td>at_newline</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-in whole characters</td></tr>
+in whole characters </td></tr>
 <tr>
 <td>cursor_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-in characters</td></tr>
+in characters </td></tr>
 <tr>
 <td>cursor_offset</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-in bytes</td></tr>
+in bytes </td></tr>
 <tr>
 <td>data</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -2110,7 +2110,7 @@ in bytes</td></tr>
 <td>indent</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>is_ascii</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-makes indexing easier if true</td></tr>
+makes indexing easier if true </td></tr>
 <tr>
 <td>is_immutable</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -2124,7 +2124,7 @@ makes indexing easier if true</td></tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
 <td>init( _data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-'_data' must be valid UTF-8.</td></tr>
+'_data' must be valid UTF-8. </td></tr>
 <tr>
 <td>init( byte_capacity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -2149,7 +2149,7 @@ makes indexing easier if true</td></tr>
 <td>decode_base64()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>extract_indentation()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string consisting of this string's leading spaces and tabs.</td></tr>
+Returns a string consisting of this string's leading spaces and tabs. </td></tr>
 <tr>
 <td>first()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
@@ -2180,12 +2180,12 @@ Returns a string consisting of this string's leading spaces and tabs.</td></tr>
 <td>remove_last()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
 <td>reverse()</td><td></td><td>
-Reverses the characters in this mutable String.</td></tr>
+Reverses the characters in this mutable String. </td></tr>
 <tr>
 <td>reversed()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>split()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
-Splits the string on whitespace</td></tr>
+Splits the string on whitespace </td></tr>
 <tr>
 <td>to<<Rogue::Byte[]>>()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -2202,17 +2202,17 @@ Splits the string on whitespace</td></tr>
 <td>to_lowercase()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to_plain_ascii()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Converts or strips any non-ASCII Unicode.- Converts letters with diacritical marks to plain ASCII letters (ä -&gt; a).- Converts some other letter-like symbols into letters.- Strips out any other characters with Unicode values greater than 127.</td></tr>
+Converts or strips any non-ASCII Unicode. - Converts letters with diacritical marks to plain ASCII letters (ä -&gt; a). - Converts some other letter-like symbols into letters. - Strips out any other characters with Unicode values greater than 127. </td></tr>
 <tr>
 <td>to_uppercase()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to_utf8()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>trimmed()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Trim white spaces on both ends</td></tr>
+Trim white spaces on both ends </td></tr>
 <tr>
 <td>after( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns the substring of this string that occurs afterthe given index.<br><br>Equivalent to `from(index+1)`.</td></tr>
+Returns the substring of this string that occurs after the given index. <br><br>Equivalent to `from(index+1)`. </td></tr>
 <tr>
 <td>after_any( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2231,10 +2231,10 @@ Returns the substring of this string that occurs afterthe given index.<br><br>Eq
 <td>after_prefix( st:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>appending( other:<a href="Core-Library-API#class-String">String</a>, [spacer=" ":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-If this string is empty then 'other' is returned.Otherwise, 'this+spacer+other' is returned.</td></tr>
+If this string is empty then 'other' is returned. Otherwise, 'this+spacer+other' is returned. </td></tr>
 <tr>
 <td>before( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns the substring of this string that occur beforethe given index.<br><br>Equivalent to ''leftmost(index)''.</td></tr>
+Returns the substring of this string that occur before the given index. <br><br>Equivalent to ''leftmost(index)''. </td></tr>
 <tr>
 <td>before_first( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2267,7 +2267,7 @@ Returns the substring of this string that occur beforethe given index.<br><br>Eq
 <td>contains_at( substring:<a href="Core-Library-API#class-String">String</a>, at_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>contains_pattern( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if this string contains the pattern "*&lt;pattern&gt;*" - in other words any number of characterscan come before and after the matching pattern.<br><br>The pattern is matched literally apart from the following special sequences and behavior:<br>&nbsp;&nbsp;&#42;    - Matches any number of characters.<br>&nbsp;&nbsp;?    - Matches any single character.<br>&nbsp;&nbsp;$    - Like '&#42;' but discards leading whitespace; is used as a marker in extract&#95;string(s).<br>&nbsp;&nbsp;$(I) - Matches an integer character sequence.<br>&nbsp;&nbsp;$(R) - Matches a real number character sequence.<br>&nbsp;&nbsp;$(#) - Matches a single digit 0-9<br>&nbsp;&nbsp;$($) - Matches a single literal '$'.<br>&nbsp;&nbsp;' '  - A space matches 1 or more spaces and tabs.<br><br>Finally, extra whitespace in this string that isn't matched in the pattern string is ignored as longas the whitespace doesn't have alphanumeric characters on both sides.<br><br>For example, "a += c".contains_pattern("a+=c") -&gt; trueFor example, "a b c".contains_pattern("abc") -&gt; false</td></tr>
+Returns true if this string contains the pattern "*&lt;pattern&gt;*" - in other words any number of characters can come before and after the matching pattern. <br><br>The pattern is matched literally apart from the following special sequences and behavior: <br>&nbsp;&nbsp;&#42;    - Matches any number of characters.<br>&nbsp;&nbsp;?    - Matches any single character.<br>&nbsp;&nbsp;$    - Like '&#42;' but discards leading whitespace; is used as a marker in extract&#95;string(s).<br>&nbsp;&nbsp;$(I) - Matches an integer character sequence.<br>&nbsp;&nbsp;$(R) - Matches a real number character sequence.<br>&nbsp;&nbsp;$(#) - Matches a single digit 0-9<br>&nbsp;&nbsp;$($) - Matches a single literal '$'.<br>&nbsp;&nbsp;' '  - A space matches 1 or more spaces and tabs.<br><br>Finally, extra whitespace in this string that isn't matched in the pattern string is ignored as long as the whitespace doesn't have alphanumeric characters on both sides. <br><br>For example, "a += c".contains_pattern("a+=c") -&gt; true For example, "a b c".contains_pattern("abc") -&gt; false </td></tr>
 <tr>
 <td>count( look_for:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -2282,10 +2282,10 @@ Returns true if this string contains the pattern "*&lt;pattern&gt;*" - in other 
 <td>equals( other:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>extract_string( format:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Extracts the string corresponding to the first '$' marker in the given format pattern.<br><br>The format pattern is matched literally apart from the following special sequences and behavior:<br>&nbsp;&nbsp;&#42;    - Matches any number of characters.<br>&nbsp;&nbsp;?    - Matches any single character.<br>&nbsp;&nbsp;$    - Like '&#42;' but discards leading whitespace; is used as a marker in extract&#95;string(s).<br>&nbsp;&nbsp;$(I) - Matches an integer character sequence.<br>&nbsp;&nbsp;$(R) - Matches a real number character sequence.<br>&nbsp;&nbsp;$(#) - Matches a single digit 0-9<br>&nbsp;&nbsp;$($) - Matches a single literal '$'.<br>&nbsp;&nbsp;' '  - A space matches 1 or more spaces and tabs.<br><br>Finally, extra whitespace in this string that isn't matched in the pattern string is ignored as longas the whitespace doesn't have alphanumeric characters on both sides.<br><br>EXAMPLE<br>&nbsp;&nbsp;println "&lt;tag name='abc'/&gt;".extract&#95;string( "&#42;'$'&#42;" )<br>&nbsp;&nbsp;# prints: abc<br></td></tr>
+Extracts the string corresponding to the first '$' marker in the given format pattern. <br><br>The format pattern is matched literally apart from the following special sequences and behavior: <br>&nbsp;&nbsp;&#42;    - Matches any number of characters.<br>&nbsp;&nbsp;?    - Matches any single character.<br>&nbsp;&nbsp;$    - Like '&#42;' but discards leading whitespace; is used as a marker in extract&#95;string(s).<br>&nbsp;&nbsp;$(I) - Matches an integer character sequence.<br>&nbsp;&nbsp;$(R) - Matches a real number character sequence.<br>&nbsp;&nbsp;$(#) - Matches a single digit 0-9<br>&nbsp;&nbsp;$($) - Matches a single literal '$'.<br>&nbsp;&nbsp;' '  - A space matches 1 or more spaces and tabs.<br><br>Finally, extra whitespace in this string that isn't matched in the pattern string is ignored as long as the whitespace doesn't have alphanumeric characters on both sides. <br><br>EXAMPLE <br>&nbsp;&nbsp;println "&lt;tag name='abc'/&gt;".extract&#95;string( "&#42;'$'&#42;" )<br>&nbsp;&nbsp;# prints: abc<br></td></tr>
 <tr>
 <td>extract_strings( format:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
-Extracts multiple strings, each corresponding to a '$' marker in the format pattern.See extract_string() for additional details.<br><br>EXAMPLE<br>&nbsp;&nbsp;println "position = (x,4)".extract&#95;strings( "&#42;($,$)" )<br>&nbsp;&nbsp;# prints: [x,4]<br></td></tr>
+Extracts multiple strings, each corresponding to a '$' marker in the format pattern. See extract_string() for additional details. <br><br>EXAMPLE <br>&nbsp;&nbsp;println "position = (x,4)".extract&#95;strings( "&#42;($,$)" )<br>&nbsp;&nbsp;# prints: [x,4]<br></td></tr>
 <tr>
 <td>extract_strings( format:<a href="Core-Library-API#class-String">String</a>, results:<a href="Collection-Library-API#class-String">String[]</a>, &ignore_case )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
@@ -2322,25 +2322,25 @@ Extracts multiple strings, each corresponding to a '$' marker in the format patt
 <td>locate_last( other:<a href="Core-Library-API#class-String">String</a>, starting_index:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
 <td>locate_nth( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
-n=1 finds the first match from the left side (or optional first index), etc.</td></tr>
+n=1 finds the first match from the left side (or optional first index), etc. </td></tr>
 <tr>
 <td>locate_nth( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
-n=1 finds the first match from the left side (or optional first index), etc.</td></tr>
+n=1 finds the first match from the left side (or optional first index), etc. </td></tr>
 <tr>
 <td>locate_nth_last( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
-n=1 finds the first match from the right side (or optional first index), etc.</td></tr>
+n=1 finds the first match from the right side (or optional first index), etc. </td></tr>
 <tr>
 <td>locate_nth_last( other:<a href="Core-Library-API#class-String">String</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, optional_i1:<a href="#class-OptionalDataType-compound">Int32?</a>, &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
-n=1 finds the first match from the right side (or optional first index), etc.</td></tr>
+n=1 finds the first match from the right side (or optional first index), etc. </td></tr>
 <tr>
 <td>locate_pattern( pattern:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &ignore_case )</td><td><a href="#class-OptionalDataType-compound">Span?</a></td><td>
-EXAMPLE<br>&nbsp;&nbsp;"ab cd ef gh ij".locate&#95;pattern("cd $ gh") -&gt; Span(3,8)<br></td></tr>
+EXAMPLE <br>&nbsp;&nbsp;"ab cd ef gh ij".locate&#95;pattern("cd $ gh") -&gt; Span(3,8)<br></td></tr>
 <tr>
 <td>matches_pattern( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if this string matches the given pattern.<br><br>The pattern is matched literally apart from the following special sequences and behavior:<br>&nbsp;&nbsp;&#42;    - Matches any number of characters.<br>&nbsp;&nbsp;?    - Matches any single character.<br>&nbsp;&nbsp;$    - Like '&#42;' but discards leading whitespace; is used as a marker in extract&#95;string(s).<br>&nbsp;&nbsp;$(I) - Matches an integer character sequence.<br>&nbsp;&nbsp;$(R) - Matches a real number character sequence.<br>&nbsp;&nbsp;$(#) - Matches a single digit 0-9<br>&nbsp;&nbsp;$($) - Matches a single literal '$'.<br>&nbsp;&nbsp;' '  - A space matches 1 or more spaces and tabs.<br><br>Finally, extra whitespace in this string that isn't matched in the pattern string is ignored as longas the whitespace doesn't have alphanumeric characters on both sides.<br><br>For example, "a += c".matches_pattern("a+=c") -&gt; trueFor example, "a b c".matches_pattern("abc") -&gt; false</td></tr>
+Returns true if this string matches the given pattern. <br><br>The pattern is matched literally apart from the following special sequences and behavior: <br>&nbsp;&nbsp;&#42;    - Matches any number of characters.<br>&nbsp;&nbsp;?    - Matches any single character.<br>&nbsp;&nbsp;$    - Like '&#42;' but discards leading whitespace; is used as a marker in extract&#95;string(s).<br>&nbsp;&nbsp;$(I) - Matches an integer character sequence.<br>&nbsp;&nbsp;$(R) - Matches a real number character sequence.<br>&nbsp;&nbsp;$(#) - Matches a single digit 0-9<br>&nbsp;&nbsp;$($) - Matches a single literal '$'.<br>&nbsp;&nbsp;' '  - A space matches 1 or more spaces and tabs.<br><br>Finally, extra whitespace in this string that isn't matched in the pattern string is ignored as long as the whitespace doesn't have alphanumeric characters on both sides. <br><br>For example, "a += c".matches_pattern("a+=c") -&gt; true For example, "a b c".matches_pattern("abc") -&gt; false </td></tr>
 <tr>
 <td>pluralized( quantity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a pluralized form of this string.<br><br>This string may be of the form "singlar" or "singlar/plural",where both singular and plural parts may contain a "#"to indicate where the given ''quantity'' should be inserted.<br><br>If the string only contains the "singular" part, first asubstring of the form "(s)" or "(es)" (etc.) is looked for.If that exists, it is included in the result if the stringis plural and omitted if the string is singular.<br><br>If there is no "(s)" (etc.) then either "s" or "es" isinserted after the last letter - "es" is used only when thelast letter is an "s" already.<br><br>Examples:<br><br>&nbsp;&nbsp;"cat".pluralized(1)   # returns: cat<br>&nbsp;&nbsp;"cat".pluralized(2)   # returns: cats<br>&nbsp;&nbsp;"My # glass.".pluralized(1)  # returns: My 1 glass.<br>&nbsp;&nbsp;"My # glass.".pluralized(2)  # returns: My 2 glasses.<br>&nbsp;&nbsp;"a thief./# thieves".pluralized(1)   # returns: a thief.<br>&nbsp;&nbsp;"a thief./# thieves".pluralized(40)  # returns: 40 thieves.<br>&nbsp;&nbsp;"# match(es) found".pluralized(1)    # returns: 1 match found<br>&nbsp;&nbsp;"# match(es) found".pluralized(0)    # returns: 0 matches found<br></td></tr>
+Returns a pluralized form of this string. <br><br>This string may be of the form "singlar" or "singlar/plural", where both singular and plural parts may contain a "#" to indicate where the given ''quantity'' should be inserted. <br><br>If the string only contains the "singular" part, first a substring of the form "(s)" or "(es)" (etc.) is looked for. If that exists, it is included in the result if the string is plural and omitted if the string is singular. <br><br>If there is no "(s)" (etc.) then either "s" or "es" is inserted after the last letter - "es" is used only when the last letter is an "s" already. <br><br>Examples: <br><br>&nbsp;&nbsp;"cat".pluralized(1)   # returns: cat<br>&nbsp;&nbsp;"cat".pluralized(2)   # returns: cats<br>&nbsp;&nbsp;"My # glass.".pluralized(1)  # returns: My 1 glass.<br>&nbsp;&nbsp;"My # glass.".pluralized(2)  # returns: My 2 glasses.<br>&nbsp;&nbsp;"a thief./# thieves".pluralized(1)   # returns: a thief.<br>&nbsp;&nbsp;"a thief./# thieves".pluralized(40)  # returns: 40 thieves.<br>&nbsp;&nbsp;"# match(es) found".pluralized(1)    # returns: 1 match found<br>&nbsp;&nbsp;"# match(es) found".pluralized(0)    # returns: 0 matches found<br></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
@@ -2389,15 +2389,15 @@ Returns a pluralized form of this string.<br><br>This string may be of the form 
 <td>replacing( look_for:<a href="Core-Library-API#class-Character-primitive">Character</a>, replace_with:<a href="Core-Library-API#class-Character-primitive">Character</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>replacing( look_for:<a href="Core-Library-API#class-Character-primitive">Character</a>, replace_with:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a modified string where all instances of''look_for'' are replaced with ''replace_with''.</td></tr>
+Returns a modified string where all instances of ''look_for'' are replaced with ''replace_with''. </td></tr>
 <tr>
 <td>replacing( look_for:<a href="Core-Library-API#class-String">String</a>, replace_with:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a modified string where all instances of''look_for'' are replaced with ''replace_with''.</td></tr>
+Returns a modified string where all instances of ''look_for'' are replaced with ''replace_with''. </td></tr>
 <tr>
 <td>replacing_at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, replace_with:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>replacing_pattern( search_pattern:<a href="Core-Library-API#class-String">String</a>, replacement_pattern:<a href="Core-Library-API#class-String">String</a>, [parens="()":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Search pattern has same "$*?" wildcard format as .extract_strings():<br>&nbsp;&nbsp;- '$' acts as '&#42;' but also denotes a piece to be extracted.<br>Replacement pattern contains '$' to denote implicitly-paired points of substitution'$(0)' etc. to indicate the 0th, etc. extracted value. '$()' can be used toescape the special meaning of a successive '(0)' and '$($)' can be written toindicate a literal '$'.<br><br>If this string contains line breaks then the search is performed on separate linesin order to avoid excessive search times by wildcards.<br><br>Examples:<br>&nbsp;&nbsp;"Alice and Bob".replacing&#95;pattern( "$ and $", "$ &amp; $" ) -&gt; "Alice &amp; Bob"<br>&nbsp;&nbsp;"Alice and Bob".replacing&#95;pattern( "$ and $", "$(1) and $(0)" ) -&gt; "Bob and Alice"<br></td></tr>
+Search pattern has same "$*?" wildcard format as .extract_strings(): <br>&nbsp;&nbsp;- '$' acts as '&#42;' but also denotes a piece to be extracted.<br>Replacement pattern contains '$' to denote implicitly-paired points of substitution '$(0)' etc. to indicate the 0th, etc. extracted value. '$()' can be used to escape the special meaning of a successive '(0)' and '$($)' can be written to indicate a literal '$'. <br><br>If this string contains line breaks then the search is performed on separate lines in order to avoid excessive search times by wildcards. <br><br>Examples: <br>&nbsp;&nbsp;"Alice and Bob".replacing&#95;pattern( "$ and $", "$ &amp; $" ) -&gt; "Alice &amp; Bob"<br>&nbsp;&nbsp;"Alice and Bob".replacing&#95;pattern( "$ and $", "$(1) and $(0)" ) -&gt; "Bob and Alice"<br></td></tr>
 <tr>
 <td>reserve( additional_bytes:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -2406,12 +2406,12 @@ Search pattern has same "$*?" wildcard format as .extract_strings():<br>&nbsp;&n
 <td>rightmost_common_substring_count( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>set_cursor( character_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Sets this string's cursor_offset (in bytes) and cursor_index (in characters)</td></tr>
+Sets this string's cursor_offset (in bytes) and cursor_index (in characters) </td></tr>
 <tr>
 <td>set_indent( indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>split( group_size:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
-Splits this string into groups of size 'group_size'. Specify a negativeto begin grouping on the left or positive to begin grouping on the right.<br><br>Examples:<br>&nbsp;&nbsp;"ABCDEFGH".split(-3) -&gt; ["ABC","DEF","GH"]<br>&nbsp;&nbsp;"ABCDEFGH".split(3)  -&gt; ["AB","CDE","FGH"]<br>&nbsp;&nbsp;println 2000-&gt;String(&amp;binary).split(4).join(' ')<br>&nbsp;&nbsp;&nbsp;&nbsp;# 0000 0000 0000 0000 0000 0111 1101 0000<br></td></tr>
+Splits this string into groups of size 'group_size'. Specify a negative to begin grouping on the left or positive to begin grouping on the right. <br><br>Examples: <br>&nbsp;&nbsp;"ABCDEFGH".split(-3) -&gt; ["ABC","DEF","GH"]<br>&nbsp;&nbsp;"ABCDEFGH".split(3)  -&gt; ["AB","CDE","FGH"]<br>&nbsp;&nbsp;println 2000-&gt;String(&amp;binary).split(4).join(' ')<br>&nbsp;&nbsp;&nbsp;&nbsp;# 0000 0000 0000 0000 0000 0111 1101 0000<br></td></tr>
 <tr>
 <td>split( separator:<a href="Core-Library-API#class-Character-primitive">Character</a>, &ignore_case )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
@@ -2430,13 +2430,13 @@ Splits this string into groups of size 'group_size'. Specify a negativeto begin 
 <td>to_escaped_ascii( [additional_characters_to_escape="":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>unescaped( result:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Replaces Rogue escape sequences with the characters they represent.<br><br>\ch       -&gt; ch\b        -&gt; BACKSPACE (Character 8)\e        -&gt; ESCAPE    (Character 27)\f        -&gt; FORM FEED (Character 12)\n        -&gt; NEWLINE   (Character 10)\r        -&gt; RETURN    (Character 13)\t        -&gt; TAB       (Character 9)\v        -&gt; V-TAB     (Character 11)\0        -&gt; NULL      (Character 0)\xHH      -&gt; Character(0xHH)\uHHHH    -&gt; Character(0xHHHH)\[HHHHHH] -&gt; Character(0xHHHHHH)  (H can be 1-6 hex digits)</td></tr>
+Replaces Rogue escape sequences with the characters they represent. <br><br>\ch       -&gt; ch \b        -&gt; BACKSPACE (Character 8) \e        -&gt; ESCAPE    (Character 27) \f        -&gt; FORM FEED (Character 12) \n        -&gt; NEWLINE   (Character 10) \r        -&gt; RETURN    (Character 13) \t        -&gt; TAB       (Character 9) \v        -&gt; V-TAB     (Character 11) \0        -&gt; NULL      (Character 0) \xHH      -&gt; Character(0xHH) \uHHHH    -&gt; Character(0xHHHH) \[HHHHHH] -&gt; Character(0xHHHHHH)  (H can be 1-6 hex digits) </td></tr>
 <tr>
 <td>unleft( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-"abc".unleft(1) -&gt; bc</td></tr>
+"abc".unleft(1) -&gt; bc </td></tr>
 <tr>
 <td>unright( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-"abc".unright(1) -&gt; ab</td></tr>
+"abc".unright(1) -&gt; ab </td></tr>
 <tr>
 <td>up_to_first( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2447,31 +2447,31 @@ Replaces Rogue escape sequences with the characters they represent.<br><br>\ch  
 <td>up_to_last( st:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>with_prefix( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string that begins with the given character. If this string already begins with thegiven character then this string is returned unchanged.</td></tr>
+Returns a string that begins with the given character. If this string already begins with the given character then this string is returned unchanged. </td></tr>
 <tr>
 <td>with_prefix( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string that begins with the given text. If this string already begins with the giventext then this string is returned unchanged.</td></tr>
+Returns a string that begins with the given text. If this string already begins with the given text then this string is returned unchanged. </td></tr>
 <tr>
 <td>with_suffix( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string that ends with the given character. If this string already ends with thegiven character then this string is returned unchanged.</td></tr>
+Returns a string that ends with the given character. If this string already ends with the given character then this string is returned unchanged. </td></tr>
 <tr>
 <td>with_suffix( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string that ends with the given text. If this string already ends with the giventext then this string is returned unchanged.</td></tr>
+Returns a string that ends with the given text. If this string already ends with the given text then this string is returned unchanged. </td></tr>
 <tr>
 <td>without_suffix( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Like before_suffix() but removes multiple copies of the given character.</td></tr>
+Like before_suffix() but removes multiple copies of the given character. </td></tr>
 <tr>
 <td>without_suffix( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Like before_suffix() but removes multiple copies of the given string.</td></tr>
+Like before_suffix() but removes multiple copies of the given string. </td></tr>
 <tr>
 <td>word_wrap( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, allow_break_after:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
-Returns a word-wrapped version of this string as a list of lines.Existing newlines characters will cause a new line to beginimmediately.  Spaces immediately following existing newlinecharacters are preserved.</td></tr>
+Returns a word-wrapped version of this string as a list of lines. Existing newlines characters will cause a new line to begin immediately.  Spaces immediately following existing newline characters are preserved. </td></tr>
 <tr>
 <td>word_wrapped( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, allow_break_after:<a href="Core-Library-API#class-String">String</a>, [buffer=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Prints a word-wrapped version of this string to the givenString.  Existing newlines characters will cause a new line tobegin immediately.  Spaces immediately following existing newlinecharacters are preserved.</td></tr>
+Prints a word-wrapped version of this string to the given String.  Existing newlines characters will cause a new line to begin immediately.  Spaces immediately following existing newline characters are preserved. </td></tr>
 <tr>
 <td>_round_off()</td><td></td><td>
-Internal use.<br><br>Removes the last digit and rounds off preceding digits accordingly.<br><br>Requires: this mutable String contains a real number (and only a real number)in the form [0-9]*.[0-9]+</td></tr>
+Internal use. <br><br>Removes the last digit and rounds off preceding digits accordingly. <br><br>Requires: this mutable String contains a real number (and only a real number) in the form [0-9]*.[0-9]+ </td></tr>
 <tr>
 <td>_extract_strings( i0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, remaining_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, format:<a href="Core-Library-API#class-String">String</a>, f0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fcount:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, results:<a href="Collection-Library-API#class-String">String[]</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -2686,7 +2686,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>executable_filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>execution_start_ms</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Minus 1 so that initial time is not 0</td></tr>
+Minus 1 so that initial time is not 0 </td></tr>
 </table>
 
 
@@ -2698,10 +2698,10 @@ Minus 1 so that initial time is not 0</td></tr>
 <td>executable_filepath()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>execution_time()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Execution time in seconds.</td></tr>
+Execution time in seconds. </td></tr>
 <tr>
 <td>execution_time_ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Execution time in milliseconds.</td></tr>
+Execution time in milliseconds. </td></tr>
 <tr>
 <td>home_folder()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2722,14 +2722,14 @@ Execution time in milliseconds.</td></tr>
 <td>is_windows()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>os()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns one of:<br>&nbsp;&nbsp;macOS<br>&nbsp;&nbsp;Windows<br>&nbsp;&nbsp;iOS<br>&nbsp;&nbsp;Android<br>&nbsp;&nbsp;Cygwin<br>&nbsp;&nbsp;Web<br>&nbsp;&nbsp;Linux (includes Unix and Posix)<br></td></tr>
+Returns one of: <br>&nbsp;&nbsp;macOS<br>&nbsp;&nbsp;Windows<br>&nbsp;&nbsp;iOS<br>&nbsp;&nbsp;Android<br>&nbsp;&nbsp;Cygwin<br>&nbsp;&nbsp;Web<br>&nbsp;&nbsp;Linux (includes Unix and Posix)<br></td></tr>
 <tr>
 <td>request_gc()</td><td></td><td></td></tr>
 <tr>
 <td>sync_storage()</td><td></td><td></td></tr>
 <tr>
 <td>ticks()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Execution time in 1/60th second ticks, +1 to avoid potential logic bugs with 0.</td></tr>
+Execution time in 1/60th second ticks, +1 to avoid potential logic bugs with 0. </td></tr>
 <tr>
 <td>time()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -2738,12 +2738,12 @@ Execution time in 1/60th second ticks, +1 to avoid potential logic bugs with 0.<
 <td>exit( [result_code=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>find_executable( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">File?</a></td><td>
-Returns the executable filepath of the given program or else null.Uses 'where' on Windows and 'which' on other platforms.</td></tr>
+Returns the executable filepath of the given program or else null. Uses 'where' on Windows and 'which' on other platforms. </td></tr>
 <tr>
 <td>run( command:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>sleep( seconds:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td>
-Suspends execution of this program for the specified number of seconds.</td></tr>
+Suspends execution of this program for the specified number of seconds. </td></tr>
 <tr>
 <td>sleep_ms( ms:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -2800,10 +2800,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>create()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
 <td>create_list()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
-Convenience syntax: @[] is equivalent to Value.create_list()</td></tr>
+Convenience syntax: @[] is equivalent to Value.create_list() </td></tr>
 <tr>
 <td>create_table()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
-Convenience syntax: @{} is equivalent to Value.create_table()</td></tr>
+Convenience syntax: @{} is equivalent to Value.create_table() </td></tr>
 <tr>
 <td>create( value:<a href="#class-TableKeyTypeValueType">[String:Value]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -2857,7 +2857,7 @@ Convenience syntax: @{} is equivalent to Value.create_table()</td></tr>
 <td>logical</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>object</td><td><a href="Core-Library-API#class-Object">Object</a></td><td>
-Can't be mixed into the union due to GC constraints</td></tr>
+Can't be mixed into the union due to GC constraints </td></tr>
 <tr>
 <td>real</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -2879,13 +2879,13 @@ Can't be mixed into the union due to GC constraints</td></tr>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>as_list()</td><td><a href="#class-ListDataType">Value[]</a></td><td>
-If this value .is_list, returns the backing Value[] list; otherwise returns null.</td></tr>
+If this value .is_list, returns the backing Value[] list; otherwise returns null. </td></tr>
 <tr>
 <td>as_string()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-If this value .is_string, returns the backing String; otherwise returns null.<br><br>&nbsp;&nbsp;Value     | -&gt;String  |  .as&#95;string<br>&nbsp;&nbsp;----------|-----------|------------<br>&nbsp;&nbsp;null      | "null"    | null<br>&nbsp;&nbsp;undefined | ""        | null<br>&nbsp;&nbsp;"ABC"     | "ABC"     | ABC<br>&nbsp;&nbsp;[3,4]     | "[3,4]"   | null<br>&nbsp;&nbsp;{x:22}    | "{x:22}"  | null<br></td></tr>
+If this value .is_string, returns the backing String; otherwise returns null. <br><br>&nbsp;&nbsp;Value     | -&gt;String  |  .as&#95;string<br>&nbsp;&nbsp;----------|-----------|------------<br>&nbsp;&nbsp;null      | "null"    | null<br>&nbsp;&nbsp;undefined | ""        | null<br>&nbsp;&nbsp;"ABC"     | "ABC"     | ABC<br>&nbsp;&nbsp;[3,4]     | "[3,4]"   | null<br>&nbsp;&nbsp;{x:22}    | "{x:22}"  | null<br></td></tr>
 <tr>
 <td>as_table()</td><td><a href="#class-TableKeyTypeValueType">[String:Value]</a></td><td>
-If this value .is_table, returns the backing [String:Value] table; otherwise returns null.</td></tr>
+If this value .is_table, returns the backing [String:Value] table; otherwise returns null. </td></tr>
 <tr>
 <td>clear()</td><td></td><td></td></tr>
 <tr>
@@ -3058,7 +3058,7 @@ If this value .is_table, returns the backing [String:Value] table; otherwise ret
 <td>set( key:<a href="Core-Library-API#class-Value-compound">Value</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 <tr>
 <td>sort( compare_fn:Function(Value,Value)-&gt;Logical )</td><td></td><td>
-'compare_fn' should return true if the first parameter should be positioned before the second parameter.The values passed will be keys for a Value Table or elements for a Value List.</td></tr>
+'compare_fn' should return true if the first parameter should be positioned before the second parameter. The values passed will be keys for a Value Table or elements for a Value List. </td></tr>
 <tr>
 <td>to_compatible_values( other:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td>(Value,Value)</td><td></td></tr>
 <tr>
@@ -3093,19 +3093,19 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Multiple worklists can be used concurrently as long as they specify a different$Category as a template parameter. Example:<br><br>&nbsp;&nbsp;uses WorkList<br><br>&nbsp;&nbsp;use numbers = WorkList&lt;&lt;Int32&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;numbers.add( forEach in 1..10 )<br><br>&nbsp;&nbsp;&nbsp;&nbsp;use evens = WorkList&lt;&lt;Int32,Filtered&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (n in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (n % 2 == 0) evens.add( n )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endForEach<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@trace evens<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br><br>&nbsp;&nbsp;endUse<br><br>A WorkList without an explicit category uses category 'Default'.
+Multiple worklists can be used concurrently as long as they specify a different $Category as a template parameter. Example: <br><br>&nbsp;&nbsp;uses WorkList<br><br>&nbsp;&nbsp;use numbers = WorkList&lt;&lt;Int32&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;numbers.add( forEach in 1..10 )<br><br>&nbsp;&nbsp;&nbsp;&nbsp;use evens = WorkList&lt;&lt;Int32,Filtered&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (n in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (n % 2 == 0) evens.add( n )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endForEach<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@trace evens<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br><br>&nbsp;&nbsp;endUse<br><br>A WorkList without an explicit category uses category 'Default'. 
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>frame</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-current "frame"</td></tr>
+current "frame" </td></tr>
 <tr>
 <td>sp_stack</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>stack</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-stack of previous content "frames"</td></tr>
+stack of previous content "frames" </td></tr>
 </table>
 
 
@@ -3125,19 +3125,19 @@ stack of previous content "frames"</td></tr>
 extends <a href="#class-WorkListDataTypeCategory-singleton">WorkList&lt;&lt;$DataType,Default&gt;&gt;</a>
 
 
-WorkList&lt;&lt;T&gt;&gt; provides an efficient alternative to allocating local listsof type T in frequent and/or recursive calls.<br><br>Internally WorkList uses only two lists: a current work list or "frame"and a "stack" list that saves content across recursive calls. The listsgrow as new "high-level watermark" capacity is required but they arenever freed.<br><br>Each time a WorkList&lt;&lt;T&gt;&gt; is 'use'd it saves any old work list contents,clears the list, and returns it as a new work list. On 'endUse' the currentwork list is cleared again and refilled with its previous contents.<br><br>EXAMPLE<br>&nbsp;&nbsp;method recurse&#95;in&#95;random&#95;directions<br>&nbsp;&nbsp;&nbsp;&nbsp;use dirs = WorkList&lt;&lt;Direction&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.add( Direction.UP, Direction.LEFT, Direction.DOWN, Direction.RIGHT )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.shuffle<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (dir in dirs) ...<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br>
+WorkList&lt;&lt;T&gt;&gt; provides an efficient alternative to allocating local lists of type T in frequent and/or recursive calls. <br><br>Internally WorkList uses only two lists: a current work list or "frame" and a "stack" list that saves content across recursive calls. The lists grow as new "high-level watermark" capacity is required but they are never freed. <br><br>Each time a WorkList&lt;&lt;T&gt;&gt; is 'use'd it saves any old work list contents, clears the list, and returns it as a new work list. On 'endUse' the current work list is cleared again and refilled with its previous contents. <br><br>EXAMPLE <br>&nbsp;&nbsp;method recurse&#95;in&#95;random&#95;directions<br>&nbsp;&nbsp;&nbsp;&nbsp;use dirs = WorkList&lt;&lt;Direction&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.add( Direction.UP, Direction.LEFT, Direction.DOWN, Direction.RIGHT )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.shuffle<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (dir in dirs) ...<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>frame</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-current "frame"</td></tr>
+current "frame" </td></tr>
 <tr>
 <td>sp_stack</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>stack</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-stack of previous content "frames"</td></tr>
+stack of previous content "frames" </td></tr>
 </table>
 
 

@@ -2,7 +2,7 @@
 <a name="class-AveragerOAOA$DataTypeCACA-OBcompoundCB"><h2>class Averager<<$DataType>> [compound]</h2></a>
 
 
-Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&nbsp;uses Math/Averager<br><br>&nbsp;&nbsp;local avg = Averager&lt;&lt;Int32&gt;&gt;()<br>&nbsp;&nbsp;avg.add( 48 )<br>&nbsp;&nbsp;avg.add( 49 )<br>&nbsp;&nbsp;avg.add( 51 )<br>&nbsp;&nbsp;avg.add( 52 )<br>&nbsp;&nbsp;@trace avg.sum      # 200<br>&nbsp;&nbsp;@trace avg.count    # 4<br>&nbsp;&nbsp;@trace avg.average  # 50.0<br>
+Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Math/Averager<br><br>&nbsp;&nbsp;local avg = Averager&lt;&lt;Int32&gt;&gt;()<br>&nbsp;&nbsp;avg.add( 48 )<br>&nbsp;&nbsp;avg.add( 49 )<br>&nbsp;&nbsp;avg.add( 51 )<br>&nbsp;&nbsp;avg.add( 52 )<br>&nbsp;&nbsp;@trace avg.sum      # 200<br>&nbsp;&nbsp;@trace avg.count    # 4<br>&nbsp;&nbsp;@trace avg.average  # 50.0<br>
 ### Properties
 
 <table>
@@ -78,7 +78,7 @@ Convenience class for calculating a numerical average.<br><br>EXAMPLE<br>&nbsp;&
 <a name="class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB"><h2>class Best<<$DataType,$ScoreType>> [compound]</h2></a>
 
 
-Tracks the best (value,score) pair among all considered pairs.<br><br>EXAMPLE<br>&nbsp;&nbsp;# Find the index of the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Int32,Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br>&nbsp;&nbsp;# The comparison function (a,b) should return true when score 'a' is better than score 'b'.<br><br>&nbsp;&nbsp;forEach (value at i in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( i, value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: numbers[$] = $" (best.value,best.score)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
+Tracks the best (value,score) pair among all considered pairs. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the index of the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Int32,Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br>&nbsp;&nbsp;# The comparison function (a,b) should return true when score 'a' is better than score 'b'.<br><br>&nbsp;&nbsp;forEach (value at i in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( i, value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: numbers[$] = $" (best.value,best.score)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
 ### Global Methods
 
 <table>
@@ -117,7 +117,7 @@ Tracks the best (value,score) pair among all considered pairs.<br><br>EXAMPLE<br
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consider( candidate_value:$DataType, candidate_score:$ScoreType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns 'true' if a new best value is stored.</td></tr>
+Returns 'true' if a new best value is stored. </td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BestDataTypeScoreType-compound">Best&lt;&lt;$DataType,$ScoreType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -126,7 +126,7 @@ Returns 'true' if a new best value is stored.</td></tr>
 <a name="class-BestOAOA$DataTypeCACA-OBcompoundCB"><h2>class Best<<$DataType>> [compound]</h2></a>
 
 
-Tracks the best value among all considered values.<br><br>EXAMPLE<br>&nbsp;&nbsp;# Find the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br><br>&nbsp;&nbsp;forEach (value in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: $" (best.value)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
+Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br><br>&nbsp;&nbsp;forEach (value in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: $" (best.value)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
 ### Global Methods
 
 <table>
@@ -163,7 +163,7 @@ Tracks the best value among all considered values.<br><br>EXAMPLE<br>&nbsp;&nbsp
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consider( candidate_value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns 'true' if a new best value is stored.</td></tr>
+Returns 'true' if a new best value is stored. </td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BestDataType-compound">Best&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -175,7 +175,7 @@ Returns 'true' if a new best value is stored.</td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Allows integers of any size to be represented and manipulated.BigInt operations are significantly slower than operations onprimitive Int32/Int64 types so BigInt objects should only beused when you require integers with more than 64 bits.<br><br>BigInt objects are immutable; operations produce new BigIntobjects as side effects instead of altering operands.<br><br>BigInt numbers are modeled using sign-magnitude; they are not2's complement and the sign cannot be directly changed througha bitwise operation (only incidentally, as when a negativenumber is AND'd with zero to produce a zero result).<br><br>BigInt values are stored as a series of unsigned 16-bitInt32 values.  Their total bit size (in multiples of 16) is onlywhat's necessary to represent a number's magnitude.<br><br>Similar to Java's BigInt class.<br><br>Examples:<br>&nbsp;&nbsp;println( BigInt(123456) ^ BigInt("1000101",2) )<br>&nbsp;&nbsp;println( "2^100 = $" (BigInt(2) ^ 100) )<br>
+Allows integers of any size to be represented and manipulated. BigInt operations are significantly slower than operations on primitive Int32/Int64 types so BigInt objects should only be used when you require integers with more than 64 bits. <br><br>BigInt objects are immutable; operations produce new BigInt objects as side effects instead of altering operands. <br><br>BigInt numbers are modeled using sign-magnitude; they are not 2's complement and the sign cannot be directly changed through a bitwise operation (only incidentally, as when a negative number is AND'd with zero to produce a zero result). <br><br>BigInt values are stored as a series of unsigned 16-bit Int32 values.  Their total bit size (in multiples of 16) is only what's necessary to represent a number's magnitude. <br><br>Similar to Java's BigInt class. <br><br>Examples: <br>&nbsp;&nbsp;println( BigInt(123456) ^ BigInt("1000101",2) )<br>&nbsp;&nbsp;println( "2^100 = $" (BigInt(2) ^ 100) )<br>
 ### Global Properties
 
 <table>
@@ -213,10 +213,10 @@ Allows integers of any size to be represented and manipulated.BigInt operations 
 <td>create( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
 <td>create( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
-Creates a BigInt object out of an Int64 value.  If'n' is 0..15 then a pre-defined BigInt object willbe returned instead.</td></tr>
+Creates a BigInt object out of an Int64 value.  If 'n' is 0..15 then a pre-defined BigInt object will be returned instead. </td></tr>
 <tr>
 <td>_sqrt( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
-Helper method for BigInt.sqrt()</td></tr>
+Helper method for BigInt.sqrt() </td></tr>
 </table>
 
 
@@ -228,7 +228,7 @@ Helper method for BigInt.sqrt()</td></tr>
 <td>data</td><td><a href="#class-ListDataType">Int32[]</a></td><td></td></tr>
 <tr>
 <td>sign_flag</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-1 or -1</td></tr>
+1 or -1 </td></tr>
 </table>
 
 
@@ -242,7 +242,7 @@ Helper method for BigInt.sqrt()</td></tr>
 <td>init( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, new_object:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( value:<a href="Core-Library-API#class-String">String</a>, [base=10:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td>
-Initializes this BigInt to a value specified as a stringof digits in a given base.  'base' can be 2, 10, or 16.</td></tr>
+Initializes this BigInt to a value specified as a string of digits in a given base.  'base' can be 2, 10, or 16. </td></tr>
 <tr>
 <td>bits()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -255,12 +255,12 @@ Initializes this BigInt to a value specified as a stringof digits in a given bas
 <td>is_zero()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>normalized()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
-Removes excess zero values on the most signficant endand changes a negative zero to a positive zero.</td></tr>
+Removes excess zero values on the most signficant end and changes a negative zero to a positive zero. </td></tr>
 <tr>
 <td>operator-()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
 <td>sign()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns -1, 0, or 1.</td></tr>
+Returns -1, 0, or 1. </td></tr>
 <tr>
 <td>sqrt()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
@@ -275,7 +275,7 @@ Returns -1, 0, or 1.</td></tr>
 <td>divide_and_mod( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt<br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with 0<br>&nbsp;&nbsp;- ,: put comma separators<br></td></tr>
+fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with 0<br>&nbsp;&nbsp;- ,: put comma separators<br></td></tr>
 <tr>
 <td>operator%( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
@@ -432,7 +432,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>clamped( min:<a href="Math-Library-API#class-Degrees-compound">Degrees</a>, max:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>delta_to( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td>
-Returns the smallest number of degrees necessary to get from thisangle to the specified other angle.  For example, Degrees(270).delta_to(Degrees(0))yields Degrees(90), since turning 90 degrees will get you to 0 degrees"faster" than turning -270 degrees.</td></tr>
+Returns the smallest number of degrees necessary to get from this angle to the specified other angle.  For example, Degrees(270).delta_to(Degrees(0)) yields Degrees(90), since turning 90 degrees will get you to 0 degrees "faster" than turning -270 degrees. </td></tr>
 <tr>
 <td>operator%( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
@@ -494,10 +494,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>look_at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, up:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>perspective( fov_y:<a href="Math-Library-API#class-Radians-compound">Radians</a>, aspect_ratio:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z_near:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z_far:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Returns a right-handed projection matrix (OpenGL is also right-hand).</td></tr>
+Returns a right-handed projection matrix (OpenGL is also right-hand). </td></tr>
 <tr>
 <td>perspective( left:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, top:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, right:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, bottom:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, near:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, far:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Based on https://www.opengl.org/sdk/docs/man2/xhtml/glFrustum.xml</td></tr>
+Based on https://www.opengl.org/sdk/docs/man2/xhtml/glFrustum.xml </td></tr>
 <tr>
 <td>rotate( degrees:<a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -524,15 +524,15 @@ Based on https://www.opengl.org/sdk/docs/man2/xhtml/glFrustum.xml</td></tr>
 <td>scale( k:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>shear( x_yz:<a href="Geometry-Library-API#class-XY-compound">XY</a>, y_xz:<a href="Geometry-Library-API#class-XY-compound">XY</a>, z_xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-x_yz: amount that x is sheared proportional to changes in y and zy_xz: amount that y is sheared proportional to changes in x and zz_xy: amount that z is sheared proportional to changes in x and y</td></tr>
+x_yz: amount that x is sheared proportional to changes in y and z y_xz: amount that y is sheared proportional to changes in x and z z_xy: amount that z is sheared proportional to changes in x and y </td></tr>
 <tr>
 <td>shear( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Returns a transformation matrix that will position a [0,0 1x1] coordinate boxin 2DX space - everything is in 2D except for the Z coordinate that is appliedat the end to move the image closer to (z &gt; 0) or farther away from (z &lt; 0) the camera.</td></tr>
+Returns a transformation matrix that will position a [0,0 1x1] coordinate box in 2DX space - everything is in 2D except for the Z coordinate that is applied at the end to move the image closer to (z &gt; 0) or farther away from (z &lt; 0) the camera. </td></tr>
 <tr>
 <td>transform( size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Performs a partial 2D transform for size and anchor. The typical fulltranform set for a [0,0 1x1] box in the order they'd be pushed ona transform stack:<br><br>&nbsp;&nbsp;translate( position )<br>&nbsp;&nbsp;rotate&#95;z( rotation )<br>&nbsp;&nbsp;scale( size )                   # peformed by this method<br>&nbsp;&nbsp;translate( -anchor.position )   # peformed by this method<br><br>Use transform(position,size,anchor,rotation) to perform all transforms at oncein 2DX space. Use this method combined with other transforms if other transformationsare needed, such as rotation around the x or y axis.</td></tr>
+Performs a partial 2D transform for size and anchor. The typical full tranform set for a [0,0 1x1] box in the order they'd be pushed on a transform stack: <br><br>&nbsp;&nbsp;translate( position )<br>&nbsp;&nbsp;rotate&#95;z( rotation )<br>&nbsp;&nbsp;scale( size )                   # peformed by this method<br>&nbsp;&nbsp;translate( -anchor.position )   # peformed by this method<br><br>Use transform(position,size,anchor,rotation) to perform all transforms at once in 2DX space. Use this method combined with other transforms if other transformations are needed, such as rotation around the x or y axis. </td></tr>
 <tr>
 <td>translate( delta:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -684,7 +684,7 @@ Performs a partial 2D transform for size and anchor. The typical fulltranform se
 <a name="class-Quaternion-OBcompoundCB"><h2>class Quaternion [compound]</h2></a>
 
 
-Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
+Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt 
 ### Global Methods
 
 <table>
@@ -820,7 +820,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <td>clamped( min:<a href="Math-Library-API#class-Radians-compound">Radians</a>, max:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
 <td>delta_to( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td>
-Returns the smallest number of radians necessary to get from thisangle to the specified other angle.  For example, Radians(pi*3/2).delta_to(Radians(0))yields Radians(pi/2), since turning pi/2 radians will get you to 0 radians"faster" than turning -pi*3/2 radians.</td></tr>
+Returns the smallest number of radians necessary to get from this angle to the specified other angle.  For example, Radians(pi*3/2).delta_to(Radians(0)) yields Radians(pi/2), since turning pi/2 radians will get you to 0 radians "faster" than turning -pi*3/2 radians. </td></tr>
 <tr>
 <td>operator%( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
@@ -864,7 +864,7 @@ Returns the smallest number of radians necessary to get from thisangle to the sp
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-This random number generator produces evenly distributedpseudo-random values.<br><br>You may create a Random object with a 'seed' value; generatorscreated with the same seed always return the same sequence of randomnumbers. If a seed is not specified then the current System.time_msis used.<br><br>Underneath, the Random operates on a 48-bit integer using the linearcongruence formula with the "drand48" parameters:<br><br>&nbsp;&nbsp;next = (a &#42; prev + c) mod (2^48)<br><br>Where a=0x5DEECE66D, c=11, and bits 31:0 of'next' are retrieved with each read call.
+This random number generator produces evenly distributed pseudo-random values. <br><br>You may create a Random object with a 'seed' value; generators created with the same seed always return the same sequence of random numbers. If a seed is not specified then the current System.time_ms is used. <br><br>Underneath, the Random operates on a 48-bit integer using the linear congruence formula with the "drand48" parameters: <br><br>&nbsp;&nbsp;next = (a &#42; prev + c) mod (2^48)<br><br>Where a=0x5DEECE66D, c=11, and bits 31:0 of 'next' are retrieved with each read call. 
 ### Properties
 
 <table>
@@ -884,72 +884,72 @@ This random number generator produces evenly distributedpseudo-random values.<br
 <td>init( seed:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
 <tr>
 <td>byte()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
-Returns a random byte between 0 and 255.</td></tr>
+Returns a random byte between 0 and 255. </td></tr>
 <tr>
 <td>color()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td>
-Returns a color with randomized (r,g,b) values and analpha of 1.0.</td></tr>
+Returns a color with randomized (r,g,b) values and an alpha of 1.0. </td></tr>
 <tr>
 <td>degrees()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>gaussian()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number from a normal distribution of avg=0, stddev=168.2% chance of being between -1..195.45% chance of being between -2..299.73% chance of being -3..399.994% chance of being -4..4Real number precision limits the results to [-8.5,8.5]From: https://stackoverflow.com/a/218600/135791</td></tr>
+Returns a random number from a normal distribution of avg=0, stddev=1 68.2% chance of being between -1..1 95.45% chance of being between -2..2 99.73% chance of being -3..3 99.994% chance of being -4..4 Real number precision limits the results to [-8.5,8.5] From: https://stackoverflow.com/a/218600/135791 </td></tr>
 <tr>
 <td>int32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns a normalized, evenly distributed random integer inthe range [0,2^31-1] inclusive.</td></tr>
+Returns a normalized, evenly distributed random integer in the range [0,2^31-1] inclusive. </td></tr>
 <tr>
 <td>int64()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Returns a normalized, evenly distributed random integer inthe range [0,2^63-1] inclusive.</td></tr>
+Returns a normalized, evenly distributed random integer in the range [0,2^63-1] inclusive. </td></tr>
 <tr>
 <td>logical()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns either "true" or "false" with equal likelihood.</td></tr>
+Returns either "true" or "false" with equal likelihood. </td></tr>
 <tr>
 <td>radians()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
 <td>real()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number 0 &lt; n &lt; 1.0</td></tr>
+Returns a random number 0 &lt; n &lt; 1.0 </td></tr>
 <tr>
 <td>real32()</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td>
-Returns a random number 0 &lt; n &lt; 1.0</td></tr>
+Returns a random number 0 &lt; n &lt; 1.0 </td></tr>
 <tr>
 <td>real64()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number 0 &lt; n &lt; 1.0</td></tr>
+Returns a random number 0 &lt; n &lt; 1.0 </td></tr>
 <tr>
 <td>xyz()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td>
-Creates a XYZ compound with randomized (x,y,z) values,each in the range (0.0,1.0) exclusive.</td></tr>
+Creates a XYZ compound with randomized (x,y,z) values, each in the range (0.0,1.0) exclusive. </td></tr>
 <tr>
 <td>xyzw()</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td>
-Creates a XYZW compound with randomized (x,y,z,w) values,each in the range (0.0,1.0) exclusive.</td></tr>
+Creates a XYZW compound with randomized (x,y,z,w) values, each in the range (0.0,1.0) exclusive. </td></tr>
 <tr>
 <td>chance( p:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Has a proportional chance 'p' to return true (0 &lt; p &lt; 1.0).Example:<br>&nbsp;&nbsp;Random.chance(0.75)  # returns true 75% of the time statistically speaking.<br></td></tr>
+Has a proportional chance 'p' to return true (0 &lt; p &lt; 1.0). Example: <br>&nbsp;&nbsp;Random.chance(0.75)  # returns true 75% of the time statistically speaking.<br></td></tr>
 <tr>
 <td>int32( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns an evenly distributed random integer inthe range [0,limit) - includes 0 but does not include limit.<br><br>Example:<br>&nbsp;&nbsp;println( random&#95;Int32(100) )  #prints a number 0..99<br></td></tr>
+Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>Example: <br>&nbsp;&nbsp;println( random&#95;Int32(100) )  #prints a number 0..99<br></td></tr>
 <tr>
 <td>int32( low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns a random integer between low and high, inclusive.</td></tr>
+Returns a random integer between low and high, inclusive. </td></tr>
 <tr>
 <td>int_xy( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
 <td>int_xy( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
 <td>real( limit:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number 0 &lt; n &lt; limit</td></tr>
+Returns a random number 0 &lt; n &lt; limit </td></tr>
 <tr>
 <td>real( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number low &lt; n &lt; high</td></tr>
+Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>real32( limit:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td>
-Returns a random number 0 &lt; n &lt; limit</td></tr>
+Returns a random number 0 &lt; n &lt; limit </td></tr>
 <tr>
 <td>real32( low:<a href="Core-Library-API#class-Real32-primitive">Real32</a>, high:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td>
-Returns a random number low &lt; n &lt; high</td></tr>
+Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>real64( limit:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number 0 &lt; n &lt; limit</td></tr>
+Returns a random number 0 &lt; n &lt; limit </td></tr>
 <tr>
 <td>real64( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
-Returns a random number low &lt; n &lt; high</td></tr>
+Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>reset( _state:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
 <tr>
@@ -958,13 +958,13 @@ Returns a random number low &lt; n &lt; high</td></tr>
 <td>xy( limit:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>xyz( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td>
-Returns a XYZ compound with an evenly distributed random real number inthe range (low,high) exclusive (does not include low or high).for each of the (x,y,z) values.</td></tr>
+Returns a XYZ compound with an evenly distributed random real number in the range (low,high) exclusive (does not include low or high). for each of the (x,y,z) values. </td></tr>
 <tr>
 <td>xyzw( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td>
-Returns a XYZW compound with an evenly distributed random real number inthe range (low,high) exclusive (does not include low or high).for each of the (x,y,z,w) values.</td></tr>
+Returns a XYZW compound with an evenly distributed random real number in the range (low,high) exclusive (does not include low or high). for each of the (x,y,z,w) values. </td></tr>
 <tr>
 <td>_advance_state()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Calculates the next raw random integer.</td></tr>
+Calculates the next raw random integer. </td></tr>
 </table>
 
 

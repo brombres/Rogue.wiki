@@ -88,7 +88,7 @@ extends <a href="Collection-Library-API#class-Byte">Byte[]</a>
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -104,7 +104,7 @@ Used by native code to determine sizeof($DataType)</td></tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
 <td>init( color_mode:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-color_mode<br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;4<br>&nbsp;&nbsp;Windows is limited to COLOR&#95;16 and GRAY&#95;4<br></td></tr>
+color_mode <br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;4<br>&nbsp;&nbsp;Windows is limited to COLOR&#95;16 and GRAY&#95;4<br></td></tr>
 </table>
 
 
@@ -145,7 +145,7 @@ extends <a href="#class-ListDataType">ANSIColor[]</a>
 <td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td>
-Used by native code to determine sizeof($DataType)</td></tr>
+Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>GREEN</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
@@ -237,7 +237,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>allow_batching</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Allows -abc to represent -a -b -c</td></tr>
+Allows -abc to represent -a -b -c </td></tr>
 <tr>
 <td>arg</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -248,7 +248,7 @@ Allows -abc to represent -a -b -c</td></tr>
 <td>cur_group</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>ddash_disables</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Allows -- to turn off further option parsing</td></tr>
+Allows -- to turn off further option parsing </td></tr>
 <tr>
 <td>defaults</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
@@ -272,7 +272,7 @@ Allows -- to turn off further option parsing</td></tr>
 <td>alias( from_name:<a href="Core-Library-API#class-String">String</a>, to_name:<a href="Core-Library-API#class-String">String</a>, &require_value )</td><td></td><td></td></tr>
 <tr>
 <td>group( new_group_option:<a href="Core-Library-API#class-String">String</a>, new_group_name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
-Changes the group that subsequent args are collected under</td></tr>
+Changes the group that subsequent args are collected under </td></tr>
 <tr>
 <td>on_unknown( unknown_handler:Function(CommandLineParser) )</td><td></td><td></td></tr>
 <tr>
@@ -389,18 +389,18 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <td>error</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
 <td>force_input_blocking</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Set to true to force input blocking in Immediate Mode (can set to false after input).In Standard Mode input blocking is always used.</td></tr>
+Set to true to force input blocking in Immediate Mode (can set to false after input). In Standard Mode input blocking is always used. </td></tr>
 <tr>
 <td>immediate_mode</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Set to 'true' to turn off echo and line buffering and to turn on mouse events</td></tr>
+Set to 'true' to turn off echo and line buffering and to turn on mouse events </td></tr>
 <tr>
 <td>input_buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>is_end_of_input</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Can be set after has_another() returns false in standard line-buffered input mode.Call reset_input to re-enable input.</td></tr>
+Can be set after has_another() returns false in standard line-buffered input mode. Call reset_input to re-enable input. </td></tr>
 <tr>
 <td>mode</td><td><a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a></td><td>
-StandardConsoleMode || ImmediateConsoleMode</td></tr>
+StandardConsoleMode || ImmediateConsoleMode </td></tr>
 <tr>
 <td>next_input_character</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
@@ -458,7 +458,7 @@ StandardConsoleMode || ImmediateConsoleMode</td></tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
 <td>reset_input()</td><td></td><td>
-Allows stdin to be read again after a CTRL+D</td></tr>
+Allows stdin to be read again after a CTRL+D </td></tr>
 <tr>
 <td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
@@ -475,7 +475,7 @@ Allows stdin to be read again after a CTRL+D</td></tr>
 <td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>input( prompt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns null on End-Of-Input</td></tr>
+Returns null on End-Of-Input </td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
@@ -526,7 +526,7 @@ Returns null on End-Of-Input</td></tr>
 <td>set_cursor( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>set_immediate_mode( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td>
-setting==true: turn off echo and line buffer, turn on mouse events.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Must call has&#95;another&#95;event / read&#95;event / peek&#95;event<br></td></tr>
+setting==true: turn off echo and line buffer, turn on mouse events. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Must call has&#95;another&#95;event / read&#95;event / peek&#95;event<br></td></tr>
 <tr>
 <td>set_indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -542,7 +542,7 @@ setting==true: turn off echo and line buffer, turn on mouse events.<br>&nbsp;&nb
 <a name="class-ConsoleCursor-OBcompoundCB"><h2>class ConsoleCursor [compound]</h2></a>
 
 
-API<br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
+API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
 ### Global Properties
 
 <table>
@@ -913,7 +913,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 <td>decode_utf8</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>events</td><td><a href="#class-ListDataType">ConsoleEvent[]</a></td><td>
-All keyboard and mouse events get turned into ConsoleEvents and queued here</td></tr>
+All keyboard and mouse events get turned into ConsoleEvents and queued here </td></tr>
 <tr>
 <td>windows_button_state</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -927,10 +927,10 @@ All keyboard and mouse events get turned into ConsoleEvents and queued here</td>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init()</td><td></td><td>
-Turn off blocking and line buffering</td></tr>
+Turn off blocking and line buffering </td></tr>
 <tr>
 <td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Only reports on character input events, ignoring pointer events.Use has_another_event() instead to check for either kind of event.</td></tr>
+Only reports on character input events, ignoring pointer events. Use has_another_event() instead to check for either kind of event. </td></tr>
 <tr>
 <td>has_another_event()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -949,12 +949,12 @@ Only reports on character input events, ignoring pointer events.Use has_another_
 <td>_fill_event_queue_unix_process_next()</td><td></td><td></td></tr>
 <tr>
 <td>_fill_event_queue_windows()</td><td></td><td>
-Used only for Windows and only in immediate mode</td></tr>
+Used only for Windows and only in immediate mode </td></tr>
 <tr>
 <td>_fill_event_queue_windows_process_next()</td><td></td><td></td></tr>
 <tr>
 <td>_on_exit()</td><td></td><td>
-Disable mouse events</td></tr>
+Disable mouse events </td></tr>
 <tr>
 <td>_fill_event_queue_windows_process_next( record:<a href="Console-Library-API#class-WindowsInputRecord-compound">WindowsInputRecord</a> )</td><td></td><td></td></tr>
 </table>
@@ -1019,7 +1019,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;BG&#95;RED&gt;&gt;<br>&nbsp;&nbsp;println "Hello World!"<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;RESET&gt;&gt;<br><br>OR<br>&nbsp;&nbsp;ConsoleStyle.set( ConsoleStyle.FG&#95;WHITE )<br>&nbsp;&nbsp;...<br>
+USAGE <br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;BG&#95;RED&gt;&gt;<br>&nbsp;&nbsp;println "Hello World!"<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;RESET&gt;&gt;<br><br>OR <br>&nbsp;&nbsp;ConsoleStyle.set( ConsoleStyle.FG&#95;WHITE )<br>&nbsp;&nbsp;...<br>
 ### Properties
 
 <table>
@@ -1129,18 +1129,18 @@ USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp
 <td>flush()</td><td></td><td></td></tr>
 <tr>
 <td>bg_color( bg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
-24-bit truecolor mode</td></tr>
+24-bit truecolor mode </td></tr>
 <tr>
 <td>bg_color( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
-256 color mode; index is 0..255</td></tr>
+256 color mode; index is 0..255 </td></tr>
 <tr>
 <td>colors( fg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>fg_color( fg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
-24-bit truecolor mode</td></tr>
+24-bit truecolor mode </td></tr>
 <tr>
 <td>fg_color( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
-256 color mode; index is 0..255</td></tr>
+256 color mode; index is 0..255 </td></tr>
 <tr>
 <td>reset( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
@@ -1149,7 +1149,7 @@ USAGE<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp
 <td>set<<$CODE>>( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>string( code:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns the full escape sequence activating the given code.Example: println ConsoleStyle.string(ConsoleStyle.BG_BLUE)</td></tr>
+Returns the full escape sequence activating the given code. Example: println ConsoleStyle.string(ConsoleStyle.BG_BLUE) </td></tr>
 </table>
 
 
@@ -1206,7 +1206,7 @@ extends <a href="UI-Library-API#class-UI">UI</a>
 <td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking</td></tr>
+for dirty rectangle tracking </td></tr>
 <tr>
 <td>last_update_ms</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -1278,7 +1278,7 @@ for dirty rectangle tracking</td></tr>
 <td>handle( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>handle( type:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, e:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td>
-Only called when e is a pointer or scroll event</td></tr>
+Only called when e is a pointer or scroll event </td></tr>
 <tr>
 <td>keep_active( seconds:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1613,7 +1613,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-A 2D canvas of styled console text.
+A 2D canvas of styled console text. 
 ### Properties
 
 <table>
@@ -1687,10 +1687,10 @@ A 2D canvas of styled console text.
 <td>crop( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>display( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
-Prints to the standard output or a specified PrintWriter.</td></tr>
+Prints to the standard output or a specified PrintWriter. </td></tr>
 <tr>
 <td>display( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-(0,0) is the top-left corner of the console</td></tr>
+(0,0) is the top-left corner of the console </td></tr>
 <tr>
 <td>display( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1699,7 +1699,7 @@ Prints to the standard output or a specified PrintWriter.</td></tr>
 <td>draw( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>draw( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
-Pattern: "ABCDEFGHI" where:<br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;D F<br>&nbsp;&nbsp;GHI<br>Example:<br>&nbsp;&nbsp;ABBBBC<br>&nbsp;&nbsp;D    F<br>&nbsp;&nbsp;D    F<br>&nbsp;&nbsp;GHHHHI<br></td></tr>
+Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;D F<br>&nbsp;&nbsp;GHI<br>Example: <br>&nbsp;&nbsp;ABBBBC<br>&nbsp;&nbsp;D    F<br>&nbsp;&nbsp;D    F<br>&nbsp;&nbsp;GHHHHI<br></td></tr>
 <tr>
 <td>draw( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1718,7 +1718,7 @@ Pattern: "ABCDEFGHI" where:<br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;D F<br>&nbsp;&nbsp
 <td>fill( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>fill( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
-Pattern: "ABCDEFGHI" where:<br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbsp;GHI<br>Example:<br>&nbsp;&nbsp;ABBBBC<br>&nbsp;&nbsp;DEEEEF<br>&nbsp;&nbsp;DEEEEF<br>&nbsp;&nbsp;GHHHHI<br></td></tr>
+Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbsp;GHI<br>Example: <br>&nbsp;&nbsp;ABBBBC<br>&nbsp;&nbsp;DEEEEF<br>&nbsp;&nbsp;DEEEEF<br>&nbsp;&nbsp;GHHHHI<br></td></tr>
 <tr>
 <td>fill( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1737,7 +1737,7 @@ Pattern: "ABCDEFGHI" where:<br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbsp
 <td>invalidate( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
 <td>pixellated( [style=CharacterStyle.NONE:<a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td>
-"Pixellates" non-space characters in this TextCanvas into quarter block characters.The height of the resulting TextCanvas is half what it originally was.See also: Console/ANSIBitmap.rogue<br><br>Example:<br>&nbsp;&nbsp;uses Console/TextCanvas<br>&nbsp;&nbsp;local st = @|######<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #   ####    ####   #    #  ######<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #  #    #  #    #  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|######   #    #  #       #    #  #####<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#   #    #    #  #  ###  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#    #   #    #  #    #  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #   ####    ####    ####   ######<br><br>&nbsp;&nbsp;println TextCanvas( st.split('\n') ).pixellated<br><br>Output:<br><br>&nbsp;&nbsp;█▀▀▀▀▀▄   ▄▄▄▄    ▄▄▄▄   ▄    ▄  ▄▄▄▄▄▄<br>&nbsp;&nbsp;█▄▄▄▄▄▀  █    █  █    ▀  █    █  █▄▄▄▄<br>&nbsp;&nbsp;█   ▀▄   █    █  █  ▀▀█  █    █  █<br>&nbsp;&nbsp;▀     ▀   ▀▀▀▀    ▀▀▀▀    ▀▀▀▀   ▀▀▀▀▀▀<br></td></tr>
+"Pixellates" non-space characters in this TextCanvas into quarter block characters. The height of the resulting TextCanvas is half what it originally was. See also: Console/ANSIBitmap.rogue <br><br>Example: <br>&nbsp;&nbsp;uses Console/TextCanvas<br>&nbsp;&nbsp;local st = @|######<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #   ####    ####   #    #  ######<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #  #    #  #    #  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|######   #    #  #       #    #  #####<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#   #    #    #  #  ###  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#    #   #    #  #    #  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #   ####    ####    ####   ######<br><br>&nbsp;&nbsp;println TextCanvas( st.split('\n') ).pixellated<br><br>Output: <br><br>&nbsp;&nbsp;█▀▀▀▀▀▄   ▄▄▄▄    ▄▄▄▄   ▄    ▄  ▄▄▄▄▄▄<br>&nbsp;&nbsp;█▄▄▄▄▄▀  █    █  █    ▀  █    █  █▄▄▄▄<br>&nbsp;&nbsp;█   ▀▄   █    █  █  ▀▀█  █    █  █<br>&nbsp;&nbsp;▀     ▀   ▀▀▀▀    ▀▀▀▀    ▀▀▀▀   ▀▀▀▀▀▀<br></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>

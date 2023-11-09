@@ -57,7 +57,7 @@ extends <a href="IO-Library-API#class-DataWriter">DataWriter</a>
 <td>output</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>output_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
-Only non-null when used with certain constructors</td></tr>
+Only non-null when used with certain constructors </td></tr>
 <tr>
 <td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
@@ -125,23 +125,23 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <td>read_bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>read_int16()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Reads 2 bytes in high-low order, e.g. [99,AA] -&gt; 99AA</td></tr>
+Reads 2 bytes in high-low order, e.g. [99,AA] -&gt; 99AA </td></tr>
 <tr>
 <td>read_int16_low_high()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Reads 2 bytes in low-high order, e.g. [99,AA] -&gt; AA99</td></tr>
+Reads 2 bytes in low-high order, e.g. [99,AA] -&gt; AA99 </td></tr>
 <tr>
 <td>read_int32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Reads 4 bytes in high-low order, e.g. [88,99,AA,BB] -&gt; 8899AABB</td></tr>
+Reads 4 bytes in high-low order, e.g. [88,99,AA,BB] -&gt; 8899AABB </td></tr>
 <tr>
 <td>read_int32_low_high()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Reads 4 bytes in low-high order, e.g. [88,99,AA,BB] -&gt; BBAA9988</td></tr>
+Reads 4 bytes in low-high order, e.g. [88,99,AA,BB] -&gt; BBAA9988 </td></tr>
 <tr>
 <td>read_int32x()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>read_int64()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>read_int64x()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-Reads a variable-length encoded value that is stored in 1..10 bytes.Encoded values are treated as signed.<br><br>- If the first two bits are not "10" then the first byte is cast to<br>&nbsp;&nbsp;a signed integer value and returned. This allows for the range<br>&nbsp;&nbsp;-64..127 using the following bit patterns:<br><br>&nbsp;&nbsp;&nbsp;&nbsp;0xxxxxxx    0 .. 127<br>&nbsp;&nbsp;&nbsp;&nbsp;11xxxxxx  -64 ..  -1<br><br>- If the first two bits are "10" then the data has been encoded<br>&nbsp;&nbsp;in the next 6 bits as well as any number of following bytes,<br>&nbsp;&nbsp;using 7 data bits per byte with an MSBit of 0 representing a halt<br>&nbsp;&nbsp;or 1 a continuation. The next bit after the leading 10 is<br>&nbsp;&nbsp;treated as negative magnitude.<br><br>&nbsp;&nbsp;&nbsp;&nbsp;10xxxxxx 0yyyyyyy            (13-bit number xxxxxxyyyyyyy)<br>&nbsp;&nbsp;&nbsp;&nbsp;10xxxxxx 1yyyyyyy 0zzzzzzz   (20-bit number xxxxxxyyyyyyyzzzzzzz)<br>&nbsp;&nbsp;&nbsp;&nbsp;etc.<br></td></tr>
+Reads a variable-length encoded value that is stored in 1..10 bytes. Encoded values are treated as signed. <br><br>- If the first two bits are not "10" then the first byte is cast to <br>&nbsp;&nbsp;a signed integer value and returned. This allows for the range<br>&nbsp;&nbsp;-64..127 using the following bit patterns:<br><br>&nbsp;&nbsp;&nbsp;&nbsp;0xxxxxxx    0 .. 127<br>&nbsp;&nbsp;&nbsp;&nbsp;11xxxxxx  -64 ..  -1<br><br>- If the first two bits are "10" then the data has been encoded <br>&nbsp;&nbsp;in the next 6 bits as well as any number of following bytes,<br>&nbsp;&nbsp;using 7 data bits per byte with an MSBit of 0 representing a halt<br>&nbsp;&nbsp;or 1 a continuation. The next bit after the leading 10 is<br>&nbsp;&nbsp;treated as negative magnitude.<br><br>&nbsp;&nbsp;&nbsp;&nbsp;10xxxxxx 0yyyyyyy            (13-bit number xxxxxxyyyyyyy)<br>&nbsp;&nbsp;&nbsp;&nbsp;10xxxxxx 1yyyyyyy 0zzzzzzz   (20-bit number xxxxxxyyyyyyyzzzzzzz)<br>&nbsp;&nbsp;&nbsp;&nbsp;etc.<br></td></tr>
 <tr>
 <td>read_logical()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -180,7 +180,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>int64x_byte_count( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-See read_int64x for format notes.</td></tr>
+See read_int64x for format notes. </td></tr>
 </table>
 
 
@@ -192,7 +192,7 @@ See read_int64x for format notes.</td></tr>
 <td>output</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>output_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
-Only non-null when used with certain constructors</td></tr>
+Only non-null when used with certain constructors </td></tr>
 <tr>
 <td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
@@ -242,23 +242,23 @@ Only non-null when used with certain constructors</td></tr>
 <td>write_bytes( data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write_int16( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Write 2 bytes in high-low order, e.g. 0x1234 -&gt; [12,34]</td></tr>
+Write 2 bytes in high-low order, e.g. 0x1234 -&gt; [12,34] </td></tr>
 <tr>
 <td>write_int16_low_high( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Writes 2 bytes in low-high order, e.g. 0x1234 -&gt; [34,12]</td></tr>
+Writes 2 bytes in low-high order, e.g. 0x1234 -&gt; [34,12] </td></tr>
 <tr>
 <td>write_int32( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Writes 4 bytes in high-low order, e.g. 0x12345678 -&gt; [12,34,56,78]</td></tr>
+Writes 4 bytes in high-low order, e.g. 0x12345678 -&gt; [12,34,56,78] </td></tr>
 <tr>
 <td>write_int32_low_high( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
-Writes 4 bytes in low-high order, e.g. 0x12345678 -&gt; [78,56,34,12]</td></tr>
+Writes 4 bytes in low-high order, e.g. 0x12345678 -&gt; [78,56,34,12] </td></tr>
 <tr>
 <td>write_int32x( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write_int64( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write_int64x( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td>
-See read_int64x for format notes.</td></tr>
+See read_int64x for format notes. </td></tr>
 <tr>
 <td>write_logical( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
@@ -745,7 +745,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <td>consume_any( characters:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>consume_id( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-deprecated</td></tr>
+deprecated </td></tr>
 <tr>
 <td>consume_identifier( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -762,7 +762,7 @@ deprecated</td></tr>
 <td>next_is_number( [base=10:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>peek( lookahead:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td>
-Zero-based</td></tr>
+Zero-based </td></tr>
 <tr>
 <td>read( buffer:<a href="#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -781,7 +781,7 @@ Zero-based</td></tr>
 <td>scan_int64( [base=10:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>scan_number_string( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if number string contains a decimal point or an exponent</td></tr>
+Returns true if number string contains a decimal point or an exponent </td></tr>
 <tr>
 <td>scan_string( open:<a href="Core-Library-API#class-Character-primitive">Character</a>, close:<a href="Core-Library-API#class-Character-primitive">Character</a>, buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -909,7 +909,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
-e.g.: _A-Za-z0-9 -&gt; __AZaz09</td></tr>
+e.g.: _A-Za-z0-9 -&gt; __AZaz09 </td></tr>
 <tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -949,7 +949,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-A regex-like class.<br><br>A Scanner can:- consume(pattern:ScanPattern,[optional-buffer:String])-&gt;Logical- next_is(pattern:ScanPattern)-&gt;Logical<br><br>Special characters:<br>&nbsp;&nbsp;{...} - Defines a subgroup which can contain any pattern elements<br>&nbsp;&nbsp;[...] - Defines a set of characters, only one of which needs match<br>&nbsp;&nbsp;.     - Wild card, matches any character<br>&nbsp;&nbsp;&#42;     - zero or more of the preceding<br>&nbsp;&nbsp;+     - one or more of the preceding<br>&nbsp;&nbsp;?     - preceding is optional (zero or one occurrence)<br><br>Example scan patterns:- Match a typical identifier or variable name:<br>&nbsp;&nbsp;ScanPattern( "[&#95;a-zA-Z][&#95;a-zA-Z0-9]&#42;" )<br><br>- Match a simple integer or real number:<br>&nbsp;&nbsp;ScanPattern( "[0-9]+{\\.[0-9]&#42;}?" )<br><br>local pattern = ScanPattern( scan-pattern )<br>&nbsp;&nbsp;# scan-pattern  = sequence [allowed-count] | set [allowed-count] | "{" scan-pattern "}"<br>&nbsp;&nbsp;# sequence      = [literal-character | "\" literal&#95;character | "."] [allowed-count]<br>&nbsp;&nbsp;# allowed-count = ["&#42;" | "+" | "?"]<br>&nbsp;&nbsp;# set           = "[" [single-character | L-H]+ "]"<br>
+A regex-like class. <br><br>A Scanner can: - consume(pattern:ScanPattern,[optional-buffer:String])-&gt;Logical - next_is(pattern:ScanPattern)-&gt;Logical <br><br>Special characters: <br>&nbsp;&nbsp;{...} - Defines a subgroup which can contain any pattern elements<br>&nbsp;&nbsp;[...] - Defines a set of characters, only one of which needs match<br>&nbsp;&nbsp;.     - Wild card, matches any character<br>&nbsp;&nbsp;&#42;     - zero or more of the preceding<br>&nbsp;&nbsp;+     - one or more of the preceding<br>&nbsp;&nbsp;?     - preceding is optional (zero or one occurrence)<br><br>Example scan patterns: - Match a typical identifier or variable name: <br>&nbsp;&nbsp;ScanPattern( "[&#95;a-zA-Z][&#95;a-zA-Z0-9]&#42;" )<br><br>- Match a simple integer or real number: <br>&nbsp;&nbsp;ScanPattern( "[0-9]+{\\.[0-9]&#42;}?" )<br><br>local pattern = ScanPattern( scan-pattern ) <br>&nbsp;&nbsp;# scan-pattern  = sequence [allowed-count] | set [allowed-count] | "{" scan-pattern "}"<br>&nbsp;&nbsp;# sequence      = [literal-character | "\" literal&#95;character | "."] [allowed-count]<br>&nbsp;&nbsp;# allowed-count = ["&#42;" | "+" | "?"]<br>&nbsp;&nbsp;# set           = "[" [single-character | L-H]+ "]"<br>
 ### Global Methods
 
 <table>
@@ -1060,7 +1060,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Ensure that a zero-length match doesn't return 'true'</td></tr>
+Ensure that a zero-length match doesn't return 'true' </td></tr>
 </table>
 
 

@@ -10,10 +10,10 @@
 <td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
 <tr>
 <td>operator*( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-anchor * size -&gt; delta (or the anchor position within the area (0,0,size))Anchor.TOP_LEFT     * Display.size -&gt; IntXY(0,0)Anchor.BOTTOM_RIGHT * Display.size -&gt; Display.size</td></tr>
+anchor * size -&gt; delta (or the anchor position within the area (0,0,size)) Anchor.TOP_LEFT     * Display.size -&gt; IntXY(0,0) Anchor.BOTTOM_RIGHT * Display.size -&gt; Display.size </td></tr>
 <tr>
 <td>operator*( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-size * anchor -&gt; delta (or the anchor position within the area (0,0,size))Display.size * Anchor.TOP_LEFT     -&gt; IntXY(0,0)Display.size * Anchor.BOTTOM_RIGHT -&gt; Display.size</td></tr>
+size * anchor -&gt; delta (or the anchor position within the area (0,0,size)) Display.size * Anchor.TOP_LEFT     -&gt; IntXY(0,0) Display.size * Anchor.BOTTOM_RIGHT -&gt; Display.size </td></tr>
 </table>
 
 
@@ -53,7 +53,7 @@ size * anchor -&gt; delta (or the anchor position within the area (0,0,size))Dis
 <td>create( corners:<a href="Geometry-Library-API#class-Corners-compound">Corners</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>create( existing:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
-Copy constructor. Boxes are immutable so this just returns the samebox, but provided to ensure that Box(B) == B.</td></tr>
+Copy constructor. Boxes are immutable so this just returns the same box, but provided to ensure that Box(B) == B. </td></tr>
 <tr>
 <td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -142,10 +142,10 @@ Copy constructor. Boxes are immutable so this just returns the samebox, but prov
 <td>bottommost( height:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>cell( grid_index:<a href="Geometry-Library-API#class-XY-compound">XY</a>, grid_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
-Example:<br>&nbsp;&nbsp;at( XY(i,j), XY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
+Example: <br>&nbsp;&nbsp;at( XY(i,j), XY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
 <tr>
 <td>clamped( enclosing:<a href="Geometry-Library-API#class-Box-compound">Box</a>, &shrink_to_fit )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
-Clamps this box to the enclosing box</td></tr>
+Clamps this box to the enclosing box </td></tr>
 <tr>
 <td>contains( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -160,7 +160,7 @@ Clamps this box to the enclosing box</td></tr>
 <td>expanded( left:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, top:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, right:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, bottom:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>intersection( rhs:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="#class-OptionalDataType-compound">Box?</a></td><td>
-Returns the intersection of this box with another box.</td></tr>
+Returns the intersection of this box with another box. </td></tr>
 <tr>
 <td>intersects( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -183,12 +183,12 @@ Returns the intersection of this box with another box.</td></tr>
 <td>operator==( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator|( rhs:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
-Returns the union of this box with another box.</td></tr>
+Returns the union of this box with another box. </td></tr>
 <tr>
 <td>positioned_within( enclosing:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>relative_to( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
-Returns box of this.size that is positioned relative to its original positionas an origin.<br><br>For example, if XY(640,480) is the center of the screen, then:- Box(640,480,100,100) places the top-left corner of the box on (640,480)- Box(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480)- Box(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480)</td></tr>
+Returns box of this.size that is positioned relative to its original position as an origin. <br><br>For example, if XY(640,480) is the center of the screen, then: - Box(640,480,100,100) places the top-left corner of the box on (640,480) - Box(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480) - Box(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480) </td></tr>
 <tr>
 <td>rightmost( width:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -359,7 +359,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 <td>create( corners:<a href="Geometry-Library-API#class-Corners-compound">Corners</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
 <td>create( existing:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
-Copy constructor. Boxes are immutable so this just returns the samebox, but provided to ensure that IntBox(B) == B.</td></tr>
+Copy constructor. Boxes are immutable so this just returns the same box, but provided to ensure that IntBox(B) == B. </td></tr>
 <tr>
 <td>create( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
@@ -448,10 +448,10 @@ Copy constructor. Boxes are immutable so this just returns the samebox, but prov
 <td>bottommost( height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
 <td>cell( grid_index:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, grid_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
-Example:<br>&nbsp;&nbsp;at( IntXY(i,j), IntXY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
+Example: <br>&nbsp;&nbsp;at( IntXY(i,j), IntXY(3,3) ) returns the bounds of one of the following grid cells:<br><br>&nbsp;&nbsp;(0,0) | (1,0) | (2,0)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,1) | (1,1) | (2,1)<br>&nbsp;&nbsp;------+-------+------<br>&nbsp;&nbsp;(0,2) | (1,2) | (2,2)<br></td></tr>
 <tr>
 <td>clamped( enclosing:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, &shrink_to_fit )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
-Clamps this box to the enclosing box</td></tr>
+Clamps this box to the enclosing box </td></tr>
 <tr>
 <td>contains( other:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -466,7 +466,7 @@ Clamps this box to the enclosing box</td></tr>
 <td>expanded( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, top:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bottom:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
 <td>intersection( rhs:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="#class-OptionalDataType-compound">IntBox?</a></td><td>
-Returns the intersection of this box with another box.</td></tr>
+Returns the intersection of this box with another box. </td></tr>
 <tr>
 <td>intersects( other:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -489,12 +489,12 @@ Returns the intersection of this box with another box.</td></tr>
 <td>operator==( other:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator|( rhs:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
-Returns the union of this box with another box.</td></tr>
+Returns the union of this box with another box. </td></tr>
 <tr>
 <td>positioned_within( enclosing:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
 <td>relative_to( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td>
-Returns box of this.size that is positioned relative to its original positionas an origin.<br><br>For example, if IntXY(640,480) is the center of the screen, then:- IntBox(640,480,100,100) places the top-left corner of the box on (640,480)- IntBox(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480)- IntBox(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480)</td></tr>
+Returns box of this.size that is positioned relative to its original position as an origin. <br><br>For example, if IntXY(640,480) is the center of the screen, then: - IntBox(640,480,100,100) places the top-left corner of the box on (640,480) - IntBox(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480) - IntBox(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480) </td></tr>
 <tr>
 <td>rightmost( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
 <tr>
@@ -620,7 +620,7 @@ Returns box of this.size that is positioned relative to its original positionas 
 <td>min()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>normal()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-Returns the normal of this vector.</td></tr>
+Returns the normal of this vector. </td></tr>
 <tr>
 <td>normalized()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
@@ -659,20 +659,20 @@ Returns the normal of this vector.</td></tr>
 <td>dot( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>max( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-Returns an IntXY containing the max X and the max Y of 'this' and 'other'.</td></tr>
+Returns an IntXY containing the max X and the max Y of 'this' and 'other'. </td></tr>
 <tr>
 <td>min( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-Returns an IntXY containing the min X and the min Y of 'this' and 'other'.</td></tr>
+Returns an IntXY containing the min X and the min Y of 'this' and 'other'. </td></tr>
 <tr>
 <td>operator<>( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>or_larger( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-Returns the largest X and the largest Y between this value and the other value.</td></tr>
+Returns the largest X and the largest Y between this value and the other value. </td></tr>
 <tr>
 <td>or_smaller( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
-Returns the smaller X and the smaller Y between this value and the other value.</td></tr>
+Returns the smaller X and the smaller Y between this value and the other value. </td></tr>
 <tr>
 <td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
@@ -918,7 +918,7 @@ Returns the smaller X and the smaller Y between this value and the other value.<
 <td>intersects( circle:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>intersects( line:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if this Quad quad and `line` intersect.</td></tr>
+Returns true if this Quad quad and `line` intersect. </td></tr>
 <tr>
 <td>intersects( other:<a href="Geometry-Library-API#class-Quad-compound">Quad</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -990,7 +990,7 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 <a name="class-Triangle-OBcompoundCB"><h2>class Triangle [compound]</h2></a>
 
 
-[a,b,c] should be defined in clockwise order to ensure visibility
+[a,b,c] should be defined in clockwise order to ensure visibility 
 ### Global Methods
 
 <table>
@@ -1027,7 +1027,7 @@ Returns true if this Quad quad and `line` intersect.</td></tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>contains( point:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpawn.com/texts/pointinpoly/default.html<br></td></tr>
+Using Barycentric technique as described here: <br>&nbsp;&nbsp;http://www.blackpawn.com/texts/pointinpoly/default.html<br></td></tr>
 <tr>
 <td>intersects( box:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1062,7 +1062,7 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 <a name="class-TriangleOAOA$DataTypeCACA-OBcompoundCB"><h2>class Triangle<<$DataType>> [compound]</h2></a>
 
 
-[a,b,c] should be defined in clockwise order to ensure visibility
+[a,b,c] should be defined in clockwise order to ensure visibility 
 ### Global Methods
 
 <table>
@@ -1194,7 +1194,7 @@ Using Barycentric technique as described here:<br>&nbsp;&nbsp;http://www.blackpa
 <td>min()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>normal()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
-Returns the normal of this vector.</td></tr>
+Returns the normal of this vector. </td></tr>
 <tr>
 <td>normalized()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
@@ -1231,20 +1231,20 @@ Returns the normal of this vector.</td></tr>
 <td>dot( other:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>max( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
-Returns an XY containing the max X and the max Y of 'this' and 'other'.</td></tr>
+Returns an XY containing the max X and the max Y of 'this' and 'other'. </td></tr>
 <tr>
 <td>min( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
-Returns an XY containing the min X and the min Y of 'this' and 'other'.</td></tr>
+Returns an XY containing the min X and the min Y of 'this' and 'other'. </td></tr>
 <tr>
 <td>operator<>( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>or_larger( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
-Returns the largest X and the largest Y between this value and the other value.</td></tr>
+Returns the largest X and the largest Y between this value and the other value. </td></tr>
 <tr>
 <td>or_smaller( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
-Returns the smaller X and the smaller Y between this value and the other value.</td></tr>
+Returns the smaller X and the smaller Y between this value and the other value. </td></tr>
 <tr>
 <td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>

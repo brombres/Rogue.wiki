@@ -20,7 +20,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Implemented with assistance from:- https://stackoverflow.com/a/27995840/135791- https://stackoverflow.com/questions/18695934/error-cant-open-display-null-when-using-xclip-to-copy-ssh-public-key- https://emacs.stackexchange.com/questions/39019/xclip-hangs-shell-command
+Implemented with assistance from: - https://stackoverflow.com/a/27995840/135791 - https://stackoverflow.com/questions/18695934/error-cant-open-display-null-when-using-xclip-to-copy-ssh-public-key - https://emacs.stackexchange.com/questions/39019/xclip-hangs-shell-command 
 ### Methods
 
 <table>
@@ -65,7 +65,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>bitmap( existing_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
 <td>set_bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
-Adapted from https://stackoverflow.com/a/66401824/135791</td></tr>
+Adapted from https://stackoverflow.com/a/66401824/135791 </td></tr>
 </table>
 
 
@@ -75,7 +75,7 @@ Adapted from https://stackoverflow.com/a/66401824/135791</td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-Epilog is a PrintWriter log that stores all output in memory or in a file,optionally echoing to standard output. If the output is not stored toa file then all collected output is printed on program termination(including CTRL+C but not including an uncaught exception).<br><br>USAGE<br>&nbsp;&nbsp;uses Utility/Epilog<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.configure( File("Log.txt"), &amp;echo )  # optional<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.println "XYZ"<br>&nbsp;&nbsp;...<br>
+Epilog is a PrintWriter log that stores all output in memory or in a file, optionally echoing to standard output. If the output is not stored to a file then all collected output is printed on program termination (including CTRL+C but not including an uncaught exception). <br><br>USAGE <br>&nbsp;&nbsp;uses Utility/Epilog<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.configure( File("Log.txt"), &amp;echo )  # optional<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.println "XYZ"<br>&nbsp;&nbsp;...<br>
 ### Properties
 
 <table>
@@ -776,7 +776,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS&#95;Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
+EXAMPLE <br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS&#95;Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
 ### Properties
 
 <table>
@@ -800,15 +800,15 @@ EXAMPLE<br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>add( section_name:<a href="Core-Library-API#class-String">String</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns false if all lines in 'pattern' are already in the .gitignore</td></tr>
+Returns false if all lines in 'pattern' are already in the .gitignore </td></tr>
 <tr>
 <td>print_new_entries( [prefix="":<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns false if the .gitfile did not contain the pattern.</td></tr>
+Returns false if the .gitfile did not contain the pattern. </td></tr>
 <tr>
 <td>save( save_as:<a href="#class-OptionalDataType-compound">File?</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns false on error.</td></tr>
+Returns false on error. </td></tr>
 </table>
 
 
@@ -842,7 +842,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>is_modified()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>add( pattern:<a href="Core-Library-API#class-String">String</a>, &is_new )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns false if pattern is already present.</td></tr>
+Returns false if pattern is already present. </td></tr>
 <tr>
 <td>contains( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -860,7 +860,7 @@ Returns false if pattern is already present.</td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-Word-wraps text while preserving indentation levels.
+Word-wraps text while preserving indentation levels. 
 ### Properties
 
 <table>
@@ -877,7 +877,7 @@ Word-wraps text while preserving indentation levels.
 <td>tab_spaces</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>tab_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Used for word wrap line length calculations. Leading tabs are preservedbut internal tabs are converted to this many spaces.</td></tr>
+Used for word wrap line length calculations. Leading tabs are preserved but internal tabs are converted to this many spaces. </td></tr>
 </table>
 
 
@@ -939,18 +939,18 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>restart()</td><td></td><td></td></tr>
 <tr>
 <td>start()</td><td></td><td>
-Starts if currently stopped; otherwise no effect.</td></tr>
+Starts if currently stopped; otherwise no effect. </td></tr>
 <tr>
 <td>stop()</td><td></td><td>
-Stops if currently running; otherwise no effect.</td></tr>
+Stops if currently running; otherwise no effect. </td></tr>
 <tr>
 <td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator+( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
-Increase the elapsed interval of this stopwatch.</td></tr>
+Increase the elapsed interval of this stopwatch. </td></tr>
 <tr>
 <td>operator-( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
-Decrease the elapsed interval of this stopwatch.</td></tr>
+Decrease the elapsed interval of this stopwatch. </td></tr>
 </table>
 
 
@@ -988,7 +988,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Value&gt;&gt;</a>
 
 
-USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/ValueListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = ValueListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
+USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/ValueListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = ValueListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
 ### Properties
 
 <table>
@@ -1047,12 +1047,12 @@ USAGE<br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.ca
 <td>is_compatible_with( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is_compatible_with( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if all parts of the shorter version are equal to the correspondingparts of the longer version.<br><br>Examples<br>&nbsp;&nbsp;VersionNumber("3").is&#95;compatible&#95;with("3.2")   -&gt; true<br>&nbsp;&nbsp;VersionNumber("3.1").is&#95;compatible&#95;with("3.2") -&gt; false<br></td></tr>
+Returns true if all parts of the shorter version are equal to the corresponding parts of the longer version. <br><br>Examples <br>&nbsp;&nbsp;VersionNumber("3").is&#95;compatible&#95;with("3.2")   -&gt; true<br>&nbsp;&nbsp;VersionNumber("3.1").is&#95;compatible&#95;with("3.2") -&gt; false<br></td></tr>
 <tr>
 <td>operator<>( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>operator<>( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Compares two multipart versions and returns:<br>&nbsp;&nbsp;-1 if this &lt; other<br>&nbsp;&nbsp;&nbsp;0 if this = other<br>&nbsp;&nbsp;&nbsp;1 if this &gt; other<br><br>Each version can have any number of parts; mismatched numbers of parts are allowed."Missing" parts are treated as 0.<br><br>No allocations are made to perform the comparison.<br><br>Examples:<br><br>&nbsp;&nbsp;compare&#95;versions("1.0",   "1.0.0") -&gt;  0<br>&nbsp;&nbsp;compare&#95;versions("1.0",   "1.0.1") -&gt; -1<br>&nbsp;&nbsp;compare&#95;versions("1.10.0","1.2.3") -&gt;  1<br></td></tr>
+Compares two multipart versions and returns: <br>&nbsp;&nbsp;-1 if this &lt; other<br>&nbsp;&nbsp;&nbsp;0 if this = other<br>&nbsp;&nbsp;&nbsp;1 if this &gt; other<br><br>Each version can have any number of parts; mismatched numbers of parts are allowed. "Missing" parts are treated as 0. <br><br>No allocations are made to perform the comparison. <br><br>Examples: <br><br>&nbsp;&nbsp;compare&#95;versions("1.0",   "1.0.0") -&gt;  0<br>&nbsp;&nbsp;compare&#95;versions("1.0",   "1.0.1") -&gt; -1<br>&nbsp;&nbsp;compare&#95;versions("1.10.0","1.2.3") -&gt;  1<br></td></tr>
 <tr>
 <td>operator==( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
