@@ -145,9 +145,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&lt;&lt;Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>

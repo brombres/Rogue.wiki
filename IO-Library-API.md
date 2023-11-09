@@ -153,9 +153,9 @@ Reads a variable-length encoded value that is stored in 1..10 bytes. Encoded val
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&lt;&lt;Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -314,9 +314,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -378,9 +378,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<td>to&lt;&lt;String[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-String">String[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -644,7 +644,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -730,9 +730,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>scan&#95;string()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consume( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -831,9 +831,9 @@ Returns true if number string contains a decimal point or an exponent </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ScannerLocation&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ScannerLocation&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="IO-Library-API#class-ScannerLocation-compound">ScannerLocation</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -852,7 +852,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -879,7 +879,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( characters:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -911,7 +911,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <td>init( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
 e.g.: _A-Za-z0-9 -&gt; __AZaz09 </td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -938,7 +938,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( operand:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -994,7 +994,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( patterns:<a href="#class-ListDataType">ScanPattern[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>add( pattern:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1056,7 +1056,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( pattern:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Ensure that a zero-length match doesn't return 'true' </td></tr>
@@ -1088,7 +1088,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -1115,7 +1115,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( operand:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -1142,7 +1142,7 @@ extends <a href="IO-Library-API#class-ScanPattern">ScanPattern</a>
 <tr>
 <td>init( operand:<a href="IO-Library-API#class-ScanPattern">ScanPattern</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>scan( scanner:<a href="IO-Library-API#class-Scanner">Scanner</a>, builder:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -1286,9 +1286,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>

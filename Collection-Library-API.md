@@ -52,7 +52,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>add( hex:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;( hex:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>to&lt;&lt;String&gt;&gt;( hex:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Returns a string of hexadecimal digit pairs encoding each byte. Uppercase by default unless &amp;lowercase is specified. <br><br>Example: <br><br>&nbsp;&nbsp;println Byte[][0,127,160,255]-&gt;String(&amp;hex) # "007FA0FF"<br></td></tr>
 </table>
 
@@ -124,7 +124,7 @@ The permutation count is the factorial of the list size </td></tr>
 <tr>
 <td>rewriter&#95;object()</td><td><a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>writer()</td><td><a href="Collection-Library-API#class-ListWriterDataType">ListWriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -328,9 +328,9 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ListIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ListIterator&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>has&#95;another( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -391,7 +391,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -559,9 +559,9 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;( &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;( &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>write( builder:<a href="Core-Library-API#class-String">String</a>, &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -659,9 +659,9 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ListRewriter&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ListRewriter&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -761,7 +761,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>split()</td><td>(head:$ExtendedNodeType,tail:$ExtendedNodeType)</td><td>
 Returns (head,tail) </td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>add( new_child:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
@@ -845,9 +845,9 @@ Returns 0-based index of child in this node's children or else null. </td></tr>
 <tr>
 <td>to&lt;&lt;$ExtendedNodeType[]&gt;&gt;()</td><td><a href="#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&#95;list()</td><td><a href="#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
 <tr>
@@ -1011,15 +1011,15 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>print( builder:<a href="Core-Library-API#class-String">String</a>, [width=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &csv )</td><td></td><td></td></tr>
 <tr>
@@ -1052,7 +1052,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <tr>
 <td>delete()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>set( row_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 </table>
@@ -1286,7 +1286,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <tr>
 <td>delete()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>set( column_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 </table>
@@ -1323,7 +1323,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>add&#95;row()</td><td><a href="Collection-Library-API#class-Row">Row</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&#95;csv()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1400,7 +1400,7 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>random()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&#95;list()</td><td><a href="#class-ListDataType">$ValueType[]</a></td><td></td></tr>
 <tr>
@@ -1490,15 +1490,15 @@ Returns the list of values that pass the query function while removing them from
 <tr>
 <td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>peek( lookahead:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( result:<a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( result:<a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>to&#95;list( result:<a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a> )</td><td><a href="#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 </table>
@@ -1538,7 +1538,7 @@ previous entry in order </td></tr>
 <tr>
 <td>init( _key:$KeyType, _value:$ValueType, _hash:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -1578,9 +1578,9 @@ previous entry in order </td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">$KeyType?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1631,9 +1631,9 @@ previous entry in order </td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">$ValueType?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>

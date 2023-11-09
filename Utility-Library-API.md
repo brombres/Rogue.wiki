@@ -215,7 +215,7 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 <tr>
 <td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -442,7 +442,7 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 <tr>
 <td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -523,7 +523,7 @@ extends <a href="Utility-Library-API#class-Expression">Expression</a>
 <tr>
 <td>symbol()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -800,7 +800,7 @@ EXAMPLE <br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<b
 <tr>
 <td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>add( section_name:<a href="Core-Library-API#class-String">String</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if all lines in 'pattern' are already in the .gitignore </td></tr>
@@ -950,7 +950,7 @@ Starts if currently stopped; otherwise no effect. </td></tr>
 <td>stop()</td><td></td><td>
 Stops if currently running; otherwise no effect. </td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator+( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
 Increase the elapsed interval of this stopwatch. </td></tr>
@@ -984,7 +984,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -1047,9 +1047,9 @@ USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.c
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>is&#95;compatible&#95;with( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>

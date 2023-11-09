@@ -64,7 +64,7 @@ context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <b
 <tr>
 <td>return&#95;type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>type&#95;context()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
@@ -110,9 +110,9 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>parameter&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ParameterInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ParameterInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
@@ -168,9 +168,9 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>property&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
@@ -253,7 +253,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;primitive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>find&#95;global&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
@@ -309,9 +309,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">TypeInfo?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TypeInfoIterator&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TypeInfoIterator&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>has&#95;another( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -319,7 +319,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>peek( [lookahead=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::TypeInfo[]&gt;&gt;( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&lt;&lt;TypeInfo[]&gt;&gt;( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 <tr>
 <td>to&#95;list( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 </table>

@@ -287,7 +287,7 @@ Returns the last state in this chain </td></tr>
 <td>start&#95;next()</td><td>$ExtendedType</td><td>
 Finds the successor to this state, adjusts links if necessary, and returns it or the result of a call to its updated(). </td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>updated()</td><td>$ExtendedType</td><td></td></tr>
 <tr>

@@ -24,9 +24,9 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>add( value:$DataType )</td><td></td><td></td></tr>
 <tr>
@@ -67,9 +67,9 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -112,11 +112,11 @@ Tracks the best (value,score) pair among all considered pairs. <br><br>EXAMPLE <
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consider( candidate_value:$DataType, candidate_score:$ScoreType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns 'true' if a new best value is stored. </td></tr>
@@ -159,11 +159,11 @@ Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nb
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consider( candidate_value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns 'true' if a new best value is stored. </td></tr>
@@ -265,11 +265,11 @@ Returns -1, 0, or 1. </td></tr>
 <tr>
 <td>sqrt()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>divide&#95;and&#95;mod( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
 <tr>
@@ -328,9 +328,9 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>operator~( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;( &binary, &hex )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;( &binary, &hex )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -364,9 +364,9 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -420,13 +420,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Radians&gt;&gt;()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<td>to&lt;&lt;Radians&gt;&gt;()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>clamped( min:<a href="Math-Library-API#class-Degrees-compound">Degrees</a>, max:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
@@ -589,11 +589,11 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
+<td>to&lt;&lt;Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -669,11 +669,11 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Matrix32-compound">Matrix32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -732,15 +732,15 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>normalized()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::AxisAngle&gt;&gt;()</td><td><a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a></td><td></td></tr>
+<td>to&lt;&lt;AxisAngle&gt;&gt;()</td><td><a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Geometry::RadiansXYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
+<td>to&lt;&lt;RadiansXYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>dot( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -762,7 +762,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>rotated( by_angles:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Matrix&gt;&gt;( handle:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, translate:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>to&lt;&lt;Matrix&gt;&gt;( handle:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, translate:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>tween( target:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, t:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [threshold=0.05:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 </table>
@@ -809,13 +809,13 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Degrees&gt;&gt;()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<td>to&lt;&lt;Degrees&gt;&gt;()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>clamped( min:<a href="Math-Library-API#class-Radians-compound">Radians</a>, max:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>

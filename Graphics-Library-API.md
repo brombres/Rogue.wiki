@@ -135,7 +135,7 @@ Multiplies the R,G,B components of each color by their current alpha value - so 
 <tr>
 <td>swap&#95;red&#95;and&#95;blue()</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&#95;png&#95;bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -244,7 +244,7 @@ Returns a bitmap that has been resized to the specified width. The aspect ratio 
 <tr>
 <td>split( tiles_wide:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, tiles_high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="#class-ListDataType">Bitmap[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::TextCanvas&gt;&gt;( &dither, [bg8=CharacterStyle.BG_BLACK:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bg24=Color.BLACK:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
+<td>to&lt;&lt;TextCanvas&gt;&gt;( &dither, [bg8=CharacterStyle.BG_BLACK:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bg24=Color.BLACK:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
 <tr>
 <td>to&#95;jpeg&#95;bytes( [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
@@ -337,11 +337,11 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#enum-BitmapEncodingType">BitmapEncodingType</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -439,9 +439,9 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BitmapFontCharacterInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BitmapFontCharacterInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-BitmapFontCharacterInfo-compound">BitmapFontCharacterInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -506,9 +506,9 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 <tr>
 <td>red&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Color&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Color&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator&amp;( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
@@ -560,7 +560,7 @@ Drawing algorithm: <br><br>local cursor_x, cursor_y : Int32 local prev_ch : Char
 <tr>
 <td>init( character:<a href="Core-Library-API#class-Character-primitive">Character</a>, bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, offset_x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, advance_x:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -623,13 +623,13 @@ zero or negative </td></tr>
 <tr>
 <td>render&#95;ascii()</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Graphics::BitmapFont&gt;&gt;()</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
+<td>to&lt;&lt;BitmapFont&gt;&gt;()</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
 <tr>
 <td>render( characters:<a href="#class-ListDataType">Character[]</a> )</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
 <td>render( new_characters:<a href="#class-ListDataType">FreeTypeCharacter[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Graphics::BitmapFont&gt;&gt;( font:<a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a> )</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
+<td>to&lt;&lt;BitmapFont&gt;&gt;( font:<a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a> )</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
 </table>
 
 
@@ -671,11 +671,11 @@ Creates a HSV compound from the given Color compound. </td></tr>
 <tr>
 <td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Graphics::Color&gt;&gt;()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>to&lt;&lt;Color&gt;&gt;()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-HSV-compound">HSV</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
