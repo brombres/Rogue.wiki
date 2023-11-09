@@ -390,6 +390,8 @@ override with desired object cleanup </td></tr>
 # Optional.rogue
 <a name="class-OptionalOAOA$DataTypeCACA-OBcompoundCB"><h2>class Optional<<$DataType>> [compound]</h2></a>
 
+augments <a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a>
+
 incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalType</a>
 ### Global Methods
 

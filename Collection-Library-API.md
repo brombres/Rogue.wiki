@@ -1,6 +1,8 @@
 # List.rogue
 <a name="class-ByteOBCB"><h2>class Byte[]</h2></a>
 
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
@@ -451,6 +453,8 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 
 <a name="class-PropertyInfoOBCB"><h2>class PropertyInfo[]</h2></a>
 
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
@@ -484,6 +488,8 @@ Used by native code to determine sizeof($DataType) </td></tr>
 
 
 <a name="class-StringOBCB"><h2>class String[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
@@ -522,6 +528,8 @@ A better version of join() for String lists </td></tr>
 
 
 <a name="class-XMLOBCB"><h2>class XML[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
