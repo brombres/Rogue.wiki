@@ -106,7 +106,7 @@ Internal use - used by BasicServerSocket </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -161,7 +161,7 @@ incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>

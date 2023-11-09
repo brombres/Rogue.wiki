@@ -160,7 +160,7 @@ if ext is null or "": <br>&nbsp;&nbsp;Removes any current ".extension".<br>else 
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Global Methods
 
 <table>
@@ -235,7 +235,7 @@ Used by Process which needs to keep buffering from both the stdout and stderr of
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Global Methods
 
 <table>
@@ -493,7 +493,7 @@ Determines whether or not the given filepath matches the given semi-Unix/Dos-sty
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -653,7 +653,7 @@ If 'if_newer' is not specified then files are copied if they are different. </td
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>

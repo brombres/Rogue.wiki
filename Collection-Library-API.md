@@ -3,7 +3,7 @@
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Global Methods
 
 <table>
@@ -59,7 +59,7 @@ Returns a string of hexadecimal digit pairs encoding each byte. Uppercase by def
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -346,7 +346,7 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -406,7 +406,7 @@ incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>
@@ -453,7 +453,7 @@ incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -487,7 +487,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -525,7 +525,7 @@ A better version of join() for String lists </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -1338,7 +1338,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-TableType-OBaspectCB">TableType</a>
+incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableType</a>
 ### Properties
 
 <table>

@@ -197,7 +197,7 @@ extends <a href="Core-Library-API#class-Error">Error</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
 ### Global Methods
 
 <table>
@@ -390,7 +390,7 @@ override with desired object cleanup </td></tr>
 # Optional.rogue
 <a name="class-OptionalOAOA$DataTypeCACA-OBcompoundCB"><h2>class Optional<<$DataType>> [compound]</h2></a>
 
-incorporates <a href="#class-OptionalType-OBaspectCB">OptionalType</a>
+incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalType</a>
 ### Global Methods
 
 <table>
@@ -449,7 +449,7 @@ incorporates <a href="#class-OptionalType-OBaspectCB">OptionalType</a>
 # Primitives.rogue
 <a name="class-Byte-OBprimitiveCB"><h2>class Byte [primitive]</h2></a>
 
-incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -579,7 +579,7 @@ incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB"
 
 <a name="class-Int---OBprimitiveCB"><h2>class Int32 [primitive]</h2></a>
 
-incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -645,7 +645,7 @@ Returns the progress of this number along the interval from a to b. Examples: <b
 
 <a name="class-Int---OBprimitiveCB"><h2>class Int64 [primitive]</h2></a>
 
-incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -777,7 +777,7 @@ Returns the progress of this number along the interval from a to b. Examples: <b
 
 <a name="class-Real---OBprimitiveCB"><h2>class Real32 [primitive]</h2></a>
 
-incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -862,7 +862,7 @@ Assumes this Real32 is a progress value in the 0.0 to 1.0 range. Returns the pos
 
 <a name="class-Real---OBprimitiveCB"><h2>class Real64 [primitive]</h2></a>
 
-incorporates <a href="#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
+incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">CommonPrimitiveMethods<<$DataType>></a>
 ### Methods
 
 <table>
@@ -1003,7 +1003,7 @@ Returns true if we should keep updating </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1275,7 +1275,7 @@ Returns true if we should keep updating </td></tr>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
@@ -1328,7 +1328,7 @@ incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
 ### Properties
 
 <table>
@@ -2033,7 +2033,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-Poolable-OBaspectCB">Poolable</a>, <a href="#class-PrintWriter-OBaspectCB">PrintWriter</a>
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>
 ### Global Methods
 
 <table>
@@ -2519,7 +2519,7 @@ Prints a word-wrapped version of this string to the given String.  Existing newl
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
 ### Properties
 
 <table>
