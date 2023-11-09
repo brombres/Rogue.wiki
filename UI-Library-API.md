@@ -896,6 +896,7 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum. If 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture scroll data and accelerates <br>&nbsp;&nbsp;the scroll deltas to allow behavior similar to built-in OS scrolling.<br><br>Other OS or input device: - Scales each scroll delta by 'base_scale' with no acceleration. 
 ### Properties
 
@@ -1747,6 +1748,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a>
 
 
+### Description
 Special subclass for operator overrides 
 ### Properties
 
@@ -2391,6 +2393,7 @@ for dirty rectangle tracking </td></tr>
 extends <a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a>
 
 
+### Description
 Special subclass for operator overrides 
 ### Properties
 
@@ -2446,6 +2449,7 @@ for dirty rectangle tracking </td></tr>
 extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 
 
+### Description
 Base class UIComponent implements stack layout, so this class just formalizes that inherited functionality as a UILayout. 
 ### Properties
 
@@ -2773,6 +2777,7 @@ for dirty rectangle tracking </td></tr>
 extends <a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a>
 
 
+### Description
 Special subclass for operator overrides 
 ### Properties
 

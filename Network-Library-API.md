@@ -211,6 +211,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Abstract base class of BasicServerSocket and SecureServerSocket 
 ### Global Methods
 
@@ -243,6 +244,7 @@ Abstract base class of BasicServerSocket and SecureServerSocket
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Abstract base class of BasicSocket and SecureSocket 
 ### Global Methods
 

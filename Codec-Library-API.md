@@ -212,6 +212,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed&#95;bytes = compressor.compress( original&#95;bytes )<br>&nbsp;&nbsp;local percent&#95;of&#95;original = ((compressed&#95;bytes.count&#42;100.0)/original&#95;bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent&#95;of&#95;original,compressed&#95;bytes.count,original&#95;bytes.count)<br>
 ### Properties
 
@@ -280,6 +281,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = B
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed&#95;bytes = decompressor.decompress( compressed&#95;bytes )<br>&nbsp;&nbsp;@trace decompressed&#95;bytes == original&#95;bytes<br>
 ### Methods
 
@@ -306,6 +308,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDeco
 <a name="class-CRC---OBcompoundCB"><h2>class CRC32 [compound]</h2></a>
 
 
+### Description
 USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(bytes)      # faster<br><br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br><br>&nbsp;&nbsp;local crc32 = CRC32()<br>&nbsp;&nbsp;crc32.add( bytes )              # faster<br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br>&nbsp;&nbsp;crc32.add( forEach in bytes )   # slower<br><br>&nbsp;&nbsp;println crc32-&gt;Int32<br>&nbsp;&nbsp;println crc32-&gt;String<br>
 ### Global Properties
 
@@ -474,6 +477,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+### Description
 General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read&#95;string( n )<br>&nbsp;&nbsp;local b = reader.read&#95;string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
 ### Properties
 
@@ -555,6 +559,7 @@ Read values and store them into the given file </td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
+### Description
 General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to&#95;utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output&#95;bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
 ### Properties
 
@@ -867,6 +872,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 EXAMPLE USAGE <br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha256( "" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855<br><br>&nbsp;&nbsp;println SHA.sha256( "hello world" )<br>&nbsp;&nbsp;&nbsp;&nbsp;# B94D27B9934D3E08A52E52D7DA7DABFAC484EFE37A5380EE9088F7ACE2EFCDE9<br><br>&nbsp;&nbsp;println SHA.sha256( Byte[][...] )<br>&nbsp;&nbsp;println SHA.sha256( File(...) )<br>
 ### Properties
 
@@ -1131,6 +1137,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 http://www-mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html http://tiny.systems/software/soundProgrammer/WavFormatDocs.pdf 
 ### Properties
 
@@ -1564,6 +1571,7 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 NOTES <br>&nbsp;&nbsp;Uses kuba-- zip 0.2.4<br>&nbsp;&nbsp;https://github.com/kuba--/zip<br>
 ### Properties
 

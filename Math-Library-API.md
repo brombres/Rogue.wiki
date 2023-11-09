@@ -2,6 +2,7 @@
 <a name="class-AveragerOAOA$DataTypeCACA-OBcompoundCB"><h2>class Averager<<$DataType>> [compound]</h2></a>
 
 
+### Description
 Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Math/Averager<br><br>&nbsp;&nbsp;local avg = Averager&lt;&lt;Int32&gt;&gt;()<br>&nbsp;&nbsp;avg.add( 48 )<br>&nbsp;&nbsp;avg.add( 49 )<br>&nbsp;&nbsp;avg.add( 51 )<br>&nbsp;&nbsp;avg.add( 52 )<br>&nbsp;&nbsp;@trace avg.sum      # 200<br>&nbsp;&nbsp;@trace avg.count    # 4<br>&nbsp;&nbsp;@trace avg.average  # 50.0<br>
 ### Properties
 
@@ -78,6 +79,7 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <a name="class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB"><h2>class Best<<$DataType,$ScoreType>> [compound]</h2></a>
 
 
+### Description
 Tracks the best (value,score) pair among all considered pairs. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the index of the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Int32,Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br>&nbsp;&nbsp;# The comparison function (a,b) should return true when score 'a' is better than score 'b'.<br><br>&nbsp;&nbsp;forEach (value at i in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( i, value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: numbers[$] = $" (best.value,best.score)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
 ### Global Methods
 
@@ -126,6 +128,7 @@ Returns 'true' if a new best value is stored. </td></tr>
 <a name="class-BestOAOA$DataTypeCACA-OBcompoundCB"><h2>class Best<<$DataType>> [compound]</h2></a>
 
 
+### Description
 Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br><br>&nbsp;&nbsp;forEach (value in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: $" (best.value)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
 ### Global Methods
 
@@ -175,6 +178,7 @@ Returns 'true' if a new best value is stored. </td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Allows integers of any size to be represented and manipulated. BigInt operations are significantly slower than operations on primitive Int32/Int64 types so BigInt objects should only be used when you require integers with more than 64 bits. <br><br>BigInt objects are immutable; operations produce new BigInt objects as side effects instead of altering operands. <br><br>BigInt numbers are modeled using sign-magnitude; they are not 2's complement and the sign cannot be directly changed through a bitwise operation (only incidentally, as when a negative number is AND'd with zero to produce a zero result). <br><br>BigInt values are stored as a series of unsigned 16-bit Int32 values.  Their total bit size (in multiples of 16) is only what's necessary to represent a number's magnitude. <br><br>Similar to Java's BigInt class. <br><br>Examples: <br>&nbsp;&nbsp;println( BigInt(123456) ^ BigInt("1000101",2) )<br>&nbsp;&nbsp;println( "2^100 = $" (BigInt(2) ^ 100) )<br>
 ### Global Properties
 
@@ -679,6 +683,7 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <a name="class-Quaternion-OBcompoundCB"><h2>class Quaternion [compound]</h2></a>
 
 
+### Description
 Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt 
 ### Global Methods
 
@@ -859,6 +864,7 @@ Returns the smallest number of radians necessary to get from this angle to the s
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 This random number generator produces evenly distributed pseudo-random values. <br><br>You may create a Random object with a 'seed' value; generators created with the same seed always return the same sequence of random numbers. If a seed is not specified then the current System.time_ms is used. <br><br>Underneath, the Random operates on a 48-bit integer using the linear congruence formula with the "drand48" parameters: <br><br>&nbsp;&nbsp;next = (a &#42; prev + c) mod (2^48)<br><br>Where a=0x5DEECE66D, c=11, and bits 31:0 of 'next' are retrieved with each read call. 
 ### Properties
 

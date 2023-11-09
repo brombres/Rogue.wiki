@@ -404,6 +404,7 @@ Caller should next populate font info with calls to add(BitmapFontCharacterInfo)
 <a name="class-BitmapFontCharacterInfo-OBcompoundCB"><h2>class BitmapFontCharacterInfo [compound]</h2></a>
 
 
+### Description
 kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 ### Global Methods
 
@@ -531,6 +532,7 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Drawing algorithm: <br><br>local cursor_x, cursor_y : Int32 local prev_ch : Character forEach (ch in text) <br>&nbsp;&nbsp;local info = character&#95;info[ch]<br>&nbsp;&nbsp;if (info)<br>&nbsp;&nbsp;&nbsp;&nbsp;cursor&#95;x += info.offset&#95;x<br>&nbsp;&nbsp;&nbsp;&nbsp;if (prev&#95;ch)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (kerning)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local k1 = kerning.find(prev&#95;ch)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (k1)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local k2 = kerning.find(ch)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (k2) cursor&#95;x += k2.value<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;&nbsp;&nbsp;info.bitmap.blit( destination&#95;bitmap, cursor&#95;x+info.offset&#95;x, cursor&#95;y )<br>&nbsp;&nbsp;&nbsp;&nbsp;cursor&#95;x += info.advance&#95;x<br>&nbsp;&nbsp;&nbsp;&nbsp;prev&#95;ch = ch<br>&nbsp;&nbsp;endIf<br>endForEach 
 ### Properties
 
@@ -567,6 +569,7 @@ Drawing algorithm: <br><br>local cursor_x, cursor_y : Int32 local prev_ch : Char
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Example <br><br>uses Graphics <br><br>local face_name = which{ System.is_linux:"Garuda" || "Arial" } local face = FreeTypeFace( face_name, 64 ) assert face local characters = Character[] characters.add( forEach in 32..126 ) local info = face.render( characters ) local total_w = 0 total_w += (forEach in info).bitmap.width local atlas = Bitmap(total_w,face.height) local x = 0 forEach (ch in info) <br>&nbsp;&nbsp;ch.bitmap.blit( atlas, x, 0 )<br>&nbsp;&nbsp;x += ch.bitmap.width<br>endForEach atlas.save_as_png( File("Font.png") ) 
 ### Global Methods
 

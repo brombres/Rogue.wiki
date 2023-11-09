@@ -2,6 +2,7 @@
 <a name="class-Date-OBcompoundCB"><h2>class Date [compound]</h2></a>
 
 
+### Description
 Uses algorithms from: <br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Gregorian-Calendar-Algorithm.html<br><br>January 1, 2000 is stored as year=2000, month=1, day=1 
 ### Global Properties
 
@@ -241,6 +242,7 @@ format <br>&nbsp;&nbsp;hh24  - hour in 24-hour format with possible leading 0<br
 <a name="class-TimeInterval-OBcompoundCB"><h2>class TimeInterval [compound]</h2></a>
 
 
+### Description
 This time interval can be broken down into days, hours, minutes, seconds, and milliseconds. Those values are all independent and precise. 
 ### Global Methods
 

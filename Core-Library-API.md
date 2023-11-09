@@ -953,6 +953,7 @@ Assumes this Real64 is a progress value in the 0.0 to 1.0 range. Returns the pos
 extends <a href="Core-Library-API#class-Process">Process</a>
 
 
+### Description
 Mac/Linux version loosely based on: https://stackoverflow.com/questions/13893085/posix-spawnp-and-piping-child-output-to-a-string/27328610 
 ### Properties
 
@@ -1217,6 +1218,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Process">Process</a>
 
 
+### Description
 Based on: https://msdn.microsoft.com/en-us/library/windows/desktop/ms682499(v=vs.85).aspx 
 ### Properties
 
@@ -3075,6 +3077,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Multiple worklists can be used concurrently as long as they specify a different $Category as a template parameter. Example: <br><br>&nbsp;&nbsp;uses WorkList<br><br>&nbsp;&nbsp;use numbers = WorkList&lt;&lt;Int32&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;numbers.add( forEach in 1..10 )<br><br>&nbsp;&nbsp;&nbsp;&nbsp;use evens = WorkList&lt;&lt;Int32,Filtered&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (n in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (n % 2 == 0) evens.add( n )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;endForEach<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;@trace evens<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br><br>&nbsp;&nbsp;endUse<br><br>A WorkList without an explicit category uses category 'Default'. 
 ### Properties
 
@@ -3107,6 +3110,7 @@ stack of previous content "frames" </td></tr>
 extends <a href="#class-WorkListDataTypeCategory-singleton">WorkList&lt;&lt;$DataType,Default&gt;&gt;</a>
 
 
+### Description
 WorkList&lt;&lt;T&gt;&gt; provides an efficient alternative to allocating local lists of type T in frequent and/or recursive calls. <br><br>Internally WorkList uses only two lists: a current work list or "frame" and a "stack" list that saves content across recursive calls. The lists grow as new "high-level watermark" capacity is required but they are never freed. <br><br>Each time a WorkList&lt;&lt;T&gt;&gt; is 'use'd it saves any old work list contents, clears the list, and returns it as a new work list. On 'endUse' the current work list is cleared again and refilled with its previous contents. <br><br>EXAMPLE <br>&nbsp;&nbsp;method recurse&#95;in&#95;random&#95;directions<br>&nbsp;&nbsp;&nbsp;&nbsp;use dirs = WorkList&lt;&lt;Direction&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.add( Direction.UP, Direction.LEFT, Direction.DOWN, Direction.RIGHT )<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dirs.shuffle<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forEach (dir in dirs) ...<br>&nbsp;&nbsp;&nbsp;&nbsp;endUse<br>
 ### Properties
 

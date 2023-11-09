@@ -534,6 +534,7 @@ setting==true: turn off echo and line buffer, turn on mouse events. <br>&nbsp;&n
 <a name="class-ConsoleCursor-OBcompoundCB"><h2>class ConsoleCursor [compound]</h2></a>
 
 
+### Description
 API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
 ### Global Properties
 
@@ -991,6 +992,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 USAGE <br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;BG&#95;RED&gt;&gt;<br>&nbsp;&nbsp;println "Hello World!"<br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;RESET&gt;&gt;<br><br>OR <br>&nbsp;&nbsp;ConsoleStyle.set( ConsoleStyle.FG&#95;WHITE )<br>&nbsp;&nbsp;...<br>
 ### Properties
 
@@ -1583,6 +1585,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+### Description
 A 2D canvas of styled console text. 
 ### Properties
 

@@ -565,6 +565,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 extends <a href="#class-TableKeyTypeValueType">[$KeyType:$ValueType[]]</a>
 
 
+### Description
 A table with $KeyType keys and lists of $ValueType as values. 
 ### Properties
 
@@ -947,6 +948,7 @@ Optional function which, if defined, is used to place each entry into the correc
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Peforms a Cocktail Shaker Sort AKA bidirectional Bubble Sort. Useful to avoid doing extra work when a list is nearly sorted and just needs a touch-up. 
 ### Global Methods
 

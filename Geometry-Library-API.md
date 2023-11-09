@@ -990,6 +990,7 @@ Returns true if this Quad quad and `line` intersect. </td></tr>
 <a name="class-Triangle-OBcompoundCB"><h2>class Triangle [compound]</h2></a>
 
 
+### Description
 [a,b,c] should be defined in clockwise order to ensure visibility 
 ### Global Methods
 
@@ -1062,6 +1063,7 @@ Using Barycentric technique as described here: <br>&nbsp;&nbsp;http://www.blackp
 <a name="class-TriangleOAOA$DataTypeCACA-OBcompoundCB"><h2>class Triangle<<$DataType>> [compound]</h2></a>
 
 
+### Description
 [a,b,c] should be defined in clockwise order to ensure visibility 
 ### Global Methods
 

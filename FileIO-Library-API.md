@@ -566,6 +566,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Manages a set of filepath strings. 
 ### Properties
 
@@ -718,6 +719,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Useful when a re-entrant program needs a mutex - for example a CGI program that is invoked multiple times concurrently. <br><br>USAGE <br>&nbsp;&nbsp;uses FileIO/MutexFile<br><br>&nbsp;&nbsp;use MutexFile("Mutex")<br>&nbsp;&nbsp;&nbsp;&nbsp;... # do other stuff<br>&nbsp;&nbsp;endUse<br>
 ### Properties
 

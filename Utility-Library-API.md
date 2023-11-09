@@ -20,6 +20,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Implemented with assistance from: - https://stackoverflow.com/a/27995840/135791 - https://stackoverflow.com/questions/18695934/error-cant-open-display-null-when-using-xclip-to-copy-ssh-public-key - https://emacs.stackexchange.com/questions/39019/xclip-hangs-shell-command 
 ### Methods
 
@@ -75,6 +76,7 @@ Adapted from https://stackoverflow.com/a/66401824/135791 </td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
+### Description
 Epilog is a PrintWriter log that stores all output in memory or in a file, optionally echoing to standard output. If the output is not stored to a file then all collected output is printed on program termination (including CTRL+C but not including an uncaught exception). <br><br>USAGE <br>&nbsp;&nbsp;uses Utility/Epilog<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.configure( File("Log.txt"), &amp;echo )  # optional<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;Epilog.println "XYZ"<br>&nbsp;&nbsp;...<br>
 ### Properties
 
@@ -776,6 +778,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 EXAMPLE <br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS&#95;Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
 ### Properties
 
@@ -860,6 +863,7 @@ Returns false if pattern is already present. </td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 Word-wraps text while preserving indentation levels. 
 ### Properties
 
@@ -902,6 +906,7 @@ Used for word wrap line length calculations. Leading tabs are preserved but inte
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
+### Description
 EXAMPLES <br><br>uses Utility/Timer <br><br># Stopwatch mode block <br>&nbsp;&nbsp;local timer = Timer()<br>&nbsp;&nbsp;println timer          # 0.00 seconds<br>&nbsp;&nbsp;System.sleep(1.5)<br>&nbsp;&nbsp;println timer          # 1.50 seconds<br>&nbsp;&nbsp;println<br>endBlock <br><br># Countdown mode block <br>&nbsp;&nbsp;local timer = Timer(2.5)<br>&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;println timer.is&#95;expired  # true<br>&nbsp;&nbsp;println<br>endBlock 
 ### Properties
 
@@ -989,6 +994,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Value&gt;&gt;</a>
 
 
+### Description
 USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/ValueListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = ValueListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
 ### Properties
 
