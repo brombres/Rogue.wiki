@@ -907,7 +907,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 ### Description
-EXAMPLES <br><br>uses Utility/Timer <br><br># Stopwatch mode block <br>&nbsp;&nbsp;local timer = Timer()<br>&nbsp;&nbsp;println timer          # 0.00 seconds<br>&nbsp;&nbsp;System.sleep(1.5)<br>&nbsp;&nbsp;println timer          # 1.50 seconds<br>&nbsp;&nbsp;println<br>endBlock <br><br># Countdown mode block <br>&nbsp;&nbsp;local timer = Timer(2.5)<br>&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;println timer.is&#95;expired  # true<br>&nbsp;&nbsp;println<br>endBlock 
+EXAMPLES <br><br>uses Utility/Timer <br><br>&nbsp;&nbsp;# Stopwatch mode<br>&nbsp;&nbsp;block<br>&nbsp;&nbsp;&nbsp;&nbsp;local timer = Timer()<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer          # 0.00 seconds<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1.5)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer          # 1.50 seconds<br>&nbsp;&nbsp;&nbsp;&nbsp;println<br>&nbsp;&nbsp;endBlock<br><br>&nbsp;&nbsp;# Countdown mode<br>&nbsp;&nbsp;block<br>&nbsp;&nbsp;&nbsp;&nbsp;local timer = Timer(2.5)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # true<br>&nbsp;&nbsp;&nbsp;&nbsp;println<br>&nbsp;&nbsp;endBlock<br>
 ### Properties
 
 <table>
