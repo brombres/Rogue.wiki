@@ -1,12 +1,12 @@
 # Contents
 - <a href="Codec-Library-API#">Codec</a>
     - BMP.rogue
+        - <a href="Codec-Library-API#class-BMP-OBsingletonCB">class BMP [singleton]</a>
         - <a href="Codec-Library-API#class-BMPBitField-OBcompoundCB">class BMPBitField [compound]</a>
         - <a href="Codec-Library-API#class-BMPColorComponentReader">class BMPColorComponentReader</a>
         - <a href="Codec-Library-API#class-BMPDecoder">class BMPDecoder</a>
         - <a href="Codec-Library-API#class-BMPReader">class BMPReader</a>
         - <a href="Codec-Library-API#enum-BMPVersion">enum BMPVersion</a>
-        - <a href="Codec-Library-API#class-BMP-OBsingletonCB">class BMP [singleton]</a>
     - CPR.rogue
         - <a href="Codec-Library-API#class-CPRCompressor">class CPRCompressor</a>
         - <a href="Codec-Library-API#class-CPRDecompressor">class CPRDecompressor</a>
@@ -41,8 +41,8 @@
         - <a href="Codec-Library-API#class-WAVEncoder-OBsingletonCB">class WAVEncoder [singleton]</a>
         - <a href="Codec-Library-API#enum-WAVFormat">enum WAVFormat</a>
     - XML.rogue
-        - <a href="Codec-Library-API#enum-XMLNodeType">enum XMLNodeType</a>
         - <a href="Codec-Library-API#class-XML">class XML</a>
+        - <a href="Codec-Library-API#enum-XMLNodeType">enum XMLNodeType</a>
         - <a href="Codec-Library-API#class-XMLNodifier">class XMLNodifier</a>
         - <a href="Codec-Library-API#class-XMLParser">class XMLParser</a>
         - <a href="Codec-Library-API#class-XMLScanner">class XMLScanner</a>
@@ -178,9 +178,9 @@
         - <a href="Core-Library-API#class-WindowsProcessReader">class WindowsProcessReader</a>
         - <a href="Core-Library-API#class-WindowsProcessWriter">class WindowsProcessWriter</a>
     - Promise.rogue
+        - <a href="Core-Library-API#class-Promise">class Promise</a>
         - <a href="Core-Library-API#class-PromiseHandler-OBcompoundCB">class PromiseHandler [compound]</a>
         - <a href="Core-Library-API#enum-PromiseState">enum PromiseState</a>
-        - <a href="Core-Library-API#class-Promise">class Promise</a>
     - Range.rogue
         - <a href="Core-Library-API#class-RangeDownToOAOA$DataTypeCACA-OBcompoundCB">class RangeDownTo<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-RangeDownToGreaterThanOAOA$DataTypeCACA-OBcompoundCB">class RangeDownToGreaterThan<<$DataType>> [compound]</a>
@@ -221,8 +221,8 @@
         - <a href="FileIO-Library-API#class-FDReader">class FDReader</a>
         - <a href="FileIO-Library-API#class-FDWriter">class FDWriter</a>
     - FileListing.rogue
-        - <a href="FileIO-Library-API#enum-FileListingOption-OBbitflagsCB">enum FileListingOption [bitflags]</a>
         - <a href="FileIO-Library-API#class-FileListing">class FileListing</a>
+        - <a href="FileIO-Library-API#enum-FileListingOption-OBbitflagsCB">enum FileListingOption [bitflags]</a>
     - <a href="FileIO-Library-API#class-FilePattern-OBcompoundCB">class FilePattern [compound]</a>
     - <a href="FileIO-Library-API#class-FileReader">class FileReader</a>
     - <a href="FileIO-Library-API#class-Files">class Files</a>
@@ -408,8 +408,8 @@
         - <a href="UI-Library-API#class-UIGeneratedVerticalLayout">class UIGeneratedVerticalLayout</a>
         - <a href="UI-Library-API#class-UIVerticalLayout">class UIVerticalLayout</a>
     - UIWidget.rogue
-        - <a href="UI-Library-API#enum-UIWidgetState">enum UIWidgetState</a>
         - <a href="UI-Library-API#class-UIWidget">class UIWidget</a>
+        - <a href="UI-Library-API#enum-UIWidgetState">enum UIWidgetState</a>
 - <a href="Utility-Library-API#">Utility</a>
     - Clipboard.rogue
         - <a href="Utility-Library-API#class-Clipboard-OBsingletonCB">class Clipboard [singleton]</a>
@@ -421,8 +421,8 @@
         - <a href="Utility-Library-API#class-AddExpression">class AddExpression</a>
         - <a href="Utility-Library-API#class-BinaryExpression">class BinaryExpression</a>
         - <a href="Utility-Library-API#class-DivideExpression">class DivideExpression</a>
-        - <a href="Utility-Library-API#class-ExpressionParser-OBsingletonCB">class ExpressionParser [singleton]</a>
         - <a href="Utility-Library-API#class-Expression">class Expression</a>
+        - <a href="Utility-Library-API#class-ExpressionParser-OBsingletonCB">class ExpressionParser [singleton]</a>
         - <a href="Utility-Library-API#class-ModuloExpression">class ModuloExpression</a>
         - <a href="Utility-Library-API#class-MultiplyExpression">class MultiplyExpression</a>
         - <a href="Utility-Library-API#class-NegateExpression">class NegateExpression</a>

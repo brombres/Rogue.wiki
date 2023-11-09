@@ -22,8 +22,6 @@ Uses algorithms from: <br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Gre
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>today()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
-<tr>
 <td>create( date:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
 <td>create( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
@@ -40,6 +38,8 @@ Uses algorithms from: <br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Gre
 <tr>
 <td>month&#95;name&#95;to&#95;index( month_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 January-&gt;1, December-&gt;12 <br>&nbsp;Accepts partial month names e.g. "Jan"<br></td></tr>
+<tr>
+<td>today()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
 <td>ymd( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 </table>
@@ -85,12 +85,6 @@ Returns a day 0..364/365 </td></tr>
 <tr>
 <td>month&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Date&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>verbose()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
 <td>operator+( days:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
 <td>operator+( interval:<a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
@@ -107,8 +101,14 @@ For Dates the hash code contains all necessary info so we can use it to compare 
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Date&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;( [format="yyyy-mm-dd":<a href="Core-Library-API#class-String">String</a>], &verbose )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<br>&nbsp;&nbsp;mm    - Month with leading 0 if necessary<br>&nbsp;&nbsp;m     - Month without any leading 0<br>&nbsp;&nbsp;month - Month name spelled out<br>&nbsp;&nbsp;mon   - 3-letter month name<br>&nbsp;&nbsp;dd    - Day with leading 0 if necessary<br>&nbsp;&nbsp;d     - Day without any leading 0<br></td></tr>
+<tr>
+<td>verbose()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -150,10 +150,6 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;DateInterval&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
 <td>operator+( date:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
 <td>operator+( other:<a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a> )</td><td><a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a></td><td></td></tr>
@@ -161,6 +157,10 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <td>operator-( other:<a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a> )</td><td><a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;DateInterval&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -173,8 +173,6 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>now()</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
-<tr>
 <td>create( hour:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, minute:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [second=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [millisecond=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
 <td>create( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
@@ -182,6 +180,8 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <td>create( total_ms:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
 <td>from&#95;timestamp( timestamp:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
+<tr>
+<td>now()</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 </table>
 
 
@@ -213,18 +213,6 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>minute()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Time&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>total&#95;minutes()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
 <td>operator+( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
 <td>operator-( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
@@ -233,8 +221,20 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Time&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;( format:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 format <br>&nbsp;&nbsp;hh24  - hour in 24-hour format with possible leading 0<br>&nbsp;&nbsp;hh12  - hour in 12-hour format with possible leading 0<br>&nbsp;&nbsp;hh    - same as hh24<br>&nbsp;&nbsp;h24   - hour in 24-hour format without any leading 0<br>&nbsp;&nbsp;h12   - hour in 12-hour format without any leading 0<br>&nbsp;&nbsp;h     - same as h24<br>&nbsp;&nbsp;mm    - minutes with possible leading 0<br>&nbsp;&nbsp;m     - minutes without any leading 0<br>&nbsp;&nbsp;ss    - seconds with possible leading 0<br>&nbsp;&nbsp;s     - seconds without any leading 0<br>&nbsp;&nbsp;ms    - 3-digit milliseconds with possible leading 0's<br>&nbsp;&nbsp;ampm  - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AMPM  - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am/pm - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AM/PM - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am    - same as ampm<br>&nbsp;&nbsp;pm    - same as ampm<br>&nbsp;&nbsp;AM    - same as AMPM<br>&nbsp;&nbsp;PM    - same as AMPM<br></td></tr>
+<tr>
+<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>total&#95;minutes()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 </table>
 
 
@@ -284,6 +284,10 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <tr>
 <td>minutes()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
+<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>seconds()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TimeInterval&gt;&gt;</a></td><td></td></tr>
@@ -293,10 +297,6 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -320,11 +320,6 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>gmt&#95;time&#95;zone&#95;offset()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-From: https://stackoverflow.com/a/44063597/135791 </td></tr>
-<tr>
-<td>now()</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
-<tr>
 <td>create( [value=System.time_ms:<a href="Core-Library-API#class-Int64-primitive">Int64</a>] )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
 <td>create( date:<a href="DateTime-Library-API#class-Date-compound">Date</a>, time:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
@@ -334,8 +329,13 @@ From: https://stackoverflow.com/a/44063597/135791 </td></tr>
 <td>create( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [hour=12:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [minute=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [second=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [millisecond=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td>
 A year earlier than 1970 will result a date of 1969-12-31 on Mac at least. Therefore take the opportunity to adjust years &lt; 100 to be prefixed with the current century, e.g. 19 -&gt; 2019. </td></tr>
 <tr>
+<td>gmt&#95;time&#95;zone&#95;offset()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+From: https://stackoverflow.com/a/44063597/135791 </td></tr>
+<tr>
 <td>month&#95;name&#95;to&#95;index( month_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 January-&gt;1, December-&gt;12 Accepts partial month names e.g. "Jan" </td></tr>
+<tr>
+<td>now()</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
 <td>ymd( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td>
 Use hour 12 instead of hour 0 as a default so that time change won't mess up the result of adding 24 hours to date </td></tr>
@@ -378,22 +378,6 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>month&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Date&gt;&gt;()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Timestamp&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Time&gt;&gt;()</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
-<tr>
-<td>weekday()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>weekday&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
 <td>operator+( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
 <td>operator-( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
@@ -404,7 +388,23 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Date&gt;&gt;()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Timestamp&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Time&gt;&gt;()</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;( &ymd, &hms, &ms, &format=24, &mdy )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>weekday()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>weekday&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 

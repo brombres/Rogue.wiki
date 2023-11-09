@@ -20,17 +20,17 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>add( value:$DataType )</td><td></td><td></td></tr>
+<tr>
 <td>average()</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>operator==( other:<a href="Math-Library-API#class-AveragerDataType-compound">Averager&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>add( value:$DataType )</td><td></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="Math-Library-API#class-AveragerDataType-compound">Averager&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -67,11 +67,11 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>operator==( other:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -110,18 +110,18 @@ Tracks the best (value,score) pair among all considered pairs. <br><br>EXAMPLE <
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>consider( candidate_value:$DataType, candidate_score:$ScoreType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns 'true' if a new best value is stored. </td></tr>
+<tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Math-Library-API#class-BestDataTypeScoreType-compound">Best&lt;&lt;$DataType,$ScoreType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>consider( candidate_value:$DataType, candidate_score:$ScoreType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns 'true' if a new best value is stored. </td></tr>
-<tr>
-<td>operator==( other:<a href="Math-Library-API#class-BestDataTypeScoreType-compound">Best&lt;&lt;$DataType,$ScoreType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -157,18 +157,18 @@ Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nb
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>consider( candidate_value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns 'true' if a new best value is stored. </td></tr>
+<tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Math-Library-API#class-BestDataType-compound">Best&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>consider( candidate_value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns 'true' if a new best value is stored. </td></tr>
-<tr>
-<td>operator==( other:<a href="Math-Library-API#class-BestDataType-compound">Best&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -212,12 +212,12 @@ Allows integers of any size to be represented and manipulated. BigInt operations
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init&#95;class()</td><td></td><td></td></tr>
-<tr>
 <td>create( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
 <td>create( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
 Creates a BigInt object out of an Int64 value.  If 'n' is 0..15 then a pre-defined BigInt object will be returned instead. </td></tr>
+<tr>
+<td>init&#95;class()</td><td></td><td></td></tr>
 </table>
 
 
@@ -247,6 +247,13 @@ Initializes this BigInt to a value specified as a string of digits in a given ba
 <tr>
 <td>bits()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
+<td>divide&#95;and&#95;mod( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
+<tr>
+<td>divide&#95;and&#95;mod( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
+<tr>
+<td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with 0<br>&nbsp;&nbsp;- ,: put comma separators<br></td></tr>
+<tr>
 <td>is&#95;negative()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;valid&#95;int32()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -259,24 +266,6 @@ Initializes this BigInt to a value specified as a string of digits in a given ba
 Removes excess zero values on the most signficant end and changes a negative zero to a positive zero. </td></tr>
 <tr>
 <td>operator-()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
-<tr>
-<td>sign()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns -1, 0, or 1. </td></tr>
-<tr>
-<td>sqrt()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>divide&#95;and&#95;mod( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
-<tr>
-<td>divide&#95;and&#95;mod( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
-<tr>
-<td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with 0<br>&nbsp;&nbsp;- ,: put comma separators<br></td></tr>
 <tr>
 <td>operator%( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
@@ -328,6 +317,17 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>operator~( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
+<td>sign()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+Returns -1, 0, or 1. </td></tr>
+<tr>
+<td>sqrt()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;( &binary, &hex )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -364,11 +364,11 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>operator==( other:<a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -408,30 +408,18 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>clamped( min:<a href="Math-Library-API#class-Degrees-compound">Degrees</a>, max:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
 <td>cos()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>delta&#95;to( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td>
+Returns the smallest number of degrees necessary to get from this angle to the specified other angle.  For example, Degrees(270).delta_to(Degrees(0)) yields Degrees(90), since turning 90 degrees will get you to 0 degrees "faster" than turning -270 degrees. </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>floor()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>operator-()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
-<tr>
-<td>sin()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Radians&gt;&gt;()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>clamped( min:<a href="Math-Library-API#class-Degrees-compound">Degrees</a>, max:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
-<tr>
-<td>delta&#95;to( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td>
-Returns the smallest number of degrees necessary to get from this angle to the specified other angle.  For example, Degrees(270).delta_to(Degrees(0)) yields Degrees(90), since turning 90 degrees will get you to 0 degrees "faster" than turning -270 degrees. </td></tr>
 <tr>
 <td>operator%( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
@@ -464,6 +452,18 @@ Returns the smallest number of degrees necessary to get from this angle to the s
 <td>operator^( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>operator^( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
+<td>sin()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Radians&gt;&gt;()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -484,11 +484,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>create()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>identity()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
-<tr>
 <td>create( r0c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r0c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r0c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r0c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>decimal&#95;digit&#95;count( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>identity()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>look&#95;at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, up:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -589,12 +589,6 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>operator&#42;( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
@@ -608,6 +602,12 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <td>operator==( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>set( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -669,13 +669,13 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>operator==( other:<a href="Math-Library-API#class-Matrix32-compound">Matrix32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="Math-Library-API#class-Matrix32-compound">Matrix32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -690,8 +690,6 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>identity()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
-<tr>
 <td>create( [x=0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>], [y=0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>], [z=0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>], [w=1.0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>create( aa:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
@@ -701,6 +699,8 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <td>create( m:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>create( rotation:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
+<tr>
+<td>identity()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 </table>
 
 
@@ -726,27 +726,17 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>dot( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
 <td>inverted()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>is&#95;identity()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>normalized()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;AxisAngle&gt;&gt;()</td><td><a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;RadiansXYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>dot( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
 <td>linear&#95;tween( target:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, t:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>matches( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, tolerance:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>normalized()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>operator&#42;( n:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
@@ -761,6 +751,16 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <td>operator==( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>rotated( by_angles:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;AxisAngle&gt;&gt;()</td><td><a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;RadiansXYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Matrix&gt;&gt;( handle:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, translate:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -799,28 +799,16 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>clamped( min:<a href="Math-Library-API#class-Radians-compound">Radians</a>, max:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
 <td>cos()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>delta&#95;to( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td>
+Returns the smallest number of radians necessary to get from this angle to the specified other angle.  For example, Radians(pi*3/2).delta_to(Radians(0)) yields Radians(pi/2), since turning pi/2 radians will get you to 0 radians "faster" than turning -pi*3/2 radians. </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator-()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
-<tr>
-<td>sin()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Degrees&gt;&gt;()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>clamped( min:<a href="Math-Library-API#class-Radians-compound">Radians</a>, max:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
-<tr>
-<td>delta&#95;to( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td>
-Returns the smallest number of radians necessary to get from this angle to the specified other angle.  For example, Radians(pi*3/2).delta_to(Radians(0)) yields Radians(pi/2), since turning pi/2 radians will get you to 0 radians "faster" than turning -pi*3/2 radians. </td></tr>
 <tr>
 <td>operator%( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
@@ -855,6 +843,18 @@ Returns the smallest number of radians necessary to get from this angle to the s
 <td>operator^( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
 <td>operator^( radians:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
+<td>sin()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Degrees&gt;&gt;()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -887,6 +887,9 @@ This random number generator produces evenly distributed pseudo-random values. <
 <td>byte()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
 Returns a random byte between 0 and 255. </td></tr>
 <tr>
+<td>chance( p:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Has a proportional chance 'p' to return true (0 &lt; p &lt; 1.0). Example: <br>&nbsp;&nbsp;Random.chance(0.75)  # returns true 75% of the time statistically speaking.<br></td></tr>
+<tr>
 <td>color()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td>
 Returns a color with randomized (r,g,b) values and an alpha of 1.0. </td></tr>
 <tr>
@@ -901,6 +904,16 @@ Returns a normalized, evenly distributed random integer in the range [0,2^31-1] 
 <td>int64()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 Returns a normalized, evenly distributed random integer in the range [0,2^63-1] inclusive. </td></tr>
 <tr>
+<td>int32( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>Example: <br>&nbsp;&nbsp;println( random&#95;Int32(100) )  #prints a number 0..99<br></td></tr>
+<tr>
+<td>int32( low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+Returns a random integer between low and high, inclusive. </td></tr>
+<tr>
+<td>int&#95;xy( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
+<td>int&#95;xy( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<tr>
 <td>logical()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns either "true" or "false" with equal likelihood. </td></tr>
 <tr>
@@ -914,25 +927,6 @@ Returns a random number 0 &lt; n &lt; 1.0 </td></tr>
 <tr>
 <td>real64()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
 Returns a random number 0 &lt; n &lt; 1.0 </td></tr>
-<tr>
-<td>xyz()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td>
-Creates a XYZ compound with randomized (x,y,z) values, each in the range (0.0,1.0) exclusive. </td></tr>
-<tr>
-<td>xyzw()</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td>
-Creates a XYZW compound with randomized (x,y,z,w) values, each in the range (0.0,1.0) exclusive. </td></tr>
-<tr>
-<td>chance( p:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Has a proportional chance 'p' to return true (0 &lt; p &lt; 1.0). Example: <br>&nbsp;&nbsp;Random.chance(0.75)  # returns true 75% of the time statistically speaking.<br></td></tr>
-<tr>
-<td>int32( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>Example: <br>&nbsp;&nbsp;println( random&#95;Int32(100) )  #prints a number 0..99<br></td></tr>
-<tr>
-<td>int32( low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns a random integer between low and high, inclusive. </td></tr>
-<tr>
-<td>int&#95;xy( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>int&#95;xy( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
 <td>real( limit:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
 Returns a random number 0 &lt; n &lt; limit </td></tr>
@@ -958,8 +952,14 @@ Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>xy( limit:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
+<td>xyz()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td>
+Creates a XYZ compound with randomized (x,y,z) values, each in the range (0.0,1.0) exclusive. </td></tr>
+<tr>
 <td>xyz( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td>
 Returns a XYZ compound with an evenly distributed random real number in the range (low,high) exclusive (does not include low or high). for each of the (x,y,z) values. </td></tr>
+<tr>
+<td>xyzw()</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td>
+Creates a XYZW compound with randomized (x,y,z,w) values, each in the range (0.0,1.0) exclusive. </td></tr>
 <tr>
 <td>xyzw( low:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, high:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td>
 Returns a XYZW compound with an evenly distributed random real number in the range (low,high) exclusive (does not include low or high). for each of the (x,y,z,w) values. </td></tr>

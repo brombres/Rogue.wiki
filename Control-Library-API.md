@@ -76,11 +76,11 @@ extends <a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&
 <tr>
 <td>progress()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>value()</td><td>$DataType</td><td></td></tr>
-<tr>
 <td>set&#95;target&#95;value( new_target_value:$DataType )</td><td><a href="Control-Library-API#class-EasedValueDataType">EasedValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>set&#95;value( new_value:$DataType )</td><td><a href="Control-Library-API#class-EasedValueDataType">EasedValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>value()</td><td>$DataType</td><td></td></tr>
 </table>
 
 
@@ -103,11 +103,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>value()</td><td>$DataType</td><td></td></tr>
-<tr>
 <td>set&#95;target&#95;value( target_value:$DataType )</td><td><a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>set&#95;value( target_value:$DataType )</td><td><a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>value()</td><td>$DataType</td><td></td></tr>
 </table>
 
 
@@ -253,6 +253,14 @@ flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>init( duration:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [progress_fn=ProgressFn.LINEAR:Function(Real64)-&gt;Real64], &indefinite )</td><td></td><td></td></tr>
 <tr>
+<td>also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
+<tr>
+<td>and&#95;then( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
+<tr>
+<td>and&#95;then&#95;also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
+<tr>
+<td>change&#95;state( new_state:$ExtendedType )</td><td></td><td></td></tr>
+<tr>
 <td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>default&#95;duration()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
@@ -266,6 +274,8 @@ flag that assists when states finish outside of updated() </td></tr>
 <td>finish()</td><td></td><td></td></tr>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
+<tr>
+<td>insert&#95;next( state:$ExtendedType )</td><td></td><td></td></tr>
 <tr>
 <td>is&#95;finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -290,16 +300,6 @@ Finds the successor to this state, adjusts links if necessary, and returns it or
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>updated()</td><td>$ExtendedType</td><td></td></tr>
-<tr>
-<td>also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
-<tr>
-<td>and&#95;then( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
-<tr>
-<td>and&#95;then&#95;also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
-<tr>
-<td>change&#95;state( new_state:$ExtendedType )</td><td></td><td></td></tr>
-<tr>
-<td>insert&#95;next( state:$ExtendedType )</td><td></td><td></td></tr>
 </table>
 
 

@@ -61,9 +61,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>open()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
 <td>bitmap( existing_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<tr>
+<td>open()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>set&#95;bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
 Adapted from https://stackoverflow.com/a/66401824/135791 </td></tr>
@@ -106,17 +106,15 @@ Epilog is a PrintWriter log that stores all output in memory or in a file, optio
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
+<td>configure( file:<a href="#class-OptionalDataType-compound">File?</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
 <td>flush()</td><td></td><td></td></tr>
+<tr>
+<td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>indent()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>on&#95;finish()</td><td></td><td></td></tr>
-<tr>
-<td>println()</td><td></td><td></td></tr>
-<tr>
-<td>configure( file:<a href="#class-OptionalDataType-compound">File?</a>, echo:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-<tr>
-<td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
@@ -137,6 +135,8 @@ Epilog is a PrintWriter log that stores all output in memory or in a file, optio
 <td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>println()</td><td></td><td></td></tr>
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
@@ -246,6 +246,29 @@ extends <a href="Utility-Library-API#class-BinaryExpression">BinaryExpression</a
 </table>
 
 
+<a name="class-Expression"><h2>class Expression</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+</table>
+
+
 <a name="class-ExpressionParser-OBsingletonCB"><h2>class ExpressionParser [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
@@ -273,6 +296,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>consume( symbol:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>must&#95;consume( symbol:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
 <td>next&#95;is&#95;identifier()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>next&#95;is&#95;number()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -291,18 +318,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>parse&#95;term()</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 <tr>
-<td>scan&#95;identifier()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>scan&#95;number()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
-<tr>
-<td>tokenize()</td><td></td><td></td></tr>
-<tr>
-<td>tokenize&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>consume( symbol:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>must&#95;consume( symbol:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
 <td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 <tr>
 <td>parse&#95;add&#95;sub( left:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
@@ -314,29 +329,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>parse&#95;post&#95;unary( operand:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
 <tr>
 <td>parse&#95;pow( left:<a href="Utility-Library-API#class-Expression">Expression</a> )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
-</table>
-
-
-<a name="class-Expression"><h2>class Expression</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>parse( command:<a href="Core-Library-API#class-String">String</a>, id_lookup:Function(String)-&gt;Expression )</td><td><a href="Utility-Library-API#class-Expression">Expression</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<td>scan&#95;identifier()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>call()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>scan&#95;number()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<tr>
+<td>tokenize()</td><td></td><td></td></tr>
+<tr>
+<td>tokenize&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
@@ -717,8 +717,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
 <tr>
-<td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
 <td>add( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>apply( diff:<a href="Utility-Library-API#class-FileDiff">FileDiff</a> )</td><td></td><td></td></tr>
@@ -728,6 +726,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>delete( line_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>insert( text:<a href="Core-Library-API#class-String">String</a>, [before_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>locate( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
@@ -800,8 +800,6 @@ EXAMPLE <br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<b
 <tr>
 <td>init( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
 <td>add( section_name:<a href="Core-Library-API#class-String">String</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if all lines in 'pattern' are already in the .gitignore </td></tr>
 <tr>
@@ -812,6 +810,8 @@ Returns false if the .gitfile did not contain the pattern. </td></tr>
 <tr>
 <td>save( save_as:<a href="#class-OptionalDataType-compound">File?</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false on error. </td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -842,12 +842,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init( name:<a href="Core-Library-API#class-String">String</a>, is_new:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>is&#95;modified()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
 <td>add( pattern:<a href="Core-Library-API#class-String">String</a>, &is_new )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if pattern is already present. </td></tr>
 <tr>
 <td>contains( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;modified()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print( builder:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -890,13 +890,13 @@ Used for word wrap line length calculations. Leading tabs are preserved but inte
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>output&#95;cur&#95;line()</td><td></td><td></td></tr>
-<tr>
 <td>format( text:<a href="Core-Library-API#class-String">String</a>, [max_width=80:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &console_width_limited=true )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>indent&#95;length( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>leading&#95;indent( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>output&#95;cur&#95;line()</td><td></td><td></td></tr>
 </table>
 
 
@@ -942,6 +942,12 @@ EXAMPLES <br><br>uses Utility/Timer <br><br>&nbsp;&nbsp;# Stopwatch mode<br>&nbs
 <tr>
 <td>is&#95;stopped()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>operator+( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
+Increase the elapsed interval of this stopwatch. </td></tr>
+<tr>
+<td>operator-( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
+Decrease the elapsed interval of this stopwatch. </td></tr>
+<tr>
 <td>restart()</td><td></td><td></td></tr>
 <tr>
 <td>start()</td><td></td><td>
@@ -951,12 +957,6 @@ Starts if currently stopped; otherwise no effect. </td></tr>
 Stops if currently running; otherwise no effect. </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>operator+( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
-Increase the elapsed interval of this stopwatch. </td></tr>
-<tr>
-<td>operator-( delta_time:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
-Decrease the elapsed interval of this stopwatch. </td></tr>
 </table>
 
 
@@ -1047,10 +1047,6 @@ USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.c
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
 <td>is&#95;compatible&#95;with( other:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;compatible&#95;with( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
@@ -1064,6 +1060,10 @@ Compares two multipart versions and returns: <br>&nbsp;&nbsp;-1 if this &lt; oth
 <td>operator==( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>part( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
