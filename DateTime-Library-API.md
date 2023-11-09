@@ -28,17 +28,17 @@ Uses algorithms from: <br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Gre
 <tr>
 <td>create( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
-<td>day_of_year( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>day&#95;of&#95;year( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>days_in_month( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>days&#95;in&#95;month( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>days_in_year( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>days&#95;in&#95;year( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>is_leap_year( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;leap&#95;year( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>mdy( month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, year:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
-<td>month_name_to_index( month_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>month&#95;name&#95;to&#95;index( month_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 January-&gt;1, December-&gt;12 <br>&nbsp;Accepts partial month names e.g. "Jan"<br></td></tr>
 <tr>
 <td>ymd( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
@@ -63,31 +63,31 @@ January-&gt;1, December-&gt;12 <br>&nbsp;Accepts partial month names e.g. "Jan"<
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>day_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>day&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>day_of_week()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>day&#95;of&#95;week()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns a value 0..6 </td></tr>
 <tr>
-<td>day_of_year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>day&#95;of&#95;year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns a day 0..364/365 </td></tr>
 <tr>
-<td>days_in_month()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>days&#95;in&#95;month()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>days_in_year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>days&#95;in&#95;year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>decremented()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash_code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>incremented()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
-<td>month_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>month&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Date&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Date&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>verbose()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -102,12 +102,12 @@ Returns a day 0..364/365 </td></tr>
 <td>operator-( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns the number of days between the two dates </td></tr>
 <tr>
-<td>operator<>( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 For Dates the hash code contains all necessary info so we can use it to compare safely </td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>( [format="yyyy-mm-dd":<a href="Core-Library-API#class-String">String</a>], &verbose )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>to&lt;&lt;Rogue::String&gt;&gt;( [format="yyyy-mm-dd":<a href="Core-Library-API#class-String">String</a>], &verbose )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year<br>&nbsp;&nbsp;mm    - Month with leading 0 if necessary<br>&nbsp;&nbsp;m     - Month without any leading 0<br>&nbsp;&nbsp;month - Month name spelled out<br>&nbsp;&nbsp;mon   - 3-letter month name<br>&nbsp;&nbsp;dd    - Day with leading 0 if necessary<br>&nbsp;&nbsp;d     - Day without any leading 0<br></td></tr>
 </table>
 
@@ -150,9 +150,9 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;DateInterval&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;DateInterval&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator+( date:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
@@ -181,7 +181,7 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>create( total_ms:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
-<td>from_timestamp( timestamp:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
+<td>from&#95;timestamp( timestamp:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 </table>
 
 
@@ -205,9 +205,9 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>hour()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>is_am()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;am()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_pm()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;pm()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>millisecond()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -215,25 +215,25 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <tr>
 <td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Time&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Time&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>total_days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>total_hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>total_minutes()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;minutes()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>operator+( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
 <td>operator-( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
-<td>operator<>( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>( format:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>to&lt;&lt;Rogue::String&gt;&gt;( format:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 format <br>&nbsp;&nbsp;hh24  - hour in 24-hour format with possible leading 0<br>&nbsp;&nbsp;hh12  - hour in 12-hour format with possible leading 0<br>&nbsp;&nbsp;hh    - same as hh24<br>&nbsp;&nbsp;h24   - hour in 24-hour format without any leading 0<br>&nbsp;&nbsp;h12   - hour in 12-hour format without any leading 0<br>&nbsp;&nbsp;h     - same as h24<br>&nbsp;&nbsp;mm    - minutes with possible leading 0<br>&nbsp;&nbsp;m     - minutes without any leading 0<br>&nbsp;&nbsp;ss    - seconds with possible leading 0<br>&nbsp;&nbsp;s     - seconds without any leading 0<br>&nbsp;&nbsp;ms    - 3-digit milliseconds with possible leading 0's<br>&nbsp;&nbsp;ampm  - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AMPM  - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am/pm - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AM/PM - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am    - same as ampm<br>&nbsp;&nbsp;pm    - same as ampm<br>&nbsp;&nbsp;AM    - same as AMPM<br>&nbsp;&nbsp;PM    - same as AMPM<br></td></tr>
 </table>
 
@@ -278,7 +278,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <tr>
 <td>hours()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>is_negative()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;negative()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>milliseconds()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -286,15 +286,15 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <tr>
 <td>seconds()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TimeInterval&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TimeInterval&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>total_days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>total_hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>operator<>( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -320,7 +320,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>gmt_time_zone_offset()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>gmt&#95;time&#95;zone&#95;offset()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 From: https://stackoverflow.com/a/44063597/135791 </td></tr>
 <tr>
 <td>now()</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
@@ -334,7 +334,7 @@ From: https://stackoverflow.com/a/44063597/135791 </td></tr>
 <td>create( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [hour=12:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [minute=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [second=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [millisecond=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td>
 A year earlier than 1970 will result a date of 1969-12-31 on Mac at least. Therefore take the opportunity to adjust years &lt; 100 to be prefixed with the current century, e.g. 19 -&gt; 2019. </td></tr>
 <tr>
-<td>month_name_to_index( month_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>month&#95;name&#95;to&#95;index( month_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 January-&gt;1, December-&gt;12 Accepts partial month names e.g. "Jan" </td></tr>
 <tr>
 <td>ymd( year:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, month:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, day:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td>
@@ -360,15 +360,15 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash_code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>hour()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>hour12()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>is_am()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;am()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_pm()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;pm()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>millisecond()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -376,21 +376,21 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>month()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>month_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>month&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Date>>()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Date&gt;&gt;()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Timestamp&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Timestamp&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Time>>()</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Time&gt;&gt;()</td><td><a href="DateTime-Library-API#class-Time-compound">Time</a></td><td></td></tr>
 <tr>
 <td>weekday()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>weekday_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>weekday&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>year()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -400,11 +400,11 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>operator-( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a></td><td></td></tr>
 <tr>
-<td>operator<>( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>( &ymd, &hms, &ms, &format=24, &mdy )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;( &ymd, &hms, &ms, &format=24, &mdy )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 

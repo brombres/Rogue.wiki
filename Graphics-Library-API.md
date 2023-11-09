@@ -67,19 +67,19 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>decode( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>decode_bmp( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode&#95;bmp( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>decode_heic( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode&#95;heic( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>decode_jpeg( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode&#95;jpeg( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>decode_png( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode&#95;png( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>decode_webp( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
+<td>decode&#95;webp( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>detect_string( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, string:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>detect&#95;string( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, string:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>encode_data( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [width=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
+<td>encode&#95;data( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [width=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
 Creates a bitmap that uses the raw bytes as pixel values so that a chunk of data can be saved as a PNG or other lossless format. Use decode_data[] to reverse the process. <br><br>Every three bytes is stored as an R,G,B value with an alpha of 255 (1.0). We can't reliably use the alpha byte as storage because various graphics routines will fuss with alpha values in one way or another. Examples include premultiplying RGBxA upon loading and using 7-bit alpha instead of 8-bit alpha. </td></tr>
 </table>
 
@@ -118,33 +118,33 @@ Creates a bitmap that uses the raw bytes as pixel values so that a chunk of data
 <tr>
 <td>cloned()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>convert_gray_to_alpha()</td><td></td><td></td></tr>
+<td>convert&#95;gray&#95;to&#95;alpha()</td><td></td><td></td></tr>
 <tr>
-<td>expand_to_power_of_2()</td><td></td><td></td></tr>
+<td>expand&#95;to&#95;power&#95;of&#95;2()</td><td></td><td></td></tr>
 <tr>
-<td>is_opaque()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;opaque()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>make_power_of_2()</td><td></td><td></td></tr>
+<td>make&#95;power&#95;of&#95;2()</td><td></td><td></td></tr>
 <tr>
-<td>premultiply_alpha()</td><td></td><td>
+<td>premultiply&#95;alpha()</td><td></td><td>
 Multiplies the R,G,B components of each color by their current alpha value - so Color(255,192,0,127) becomes Color(127,95,0,127). </td></tr>
 <tr>
-<td>rotate_180()</td><td></td><td></td></tr>
+<td>rotate&#95;180()</td><td></td><td></td></tr>
 <tr>
 <td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>swap_red_and_blue()</td><td></td><td></td></tr>
+<td>swap&#95;red&#95;and&#95;blue()</td><td></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to_png_bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&#95;png&#95;bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to_tiff_bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&#95;tiff&#95;bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>unmultiply_alpha()</td><td></td><td>
+<td>unmultiply&#95;alpha()</td><td></td><td>
 Performs the reverse of premultiply_alpha(). Due to integer division, component values may not be exactly the same as before. </td></tr>
 <tr>
-<td>add_rows( rows:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [color=0:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td></td><td></td></tr>
+<td>add&#95;rows( rows:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [color=0:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>blit( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, [dest_position=IntXY(0,0):<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>], [blit_fn=BitmapBlitFn.OPAQUE:<a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>] )</td><td></td><td></td></tr>
 <tr>
@@ -168,7 +168,7 @@ Performs the reverse of premultiply_alpha(). Due to integer division, component 
 <tr>
 <td>cropped( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [anchor=Anchor.TOP_LEFT:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>], [pad_color=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>decode_data( [start_x=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [start_y=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [byte_count=-1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bytes=Byte[]:<a href="Collection-Library-API#class-Byte">Byte[]</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
+<td>decode&#95;data( [start_x=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [start_y=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [byte_count=-1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bytes=Byte[]:<a href="Collection-Library-API#class-Byte">Byte[]</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
 See encode_data() </td></tr>
 <tr>
 <td>draw( box:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
@@ -181,7 +181,7 @@ See encode_data() </td></tr>
 <tr>
 <td>expand( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, top:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bottom:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [pad_color=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>extend_edges( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>extend&#95;edges( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
 <tr>
 <td>fill( box:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
@@ -211,32 +211,32 @@ Stack two bitmaps vertically - this bitmap on the top. If necessary the narrower
 <tr>
 <td>resize( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize_add_row( src_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, multiplier:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, resize_row_buffer:<a href="#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
+<td>resize&#95;add&#95;row( src_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, multiplier:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, resize_row_buffer:<a href="#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize_to( other:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
+<td>resize&#95;to( other:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
 Uses a custom algorithm inspired by Bresenham's line drawing algorithm. <br><br>Here's the essential idea of this algorithm. Say we want to resize a set of 10 pixels to be 7 pixels: <br><br>10 pixels 0 0 9 9 0 0 9 9 0 0 <br><br>Mathmatically make 7 copies of each of 10 pixels = 10 groups of 7 0000000 0000000 9999999 9999999 0000000 0000000 9999999 9999999 0000000 0000000 <br><br>Regroup as 7 groups of 10 0000000000 0000999999 9999999900 0000000000 0099999999 9999990000 0000000000 <br><br>Average out into 7 single pixels 0 5 7 0 7 5 0 </td></tr>
 <tr>
-<td>resize_to_fill( min_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, min_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, crop:<a href="#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
+<td>resize&#95;to&#95;fill( min_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, min_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, crop:<a href="#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize_to_fit( max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, max_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>resize&#95;to&#95;fit( max_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, max_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize_write_row( dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, dest_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, resize_row_buffer:<a href="#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
+<td>resize&#95;write&#95;row( dest_bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, dest_i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, resize_row_buffer:<a href="#class-ListDataType">Real64[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>resized( new_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
 <td>resized( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>resized_to_height( new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
+<td>resized&#95;to&#95;height( new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
 Returns a bitmap that has been resized to the specified height. The aspect ratio is preserved. This bitmap is returned if no resizing is required; otherwise a new bitmap is returned. </td></tr>
 <tr>
-<td>resized_to_width( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
+<td>resized&#95;to&#95;width( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
 Returns a bitmap that has been resized to the specified width. The aspect ratio is preserved. This bitmap is returned if no resizing is required; otherwise a new bitmap is returned. </td></tr>
 <tr>
-<td>rotate_90( &cw, &ccw )</td><td></td><td></td></tr>
+<td>rotate&#95;90( &cw, &ccw )</td><td></td><td></td></tr>
 <tr>
-<td>save_as_jpeg( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>save&#95;as&#95;jpeg( file:<a href="FileIO-Library-API#class-File-compound">File</a>, [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>save_as_png( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>save&#95;as&#95;png( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>set( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
@@ -244,9 +244,9 @@ Returns a bitmap that has been resized to the specified width. The aspect ratio 
 <tr>
 <td>split( tiles_wide:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, tiles_high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="#class-ListDataType">Bitmap[]</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::TextCanvas>>( &dither, [bg8=CharacterStyle.BG_BLACK:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bg24=Color.BLACK:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::TextCanvas&gt;&gt;( &dither, [bg8=CharacterStyle.BG_BLACK:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [bg24=Color.BLACK:<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
 <tr>
-<td>to_jpeg_bytes( [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&#95;jpeg&#95;bytes( [quality=75:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
 
 
@@ -337,11 +337,11 @@ extends Function(Bitmap,Int32,Int32,Bitmap,Int32,Int32,Int32,Int32)
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#enum-BitmapEncodingType">BitmapEncodingType</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -439,9 +439,9 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BitmapFontCharacterInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BitmapFontCharacterInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-BitmapFontCharacterInfo-compound">BitmapFontCharacterInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -480,49 +480,49 @@ kerning <br>&nbsp;&nbsp;Advance mappings for this as the previous character.<br>
 <tr>
 <td>alpha()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>alpha_byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>alpha&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>alpha_premultiplied()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>alpha&#95;premultiplied()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>alpha_unmultiplied()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>alpha&#95;unmultiplied()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
 <td>blue()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>blue_byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>blue&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>green()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>green_byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>green&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>hash_code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>is_opaque()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;opaque()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator!()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
 <td>red()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>red_byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>red&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Color&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Color&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>operator&( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>operator&amp;( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>operator*( other:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>operator&#42;( other:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator|( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>with_alpha( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>with&#95;alpha( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>with_alpha_byte( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>with&#95;alpha&#95;byte( a:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>with_opacity( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>with&#95;opacity( a:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 </table>
 
 
@@ -560,7 +560,7 @@ Drawing algorithm: <br><br>local cursor_x, cursor_y : Int32 local prev_ch : Char
 <tr>
 <td>init( character:<a href="Core-Library-API#class-Character-primitive">Character</a>, bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, offset_x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, advance_x:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -621,15 +621,15 @@ zero or negative </td></tr>
 <tr>
 <td>atlas()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>render_ascii()</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
+<td>render&#95;ascii()</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
-<td>to<<Graphics::BitmapFont>>()</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
+<td>to&lt;&lt;Graphics::BitmapFont&gt;&gt;()</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
 <tr>
 <td>render( characters:<a href="#class-ListDataType">Character[]</a> )</td><td><a href="#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
 <td>render( new_characters:<a href="#class-ListDataType">FreeTypeCharacter[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to<<Graphics::BitmapFont>>( font:<a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a> )</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
+<td>to&lt;&lt;Graphics::BitmapFont&gt;&gt;( font:<a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a> )</td><td><a href="Graphics-Library-API#class-BitmapFont">BitmapFont</a></td><td></td></tr>
 </table>
 
 
@@ -669,13 +669,13 @@ Creates a HSV compound from the given Color compound. </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash_code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Graphics::Color>>()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>to&lt;&lt;Graphics::Color&gt;&gt;()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-HSV-compound">HSV</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>

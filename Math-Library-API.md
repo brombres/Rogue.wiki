@@ -24,9 +24,9 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>add( value:$DataType )</td><td></td><td></td></tr>
 <tr>
@@ -67,9 +67,9 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -112,11 +112,11 @@ Tracks the best (value,score) pair among all considered pairs. <br><br>EXAMPLE <
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Logical>>()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consider( candidate_value:$DataType, candidate_score:$ScoreType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns 'true' if a new best value is stored. </td></tr>
@@ -159,11 +159,11 @@ Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nb
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Logical>>()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>consider( candidate_value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns 'true' if a new best value is stored. </td></tr>
@@ -212,7 +212,7 @@ Allows integers of any size to be represented and manipulated. BigInt operations
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init_class()</td><td></td><td></td></tr>
+<td>init&#95;class()</td><td></td><td></td></tr>
 <tr>
 <td>create( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
@@ -247,13 +247,13 @@ Initializes this BigInt to a value specified as a string of digits in a given ba
 <tr>
 <td>bits()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>is_negative()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;negative()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_valid_int32()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;valid&#95;int32()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_valid_int64()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;valid&#95;int64()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_zero()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;zero()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>normalized()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
 Removes excess zero values on the most signficant end and changes a negative zero to a positive zero. </td></tr>
@@ -265,15 +265,15 @@ Returns -1, 0, or 1. </td></tr>
 <tr>
 <td>sqrt()</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Int64>>()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>divide_and_mod( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
+<td>divide&#95;and&#95;mod( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
 <tr>
-<td>divide_and_mod( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
+<td>divide&#95;and&#95;mod( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins with 0<br>&nbsp;&nbsp;- ,: put comma separators<br></td></tr>
@@ -282,13 +282,13 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>operator%( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator&( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator&amp;( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator&( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator&amp;( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator*( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator&#42;( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator*( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator&#42;( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
 <td>operator+( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
@@ -302,15 +302,15 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>operator/( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator:<<:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator:&lt;&lt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator:>>:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator:&gt;&gt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator:>>>:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator:&gt;&gt;&gt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator<>( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>operator&lt;&gt;( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>operator<>( other:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>operator&lt;&gt;( other:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>operator==( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -328,9 +328,9 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>operator~( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>( &binary, &hex )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;( &binary, &hex )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;( base:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -364,9 +364,9 @@ fmt <br>&nbsp;&nbsp;- #: right-justify in this many spaces; 0 fill if begins wit
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -420,26 +420,26 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Degrees&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Radians>>()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Radians&gt;&gt;()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Real64>>()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>clamped( min:<a href="Math-Library-API#class-Degrees-compound">Degrees</a>, max:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>delta_to( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td>
+<td>delta&#95;to( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td>
 Returns the smallest number of degrees necessary to get from this angle to the specified other angle.  For example, Degrees(270).delta_to(Degrees(0)) yields Degrees(90), since turning 90 degrees will get you to 0 degrees "faster" than turning -270 degrees. </td></tr>
 <tr>
 <td>operator%( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>operator%( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>operator*( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<td>operator&#42;( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>operator*( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<td>operator&#42;( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>operator+( degrees:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
@@ -453,9 +453,9 @@ Returns the smallest number of degrees necessary to get from this angle to the s
 <tr>
 <td>operator/( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>operator<>( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>operator<>( other_value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other_value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -488,9 +488,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>create( r0c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r0c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c1:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r0c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c2:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r0c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r1c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r2c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, r3c3:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>decimal_digit_count( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>decimal&#95;digit&#95;count( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>look_at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, up:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>look&#95;at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, up:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>perspective( fov_y:<a href="Math-Library-API#class-Radians-compound">Radians</a>, aspect_ratio:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z_near:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, z_far:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
 Returns a right-handed projection matrix (OpenGL is also right-hand). </td></tr>
@@ -504,11 +504,11 @@ Based on https://www.opengl.org/sdk/docs/man2/xhtml/glFrustum.xml </td></tr>
 <tr>
 <td>rotate( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a>, axis:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>rotate_x( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>rotate&#95;x( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>rotate_y( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>rotate&#95;y( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>rotate_z( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>rotate&#95;z( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>scale( k:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -537,7 +537,7 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>translate( delta:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>whole_digit_count( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>whole&#95;digit&#95;count( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -589,21 +589,21 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Matrix32>>()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>operator*( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>operator&#42;( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>operator*( v:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<td>operator&#42;( v:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>operator*( v:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<td>operator&#42;( v:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
 <tr>
-<td>operator*( v:<a href="Geometry-Library-API#class-XYZW-compound">XYZW</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
+<td>operator&#42;( v:<a href="Geometry-Library-API#class-XYZW-compound">XYZW</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -669,11 +669,11 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Matrix>>()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Matrix32-compound">Matrix32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -728,31 +728,31 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>inverted()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>is_identity()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;identity()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>normalized()</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::AxisAngle>>()</td><td><a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::AxisAngle&gt;&gt;()</td><td><a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Matrix>>()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Quaternion&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Geometry::RadiansXYZ>>()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
+<td>to&lt;&lt;Geometry::RadiansXYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>dot( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>linear_tween( target:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, t:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
+<td>linear&#95;tween( target:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, t:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>matches( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, tolerance:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>operator*( n:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
+<td>operator&#42;( n:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>operator*( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
+<td>operator&#42;( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>operator*( v:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<td>operator&#42;( v:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
 <tr>
 <td>operator+( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
@@ -762,7 +762,7 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>rotated( by_angles:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Matrix>>( handle:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, translate:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Matrix&gt;&gt;( handle:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, translate:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>tween( target:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, t:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [threshold=0.05:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 </table>
@@ -809,26 +809,26 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>tan()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Degrees>>()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Degrees&gt;&gt;()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;Radians&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Real64>>()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>clamped( min:<a href="Math-Library-API#class-Radians-compound">Radians</a>, max:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
-<td>delta_to( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td>
+<td>delta&#95;to( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td>
 Returns the smallest number of radians necessary to get from this angle to the specified other angle.  For example, Radians(pi*3/2).delta_to(Radians(0)) yields Radians(pi/2), since turning pi/2 radians will get you to 0 radians "faster" than turning -pi*3/2 radians. </td></tr>
 <tr>
 <td>operator%( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
 <td>operator%( radians:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
-<td>operator*( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<td>operator&#42;( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
-<td>operator*( radians:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<td>operator&#42;( radians:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
 <td>operator+( other:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
@@ -842,9 +842,9 @@ Returns the smallest number of radians necessary to get from this angle to the s
 <tr>
 <td>operator/( radians:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
-<td>operator<>( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>operator<>( other_value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>operator&lt;&gt;( other_value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -930,9 +930,9 @@ Returns an evenly distributed random integer in the range [0,limit) - includes 0
 <td>int32( low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns a random integer between low and high, inclusive. </td></tr>
 <tr>
-<td>int_xy( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>int&#95;xy( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>int_xy( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>int&#95;xy( limit:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
 <td>real( limit:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td>
 Returns a random number 0 &lt; n &lt; limit </td></tr>

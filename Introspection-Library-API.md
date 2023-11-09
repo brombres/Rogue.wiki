@@ -18,12 +18,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init_class()</td><td></td><td></td></tr>
+<td>init&#95;class()</td><td></td><td></td></tr>
 <tr>
-<td>call_global_method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
+<td>call&#95;global&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
 args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
-<td>call_object_method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
+<td>call&#95;object&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
 context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
 <td>create( method_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_global:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
@@ -62,11 +62,11 @@ context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <b
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>return_type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<td>return&#95;type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>type_context()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<td>type&#95;context()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
 <td>call( [context_or_args=undefined:<a href="Core-Library-API#class-Value-compound">Value</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
 Call this global or object method. <br><br>context_or_args <br>&nbsp;&nbsp;Global methods: a single arg, a @[list], or 'undefined'.<br>&nbsp;&nbsp;Object methods: call context<br></td></tr>
@@ -106,13 +106,13 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>parameter_module_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>parameter&#95;module&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>parameter_type_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>parameter&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ParameterInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;ParameterInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
@@ -131,14 +131,14 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>create( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, name:<a href="Core-Library-API#class-String">String</a>, type_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_global:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a></td><td></td></tr>
 <tr>
-<td>get_global_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>get_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>set_global_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td>
+<td>set&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td>
 &lt;Compiler will insert generated code here&gt; </td></tr>
 <tr>
-<td>set_property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -164,23 +164,23 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>get_value()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;value()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
-<td>property_type_name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>property&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>get_value( context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;value( context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>set_value( context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set&#95;value( context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_value( new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set&#95;value( new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -239,39 +239,39 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>create_object()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<td>create&#95;object()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
-<td>create_object<<$AsType>>()</td><td>$AsType</td><td></td></tr>
+<td>create&#95;object&lt;&lt;$AsType&gt;&gt;()</td><td>$AsType</td><td></td></tr>
 <tr>
-<td>is_aspect()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;aspect()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_compound()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;compound()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_enum()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;enum()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_object()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;object()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_primitive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;primitive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>find_global_method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;global&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find_global_property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>find&#95;global&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>find_method( method_list:<a href="#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( method_list:<a href="#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find_method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, arg_count:<a href="#class-OptionalDataType-compound">Int32?</a> )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
-<td>find_property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>find&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>find_property( property_list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<td>find&#95;property( property_list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>instance_of( ancestor:<a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>instance&#95;of( ancestor:<a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>read_methods( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="#class-ListDataType">MethodInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read&#95;methods( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="#class-ListDataType">MethodInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>read_properties( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read&#95;properties( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -303,25 +303,25 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>read()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>read_another()</td><td><a href="#class-OptionalDataType-compound">TypeInfo?</a></td><td></td></tr>
+<td>read&#95;another()</td><td><a href="#class-OptionalDataType-compound">TypeInfo?</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TypeInfoIterator&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;TypeInfoIterator&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>has_another( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;another( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Introspection-Library-API#class-TypeInfoIterator-compound">TypeInfoIterator</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>peek( [lookahead=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::TypeInfo[]>>( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::TypeInfo[]&gt;&gt;( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 <tr>
-<td>to_list( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&#95;list( result:<a href="#class-ListDataType">TypeInfo[]</a> )</td><td><a href="#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
 </table>
 
 

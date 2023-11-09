@@ -34,7 +34,7 @@ flag that assists when states finish outside of updated() </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>default_duration()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>default&#95;duration()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 </table>
 
 
@@ -78,9 +78,9 @@ extends <a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&
 <tr>
 <td>value()</td><td>$DataType</td><td></td></tr>
 <tr>
-<td>set_target_value( new_target_value:$DataType )</td><td><a href="Control-Library-API#class-EasedValueDataType">EasedValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>set&#95;target&#95;value( new_target_value:$DataType )</td><td><a href="Control-Library-API#class-EasedValueDataType">EasedValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>set_value( new_value:$DataType )</td><td><a href="Control-Library-API#class-EasedValueDataType">EasedValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>set&#95;value( new_value:$DataType )</td><td><a href="Control-Library-API#class-EasedValueDataType">EasedValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -105,9 +105,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>value()</td><td>$DataType</td><td></td></tr>
 <tr>
-<td>set_target_value( target_value:$DataType )</td><td><a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>set&#95;target&#95;value( target_value:$DataType )</td><td><a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>set_value( target_value:$DataType )</td><td><a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>set&#95;value( target_value:$DataType )</td><td><a href="Control-Library-API#class-TargetValueDataType">TargetValue&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -215,7 +215,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>wait( duration:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td>$ExtendedType</td><td></td></tr>
 <tr>
-<td>wait_for( condition:Function()-&gt;Logical, [duration=Rogue::_Doc_Gen_ExtendedType.INDEFINITE:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td>$ExtendedType</td><td></td></tr>
+<td>wait&#95;for( condition:Function()-&gt;Logical, [duration=Rogue::_Doc_Gen_ExtendedType.INDEFINITE:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td>$ExtendedType</td><td></td></tr>
 </table>
 
 
@@ -255,51 +255,51 @@ flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>default_duration()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>default&#95;duration()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>describe()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>exit_state()</td><td></td><td></td></tr>
+<td>exit&#95;state()</td><td></td><td></td></tr>
 <tr>
 <td>finish()</td><td></td><td></td></tr>
 <tr>
-<td>init_object()</td><td></td><td></td></tr>
+<td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
-<td>is_finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>last()</td><td>$ExtendedType</td><td>
 Returns the last state in this chain </td></tr>
 <tr>
-<td>make_indefinite()</td><td></td><td></td></tr>
+<td>make&#95;indefinite()</td><td></td><td></td></tr>
 <tr>
-<td>make_instant()</td><td></td><td></td></tr>
+<td>make&#95;instant()</td><td></td><td></td></tr>
 <tr>
-<td>on_finish()</td><td></td><td></td></tr>
+<td>on&#95;finish()</td><td></td><td></td></tr>
 <tr>
-<td>on_start()</td><td></td><td></td></tr>
+<td>on&#95;start()</td><td></td><td></td></tr>
 <tr>
-<td>on_update()</td><td></td><td></td></tr>
+<td>on&#95;update()</td><td></td><td></td></tr>
 <tr>
 <td>progress()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>start_next()</td><td>$ExtendedType</td><td>
+<td>start&#95;next()</td><td>$ExtendedType</td><td>
 Finds the successor to this state, adjusts links if necessary, and returns it or the result of a call to its updated(). </td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>updated()</td><td>$ExtendedType</td><td></td></tr>
 <tr>
 <td>also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
 <tr>
-<td>and_then( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
+<td>and&#95;then( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
 <tr>
-<td>and_then_also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
+<td>and&#95;then&#95;also( state:$ExtendedType )</td><td>$ExtendedType</td><td></td></tr>
 <tr>
-<td>change_state( new_state:$ExtendedType )</td><td></td><td></td></tr>
+<td>change&#95;state( new_state:$ExtendedType )</td><td></td><td></td></tr>
 <tr>
-<td>insert_next( state:$ExtendedType )</td><td></td><td></td></tr>
+<td>insert&#95;next( state:$ExtendedType )</td><td></td><td></td></tr>
 </table>
 
 
@@ -342,7 +342,7 @@ flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>init( fn:Function(), [duration=Rogue::_Doc_Gen_ExtendedType.INSTANT:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>on_start()</td><td></td><td></td></tr>
+<td>on&#95;start()</td><td></td><td></td></tr>
 </table>
 
 
@@ -385,7 +385,7 @@ flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>init( fn:Function(Real64), duration:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, progress_fn:Function(Real64)-&gt;Real64 )</td><td></td><td></td></tr>
 <tr>
-<td>on_update()</td><td></td><td></td></tr>
+<td>on&#95;update()</td><td></td><td></td></tr>
 </table>
 
 
@@ -467,7 +467,7 @@ flag that assists when states finish outside of updated() </td></tr>
 <tr>
 <td>init( condition:Function()-&gt;Logical, [duration=Rogue::_Doc_Gen_ExtendedType.INDEFINITE:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>is_finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;finished()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 

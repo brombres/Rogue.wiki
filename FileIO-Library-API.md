@@ -33,15 +33,15 @@
 <tr>
 <td>abs()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
-<td>character_writer()</td><td><a href="IO-Library-API#class-CharacterToUTF8ByteWriter">CharacterToUTF8ByteWriter</a></td><td></td></tr>
+<td>character&#95;writer()</td><td><a href="IO-Library-API#class-CharacterToUTF8ByteWriter">CharacterToUTF8ByteWriter</a></td><td></td></tr>
 <tr>
-<td>contains_wildcards()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>contains&#95;wildcards()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>conventional_filepath()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>conventional&#95;filepath()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>crc32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>create_folder()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>create&#95;folder()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Creates the specified folder along with intermediate folders if necessary.  Returns 'true' on success or if the filepath already exists as a folder.  Returns 'false' on failure to </td></tr>
 <tr>
 <td>delete()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -56,23 +56,23 @@ Creates the specified folder along with intermediate folders if necessary.  Retu
 <tr>
 <td>filename()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>filepath_before_wildcards()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>filepath&#95;before&#95;wildcards()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>folder()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>folder_before_wildcards()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>folder&#95;before&#95;wildcards()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
-<td>has_parent()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;parent()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_folder()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;folder()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_valid_utf8()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;valid&#95;utf8()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>reader()</td><td><a href="FileIO-Library-API#class-FileReader">FileReader</a></td><td></td></tr>
 <tr>
@@ -82,44 +82,44 @@ Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>size()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>split_filepath_and_extension()</td><td>(filepath:String,extension:String)</td><td></td></tr>
+<td>split&#95;filepath&#95;and&#95;extension()</td><td>(filepath:String,extension:String)</td><td></td></tr>
 <tr>
-<td>timestamp_ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
+<td>timestamp&#95;ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 Returns the last modified time. </td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;File&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;File&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>without_extension()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<td>without&#95;extension()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
-<td>without_trailing_separator()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
+<td>without&#95;trailing&#95;separator()</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
 Removes trailing slash on anything except "/" </td></tr>
 <tr>
 <td>appending( suffix:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
 "filename.png".appending("@2x") -&gt; "filename@2x.png" "filename.png".appending(null) -&gt; "filename.png" </td></tr>
 <tr>
-<td>common_folder( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<td>common&#95;folder( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>contains( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns true if this folder contains a file with the given pattern. </td></tr>
 <tr>
-<td>copy_to( destination:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_different, &if_newer, &dry_run, &verbose, &ignore_hidden )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>copy&#95;to( destination:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_different, &if_newer, &dry_run, &verbose, &ignore_hidden )</td><td><a href="#class-OptionalDataType-compound">Int32?</a></td><td>
 Copies a file or the contents of a folder to a specified file or folder. Returns the count of files copied or null on an error. </td></tr>
 <tr>
-<td>is_newer_than( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;newer&#95;than( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_valid_filename_character( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &any_os )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;valid&#95;filename&#95;character( ch:<a href="Core-Library-API#class-Character-primitive">Character</a>, &any_os )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>listing( filepattern:<a href="#class-OptionalDataType-compound">FilePattern?</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td>
 Use the filepattern '**' for a recursive listing. </td></tr>
 <tr>
 <td>listing( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_hidden, &absolute, &omit_path, &files, &folders, &unsorted, &recursive )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
-<td>load_as_bytes( &discard_bom )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
+<td>load&#95;as&#95;bytes( &discard_bom )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
 discard_bom <br>&nbsp;&nbsp;Discard the Byte Order Marker, if it exists.<br></td></tr>
 <tr>
-<td>load_as_string( [encoding=StringEncoding.AUTODETECT:<a href="Core-Library-API#enum-StringEncoding">StringEncoding</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>load&#95;as&#95;string( [encoding=StringEncoding.AUTODETECT:<a href="Core-Library-API#enum-StringEncoding">StringEncoding</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator/( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
@@ -132,9 +132,9 @@ Returns true if 'this' and 'other' both exist, are the same size, and have the s
 <tr>
 <td>parent( [level=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
-<td>print_writer( &append )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
+<td>print&#95;writer( &append )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
-<td>relative_to( base_folder:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<td>relative&#95;to( base_folder:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>rename( destination:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -145,10 +145,10 @@ Returns true if 'this' and 'other' both exist, are the same size, and have the s
 <td>symlink( target:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td>
 Symlinks this File to the target file. Unix-style example: File("/usr/local/bin/cmdlauncher").symlink(File("/opt/myapp/bin/cmd")) </td></tr>
 <tr>
-<td>with_destination( destination:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
+<td>with&#95;destination( destination:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
 Uses console-style filename and folder rules to modify a source filepath given a destination filepath. <br><br>File( "folder1/filename1" ).with_destination( File("folder2/filename2") ) -&gt; "folder2/filename2" File( "folder1/filename1" ).with_destination( File("folder2") )           -&gt; "folder2/filename1" File( "folder1/filename1" ).with_destination( File("filename2") )         -&gt; "filename2" File( "filename1" ).with_destination( File("folder2/filename2") )         -&gt; "folder2/filename2" File( "filename1" ).with_destination( File("folder2") )                   -&gt; "folder2/filename1" File( "filename1" ).with_destination( File("filename2") )                 -&gt; "filename2" File( "folder1" ).with_destination( File("folder2/filename2") )           -&gt; "folder2/filename2" File( "folder1" ).with_destination( File("folder2") )                     -&gt; "folder2/folder1" File( "folder1" ).with_destination( File("filename2") )                   -&gt; "filename2" (folder1 renamed to filename2) <br><br>Definitions - path:     .exists and .is_folder - filename: not .exists or (.exists and not .is_folder) </td></tr>
 <tr>
-<td>with_extension( ext:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
+<td>with&#95;extension( ext:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
 if ext is null or "": <br>&nbsp;&nbsp;Removes any current ".extension".<br>else <br>&nbsp;&nbsp;Removes any current ".extension" and adds ".$"(ext).<br></td></tr>
 <tr>
 <td>writer( &append )</td><td><a href="FileIO-Library-API#class-FileWriter">FileWriter</a></td><td></td></tr>
@@ -196,20 +196,20 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>init( fd:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [auto_close=true:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>buffer_more()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>buffer&#95;more()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Used by Process which needs to keep buffering from both the stdout and stderr of a process to make sure the process doesn't get blocked. </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_open()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;open()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>on_cleanup()</td><td></td><td></td></tr>
+<td>on&#95;cleanup()</td><td></td><td></td></tr>
 <tr>
-<td>on_end_use()</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use()</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="FileIO-Library-API#class-FDReader">FDReader</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="FileIO-Library-API#class-FDReader">FDReader</a></td><td></td></tr>
 <tr>
 <td>peek()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
@@ -219,9 +219,9 @@ Used by Process which needs to keep buffering from both the stdout and stderr of
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Byte[]>>()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -273,17 +273,17 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>flush()</td><td></td><td></td></tr>
 <tr>
-<td>on_cleanup()</td><td></td><td></td></tr>
+<td>on&#95;cleanup()</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="FileIO-Library-API#class-FDWriter">FDWriter</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="FileIO-Library-API#class-FDWriter">FDWriter</a></td><td></td></tr>
 <tr>
 <td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>seek_end()</td><td></td><td></td></tr>
+<td>seek&#95;end()</td><td></td><td></td></tr>
 <tr>
-<td>on_end_use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
+<td>on&#95;end&#95;use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
 <td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -358,19 +358,19 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>is_absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_files()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;files()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_folders()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;folders()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_ignore_hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;ignore&#95;hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_omit_path()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;omit&#95;path()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_recursive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;recursive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_unsorted()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;unsorted()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -378,31 +378,31 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Int32>>()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>operator&( flag:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td><a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a></td><td></td></tr>
+<td>operator&amp;( flag:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td><a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator|( flag:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td><a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a></td><td></td></tr>
 <tr>
-<td>set_is_absolute( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;absolute( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_is_files( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;files( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_is_folders( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;folders( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_is_ignore_hidden( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;ignore&#95;hidden( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_is_omit_path( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;omit&#95;path( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_is_recursive( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;recursive( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set_is_unsorted( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;is&#95;unsorted( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -477,9 +477,9 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Object>>()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;FilePattern&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Object&gt;&gt;()</td><td><a href="#class-BoxedDataType">Boxed&lt;&lt;FilePattern&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>matches( filepath:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Determines whether or not the given filepath matches the given semi-Unix/Dos-style 'wildcard pattern'.  'pattern' is a regular text string that may contain the following special characters: <br><br>*    - Matches any number of characters but does not match '/' **   - Matches any number of characters including slashes ***/ - Matches any number of characters and a slash or else nothing. ?  - Matches any one character except '/' <br><br>Note: A filepath with a ./ prefix is checked with and without the prefix. </td></tr>
@@ -526,13 +526,13 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>fp()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>on_cleanup()</td><td></td><td></td></tr>
+<td>on&#95;cleanup()</td><td></td><td></td></tr>
 <tr>
-<td>on_end_use()</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use()</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="FileIO-Library-API#class-FileReader">FileReader</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="FileIO-Library-API#class-FileReader">FileReader</a></td><td></td></tr>
 <tr>
 <td>peek()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
@@ -544,11 +544,11 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Byte[]>>()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>on_end_use( this_reader:<a href="FileIO-Library-API#class-FileReader">FileReader</a> )</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use( this_reader:<a href="FileIO-Library-API#class-FileReader">FileReader</a> )</td><td></td><td></td></tr>
 <tr>
 <td>open( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -600,37 +600,37 @@ Manages a set of filepath strings.
 <tr>
 <td>files()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
 <tr>
-<td>newest_timestamp_ms()</td><td><a href="#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
+<td>newest&#95;timestamp&#95;ms()</td><td><a href="#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
 <tr>
-<td>oldest_timestamp()</td><td><a href="#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
+<td>oldest&#95;timestamp()</td><td><a href="#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
 <tr>
-<td>relative_filepaths()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<td>relative&#95;filepaths()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
-<td>relative_files()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
+<td>relative&#95;files()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::File[]>>()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::File[]&gt;&gt;()</td><td><a href="#class-ListDataType">File[]</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String[]>>()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
 <td>add( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a>, &ignore_hidden=true, &include_folders )</td><td></td><td></td></tr>
 <tr>
 <td>add( pattern:<a href="Core-Library-API#class-String">String</a>, &ignore_hidden=true, &include_folders )</td><td></td><td></td></tr>
 <tr>
-<td>any_newer_than( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>any&#95;newer&#95;than( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>contains( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>contains( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>copy_to( to_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_newer, &if_different, &verbose, &dry_run )</td><td></td><td></td></tr>
+<td>copy&#95;to( to_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &if_newer, &if_different, &verbose, &dry_run )</td><td></td><td></td></tr>
 <tr>
 <td>delete( &verbose, &dry_run )</td><td></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>relative_filepath( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>relative&#95;filepath( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>remove( files:<a href="FileIO-Library-API#class-Files">Files</a> )</td><td></td><td>
 Removes files from this listing but not from the filesystem - use delete() for that. </td></tr>
@@ -644,7 +644,7 @@ Removes files from this listing but not from the filesystem - use delete() for t
 <td>remove( query:Function(String)-&gt;Logical )</td><td></td><td>
 Removes files from this listing but not from the filesystem - use delete() for that. </td></tr>
 <tr>
-<td>sync_to( dest_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose, &keep_unused, &dry_run, &missing_only, &if_newer )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>sync&#95;to( dest_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose, &keep_unused, &dry_run, &missing_only, &if_newer )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 If 'if_newer' is not specified then files are copied if they are different. </td></tr>
 </table>
 
@@ -685,19 +685,19 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>fp()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>on_cleanup()</td><td></td><td></td></tr>
+<td>on&#95;cleanup()</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="FileIO-Library-API#class-FileWriter">FileWriter</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="FileIO-Library-API#class-FileWriter">FileWriter</a></td><td></td></tr>
 <tr>
 <td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>seek_end()</td><td></td><td></td></tr>
+<td>seek&#95;end()</td><td></td><td></td></tr>
 <tr>
-<td>on_end_use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
+<td>on&#95;end&#95;use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
-<td>on_end_use( this_writer:<a href="FileIO-Library-API#class-FileWriter">FileWriter</a> )</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use( this_writer:<a href="FileIO-Library-API#class-FileWriter">FileWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>open( filepath:<a href="Core-Library-API#class-String">String</a>, append:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -741,9 +741,9 @@ Useful when a re-entrant program needs a mutex - for example a CGI program that 
 <tr>
 <td>init( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="FileIO-Library-API#class-MutexFile">MutexFile</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="FileIO-Library-API#class-MutexFile">MutexFile</a></td><td></td></tr>
 <tr>
-<td>on_end_use( THISOBJ:<a href="FileIO-Library-API#class-MutexFile">MutexFile</a> )</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use( THISOBJ:<a href="FileIO-Library-API#class-MutexFile">MutexFile</a> )</td><td></td><td></td></tr>
 </table>
 
 

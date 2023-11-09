@@ -24,18 +24,18 @@ extends <a href="Network-Library-API#class-ServerSocket">ServerSocket</a>
 <tr>
 <td>init( port:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>accept_connection()</td><td><a href="Network-Library-API#class-BasicSocket">BasicSocket</a></td><td>
+<td>accept&#95;connection()</td><td><a href="Network-Library-API#class-BasicSocket">BasicSocket</a></td><td>
 Returns null if no connections are being attempted. </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>is_listening()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;listening()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>on_cleanup()</td><td></td><td></td></tr>
+<td>on&#95;cleanup()</td><td></td><td></td></tr>
 <tr>
 <td>port()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>socket_id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>socket&#95;id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -80,23 +80,23 @@ Internal use - used by BasicServerSocket </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>handle_connection()</td><td></td><td></td></tr>
+<td>handle&#95;connection()</td><td></td><td></td></tr>
 <tr>
-<td>is_closed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;closed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_connected()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;connected()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_connecting()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;connecting()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>on_cleanup()</td><td></td><td></td></tr>
+<td>on&#95;cleanup()</td><td></td><td></td></tr>
 <tr>
 <td>output()</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
 <td>reader()</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>remote_ip()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>remote&#95;ip()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>socket_id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>socket&#95;id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>writer()</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 </table>
@@ -131,11 +131,11 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>has_another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>on_end_use()</td><td></td><td></td></tr>
+<td>on&#95;end&#95;use()</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="Network-Library-API#class-BasicSocketReader">BasicSocketReader</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="Network-Library-API#class-BasicSocketReader">BasicSocketReader</a></td><td></td></tr>
 <tr>
 <td>peek()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
@@ -145,9 +145,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>to<<Rogue::Byte[]>>()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>to<<Rogue::String>>()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>to&lt;&lt;Rogue::String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -186,15 +186,15 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>flush()</td><td></td><td></td></tr>
 <tr>
-<td>on_use()</td><td><a href="Network-Library-API#class-BasicSocketWriter">BasicSocketWriter</a></td><td></td></tr>
+<td>on&#95;use()</td><td><a href="Network-Library-API#class-BasicSocketWriter">BasicSocketWriter</a></td><td></td></tr>
 <tr>
 <td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>seek_end()</td><td></td><td></td></tr>
+<td>seek&#95;end()</td><td></td><td></td></tr>
 <tr>
-<td>on_end_use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
+<td>on&#95;end&#95;use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
 <td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
@@ -227,15 +227,15 @@ Abstract base class of BasicServerSocket and SecureServerSocket
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>accept_connection()</td><td><a href="Network-Library-API#class-Socket">Socket</a></td><td></td></tr>
+<td>accept&#95;connection()</td><td><a href="Network-Library-API#class-Socket">Socket</a></td><td></td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>is_listening()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;listening()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>port()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>socket_id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>socket&#95;id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
 
 
@@ -265,19 +265,19 @@ Internal use only - used by BasicServerSocket. </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>is_closed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;closed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_connected()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;connected()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is_connecting()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;connecting()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>output()</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
 <td>reader()</td><td><a href="#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>remote_ip()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>remote&#95;ip()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>socket_id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>socket&#95;id()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>writer()</td><td><a href="#class-WriterDataType-aspect">Writer&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 </table>

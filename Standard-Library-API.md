@@ -3,7 +3,7 @@
 
 
 
-<a name="routine-recast-tupleOAOA$OldType-$NewTypeCACAOP-tuple-$OldType-CP"><h2>routine recast_tuple<<$OldType,$NewType>>( tuple:$OldType )</h2></a>
+<a name="routine-recast-tupleOAOA$OldType-$NewTypeCACAOP-tuple-$OldType-CP"><h2>routine recast&#95;tuple&lt;&lt;$OldType,$NewType&gt;&gt;( tuple:$OldType )</h2></a>
 
 
 ### Description
