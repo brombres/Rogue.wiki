@@ -1,5 +1,7 @@
 # Syntax
 
+## Augmenting Classes
+
     class XYZ<<$DataType>> ...
 
     augment XYZ [: BaseClassOrAspect, Aspect2, ...]
@@ -21,7 +23,9 @@
 
     augment XYZ<<Int32>>
       # Modifies only the XYZ<<Int32> template instance.
-      ...
+      METHODS
+        method alpha [replace]
+          ...
     endAugment
 
 # Batch Augment Syntax
@@ -43,3 +47,7 @@
       METHODS
         method beta(...) ...
     endAugment
+
+## Augmenting Routines
+
+Augment a routine by writing a new routine definition and giving it the attribute `[append]`, `[insert]`, or `[replace]`. Any existing routine with a matching signature will be modified or replaced accordingly.
