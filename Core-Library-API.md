@@ -338,7 +338,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 deprecated in favor of .hashcode() </td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
