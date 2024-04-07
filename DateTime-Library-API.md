@@ -79,7 +79,7 @@ Returns a day 0..364/365 </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>incremented()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
@@ -100,6 +100,8 @@ Returns the number of days between the two dates </td></tr>
 For Dates the hash code contains all necessary info so we can use it to compare safely </td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Date&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -157,6 +159,8 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <td>operator-( other:<a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a> )</td><td><a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-DateInterval-compound">DateInterval</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;DateInterval&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -220,6 +224,8 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -287,6 +293,8 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>seconds()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -360,7 +368,7 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>hour()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -387,6 +395,8 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>second()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>

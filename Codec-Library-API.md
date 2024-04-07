@@ -42,6 +42,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>reader( [next=null:<a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a>] )</td><td><a href="Codec-Library-API#class-BMPColorComponentReader">BMPColorComponentReader</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BMPBitField&gt;&gt;</a></td><td></td></tr>
@@ -198,6 +200,8 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#enum-BMPVersion">BMPVersion</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
@@ -351,6 +355,8 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(by
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-CRC32-compound">CRC32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -701,6 +707,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;JPEGErrorHandler&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1246,6 +1254,8 @@ Determined by SubFormat </td></tr>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
@@ -1425,6 +1435,8 @@ intermediate type </td></tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1690,6 +1702,8 @@ Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<
 <td>extract( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ZipEntry&gt;&gt;</a></td><td></td></tr>
 <tr>

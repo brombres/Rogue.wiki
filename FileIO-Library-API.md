@@ -110,6 +110,8 @@ Returns true if 'this' and 'other' both exist, are the same size, and have the s
 <tr>
 <td>parent( [level=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>print&#95;writer( &append )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
 <tr>
 <td>reader()</td><td><a href="FileIO-Library-API#class-FileReader">FileReader</a></td><td></td></tr>
@@ -132,6 +134,8 @@ Returns true if 'this' and 'other' both exist, are the same size, and have the s
 <tr>
 <td>symlink( target:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td>
 Symlinks this File to the target file. Unix-style example: File("/usr/local/bin/cmdlauncher").symlink(File("/opt/myapp/bin/cmd")) </td></tr>
+<tr>
+<td>timestamp()</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
 <td>timestamp&#95;ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 Returns the last modified time. </td></tr>
@@ -426,6 +430,8 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 <tr>
 <td>operator|( flag:<a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a> )</td><td><a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>set&#95;is&#95;absolute( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;is&#95;files( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
@@ -481,6 +487,8 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 Determines whether or not the given filepath matches the given semi-Unix/Dos-style 'wildcard pattern'.  'pattern' is a regular text string that may contain the following special characters: <br><br>*    - Matches any number of characters but does not match '/' **   - Matches any number of characters including slashes ***/ - Matches any number of characters and a slash or else nothing. ?  - Matches any one character except '/' <br><br>Note: A filepath with a ./ prefix is checked with and without the prefix. </td></tr>
 <tr>
 <td>operator==( other:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;FilePattern&gt;&gt;</a></td><td></td></tr>
 <tr>

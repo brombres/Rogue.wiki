@@ -864,6 +864,8 @@ A simple wrapper for command-line Git. Git must be installed separately. <br><br
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>create( folder:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Utility-Library-API#class-GitRepo-compound">GitRepo</a></td><td></td></tr>
+<tr>
 <td>create( url:<a href="Core-Library-API#class-String">String</a>, folder:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Utility-Library-API#class-GitRepo-compound">GitRepo</a></td><td></td></tr>
 </table>
 
@@ -917,11 +919,15 @@ Deletes the specified branch from the origin. </td></tr>
 <td>has&#95;remote&#95;changes()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Note: the response may take a few moments. Due to the delay it is not recommended to automatically call this method frequentlly. </td></tr>
 <tr>
+<td>head( &short )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
 <td>local&#95;branch&#95;exists( branch_name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>merge&#95;from( from_branch:<a href="Core-Library-API#class-String">String</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Utility-Library-API#class-GitRepo-compound">GitRepo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>pull( &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -929,6 +935,8 @@ Note: the response may take a few moments. Due to the delay it is not recommende
 Pushes this branch to the origin, setting up remote tracking if necessary. </td></tr>
 <tr>
 <td>set&#95;origin( url:<a href="Core-Library-API#class-String">String</a>, &verbose )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>tag()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;GitRepo&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1067,14 +1075,14 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 </table>
 
 
-# ValueListPool.rogue
-<a name="class-ValueListPool-OBsingletonCB"><h2>class ValueListPool [singleton]</h2></a>
+# VariantListPool.rogue
+<a name="class-VariantListPool-OBsingletonCB"><h2>class VariantListPool [singleton]</h2></a>
 
 extends <a href="Core-Library-API#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Variant&gt;&gt;</a>
 
 
 ### Description
-USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/ValueListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = ValueListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
+USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.call( @[1,2] )<br><br>&nbsp;&nbsp;# Low/No GC impact if called frequently<br>&nbsp;&nbsp;uses Utility/VariantListPool<br>&nbsp;&nbsp;...<br>&nbsp;&nbsp;use args = VariantListPool<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 1 )<br>&nbsp;&nbsp;&nbsp;&nbsp;args.add( 2 )<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.call( args )<br>&nbsp;&nbsp;endUse<br>
 ### Properties
 
 <table>
@@ -1139,6 +1147,8 @@ Compares two multipart versions and returns: <br>&nbsp;&nbsp;-1 if this &lt; oth
 <td>operator==( other:<a href="Utility-Library-API#class-VersionNumber-compound">VersionNumber</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>part( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
 <tr>

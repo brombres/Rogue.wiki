@@ -28,6 +28,8 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-AveragerDataType-compound">Averager&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -68,6 +70,8 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-AxisAngle-compound">AxisAngle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -119,6 +123,8 @@ Returns 'true' if a new best value is stored. </td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BestDataTypeScoreType-compound">Best&lt;&lt;$DataType,$ScoreType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
@@ -167,6 +173,8 @@ Returns 'true' if a new best value is stored. </td></tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BestDataType-compound">Best&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -370,6 +378,8 @@ Returns -1, 0, or 1. </td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -456,6 +466,8 @@ Returns the smallest number of degrees necessary to get from this angle to the s
 <td>operator^( degrees:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
 <td>operator^( other:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>sin()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
@@ -605,6 +617,8 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>set( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Matrix32&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix32-compound">Matrix32</a></td><td></td></tr>
@@ -674,6 +688,8 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Matrix32-compound">Matrix32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Matrix&gt;&gt;()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -753,6 +769,8 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <td>operator/( n:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>rotated( by_angles:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
@@ -848,6 +866,8 @@ Returns the smallest number of radians necessary to get from this angle to the s
 <tr>
 <td>operator^( radians:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>sin()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>tan()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
@@ -915,6 +935,8 @@ Returns a color with randomized (r,g,b) values and an alpha of 1.0. </td></tr>
 <tr>
 <td>gaussian()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
 Returns a random number from a normal distribution of avg=0, stddev=1 68.2% chance of being between -1..1 95.45% chance of being between -2..2 99.73% chance of being -3..3 99.994% chance of being -4..4 Real number precision limits the results to [-8.5,8.5] From: https://stackoverflow.com/a/218600/135791 </td></tr>
+<tr>
+<td>int()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>int32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns a normalized, evenly distributed random integer in the range [0,2^31-1] inclusive. </td></tr>

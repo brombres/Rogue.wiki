@@ -118,6 +118,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
+<td>save&#95;stack&#95;trace()</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
@@ -336,13 +338,18 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+deprecated in favor of .hashcode() </td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>module&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>object&#95;id()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-Object">Object</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -422,6 +429,8 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;$DataType?&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -467,7 +476,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>minimum&#95;bits()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -478,6 +487,8 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>or&#95;larger( other:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>sign()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
@@ -503,7 +514,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <tr>
 <td>equals( other:<a href="Core-Library-API#class-Character-primitive">Character</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>is&#95;alphanumeric()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -528,6 +539,8 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>operator:&gt;&gt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>print&#95;escaped&#95;ascii( [additional_characters_to_escape="":<a href="Core-Library-API#class-String">String</a>], [writer=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -598,7 +611,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a>, [bits=64:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optional "N"<br>&nbsp;&nbsp;but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum digits<br><br>&nbsp;&nbsp;'$' - Use base 16.<br>&nbsp;&nbsp;'%' - Use base 2.<br>&nbsp;&nbsp;'+' - Always add leading +/- sign in base 10.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number in base 10.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas in base 10.<br></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>minimum&#95;bits()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -611,6 +624,8 @@ fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before opti
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>print&#95;power&#95;of&#95;2( base:<a href="Core-Library-API#class-Int-primitive">Int</a>, digits:<a href="Core-Library-API#class-Int-primitive">Int</a>, buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>progress( a:<a href="Core-Library-API#class-Int-primitive">Int</a>, b:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
@@ -661,7 +676,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>minimum&#95;bits()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -674,6 +689,8 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>print&#95;power&#95;of&#95;2( base:<a href="Core-Library-API#class-Int-primitive">Int</a>, digits:<a href="Core-Library-API#class-Int-primitive">Int</a>, buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>progress( a:<a href="Core-Library-API#class-Int-primitive">Int</a>, b:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
 Returns the progress of this number along the interval from a to b. Examples: <br>&nbsp;&nbsp;2.progress(1,5) -&gt; 0.25<br>&nbsp;&nbsp;2.progress(5,1) -&gt; 0.75<br></td></tr>
@@ -728,7 +745,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataType
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a>, [bits=64:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optional "N"<br>&nbsp;&nbsp;but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum digits<br><br>&nbsp;&nbsp;'$' - Use base 16.<br>&nbsp;&nbsp;'%' - Use base 2.<br>&nbsp;&nbsp;'+' - Always add leading +/- sign in base 10.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number in base 10.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas in base 10.<br></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>minimum&#95;bits()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -741,6 +758,8 @@ fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before opti
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>print&#95;power&#95;of&#95;2( base:<a href="Core-Library-API#class-Int-primitive">Int</a>, digits:<a href="Core-Library-API#class-Int-primitive">Int</a>, buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td><a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>progress( a:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, b:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
 Returns the progress of this number along the interval from a to b. Examples: <br>&nbsp;&nbsp;1.progress(1,5) -&gt; 0.00<br>&nbsp;&nbsp;2.progress(1,5) -&gt; 0.25<br>&nbsp;&nbsp;3.progress(1,5) -&gt; 0.50<br>&nbsp;&nbsp;4.progress(1,5) -&gt; 0.75<br>&nbsp;&nbsp;5.progress(1,5) -&gt; 1.00<br>&nbsp;&nbsp;2.progress(5,1) -&gt; 0.75<br></td></tr>
@@ -780,7 +799,9 @@ Returns Nst, Nnd, Nrd, Nth as appropriate Example: <br>&nbsp;&nbsp;local n = 23<
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
@@ -836,6 +857,8 @@ Returns Nst, Nnd, Nrd, Nth as appropriate Example: <br>&nbsp;&nbsp;local n = 23<
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-PrimitiveFormat-compound">PrimitiveFormat</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>subset( &n, &sign, &spaces, &zeros, &commas )</td><td><a href="Core-Library-API#class-PrimitiveFormat-compound">PrimitiveFormat</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;PrimitiveFormat&gt;&gt;</a></td><td></td></tr>
@@ -884,7 +907,7 @@ Equivalent to atan2(this,x) </td></tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>integer&#95;bits()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -914,6 +937,10 @@ Assumes this Real is a progress value in the 0.0 to 1.0 range. Returns the posit
 <td>or&#95;larger( other:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>sign()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
@@ -971,7 +998,7 @@ Equivalent to atan2(this,x) </td></tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>integer&#95;bits()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -999,6 +1026,10 @@ Assumes this Real32 is a progress value in the 0.0 to 1.0 range. Returns the pos
 <td>or&#95;larger( other:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>sign()</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
@@ -1056,7 +1087,7 @@ Equivalent to atan2(this,x) </td></tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>integer&#95;bits()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
@@ -1084,6 +1115,10 @@ Assumes this Real64 is a progress value in the 0.0 to 1.0 range. Returns the pos
 <td>or&#95;larger( other:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>or&#95;smaller( other:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>sign()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
@@ -1630,6 +1665,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-PromiseHandler-compound">PromiseHandler</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;PromiseHandler&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -1694,6 +1731,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#enum-PromiseState">PromiseState</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
@@ -1738,6 +1777,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>iterator()</td><td><a href="Core-Library-API#class-RangeDownToIteratorDataType-compound">RangeDownToIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeDownToDataType-compound">RangeDownTo&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1785,6 +1826,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeDownToGreaterThanDataType-compound">RangeDownToGreaterThan&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeDownToGreaterThan&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
@@ -1828,6 +1871,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeDownToGreaterThanIteratorDataType-compound">RangeDownToGreaterThanIterator&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1874,6 +1919,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeDownToIteratorDataType-compound">RangeDownToIterator&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1923,6 +1970,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeUpToDataType-compound">RangeUpTo&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeUpTo&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
@@ -1966,6 +2015,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeUpToIteratorDataType-compound">RangeUpToIterator&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -2015,6 +2066,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeUpToLessThanDataType-compound">RangeUpToLessThan&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RangeUpToLessThan&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
@@ -2058,6 +2111,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-RangeUpToLessThanIteratorDataType-compound">RangeUpToLessThanIterator&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -2108,6 +2163,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-Span-compound">Span</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Span&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -2135,6 +2192,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
+<tr>
+<td>discard&#95;exception&#95;frames( exception_type_name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>display()</td><td></td><td></td></tr>
 <tr>
@@ -2181,6 +2240,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#class-StackTraceFrame-compound">StackTraceFrame</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;StackTraceFrame&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -2258,7 +2319,7 @@ in bytes </td></tr>
 <tr>
 <td>data</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>hash_code</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>indent</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2400,7 +2461,7 @@ Extracts multiple strings, each corresponding to a '$' marker in the format patt
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>indent()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2540,6 +2601,8 @@ Splits this string into groups of size 'group_size'. Specify a negative to begin
 <tr>
 <td>split( separator:<a href="Core-Library-API#class-String">String</a>, &ignore_case )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
+<td>split&#95;identifiers( [result=null:<a href="Collection-Library-API#class-String">String[]</a>] )</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<tr>
 <td>substring( i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>substring( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -2560,10 +2623,25 @@ Splits this string into groups of size 'group_size'. Specify a negative to begin
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&#95;camel&#95;case()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns this string converted into "camelCase". Useful for converting programming identifiers from other formats into camelCase format. </td></tr>
+<tr>
+<td>to&#95;definition&#95;case()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns this string converted into "DEFINITION_CASE". Useful for converting programming identifiers from other formats into DEFINITION_CASE format. </td></tr>
+<tr>
 <td>to&#95;lowercase()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&#95;pascal&#95;case()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns this string converted into "PascalCase". Useful for converting programming identifiers from other formats into PascalCase format. </td></tr>
 <tr>
 <td>to&#95;plain&#95;ascii()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Converts or strips any non-ASCII Unicode. - Converts letters with diacritical marks to plain ASCII letters (ä -&gt; a). - Converts some other letter-like symbols into letters. - Strips out any other characters with Unicode values greater than 127. </td></tr>
+<tr>
+<td>to&#95;serpent&#95;case()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns this string converted into "serpent_case". Useful for converting programming identifiers from other formats into serpent_case format. </td></tr>
+<tr>
+<td>to&#95;title&#95;case()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns this string converted into "Title Case". Useful for converting programming identifiers from other formats into Title Case format. </td></tr>
 <tr>
 <td>to&#95;uppercase()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -2664,6 +2742,8 @@ Prints a word-wrapped version of this string to the given String.  Existing newl
 <td>operator==( other:<a href="Core-Library-API#class-StringIterator-compound">StringIterator</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>peek()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
@@ -2790,6 +2870,8 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Core-Library-API#enum-StringEncoding">StringEncoding</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2947,7 +3029,9 @@ Convenience syntax: @[] is equivalent to Variant.create_list() </td></tr>
 <td>create&#95;table()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td>
 Convenience syntax: @{} is equivalent to Variant.create_table() </td></tr>
 <tr>
-<td>create( value:<a href="Collection-Library-API#class-TableKeyTypeValueType">[String:Variant]</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<td>create( value:<a href="Collection-Library-API#class-TableKeyTypeValueType">[Variant:Variant]</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
@@ -2955,13 +3039,13 @@ Convenience syntax: @{} is equivalent to Variant.create_table() </td></tr>
 <tr>
 <td>create( value:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
+<td>create( value:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
-<tr>
-<td>create( value:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
@@ -2980,6 +3064,8 @@ Convenience syntax: @{} is equivalent to Variant.create_table() </td></tr>
 <td>create( value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Geometry-Library-API#class-XYZW-compound">XYZW</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
@@ -2994,13 +3080,13 @@ Convenience syntax: @{} is equivalent to Variant.create_table() </td></tr>
 <tr>
 <td>character</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
+<td>circle</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
 <td>int32</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>int64</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
 <td>integer</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>intxy</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
 <td>logical</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -3011,13 +3097,15 @@ Can't be mixed into the union due to GC constraints </td></tr>
 <tr>
 <td>real32</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
-<td>real64</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
+<td>real64</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
-<td>type</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>type</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>xy</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>xyz</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>xyzw</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
 </table>
 
 
@@ -3036,8 +3124,10 @@ If this value .is_list, returns the backing Variant[] list; otherwise returns nu
 <td>as&#95;string()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 If this value .is_string, returns the backing String; otherwise returns null. <br><br>&nbsp;&nbsp;Variant     | -&gt;String  |  .as&#95;string<br>&nbsp;&nbsp;----------|-----------|------------<br>&nbsp;&nbsp;null      | "null"    | null<br>&nbsp;&nbsp;undefined | ""        | null<br>&nbsp;&nbsp;"ABC"     | "ABC"     | ABC<br>&nbsp;&nbsp;[3,4]     | "[3,4]"   | null<br>&nbsp;&nbsp;{x:22}    | "{x:22}"  | null<br></td></tr>
 <tr>
-<td>as&#95;table()</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:Variant]</a></td><td>
-If this value .is_table, returns the backing [String:Variant] table; otherwise returns null. </td></tr>
+<td>as&#95;table()</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[Variant:Variant]</a></td><td>
+If this value .is_table, returns the backing [Variant:Variant] table; otherwise returns null. </td></tr>
+<tr>
+<td>at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>clear()</td><td></td><td></td></tr>
 <tr>
@@ -3059,7 +3149,7 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>ensure&#95;table( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>entries()</td><td><a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;String,Variant&gt;&gt;</a></td><td></td></tr>
+<td>entries()</td><td><a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>first()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
@@ -3069,7 +3159,13 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>get( key:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
+<td>get( key:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>insert( value:<a href="Core-Library-API#class-Variant-compound">Variant</a>, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>is&#95;anchor()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;box()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -3077,9 +3173,13 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>is&#95;character()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>is&#95;circle()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>is&#95;collection()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;geometry()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;int()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -3088,8 +3188,6 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <td>is&#95;int64()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;integer()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;intxy()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;list()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -3117,7 +3215,9 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>is&#95;xyz()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>keys()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;String,Variant&gt;&gt;</a></td><td></td></tr>
+<td>is&#95;xyzw()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>keys()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>last()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
@@ -3161,6 +3261,8 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>operator~( other:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>remove&#95;first()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>remove&#95;last()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
@@ -3180,17 +3282,21 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>to&lt;&lt;$Type&gt;&gt;()</td><td>$Type</td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Anchor&gt;&gt;()</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Box&gt;&gt;()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Byte&gt;&gt;()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Character&gt;&gt;()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Circle&gt;&gt;()</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;IntXY&gt;&gt;()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -3200,11 +3306,15 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Real&gt;&gt;()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;XY&gt;&gt;()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;XYZ&gt;&gt;()</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;XYZW&gt;&gt;()</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
 <tr>
 <td>to&#95;list&lt;&lt;$DataType&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -3214,7 +3324,7 @@ If this value .is_table, returns the backing [String:Variant] table; otherwise r
 <tr>
 <td>to&#95;json( &formatted, &omit_commas )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>values()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;String,Variant&gt;&gt;</a></td><td></td></tr>
+<td>values()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>write&#95;json( builder:<a href="Core-Library-API#class-String">String</a>, &formatted, &omit_commas )</td><td></td><td></td></tr>
 <tr>

@@ -24,8 +24,6 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
@@ -42,9 +40,9 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( hex:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<td>init( encoded:<a href="Core-Library-API#class-String">String</a>, &base64, &hex )</td><td></td><td></td></tr>
 <tr>
-<td>add( hex:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<td>add( encoded:<a href="Core-Library-API#class-String">String</a>, &base64, &hex )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -54,8 +52,8 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>to&#95;base64()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;String&gt;&gt;( hex:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-Returns a string of hexadecimal digit pairs encoding each byte. Uppercase by default unless &amp;lowercase is specified. <br><br>Example: <br><br>&nbsp;&nbsp;println Byte[][0,127,160,255]-&gt;String(&amp;hex) # "007FA0FF"<br></td></tr>
+<td>to&lt;&lt;String&gt;&gt;( &base64, &hex, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns a these bytes encoded as a string. If &amp;hex is specified, returns a string of hexadecimal digit pairs encoding each byte. Uppercase by default unless &amp;lowercase is specified. <br><br>If &amp;base64 is specified, returns a base64-encoded string. <br><br>Example: <br><br>&nbsp;&nbsp;println Byte[][0,127,160,255]-&gt;String(&amp;hex) # "007FA0FF"<br></td></tr>
 </table>
 
 
@@ -72,8 +70,6 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -219,6 +215,8 @@ The permutation count is the factorial of the list size </td></tr>
 <td>permutation( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, [output_list=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 n           - A value between 0 and (permutation_count-1).  0 gives the <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original list and (permutation&#95;count-1) gives the list in<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reverse order.<br>output_list - A optional existing list to store the output permutation in. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Will be created dynamically if not passed in.<br></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
 Returns an element at random </td></tr>
 <tr>
@@ -333,6 +331,8 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <td>operator==( other:<a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>peek( [lookahead=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read()</td><td>$DataType</td><td></td></tr>
 <tr>
@@ -471,8 +471,6 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a></td><td>
@@ -508,8 +506,6 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -550,8 +546,6 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -668,6 +662,8 @@ Optional function which, if defined, is used to place each entry into the correc
 <td>operator==( other:<a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>peek( [lookahead=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read()</td><td>$DataType</td><td></td></tr>
 <tr>
@@ -851,6 +847,8 @@ Returns (head,tail) </td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-NodeIteratorExtendedNodeType-compound">NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>read()</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$ExtendedNodeType?</a></td><td></td></tr>
@@ -954,7 +952,7 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>operator|( other:<a href="Collection-Library-API#class-SetDataType">Set&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-SetDataType">Set&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>print&#95;to( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>union( other:<a href="Collection-Library-API#class-SetDataType">Set&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
 </table>
@@ -1434,7 +1432,7 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>print&#95;to( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>random()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1499,6 +1497,8 @@ Returns an iterator compound. </td></tr>
 <td>peek()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1588,6 +1588,8 @@ previous entry in order </td></tr>
 <tr>
 <td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$KeyType</td><td></td></tr>
 <tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
 <td>read()</td><td>$KeyType</td><td></td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$KeyType?</a></td><td></td></tr>
@@ -1640,6 +1642,8 @@ previous entry in order </td></tr>
 <td>peek()</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ValueType</td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read()</td><td>$ValueType</td><td></td></tr>
 <tr>

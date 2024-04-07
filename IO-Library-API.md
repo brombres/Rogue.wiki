@@ -124,19 +124,19 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>read&#95;bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>read&#95;int16()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>read&#95;int16()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 Reads 2 bytes in high-low order, e.g. [99,AA] -&gt; 99AA </td></tr>
 <tr>
-<td>read&#95;int16&#95;low&#95;high()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>read&#95;int16&#95;low&#95;high()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 Reads 2 bytes in low-high order, e.g. [99,AA] -&gt; AA99 </td></tr>
 <tr>
-<td>read&#95;int32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>read&#95;int32()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 Reads 4 bytes in high-low order, e.g. [88,99,AA,BB] -&gt; 8899AABB </td></tr>
 <tr>
-<td>read&#95;int32&#95;low&#95;high()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>read&#95;int32&#95;low&#95;high()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 Reads 4 bytes in low-high order, e.g. [88,99,AA,BB] -&gt; BBAA9988 </td></tr>
 <tr>
-<td>read&#95;int32x()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read&#95;int32x()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>read&#95;int64()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
@@ -161,11 +161,7 @@ Reads a variable-length encoded value that is stored in 1..10 bytes. Encoded val
 <tr>
 <td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
 <td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -183,7 +179,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>int64x&#95;byte&#95;count( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>int64x&#95;byte&#95;count( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 See read_int64x for format notes. </td></tr>
 </table>
 
@@ -245,19 +241,19 @@ Only non-null when used with certain constructors </td></tr>
 <tr>
 <td>write&#95;bytes( data:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>write&#95;int16( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>write&#95;int16( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Write 2 bytes in high-low order, e.g. 0x1234 -&gt; [12,34] </td></tr>
 <tr>
-<td>write&#95;int16&#95;low&#95;high( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>write&#95;int16&#95;low&#95;high( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Writes 2 bytes in low-high order, e.g. 0x1234 -&gt; [34,12] </td></tr>
 <tr>
-<td>write&#95;int32( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>write&#95;int32( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Writes 4 bytes in high-low order, e.g. 0x12345678 -&gt; [12,34,56,78] </td></tr>
 <tr>
-<td>write&#95;int32&#95;low&#95;high( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>write&#95;int32&#95;low&#95;high( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Writes 4 bytes in low-high order, e.g. 0x12345678 -&gt; [78,56,34,12] </td></tr>
 <tr>
-<td>write&#95;int32x( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>write&#95;int32x( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write&#95;int64( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
 <tr>
@@ -828,6 +824,8 @@ Returns true if number string contains a decimal point or an exponent </td></tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="IO-Library-API#class-ScannerLocation-compound">ScannerLocation</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ScannerLocation&gt;&gt;</a></td><td></td></tr>
 <tr>

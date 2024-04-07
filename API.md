@@ -262,6 +262,7 @@
         - <a href="Graphics-Library-API#class-Bitmap">class Bitmap</a>
         - <a href="Graphics-Library-API#class-BitmapBlitFn">class BitmapBlitFn</a>
         - <a href="Graphics-Library-API#enum-BitmapEncodingType">enum BitmapEncodingType</a>
+        - <a href="Graphics-Library-API#class-RequireAllTransparentPixels-OBsingletonCB">class RequireAllTransparentPixels [singleton]</a>
     - BitmapFont.rogue
         - <a href="Graphics-Library-API#class-BitmapFont">class BitmapFont</a>
         - <a href="Graphics-Library-API#class-BitmapFontCharacterInfo-OBcompoundCB">class BitmapFontCharacterInfo [compound]</a>
@@ -449,8 +450,6 @@
     - <a href="Utility-Library-API#class-TextDocFormatter">class TextDocFormatter</a>
     - <a href="Utility-Library-API#class-Timer">class Timer</a>
     - <a href="Utility-Library-API#class-UUID">class UUID</a>
-    - <a href="Utility-Library-API#class-ValueListPool-OBsingletonCB">class ValueListPool [singleton]</a>
+    - <a href="Utility-Library-API#class-VariantListPool-OBsingletonCB">class VariantListPool [singleton]</a>
     - <a href="Utility-Library-API#class-VersionNumber-OBcompoundCB">class VersionNumber [compound]</a>
-- <a href="VM-Library-API#">VM</a>
-    - <a href="VM-Library-API#class-VM">class VM</a>
 
