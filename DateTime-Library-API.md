@@ -13,7 +13,7 @@ Uses algorithms from: <br>&nbsp;&nbsp;http://www.herongyang.com/year/Program-Gre
 <tr>
 <td>month_names</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
-<td>standard_days_in_month</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>standard_days_in_month</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td></td></tr>
 </table>
 
 
@@ -79,7 +79,7 @@ Returns a day 0..364/365 </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>incremented()</td><td><a href="DateTime-Library-API#class-Date-compound">Date</a></td><td></td></tr>
 <tr>
@@ -96,7 +96,7 @@ Returns a day 0..364/365 </td></tr>
 <td>operator-( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns the number of days between the two dates </td></tr>
 <tr>
-<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+<td>operator&lt;&gt;( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 For Dates the hash code contains all necessary info so we can use it to compare safely </td></tr>
 <tr>
 <td>operator==( other:<a href="DateTime-Library-API#class-Date-compound">Date</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -230,11 +230,11 @@ Format: <br>&nbsp;&nbsp;yyyy  - 4-digit year<br>&nbsp;&nbsp;yy    - 2-digit year
 <td>to&lt;&lt;String&gt;&gt;( format:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 format <br>&nbsp;&nbsp;hh24  - hour in 24-hour format with possible leading 0<br>&nbsp;&nbsp;hh12  - hour in 12-hour format with possible leading 0<br>&nbsp;&nbsp;hh    - same as hh24<br>&nbsp;&nbsp;h24   - hour in 24-hour format without any leading 0<br>&nbsp;&nbsp;h12   - hour in 12-hour format without any leading 0<br>&nbsp;&nbsp;h     - same as h24<br>&nbsp;&nbsp;mm    - minutes with possible leading 0<br>&nbsp;&nbsp;m     - minutes without any leading 0<br>&nbsp;&nbsp;ss    - seconds with possible leading 0<br>&nbsp;&nbsp;s     - seconds without any leading 0<br>&nbsp;&nbsp;ms    - 3-digit milliseconds with possible leading 0's<br>&nbsp;&nbsp;ampm  - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AMPM  - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am/pm - replaced with 'am' or 'pm' as appropriate<br>&nbsp;&nbsp;AM/PM - replaced with 'AM' or 'PM' as appropriate<br>&nbsp;&nbsp;am    - same as ampm<br>&nbsp;&nbsp;pm    - same as ampm<br>&nbsp;&nbsp;AM    - same as AMPM<br>&nbsp;&nbsp;PM    - same as AMPM<br></td></tr>
 <tr>
-<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>total&#95;minutes()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;minutes()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 </table>
 
 
@@ -254,7 +254,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <tr>
 <td>create( total_ms:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a></td><td></td></tr>
 <tr>
-<td>hms( hours:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, minutes:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, seconds:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, [ms=0:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a></td><td></td></tr>
+<td>hms( hours:<a href="Core-Library-API#class-Real-primitive">Real</a>, minutes:<a href="Core-Library-API#class-Real-primitive">Real</a>, seconds:<a href="Core-Library-API#class-Real-primitive">Real</a>, [ms=0:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td><a href="DateTime-Library-API#class-TimeInterval-compound">TimeInterval</a></td><td></td></tr>
 </table>
 
 
@@ -294,9 +294,9 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;days()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>total&#95;hours()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 </table>
 
 
@@ -320,7 +320,7 @@ This time interval can be broken down into days, hours, minutes, seconds, and mi
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( [value=System.time_ms:<a href="Core-Library-API#class-Int64-primitive">Int64</a>] )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
+<td>create( [value=System.time:<a href="Core-Library-API#class-Real64-primitive">Real64</a>] )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
 <td>create( date:<a href="DateTime-Library-API#class-Date-compound">Date</a>, time:<a href="DateTime-Library-API#class-Time-compound">Time</a> )</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
@@ -347,7 +347,7 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>value</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<td>value</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 </table>
 
 
@@ -360,7 +360,7 @@ Use hour 12 instead of hour 0 as a default so that time change won't mess up the
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash&#95;code()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>hour()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>

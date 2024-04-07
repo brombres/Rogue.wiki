@@ -19,8 +19,8 @@ Link | Description
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `$isCompound` `$isPrimitive` `$isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
-`@[...]` | Creates a Value list using the same internal syntax as a JSON array.
-`@{...}` | Creates a Value table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Brom",last:"Bresenham"}, id:1 }`).
+`@[...]` | Creates a Variant list using the same internal syntax as a JSON array.
+`@{...}` | Creates a Variant table using the same internal syntax as a JSON object. With `key:value` pairs, the key can be either a literal string or an identifier (`local person = @{ name:{first:"Brom",last:"Bresenham"}, id:1 }`).
 `&flag_param`, `&default_param=<value>`   | This is the named argument, flag parameter, and default parameter syntax used for [Named Arguments](Named-Arguments) in method calls and methods.
 `@property_name`                          | Performs a [direct property access](Classes#Direct-Property-Access) that bypasses [getter](Classes#Property-Getters) and [setter](Classes#Property-Setters) methods.
 `%value`  | Calls [`description()`](description()-and-to--String) on the value if non-null or else evaluates to literal String `"null"`.
@@ -130,11 +130,13 @@ ThisType | A special type name that resolves to the current type context.
 [[trace]]      | Print debug info.
 [try/catch](Try-Catch) | Exception handling.
 [[Tuples]] | Ad-hoc compounds that can group multiple values without explicitly defining a class.
-undefined  | A literal of type `Value`, equivalent to `Value()`.
+undefined  | A literal of type `Variant`, equivalent to `Variant()`.
 [unsatisfied](contingent) | A `contingent` clause executed when a `necessary` `contingent` condition is false.
 [$uppercase(...)]($uppercase) | Meta-command that concatenates and converts one or more tokens into a literal uppercase string token.
 [[use]]        | Allows structured access to arbitrary resources.
 [uses](Modules#uses) | Includes the specified module file and adds its namespace to the current module.
+[JSON](https://github.com/brombres/Rogue/wiki/Codec-Library-API#class-JSON) | A class that parses a JSON string or file and returns it as a Variant.
+[Variant](https://github.com/brombres/Rogue/wiki/Core-Library-API#class-Variant-OBcompoundCB) | A datatype which can be assigned many different types of values and can be encoded as a JSON string.
 [which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
 [which/case/others/endWhich](which) | Selection control structure analogous to `switch`.
 [whichIs/case/others/endWhichIs](which#whichIs) | Similar to `which` but uses `is` instead of `==` to test.

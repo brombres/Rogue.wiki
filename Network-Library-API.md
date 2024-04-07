@@ -13,7 +13,7 @@ extends <a href="Network-Library-API#class-ServerSocket">ServerSocket</a>
 <tr>
 <td>port</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>socket_id</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>socket_id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -59,7 +59,7 @@ extends <a href="Network-Library-API#class-Socket">Socket</a>
 <tr>
 <td>remote_ip</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>socket_id</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>socket_id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>state</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -75,7 +75,7 @@ extends <a href="Network-Library-API#class-Socket">Socket</a>
 <td>init( remote_address:<a href="Core-Library-API#class-String">String</a>, port:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
 $if (USING_THREADS) <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thread( this=&gt;handle&#95;connection )<br>$else </td></tr>
 <tr>
-<td>init( socket_id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>init( socket_id:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Internal use - used by BasicServerSocket </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
@@ -116,7 +116,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>buffer_pos</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>socket</td><td><a href="Network-Library-API#class-BasicSocket">BasicSocket</a></td><td></td></tr>
 </table>
@@ -139,17 +139,19 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>peek()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
-<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>read()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
 <td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Byte[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -167,7 +169,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>socket</td><td><a href="Network-Library-API#class-BasicSocket">BasicSocket</a></td><td></td></tr>
 <tr>
@@ -190,13 +192,17 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>on&#95;end&#95;use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
-<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
 <td>seek&#95;end()</td><td></td><td></td></tr>
 <tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
 <td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>

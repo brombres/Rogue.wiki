@@ -18,10 +18,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>call&#95;global&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
+<td>call&#95;global&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, args:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td>
 args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
-<td>call&#95;object&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
+<td>call&#95;object&#95;method( call_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fnptr:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, context:<a href="Core-Library-API#class-Variant-compound">Variant</a>, args:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td>
 context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
 <td>create( method_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [is_global=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
@@ -62,10 +62,10 @@ context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <b
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>call( [context_or_args=undefined:<a href="Core-Library-API#class-Value-compound">Value</a>] )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
+<td>call( [context_or_args=undefined:<a href="Core-Library-API#class-Variant-compound">Variant</a>] )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td>
 Call this global or object method. <br><br>context_or_args <br>&nbsp;&nbsp;Global methods: a single arg, a @[list], or 'undefined'.<br>&nbsp;&nbsp;Object methods: call context<br></td></tr>
 <tr>
-<td>call( context:<a href="Core-Library-API#class-Value-compound">Value</a>, args:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td>
+<td>call( context:<a href="Core-Library-API#class-Variant-compound">Variant</a>, args:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td>
 Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <br>&nbsp;&nbsp;A single arg, a @[list], or 'undefined'.<br></td></tr>
 <tr>
 <td>return&#95;type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
@@ -131,14 +131,14 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>create( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, name:<a href="Core-Library-API#class-String">String</a>, type_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, is_global:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a></td><td></td></tr>
 <tr>
-<td>get&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>get&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>set&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td>
+<td>set&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td>
 &lt;Compiler will insert generated code here&gt; </td></tr>
 <tr>
-<td>set&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Variant-compound">Variant</a>, new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -164,17 +164,17 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>get&#95;value()</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;value()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>get&#95;value( context:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get&#95;value( context:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>property&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>set&#95;value( context:<a href="Core-Library-API#class-Value-compound">Value</a>, new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set&#95;value( context:<a href="Core-Library-API#class-Variant-compound">Variant</a>, new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;value( new_value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set&#95;value( new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;PropertyInfo&gt;&gt;</a></td><td></td></tr>
 <tr>

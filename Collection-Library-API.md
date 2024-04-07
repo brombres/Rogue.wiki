@@ -20,11 +20,13 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -67,11 +69,13 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td>$DataType</td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -89,7 +93,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( capacity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>init( capacity:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>add( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
@@ -101,7 +105,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>clear()</td><td></td><td></td></tr>
 <tr>
-<td>cloned( [minimum_capacity=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>cloned( [minimum_capacity=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>contains( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -109,38 +113,38 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>contains( value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>copy( dest:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [dest_i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>copy( dest:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [dest_i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>copy( src_i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, src_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, dest:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, dest_i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>copy( src_i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, src_count:<a href="Core-Library-API#class-Int-primitive">Int</a>, dest:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, dest_i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>count( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>dim( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>dim( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>discard( discard_if:Function($DataType)-&gt;Logical )</td><td></td><td>
 Discards any item that passes the query function. </td></tr>
 <tr>
-<td>discard( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [n=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>discard( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, [n=1:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>discard&#95;from( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>discard&#95;from( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>discarding( discard_if:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 Returns a copy of the list without any item that passes the query function. </td></tr>
 <tr>
-<td>ensure&#95;capacity( desired_capacity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>ensure&#95;capacity( desired_capacity:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>expand( additional_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>expand( additional_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Adds 'additional_count' items to this list, each with the default value of null/0/false. </td></tr>
 <tr>
-<td>expand&#95;to&#95;count( minimum_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>expand&#95;to&#95;count( minimum_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Expands the list if necessary to have at least 'minimum_count' elements. </td></tr>
 <tr>
-<td>expand&#95;to&#95;include( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>expand&#95;to&#95;include( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Expands the list if necessary to include the specified index. </td></tr>
 <tr>
-<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td></td><td></td></tr>
+<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>filter( keep_if:Function($DataType)-&gt;Logical )</td><td></td><td></td></tr>
 <tr>
@@ -152,19 +156,19 @@ Expands the list if necessary to include the specified index. </td></tr>
 <tr>
 <td>first( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>from( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>from( i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>from( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>from( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$DataType</td><td></td></tr>
+<td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>get( query:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
-<td>insert( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [before_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>insert( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>insert( value:$DataType, [before_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>insert( value:$DataType, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -182,17 +186,17 @@ Expands the list if necessary to include the specified index. </td></tr>
 <tr>
 <td>last( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
-<td>locate( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
-<td>locate( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
-<td>locate&#95;last( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>locate&#95;last( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
 <td>map&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )</td><td><a href="Collection-Library-API#class-ListDataType">$ToType[]</a></td><td></td></tr>
 <tr>
@@ -204,7 +208,7 @@ Expands the list if necessary to include the specified index. </td></tr>
 <tr>
 <td>on&#95;return&#95;to&#95;pool()</td><td></td><td></td></tr>
 <tr>
-<td>operator&#42;( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
+<td>operator&#42;( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
 Creates a new list containing 'n' concatenated copies of this list. Useful for creating an array-style list. For example, a list of 256 0's: [0] * 256 </td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -220,7 +224,7 @@ Returns an element at random </td></tr>
 <tr>
 <td>reader()</td><td><a href="Collection-Library-API#class-ListReaderDataType">ListReader&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>reduce&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int32,$DataType,$ToType)-&gt;$ToType )</td><td>$ToType</td><td></td></tr>
+<td>reduce&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int,$DataType,$ToType)-&gt;$ToType )</td><td>$ToType</td><td></td></tr>
 <tr>
 <td>remove&#95;first()</td><td>$DataType</td><td></td></tr>
 <tr>
@@ -231,7 +235,7 @@ Returns the list of items that pass the query function while removing them from 
 <tr>
 <td>remove( value:$DataType )</td><td>$DataType</td><td></td></tr>
 <tr>
-<td>remove&#95;at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$DataType</td><td></td></tr>
+<td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>remove&#95;first( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td>
 Removes and returns the first item that satisfies the query function. </td></tr>
@@ -242,31 +246,31 @@ Removes and returns the first item that satisfies the query function. </td></tr>
 <td>remove&#95;random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
 Removes and returns an element at random If list is empty, returns the default value for the type (0/false/null). </td></tr>
 <tr>
-<td>reserve( additional_capacity:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>reserve( additional_capacity:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize( new_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>resize( new_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>reverse()</td><td></td><td></td></tr>
 <tr>
-<td>reverse( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>reverse( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>rewriter()</td><td><a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>rewriter&#95;object()</td><td><a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>rotate&#95;left( w:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, h:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>rotate&#95;left( w:<a href="Core-Library-API#class-Int-primitive">Int</a>, h:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Treats this list as a 2D WxH set of data and rotates it 90º counter-clockwise. The data must then be accessed using HxW. </td></tr>
 <tr>
-<td>rotate&#95;right( w:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, h:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>rotate&#95;right( w:<a href="Core-Library-API#class-Int-primitive">Int</a>, h:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data must then be accessed using HxW. </td></tr>
 <tr>
-<td>set( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:$DataType )</td><td></td><td></td></tr>
+<td>set( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, value:$DataType )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;first( new_value:$DataType )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;last( new_value:$DataType )</td><td></td><td></td></tr>
 <tr>
-<td>shift( delta:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>shift( delta:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>shuffle( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td></td><td></td></tr>
 <tr>
@@ -276,17 +280,17 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>sorted( compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>subset( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>subset( i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>subset( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>subset( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>swap( i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>swap( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>writer()</td><td><a href="Collection-Library-API#class-ListWriterDataType">ListWriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>zero( [i1=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td></td><td></td></tr>
+<td>zero( [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td></td><td></td></tr>
 </table>
 
 
@@ -298,7 +302,7 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [position=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [limit=-1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>create( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [position=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [limit=-1:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -307,11 +311,11 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>limit</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>limit</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>list</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -324,11 +328,11 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>has&#95;another( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>has&#95;another( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>peek( [lookahead=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td>$DataType</td><td></td></tr>
+<td>peek( [lookahead=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>read()</td><td>$DataType</td><td></td></tr>
 <tr>
@@ -356,11 +360,11 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>is_limited</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>limit</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>limit</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>list</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -369,9 +373,9 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [position=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>init( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [position=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>init( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, position:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>init( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, position:<a href="Core-Library-API#class-Int-primitive">Int</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
@@ -383,17 +387,17 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>peek()</td><td>$DataType</td><td></td></tr>
 <tr>
-<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>read()</td><td>$DataType</td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
-<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -416,7 +420,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>list</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -435,15 +439,15 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <tr>
 <td>on&#95;end&#95;use( err:<a href="Core-Library-API#class-Exception">Exception</a> )</td><td><a href="Core-Library-API#class-Exception">Exception</a></td><td></td></tr>
 <tr>
-<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
 <td>seek&#95;end()</td><td></td><td></td></tr>
 <tr>
-<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
@@ -463,11 +467,13 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Introspection-Library-API#class-PropertyInfo-compound">PropertyInfo</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -499,11 +505,13 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -539,11 +547,13 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Codec-Library-API#class-XML">XML</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -580,15 +590,15 @@ A table with $KeyType keys and lists of $ValueType as values.
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>bin_mask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;[]</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>cur_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>first_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -627,7 +637,7 @@ Optional function which, if defined, is used to place each entry into the correc
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [read_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [write_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<td>create( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [read_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [write_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -638,9 +648,9 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>list</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>read_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>write_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>write_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -657,7 +667,7 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>peek( [lookahead=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td>$DataType</td><td></td></tr>
+<td>peek( [lookahead=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>read()</td><td>$DataType</td><td></td></tr>
 <tr>
@@ -683,9 +693,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>list</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>read_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>write_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>write_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -694,13 +704,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [read_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [write_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>init( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [read_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [write_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>finish()</td><td></td><td></td></tr>
 <tr>
 <td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>peek( [lookahead=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td>$DataType</td><td></td></tr>
+<td>peek( [lookahead=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>read()</td><td>$DataType</td><td></td></tr>
 <tr>
@@ -721,7 +731,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>first_child</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
@@ -765,9 +775,9 @@ Discards (detaches) any node in this tree that match the query. fn(node) should 
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
+<td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
-<td>insert( new_child:$ExtendedNodeType, [before_index=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<td>insert( new_child:$ExtendedNodeType, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>insert&#95;next( new_sibling:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
@@ -775,7 +785,7 @@ Discards (detaches) any node in this tree that match the query. fn(node) should 
 <tr>
 <td>last&#95;sibling()</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
-<td>locate( child:$ExtendedNodeType )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td>
+<td>locate( child:$ExtendedNodeType )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td>
 Returns 0-based index of child in this node's children or else null. </td></tr>
 <tr>
 <td>node&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
@@ -788,9 +798,9 @@ Returns 0-based index of child in this node's children or else null. </td></tr>
 <tr>
 <td>remove( child:$ExtendedNodeType )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
-<td>remove&#95;at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
+<td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
-<td>set( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, node:$ExtendedNodeType )</td><td></td><td></td></tr>
+<td>set( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, node:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;first( node:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
@@ -891,7 +901,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical, i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -906,15 +916,15 @@ extends <a href="Collection-Library-API#class-TableKeyTypeValueType">[$DataType:
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>bin_mask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>cur_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>first_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -965,12 +975,12 @@ Peforms a Cocktail Shaker Sort AKA bidirectional Bubble Sort. Useful to avoid do
 <tr>
 <td>single&#95;forward&#95;pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>single&#95;forward&#95;pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>single&#95;forward&#95;pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns 'true' if any changes occur. </td></tr>
 <tr>
 <td>single&#95;reverse&#95;pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>single&#95;reverse&#95;pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, i2:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>single&#95;reverse&#95;pass( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns 'true' if any changes occur. </td></tr>
 <tr>
 <td>sort( list:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
@@ -994,7 +1004,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>row</td><td><a href="Collection-Library-API#class-Row">Row</a></td><td></td></tr>
 <tr>
-<td>value</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>value</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
@@ -1003,7 +1013,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( column:<a href="Collection-Library-API#class-Column">Column</a>, row:<a href="Collection-Library-API#class-Row">Row</a>, [value=undefined:<a href="Core-Library-API#class-Value-compound">Value</a>] )</td><td></td><td></td></tr>
+<td>init( column:<a href="Collection-Library-API#class-Column">Column</a>, row:<a href="Collection-Library-API#class-Row">Row</a>, [value=undefined:<a href="Core-Library-API#class-Variant-compound">Variant</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>delete&#95;column()</td><td></td><td></td></tr>
 <tr>
@@ -1011,17 +1021,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>print( builder:<a href="Core-Library-API#class-String">String</a>, [width=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], &csv )</td><td></td><td></td></tr>
+<td>print( builder:<a href="Core-Library-API#class-String">String</a>, [width=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], &csv )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;value( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>set&#95;value( value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Real64&gt;&gt;()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>to&lt;&lt;Real&gt;&gt;()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1039,7 +1049,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <tr>
 <td>cells</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 <tr>
-<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>table</td><td><a href="Collection-Library-API#class-Spreadsheet">Spreadsheet</a></td><td></td></tr>
 </table>
@@ -1052,7 +1062,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <tr>
 <td>delete()</td><td></td><td></td></tr>
 <tr>
-<td>set( row_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set( row_index:<a href="Core-Library-API#class-Int-primitive">Int</a>, value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1070,11 +1080,11 @@ extends <a href="Collection-Library-API#class-CSVScanner">CSVScanner</a>
 <tr>
 <td>builder</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>column</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>column</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>row</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>row</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>row_builder</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>row_builder</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>scanner</td><td><a href="IO-Library-API#class-Scanner">Scanner</a></td><td></td></tr>
 <tr>
@@ -1111,9 +1121,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>builder</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>column</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>column</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>row</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>row</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>scanner</td><td><a href="IO-Library-API#class-Scanner">Scanner</a></td><td></td></tr>
 </table>
@@ -1175,7 +1185,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Collection-Library-API#class-Format">Format</a></td><td></td></tr>
+<td>create( value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Collection-Library-API#class-Format">Format</a></td><td></td></tr>
 </table>
 
 
@@ -1184,9 +1194,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>parse( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>parse( value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>print( value:<a href="Core-Library-API#class-Value-compound">Value</a>, builder:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>print( value:<a href="Core-Library-API#class-Variant-compound">Variant</a>, builder:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1202,7 +1212,7 @@ extends <a href="Collection-Library-API#class-Format">Format</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>print( value:<a href="Core-Library-API#class-Value-compound">Value</a>, builder:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>print( value:<a href="Core-Library-API#class-Variant-compound">Variant</a>, builder:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1218,7 +1228,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>cells</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 <tr>
-<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>table</td><td><a href="Collection-Library-API#class-Spreadsheet">Spreadsheet</a></td><td></td></tr>
 </table>
@@ -1229,15 +1239,15 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( table:<a href="Collection-Library-API#class-Spreadsheet">Spreadsheet</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>init( table:<a href="Collection-Library-API#class-Spreadsheet">Spreadsheet</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>add( cell:<a href="Collection-Library-API#class-Cell">Cell</a> )</td><td></td><td></td></tr>
 <tr>
-<td>count()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>find( query:Function(Cell)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Cell?</a></td><td></td></tr>
 <tr>
-<td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-Cell">Cell</a></td><td></td></tr>
+<td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-Cell">Cell</a></td><td></td></tr>
 <tr>
 <td>get( query:Function(Cell)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 </table>
@@ -1255,9 +1265,9 @@ extends <a href="Collection-Library-API#class-Format">Format</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>parse( value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>parse( value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>print( value:<a href="Core-Library-API#class-Value-compound">Value</a>, builder:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>print( value:<a href="Core-Library-API#class-Variant-compound">Variant</a>, builder:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1273,7 +1283,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <tr>
 <td>cells</td><td><a href="Collection-Library-API#class-ListDataType">Cell[]</a></td><td></td></tr>
 <tr>
-<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>table</td><td><a href="Collection-Library-API#class-Spreadsheet">Spreadsheet</a></td><td></td></tr>
 </table>
@@ -1286,7 +1296,7 @@ extends <a href="Collection-Library-API#class-Header">Header</a>
 <tr>
 <td>delete()</td><td></td><td></td></tr>
 <tr>
-<td>set( column_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set( column_index:<a href="Core-Library-API#class-Int-primitive">Int</a>, value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1323,19 +1333,19 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>add&#95;row()</td><td><a href="Collection-Library-API#class-Row">Row</a></td><td></td></tr>
 <tr>
-<td>add&#95;column( values:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Collection-Library-API#class-Column">Column</a></td><td></td></tr>
+<td>add&#95;column( values:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Collection-Library-API#class-Column">Column</a></td><td></td></tr>
 <tr>
-<td>add&#95;row( values:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td><a href="Collection-Library-API#class-Row">Row</a></td><td></td></tr>
+<td>add&#95;row( values:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Collection-Library-API#class-Row">Row</a></td><td></td></tr>
 <tr>
-<td>delete&#95;column( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>delete&#95;column( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>delete&#95;row( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>delete&#95;row( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>get( column:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, row:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>get( column:<a href="Core-Library-API#class-Int-primitive">Int</a>, row:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>save( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set( column:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, row:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, value:<a href="Core-Library-API#class-Value-compound">Value</a> )</td><td></td><td></td></tr>
+<td>set( column:<a href="Core-Library-API#class-Int-primitive">Int</a>, row:<a href="Core-Library-API#class-Int-primitive">Int</a>, value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1354,15 +1364,15 @@ incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableTy
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>bin_mask</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>cur_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>first_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1380,13 +1390,13 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( bin_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>init( bin_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
 <td>add( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
-<td>at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ValueType</td><td></td></tr>
+<td>at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>clear()</td><td></td><td></td></tr>
 <tr>
@@ -1401,7 +1411,7 @@ Optional function which, if defined, is used to place each entry into the correc
 <td>entries()</td><td><a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 Returns an iterator compound. </td></tr>
 <tr>
-<td>entry&#95;at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+<td>entry&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>find( key:$KeyType )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1435,7 +1445,7 @@ Returns an iterator compound. </td></tr>
 <td>remove( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td>
 Returns the list of values that pass the query function while removing them from this table. </td></tr>
 <tr>
-<td>remove&#95;at( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ValueType</td><td></td></tr>
+<td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>set( key:$KeyType, value:$ValueType )</td><td></td><td></td></tr>
 <tr>
@@ -1488,7 +1498,7 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>peek()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>peek( lookahead:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+<td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>read()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1517,7 +1527,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>adjacent_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 next entry in bin - same hash code after masking </td></tr>
 <tr>
-<td>hash</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>hash</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>key</td><td>$KeyType</td><td></td></tr>
 <tr>
@@ -1536,7 +1546,7 @@ previous entry in order </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( _key:$KeyType, _value:$ValueType, _hash:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>init( _key:$KeyType, _value:$ValueType, _hash:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1576,7 +1586,7 @@ previous entry in order </td></tr>
 <tr>
 <td>peek()</td><td>$KeyType</td><td></td></tr>
 <tr>
-<td>peek( lookahead:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$KeyType</td><td></td></tr>
+<td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$KeyType</td><td></td></tr>
 <tr>
 <td>read()</td><td>$KeyType</td><td></td></tr>
 <tr>
@@ -1629,7 +1639,7 @@ previous entry in order </td></tr>
 <tr>
 <td>peek()</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>peek( lookahead:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td>$ValueType</td><td></td></tr>
+<td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ValueType</td><td></td></tr>
 <tr>
 <td>read()</td><td>$ValueType</td><td></td></tr>
 <tr>
@@ -1656,7 +1666,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>gallop_threshold</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>gallop_threshold</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>runs</td><td><a href="Collection-Library-API#class-ListDataType">Span[]</a></td><td></td></tr>
 </table>

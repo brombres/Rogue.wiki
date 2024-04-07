@@ -9,11 +9,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>pixels</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>width</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -28,7 +28,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TextCanvas&gt;&gt;( [bg=CharacterStyle.BG_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
+<td>to&lt;&lt;TextCanvas&gt;&gt;( [bg=CharacterStyle.BG_DEFAULT:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
 </table>
 
 
@@ -41,7 +41,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
+<td>create( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 </table>
 
 
@@ -52,7 +52,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>color</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -81,11 +81,13 @@ extends <a href="Collection-Library-API#class-Byte">Byte[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -103,7 +105,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( color_mode:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>init( color_mode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 color_mode <br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;4<br>&nbsp;&nbsp;Windows is limited to COLOR&#95;16 and GRAY&#95;4<br></td></tr>
 </table>
 
@@ -122,9 +124,9 @@ extends <a href="Collection-Library-API#class-ListDataType">ANSIColor[]</a>
 <tr>
 <td>BLUE</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
-<td>capacity</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>CYAN</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
@@ -142,7 +144,9 @@ extends <a href="Collection-Library-API#class-ListDataType">ANSIColor[]</a>
 <tr>
 <td>DARK_YELLOW</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
-<td>element_size</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>debug</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
@@ -185,7 +189,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>create( color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a></td><td></td></tr>
 <tr>
-<td>create( red:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, green:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, blue:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a></td><td></td></tr>
+<td>create( red:<a href="Core-Library-API#class-Real-primitive">Real</a>, green:<a href="Core-Library-API#class-Real-primitive">Real</a>, blue:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a></td><td></td></tr>
 </table>
 
 
@@ -194,11 +198,11 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>blue</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>blue</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>green</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>green</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>red</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>red</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 </table>
 
 
@@ -209,7 +213,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>operator&#42;( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td><a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a></td><td></td></tr>
+<td>operator&#42;( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a></td><td></td></tr>
 <tr>
 <td>operator+( other:<a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a> )</td><td><a href="Console-Library-API#class-ANSIRGB-compound">ANSIRGB</a></td><td></td></tr>
 <tr>
@@ -243,20 +247,20 @@ Allows -abc to represent -a -b -c </td></tr>
 <tr>
 <td>arg_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;String&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>command</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>command</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>cur_group</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>ddash_disables</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Allows -- to turn off further option parsing </td></tr>
 <tr>
-<td>defaults</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>defaults</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>handlers</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[String:(Function(CommandLineParser))]</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>options</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>options</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>unknown_handler</td><td>Function(CommandLineParser)</td><td></td></tr>
 </table>
@@ -278,11 +282,11 @@ Changes the group that subsequent args are collected under </td></tr>
 <tr>
 <td>on&#95;unknown( usage_callback:Function() )</td><td></td><td></td></tr>
 <tr>
-<td>option( name:<a href="Core-Library-API#class-String">String</a>, &require_value, &optional, &multi, [default=null:<a href="Core-Library-API#class-Value-compound">Value</a>], &alias=null, &aliases=null )</td><td></td><td></td></tr>
+<td>option( name:<a href="Core-Library-API#class-String">String</a>, &require_value, &optional, &multi, [default=null:<a href="Core-Library-API#class-Variant-compound">Variant</a>], &alias=null, &aliases=null )</td><td></td><td></td></tr>
 <tr>
 <td>option( name:<a href="Core-Library-API#class-String">String</a>, handler:Function(CommandLineParser), &alias=null, &aliases=null, &require_value )</td><td></td><td></td></tr>
 <tr>
-<td>parse( args:<a href="Collection-Library-API#class-String">String[]</a> )</td><td><a href="Core-Library-API#class-Value-compound">Value</a></td><td></td></tr>
+<td>parse( args:<a href="Collection-Library-API#class-String">String[]</a> )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
@@ -398,11 +402,11 @@ Can be set after has_another() returns false in standard line-buffered input mod
 <td>mode</td><td><a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a></td><td>
 StandardConsoleMode || ImmediateConsoleMode </td></tr>
 <tr>
-<td>next_input_character</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>next_input_character</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
 <td>output_buffer</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>windows_in_quick_edit_mode</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -431,9 +435,9 @@ StandardConsoleMode || ImmediateConsoleMode </td></tr>
 <tr>
 <td>has&#95;another&#95;event()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>height()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>height()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>indent()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>indent()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>input( [prompt=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Returns null on End-Of-Input </td></tr>
@@ -448,7 +452,7 @@ Returns null on End-Of-Input </td></tr>
 <tr>
 <td>peek&#95;event()</td><td><a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a></td><td></td></tr>
 <tr>
-<td>position()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>position()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
@@ -461,8 +465,6 @@ Returns null on End-Of-Input </td></tr>
 <td>print( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
@@ -484,8 +486,6 @@ Returns null on End-Of-Input </td></tr>
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
 <tr>
-<td>println( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
-<tr>
 <td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
@@ -498,33 +498,33 @@ Returns null on End-Of-Input </td></tr>
 <tr>
 <td>read&#95;line()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
 <td>reset&#95;input()</td><td></td><td>
 Allows stdin to be read again after a CTRL+D </td></tr>
 <tr>
-<td>seek( pos:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;cursor( position:(x:Int32,y:Int32), [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
+<td>set&#95;cursor( position:(x:Int,y:Int), [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;cursor( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
+<td>set&#95;cursor( x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;immediate&#95;mode( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td>
 setting==true: turn off echo and line buffer, turn on mouse events. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Must call has&#95;another&#95;event / read&#95;event / peek&#95;event<br></td></tr>
 <tr>
-<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>
-<td>skip( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Character[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>width()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>width()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>write( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 </table>
@@ -554,7 +554,7 @@ API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # (0,0) is top-left<br>&nbsp;&nbsp;C
 <tr>
 <td>hide( [setting=true:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>operator+=( delta:(x:Int32,y:Int32), [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
+<td>operator+=( delta:(x:Int,y:Int), [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Console-Library-API#class-ConsoleCursor-compound">ConsoleCursor</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -596,7 +596,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>indent()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>indent()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
 <tr>
@@ -609,8 +609,6 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <td>print( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
@@ -632,15 +630,13 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
 <tr>
-<td>println( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
-<tr>
 <td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>println( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>write( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 </table>
@@ -655,7 +651,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( type:<a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a>, x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a></td><td></td></tr>
+<td>create( type:<a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a>, x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a></td><td></td></tr>
 </table>
 
 
@@ -666,9 +662,9 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>type</td><td><a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a></td><td></td></tr>
 <tr>
-<td>x</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>x</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>y</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>y</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -743,7 +739,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a></td><td></td></tr>
 <tr>
-<td>create( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a></td><td></td></tr>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a></td><td></td></tr>
 </table>
 
 
@@ -752,7 +748,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>value</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -769,7 +765,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>operator==( other:<a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
@@ -819,7 +815,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Console-Library-API#enum-UnixConsoleMouseEventType">UnixConsoleMouseEventType</a></td><td></td></tr>
 <tr>
-<td>create( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#enum-UnixConsoleMouseEventType">UnixConsoleMouseEventType</a></td><td></td></tr>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#enum-UnixConsoleMouseEventType">UnixConsoleMouseEventType</a></td><td></td></tr>
 </table>
 
 
@@ -828,7 +824,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>value</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -845,7 +841,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>operator==( other:<a href="Console-Library-API#enum-UnixConsoleMouseEventType">UnixConsoleMouseEventType</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
@@ -904,7 +900,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 <td>events</td><td><a href="Collection-Library-API#class-ListDataType">ConsoleEvent[]</a></td><td>
 All keyboard and mouse events get turned into ConsoleEvents and queued here </td></tr>
 <tr>
-<td>windows_button_state</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>windows_button_state</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>windows_last_press_type</td><td><a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a></td><td></td></tr>
 </table>
@@ -943,7 +939,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>next_input_character</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>next_input_character</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 </table>
 
 
@@ -999,99 +995,99 @@ USAGE <br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbs
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>BG_BLACK</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_BLACK</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_BLUE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_BLUE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_CYAN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_CYAN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_DARK_GRAY</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_DARK_GRAY</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_DEFAULT</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_DEFAULT</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_GREEN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_GREEN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_BLUE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_BLUE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_CYAN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_CYAN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_GRAY</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_GRAY</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_GREEN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_GREEN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_MAGENTA</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_MAGENTA</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_RED</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_RED</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_LIGHT_YELLOW</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_LIGHT_YELLOW</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_MAGENTA</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_MAGENTA</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_RED</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_RED</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_WHITE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_WHITE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BG_YELLOW</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BG_YELLOW</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BLINK</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BLINK</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BLINK_OFF</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BLINK_OFF</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BOLD</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BOLD</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>BOLD_OFF</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>BOLD_OFF</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>DIM</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>DIM</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>DIM_OFF</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>DIM_OFF</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_BLACK</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_BLACK</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_BLUE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_BLUE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_CYAN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_CYAN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_DARK_GRAY</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_DARK_GRAY</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_DEFAULT</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_DEFAULT</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_GREEN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_GREEN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_BLUE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_BLUE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_CYAN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_CYAN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_GRAY</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_GRAY</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_GREEN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_GREEN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_MAGENTA</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_MAGENTA</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_RED</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_RED</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_LIGHT_YELLOW</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_LIGHT_YELLOW</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_MAGENTA</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_MAGENTA</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_RED</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_RED</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_WHITE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_WHITE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>FG_YELLOW</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>FG_YELLOW</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>HIDDEN</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>HIDDEN</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>HIDDEN_OFF</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>HIDDEN_OFF</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>INVERSE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>INVERSE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>INVERSE_OFF</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>INVERSE_OFF</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>RESET</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>RESET</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>UNDERLINE</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>UNDERLINE</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>UNDERLINE_OFF</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>UNDERLINE_OFF</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -1103,7 +1099,7 @@ USAGE <br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbs
 <td>bg&#95;color( bg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
 24-bit truecolor mode </td></tr>
 <tr>
-<td>bg&#95;color( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
+<td>bg&#95;color( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
 256 color mode; index is 0..255 </td></tr>
 <tr>
 <td>colors( fg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
@@ -1111,18 +1107,18 @@ USAGE <br>&nbsp;&nbsp;ConsoleStyle.set&lt;&lt;FG&#95;WHITE&gt;&gt;<br>&nbsp;&nbs
 <td>fg&#95;color( fg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
 24-bit truecolor mode </td></tr>
 <tr>
-<td>fg&#95;color( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
+<td>fg&#95;color( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
 256 color mode; index is 0..255 </td></tr>
 <tr>
 <td>flush()</td><td></td><td></td></tr>
 <tr>
 <td>reset( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>set( code:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
+<td>set( code:<a href="Core-Library-API#class-Int-primitive">Int</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>set&lt;&lt;$CODE&gt;&gt;( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>string( code:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>string( code:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Returns the full escape sequence activating the given code. Example: println ConsoleStyle.string(ConsoleStyle.BG_BLUE) </td></tr>
 </table>
 
@@ -1153,21 +1149,21 @@ extends <a href="UI-Library-API#class-UI">UI</a>
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>button_pressed</td><td><a href="Collection-Library-API#class-ListDataType">Logical[]</a></td><td></td></tr>
 <tr>
 <td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>default_font</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
 <tr>
 <td>dirty_region_tracker</td><td><a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a></td><td></td></tr>
 <tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>dt</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
+<td>dt</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
@@ -1182,11 +1178,11 @@ extends <a href="UI-Library-API#class-UI">UI</a>
 <td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
 for dirty rectangle tracking </td></tr>
 <tr>
-<td>last_update_ms</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>last_update_ms</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>max_event_window_ms</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>max_event_window_ms</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>max_events_processed</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>max_events_processed</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>mouse_position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntXY?</a></td><td></td></tr>
 <tr>
@@ -1227,7 +1223,7 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>draw()</td><td></td><td></td></tr>
 <tr>
@@ -1239,12 +1235,12 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>handle( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>handle( type:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, e:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td>
+<td>handle( type:<a href="Core-Library-API#class-Int-primitive">Int</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a>, e:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td>
 Only called when e is a pointer or scroll event </td></tr>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
-<td>keep&#95;active( seconds:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
+<td>keep&#95;active( seconds:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
 <td>on&#95;draw()</td><td></td><td></td></tr>
 <tr>
@@ -1254,7 +1250,7 @@ Only called when e is a pointer or scroll event </td></tr>
 <tr>
 <td>run()</td><td></td><td></td></tr>
 <tr>
-<td>send&#95;release&#95;event( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, event:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td></td></tr>
+<td>send&#95;release&#95;event( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, event:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;clip( clip:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1285,11 +1281,11 @@ extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 <tr>
 <td>displayed</td><td><a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a></td><td></td></tr>
 <tr>
-<td>height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>style</td><td><a href="Console-Library-API#class-CurrentCharacterStyle">CurrentCharacterStyle</a></td><td></td></tr>
 <tr>
-<td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>width</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -1304,9 +1300,9 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>bg_color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>bg_color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
-<td>color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
+<td>color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
 <td>is_bold</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1329,7 +1325,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <tr>
 <td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>height()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>height()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>measure( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
@@ -1350,9 +1346,9 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>bg_colors</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>bg_colors</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td></td></tr>
 <tr>
-<td>fg_colors</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>fg_colors</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td></td></tr>
 <tr>
 <td>is_truecolor_supported</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -1363,7 +1359,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( flags:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [fg=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>], [bg=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
+<td>create( flags:<a href="Core-Library-API#class-Int-primitive">Int</a>, [fg=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>], [bg=Color(0):<a href="Graphics-Library-API#class-Color-compound">Color</a>] )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 </table>
 
 
@@ -1376,7 +1372,7 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <tr>
 <td>fg</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
-<td>flags</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>flags</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -1389,19 +1385,19 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <tr>
 <td>bg( bg:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
-<td>bg( color:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
+<td>bg( color:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
 <td>colors( fg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bg:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>fg( color:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
+<td>fg( color:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
 <td>fg( fg:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
-<td>operator+( flag:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
+<td>operator+( flag:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
-<td>operator-( flag:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
+<td>operator-( flag:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1468,7 +1464,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bg( color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
-<td>bg( color:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>bg( color:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>blink()</td><td></td><td></td></tr>
 <tr>
@@ -1522,7 +1518,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>fg( color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
-<td>fg( color:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>fg( color:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>hidden()</td><td></td><td></td></tr>
 <tr>
@@ -1604,11 +1600,11 @@ A 2D canvas of styled console text.
 <tr>
 <td>displayed</td><td><a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a></td><td></td></tr>
 <tr>
-<td>height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>style</td><td><a href="Console-Library-API#class-CurrentCharacterStyle">CurrentCharacterStyle</a></td><td></td></tr>
 <tr>
-<td>width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>width</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -1617,17 +1613,17 @@ A 2D canvas of styled console text.
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( content:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>init( content:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( lines:<a href="Collection-Library-API#class-String">String[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [fill=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
+<td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, [fill=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, buffer:<a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a> )</td><td></td><td></td></tr>
+<td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, buffer:<a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, content:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, content:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, height:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, fill:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
+<td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, fill:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>clear( [fill=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
 <tr>
@@ -1637,14 +1633,14 @@ A 2D canvas of styled console text.
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
-<td>crop( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, top:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bottom:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>crop( left:<a href="Core-Library-API#class-Int-primitive">Int</a>, top:<a href="Core-Library-API#class-Int-primitive">Int</a>, right:<a href="Core-Library-API#class-Int-primitive">Int</a>, bottom:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>crop( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>crop( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>display( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td>
 Prints to the standard output or a specified PrintWriter. </td></tr>
 <tr>
-<td>display( x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>display( x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 (0,0) is the top-left corner of the console </td></tr>
 <tr>
 <td>display( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
@@ -1658,15 +1654,15 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;D F<br>&nbsp;&nbs
 <tr>
 <td>draw( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( src:<a href="Console-Library-API#class-TextCanvas">TextCanvas</a>, x:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, y:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>draw( src:<a href="Console-Library-API#class-TextCanvas">TextCanvas</a>, x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>draw( src:<a href="Console-Library-API#class-TextCanvas">TextCanvas</a>, xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( text_image:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [position=IntXY.zero:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>] )</td><td></td><td></td></tr>
+<td>draw( text_image:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a>, [position=IntXY.zero:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>expand( left:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, top:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, right:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, bottom:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>expand( left:<a href="Core-Library-API#class-Int-primitive">Int</a>, top:<a href="Core-Library-API#class-Int-primitive">Int</a>, right:<a href="Core-Library-API#class-Int-primitive">Int</a>, bottom:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>expand( n:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>expand( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>fill( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1687,11 +1683,11 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>get( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
+<td>get( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
 <tr>
 <td>get( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
 <tr>
-<td>indent()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>indent()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>invalidate()</td><td></td><td></td></tr>
 <tr>
@@ -1711,8 +1707,6 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <td>print( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1734,8 +1728,6 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
 <tr>
-<td>println( value:<a href="Core-Library-API#class-Real32-primitive">Real32</a> )</td><td></td><td></td></tr>
-<tr>
 <td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
 <tr>
 <td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
@@ -1744,15 +1736,15 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>resize( new_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize( new_width:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_height:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>resize( new_width:<a href="Core-Library-API#class-Int-primitive">Int</a>, new_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>rotated&#95;180()</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
 <tr>
 <td>rotated&#95;90( &cw, &ccw )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
 <tr>
-<td>set( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
+<td>set( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set( i:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, j:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
+<td>set( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1762,9 +1754,9 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>set&#95;cursor( new_pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>shift( dx:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, dy:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, [fill_ch=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
+<td>shift( dx:<a href="Core-Library-API#class-Int-primitive">Int</a>, dy:<a href="Core-Library-API#class-Int-primitive">Int</a>, [fill_ch=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
 <tr>

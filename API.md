@@ -162,10 +162,12 @@
         - <a href="Core-Library-API#class-Byte-OBprimitiveCB">class Byte [primitive]</a>
         - <a href="Core-Library-API#class-Character-OBprimitiveCB">class Character [primitive]</a>
         - <a href="Core-Library-API#class-CommonPrimitiveMethodsOAOA$DataTypeCACA-OBaspectCB">class CommonPrimitiveMethods<<$DataType>> [aspect]</a>
+        - <a href="Core-Library-API#class-Int-OBprimitiveCB">class Int [primitive]</a>
         - <a href="Core-Library-API#class-Int---OBprimitiveCB">class Int32 [primitive]</a>
         - <a href="Core-Library-API#class-Int---OBprimitiveCB">class Int64 [primitive]</a>
         - <a href="Core-Library-API#class-Logical-OBprimitiveCB">class Logical [primitive]</a>
         - <a href="Core-Library-API#class-PrimitiveFormat-OBcompoundCB">class PrimitiveFormat [compound]</a>
+        - <a href="Core-Library-API#class-Real-OBprimitiveCB">class Real [primitive]</a>
         - <a href="Core-Library-API#class-Real---OBprimitiveCB">class Real32 [primitive]</a>
         - <a href="Core-Library-API#class-Real---OBprimitiveCB">class Real64 [primitive]</a>
     - Process.rogue
@@ -203,7 +205,7 @@
     - System.rogue
         - <a href="Core-Library-API#class-System">class System</a>
         - <a href="Core-Library-API#class-SystemEnvironment-OBsingletonCB">class SystemEnvironment [singleton]</a>
-    - <a href="Core-Library-API#class-Value-OBcompoundCB">class Value [compound]</a>
+    - <a href="Core-Library-API#class-Variant-OBcompoundCB">class Variant [compound]</a>
     - <a href="Core-Library-API#class-Windows-OBsingletonCB">class Windows [singleton]</a>
     - WorkList.rogue
         - <a href="Core-Library-API#class-WorkListOAOA$DataType-$CategoryCACA-OBsingletonCB">class WorkList<<$DataType,$Category>> [singleton]</a>
@@ -243,6 +245,7 @@
     - Quad.rogue
         - <a href="Geometry-Library-API#class-Quad-OBcompoundCB">class Quad [compound]</a>
         - <a href="Geometry-Library-API#class-QuadOAOA$DataTypeCACA-OBcompoundCB">class Quad<<$DataType>> [compound]</a>
+    - <a href="Geometry-Library-API#class-Ray-OBcompoundCB">class Ray [compound]</a>
     - Triangle.rogue
         - <a href="Geometry-Library-API#class-Triangle-OBcompoundCB">class Triangle [compound]</a>
         - <a href="Geometry-Library-API#class-TriangleOAOA$DataTypeCACA-OBcompoundCB">class Triangle<<$DataType>> [compound]</a>
@@ -442,9 +445,12 @@
         - <a href="Utility-Library-API#class-GitIgnoreLine">class GitIgnoreLine</a>
         - <a href="Utility-Library-API#class-GitIgnorePatcher">class GitIgnorePatcher</a>
         - <a href="Utility-Library-API#class-GitIgnoreSection">class GitIgnoreSection</a>
+    - <a href="Utility-Library-API#class-GitRepo-OBcompoundCB">class GitRepo [compound]</a>
     - <a href="Utility-Library-API#class-TextDocFormatter">class TextDocFormatter</a>
     - <a href="Utility-Library-API#class-Timer">class Timer</a>
     - <a href="Utility-Library-API#class-UUID">class UUID</a>
     - <a href="Utility-Library-API#class-ValueListPool-OBsingletonCB">class ValueListPool [singleton]</a>
     - <a href="Utility-Library-API#class-VersionNumber-OBcompoundCB">class VersionNumber [compound]</a>
+- <a href="VM-Library-API#">VM</a>
+    - <a href="VM-Library-API#class-VM">class VM</a>
 
