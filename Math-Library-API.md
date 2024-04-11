@@ -944,6 +944,12 @@ Returns a normalized, evenly distributed random integer in the range [0,2^31-1] 
 <td>int64()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 Returns a normalized, evenly distributed random integer in the range [0,2^63-1] inclusive. </td></tr>
 <tr>
+<td>int( limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>int(limit) is preferred over int % limit because it avoids the low number bias of a simple mod. <br><br>Example: <br>&nbsp;&nbsp;println( Random.int(100) )  # Prints a number 0..99<br></td></tr>
+<tr>
+<td>int( low:<a href="Core-Library-API#class-Int-primitive">Int</a>, high:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+Returns a random integer between low and high, inclusive. </td></tr>
+<tr>
 <td>int32( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>int32(limit) is preferred over int32 % limit because it avoids the low number bias of a simple mod. <br><br>Example: <br>&nbsp;&nbsp;println( Random.int32(100) )  # Prints a number 0..99<br></td></tr>
 <tr>
