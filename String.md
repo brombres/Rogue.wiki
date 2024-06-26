@@ -1,5 +1,5 @@
 # Description
-Rogue strings are always stored internally as UTF-8.
+Rogue strings are always stored internally as [UTF-8](https://utf8everywhere.org).
 
 # Literal Strings
 
