@@ -9,10 +9,12 @@ Rogue strings are always stored internally as [UTF-8](https://utf8everywhere.org
     @|verbatim
      |string
      |...
+    $fileString("filepath")
 
 # Notes
 - A `'single-quote literal string'` must have more than one character or else it will be treated as a [Character](Primitives#Character) instead of a `String`.
 - **Verbatim Strings** include everything exactly as typed. Escape characters have no effect.
+- A *[file string](https://github.com/brombres/Rogue/wiki/$fileBytes-and-$fileString)* creates a literal string from a specified file at compile time. To dynamically load a string from a file at runtime, use `String(File("filepath"))`.
 
 # Formatted Strings
 
