@@ -39,7 +39,7 @@ assert            | In `--debug mode`, `assert <expression>` throws an `Assertio
 [class](Classes)                  | Define a new datatype as a standard *object class* or a pass-by-value *compound class*.
 [[Comments]]   | `# single-line`, `#{...multi-line...}#`, `----...HR comment...`, `====...HR comment...`.
 [[Compounds]]  | Compounds are pass-by-value objects.
-[[contingent]] | `contingent` control structure (`contingent`/`necessary`/`sufficient`/`escapeContingent`/`satisfied`/`unsatisfied`/`endContingent`).
+[[contingent]] | `contingent` control structure (`contingent` / `necessary` / `sufficient` / `escapeContingent` / `satisfied` / `unsatisfied` / `endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
 [$defaultValue\<\<OfType\>\>]($defaultValue) | A templated command that evaluates to the default value of a given type (0/false/null/etc.).
 [$define](Defines-and-Macros#Defines) | Define an identifier as an arbitrary expression.
