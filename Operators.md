@@ -110,6 +110,15 @@ Operator | Description
 `not`    | Logical Not (unary operator - `not a`)
 `?`      | Logicalize (unary operator - `a?`). Converts any type of value into a Logical. Non-zero primitives logicalize to `true`. For compounds, a logicalize [operator method](Operator-Methods) (`operator?`) is called if it exists, or else a Logical [conversion method](Conversion-Methods) (`method to->Logical`) must exist and that is called. Reference types are handled the same as compounds except that if neither an operator method nor a conversion method exists then any non-null reference becomes `true`.
 
+# Range Operators
+
+Operator | Description
+---------|-------------------------
+`..`     | Up-To.
+`..<`    | Up-To-Less-Than.
+`..>`    | Down-To-Greater-Than.
+`downTo` | Down-To.
+
 # Reference Comparison Operators
 
 Operator | Description
@@ -154,6 +163,7 @@ Operator | Description
 `and`    | Logical And
 `==` `!=` `<` `<=` `>` `>=` | Comparison
 `is` `is not` `instanceOf` `isType` | Reference Comparison and Type Evaluation
+`..` `..<` `..>` `downTo` | Range Operators
 `~`      | Bitwise Xor (Bitwise Exclusive Or)
 `\|`     | Bitwise Or
 `&`      | Bitwise And
