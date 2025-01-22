@@ -15,6 +15,7 @@ Link | Description
 `[...]`                                   | [Indexed Access Operator](Operators#Indexed-Access-Operator)
 `//`                                      | [String-Indexed Access Operator](Operators#String-Indexed-Access-Operator)
 `and` `or` `xor` `not` `?`                | [Logical Operators](Operators#Logical-Operators)
+`..` `..<` `..>` `downTo`                 | [Range Operators](Operators#Range-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
 `instanceOf` `isType` `$isCompound` `$isPrimitive` `$isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
