@@ -35,7 +35,7 @@
 - Only classes and methods that are used in the program or are marked `[essential]` are available through introspection at runtime - other classes and methods have been culled.
 - `[essential]` methods can still be culled unless their context class is `[essential]` as well.
 - Declaring a class with the `[api]` attribute implicitly makes all class methods `[essential]` - but not the class itself. Declare classes with the attributes `[essential api]` to make the class and all its methods `[essential]`.
-- Declaring a module with the `[essential]` attribute implicitly makes all classes in the module `[essential]` as well.
-- Declaring a module with the `[api]` attribute implicitly makes all classes in the module `[api]` classes.
+- Declaring a library with the `[essential]` attribute implicitly makes all classes in the library `[essential]` as well.
+- Declaring a library with the `[api]` attribute implicitly makes all classes in the library `[api]` classes.
 
 

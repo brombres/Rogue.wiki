@@ -51,6 +51,10 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
     # Callback function that calls `obj.m(...)` when invoked
     obj=>m
 
+    # Callback function that holds a weak reference to 'obj'; calling the
+    # callback will do nothing if the object has been GC'd.
+    obj?=>m
+
     # Global method callback
     SomeType=>m
 

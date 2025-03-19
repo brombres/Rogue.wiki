@@ -22,4 +22,4 @@ Syntax                           | Description
 - The path of every included file is automatically added to the search path for future includes.
 
 # See Also
-- [`uses`](Modules#uses)
+- [`uses`](Libraries#uses)

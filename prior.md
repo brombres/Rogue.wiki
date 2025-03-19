@@ -1,6 +1,7 @@
 # Syntax
 
     prior.method_name(args)
+    prior<<BaseType>>.method_name(args)
 
 # Description
 
@@ -21,6 +22,17 @@ Calls the overridden version of a given method that the current class context ov
           println "Initializing Cat"
     endClass
 
+    class Fluffy : Cat
+      METHODS
+        method init
+          prior<<Pet>>.init
+          println "Initializing Fluffy"
+    endClass
+
     Cat()
     # Initializing Pet
     # Initializing Cat
+
+    Fluffy()
+    # Initializing Pet
+    # Initializing Fluffy

@@ -25,7 +25,7 @@ See also: [[Named Arguments]].
 
 # Description
 
-- A `routine` is a module-global procedure (AKA function).
+- A `routine` is a library-global procedure (AKA function).
 - A routine with no return type "returns nil".
 - When a return type is given, `return some-value` immediately terminates execution of the routine and yields the specified result in place of the routine call.
 - For nil-return routines, `return` is optional and will immediately terminate routine execution.

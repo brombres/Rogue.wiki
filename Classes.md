@@ -133,7 +133,7 @@
     println pet instanceOf Dog  # false
 
 # Attributes
-    
+
 Attribute | Description
 ----------|------------
 abstract  | Class cannot be instantiated directly. Only extended classes can be instantiated. A class is most often `[abstract]` when it contains `[abstract]` methods.
@@ -148,9 +148,11 @@ singleton | Automatically creates a global singleton reference for an object of 
 
     class XYZ [singleton]
       GLOBAL METHODS
-        method on_singleton_change( old_singleton:XYZ, new_singleton:XYZ )
+        method on_singleton_change( old_singleton:XYZ, new_singleton:XYZ, &before )
           # No actions are required here but this is an opportunity to make any
           # incidental changes that may be required. Either reference may be null.
+          # Called both before the singleton change ('before' == true) and after the
+          # singleton change ('before' == false).
 
       METHODS
         method init
@@ -183,7 +185,7 @@ If a class defines a global method `on_singleton_change(old_singleton:Type,new_s
         x : Int32
     ...
     MyClass.x = y
-    
+
 
 Any variable defined in a `GLOBAL PROPERTIES` section has the same value for all objects of the class and can be accessed using the class name instead of an object reference. Some languages call these "static variables" or "class properties".
 

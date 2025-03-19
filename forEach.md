@@ -5,7 +5,7 @@
     forEach (control)
       statements
     endForEach
-   
+
 ## Single Line
 
     forEach (control) statement; statement; ...
@@ -20,6 +20,10 @@
     forEach (value in collection [from i1] [step size])
     forEach (value at index in collection [from i1] [step size])
     forEach (... in varname=collection [from i1] [step size])
+
+### `forEach-as`
+    forEach (value as Type in ...)
+    # Type of each `value` is Type; items not instanceOf Type are skipped.
 
 ## `forEach-of`
 
@@ -71,7 +75,7 @@ These classes are commonly iterated over with `forEach`. They each implement one
     from low..<limit
     from high downTo low
 
-`from i1` specifies the starting index for accessing a Random Access collection (described below). 
+`from i1` specifies the starting index for accessing a Random Access collection (described below).
 
 `from <range>` specifies the first and final indices.
 

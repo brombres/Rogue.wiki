@@ -55,19 +55,21 @@ Operator | Description
 `>`      | Greater Than
 `>=`     | Greater Than or Equal To
 
-# Conditional Context Access Operator
+# Conditional Operand Operators
 
 Operator | Description
 ---------|-------------------------
-`?.`     | Conditional Context Access (`obj?.method` or `obj?.property?.method` etc.).
+`||`     | Operand Or. `a || b` evaluates to `a` if `a?` or else to `b`.
+`&&`     | Operand And. `a && b` evaluates to `b` if `a?`, otherwise evaluates to null/0/false.
 
-`alpha?.beta.?xyz(...)` is shorthand for the following:
+# Conditional Context Operators
 
-    local temp1 = alpha
-    if (temp1)
-      local temp2 = temp1.beta
-      if (temp2) temp2.xyz(...)
-    endIf
+Operator | Description
+---------|-------------------------
+`?.`     | Conditional Access (`obj?.method` or `obj?.property?.method` etc.).
+`?.[...]`| Conditional Context Block (`obj?.[ property=value, ... ]`).
+`?[...]` | Conditional Indexed Access (`obj?.[index] = value`).
+`?//`    | Conditional String-Indexed Access (`obj?//key = value`).
 
 # Context Access Operator
 
@@ -86,7 +88,9 @@ Operator   | Description
 Operator | Description
 ---------|-------------------------
 `->`     | Convert. Convert a value to a different type - `a->BType` converts value `a` to type `BType`. Convert automatically works with primitives. To work with objects and compounds, define `method to->Type` (e.g. `method to->String`) and those conversion methods will be automatically invoked when the operator is used.
+`?->`    | Conditional conversion. If the left-hand context is null, the result is the default value (0/null/false) of the target type.
 <code>-&gt;(as&nbsp;Type)</code><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Cast-As. When called on reference `obj` of any type, `obj->(as SomeType)` produces a reference of type `SomeType` if `obj instanceOf SomeType`; otherwise it produces `null`.
+`?->(as Type)` | Conditional Cast-As.
 
 # Expression Grouping Operator
 
@@ -154,10 +158,11 @@ Operator     | Description
 
 - The operators below are listed from lowest to highest precedence.
 - Assignment operators (`=`, `+=`, ...) are statement-level operators, not expression-level operators. They do not result in a value, cannot be nested in a larger expression, and are not listed here.
-- Conditional Context Access (`?.`) is a statement-level operator.
 
 Operator | Description
 ---------|-------------------------
+`||`     | Operand Or (Conditional Operand)
+`&&`     | Operand And (Conditional Operand)
 `xor`    | Logical Exclusive Or
 `or`     | Logical Or
 `and`    | Logical And
@@ -173,5 +178,5 @@ Operator | Description
 `^`         | Power
 `!` `not` `-` `++` `--` | Bitwise Complement, Logical Not, Negate, Pre-increment, Pre-decrement (unary prefix operators)
 `++` `--` `?`  | Post-increment, Post-decrement, Logicalize (unary postfix operators)
-`.` `.[...]` `[...]` `//` `->` `->(as Type)` | Access, Context Block, Indexed Access, String-Indexed Access, Convert, Cast-As
+`.` `.[...]` `[...]` `//` `->` `->(as Type)` `?.` `?.[...]` `?[...]` `?//` | Access, Context Block, Indexed Access, String-Indexed Access, Convert, Cast-As, Conditional Access, Conditional Context Block, Conditional Indexed Access, Conditional String-Indexed Access
 `(...)`      | Expression Grouping
