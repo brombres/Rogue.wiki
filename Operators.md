@@ -59,7 +59,7 @@ Operator | Description
 
 Operator | Description
 ---------|-------------------------
-`||`     | Operand Or. `a || b` evaluates to `a` if `a?` or else to `b`.
+`\|\|`     | Operand Or. `a || b` evaluates to `a` if `a?` or else to `b`.
 `&&`     | Operand And. `a && b` evaluates to `b` if `a?`, otherwise evaluates to null/0/false.
 
 # Conditional Context Operators
@@ -161,7 +161,7 @@ Operator     | Description
 
 Operator | Description
 ---------|-------------------------
-`||`     | Operand Or (Conditional Operand)
+`\|\|`     | Operand Or (Conditional Operand)
 `&&`     | Operand And (Conditional Operand)
 `xor`    | Logical Exclusive Or
 `or`     | Logical Or
