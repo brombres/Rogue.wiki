@@ -1,4 +1,298 @@
+# IndexedSet.rogue
+<a name="class-IndexedSetOAOA$DataTypeCACA"><h2>class IndexedSet<<$DataType>></h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Collection-Library-API#class-IteratorPreferred-OBaspectCB">IteratorPreferred</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>data</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[$DataType:Int]</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>init( existing:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
+<tr>
+<td>add( value:$DataType )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
+<tr>
+<td>clear()</td><td></td><td></td></tr>
+<tr>
+<td>cloned()</td><td><a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>difference( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
+<tr>
+<td>get( key:$DataType )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
+<tr>
+<td>intersection( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
+<tr>
+<td>iterator()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;$DataType,Int&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>operator&amp;( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>operator-( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>operator|( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>remove( key:$DataType )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
+<tr>
+<td>set( key:$DataType, value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>union( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
+</table>
+
+
+# IteratorPreferred.rogue
+<a name="class-IteratorPreferred-OBaspectCB"><h2>class IteratorPreferred [aspect]</h2></a>
+
+
+### Description
+Signals the compiler that when an object with this aspect is being iterated over in a forEach, .iterator() or .reader() should be used instead of .count/.get(). 
 # List.rogue
+<a name="class-OBRogue--Character-Rogue--IntCBOBCB"><h2>class [Rogue::Character:Rogue::Int][]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native115</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[Character:Int]</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ANSIColorOBCB"><h2>class ANSIColor[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native90</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ANSIColorModeOBCB"><h2>class ANSIColorMode[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native45</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BigIntOBCB"><h2>class BigInt[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native30</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BMPBitFieldOBCB"><h2>class BMPBitField[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native38</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#class-BMPBitField-compound">BMPBitField</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-BMPVersionOBCB"><h2>class BMPVersion[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native47</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#enum-BMPVersion">BMPVersion</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-ByteOBCB"><h2>class Byte[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
@@ -19,6 +313,8 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native1</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -50,6 +346,8 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is&#95;valid&#95;utf8()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>to&#95;base64()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;( &base64, &hex, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
@@ -57,7 +355,9 @@ Returns a these bytes encoded as a string. If &amp;hex is specified, returns a s
 </table>
 
 
-<a name="class-ListOAOA$DataTypeCACA"><h2>class List<<$DataType>></h2></a>
+<a name="class-CharacterOBCB"><h2>class Character[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
@@ -66,6 +366,502 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native3</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ConsoleEventOBCB"><h2>class ConsoleEvent[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native53</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ConsoleEventTypeOBCB"><h2>class ConsoleEventType[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native33</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Console-Library-API#enum-ConsoleEventType">ConsoleEventType</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileOBCB"><h2>class File[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native78</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffHunkOBCB"><h2>class FileDiffHunk[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native107</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Utility-Library-API#class-FileDiffHunk">FileDiffHunk</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileDiffLineOBCB"><h2>class FileDiffLine[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native106</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Utility-Library-API#class-FileDiffLine">FileDiffLine</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-FileListingOptionOBCB"><h2>class FileListingOption[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native28</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-GitIgnoreLineOBCB"><h2>class GitIgnoreLine[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native108</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Utility-Library-API#class-GitIgnoreLine">GitIgnoreLine</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-GitIgnoreSectionOBCB"><h2>class GitIgnoreSection[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native110</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Utility-Library-API#class-GitIgnoreSection">GitIgnoreSection</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-GlobalIDOBCB"><h2>class GlobalID[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native20</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#enum-GlobalID">GlobalID</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-HuffmanNodeOBCB"><h2>class HuffmanNode[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native66</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-Int--OBCB"><h2>class Int32[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native31</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-IntOBCB"><h2>class Int[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native16</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ListOAOA$DataTypeCACA"><h2>class List<<$DataType>></h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native48</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -87,214 +883,15 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init()</td><td></td><td></td></tr>
-<tr>
-<td>init( capacity:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add( value:$DataType )</td><td></td><td></td></tr>
-<tr>
-<td>apply( fn:Function($DataType) )</td><td></td><td></td></tr>
-<tr>
-<td>applying( fn:Function($DataType) )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>clear()</td><td></td><td></td></tr>
-<tr>
-<td>cloned( [minimum_capacity=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>contains( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>contains( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>contains( value:$DataType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>copy( dest:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [dest_i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>copy( src_i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, src_count:<a href="Core-Library-API#class-Int-primitive">Int</a>, dest:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, dest_i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>count( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>dim( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>discard( discard_if:Function($DataType)-&gt;Logical )</td><td></td><td>
-Discards any item that passes the query function. </td></tr>
-<tr>
-<td>discard( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, [n=1:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>discard&#95;from( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>discarding( discard_if:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Returns a copy of the list without any item that passes the query function. </td></tr>
-<tr>
-<td>ensure&#95;capacity( desired_capacity:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>expand( additional_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
-Adds 'additional_count' items to this list, each with the default value of null/0/false. </td></tr>
-<tr>
-<td>expand&#95;to&#95;count( minimum_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
-Expands the list if necessary to have at least 'minimum_count' elements. </td></tr>
-<tr>
-<td>expand&#95;to&#95;include( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
-Expands the list if necessary to include the specified index. </td></tr>
-<tr>
-<td>fill( value:$DataType, [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>filter( keep_if:Function($DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>filtered( keep_if:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>find( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>first()</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>first( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>from( i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>from( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>get( query:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>init&#95;object()</td><td></td><td></td></tr>
-<tr>
-<td>insert( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>insert( value:$DataType, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>iterator()</td><td><a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>join( [separator="\n":<a href="Core-Library-API#class-String">String</a>], [output=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>join( [separator='\n':<a href="Core-Library-API#class-Character-primitive">Character</a>], [output=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>keep( keep_if:Function($DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>keeping( keep_if:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>last()</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>last( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>locate( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>locate( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>locate( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>locate&#95;last( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>locate&#95;last( query:Function($DataType)-&gt;Logical, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>locate&#95;last( value:$DataType, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>map&lt;&lt;$ToType&gt;&gt;( map_fn:Function($DataType)-&gt;$ToType )</td><td><a href="Collection-Library-API#class-ListDataType">$ToType[]</a></td><td></td></tr>
-<tr>
-<td>modified( fn:Function($DataType)-&gt;$DataType )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>modify( fn:Function($DataType)-&gt;$DataType )</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;cleanup()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;return&#95;to&#95;pool()</td><td></td><td></td></tr>
-<tr>
-<td>operator&#42;( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Creates a new list containing 'n' concatenated copies of this list. Useful for creating an array-style list. For example, a list of 256 0's: [0] * 256 </td></tr>
-<tr>
-<td>operator==( other:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>permutation&#95;count()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
-The permutation count is the factorial of the list size </td></tr>
-<tr>
-<td>permutation( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, [output_list=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-n           - A value between 0 and (permutation_count-1).  0 gives the <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;original list and (permutation&#95;count-1) gives the list in<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reverse order.<br>output_list - A optional existing list to store the output permutation in. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Will be created dynamically if not passed in.<br></td></tr>
-<tr>
-<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
-<tr>
-<td>random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
-Returns an element at random </td></tr>
-<tr>
-<td>reader()</td><td><a href="Collection-Library-API#class-ListReaderDataType">ListReader&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>reduce&lt;&lt;$ToType&gt;&gt;( reduce_fn:Function(Int,$DataType,$ToType)-&gt;$ToType )</td><td>$ToType</td><td></td></tr>
-<tr>
-<td>remove&#95;first()</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>remove&#95;last()</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>remove( query:Function($DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Returns the list of items that pass the query function while removing them from this list. </td></tr>
-<tr>
-<td>remove( value:$DataType )</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$DataType</td><td></td></tr>
-<tr>
-<td>remove&#95;first( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Removes and returns the first item that satisfies the query function. </td></tr>
-<tr>
-<td>remove&#95;last( query:Function($DataType)-&gt;Logical )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a></td><td>
-Removes and returns the first item that satisfies the query function. </td></tr>
-<tr>
-<td>remove&#95;random( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td>$DataType</td><td>
-Removes and returns an element at random If list is empty, returns the default value for the type (0/false/null). </td></tr>
-<tr>
-<td>reserve( additional_capacity:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>resize( new_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>reverse()</td><td></td><td></td></tr>
-<tr>
-<td>reverse( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>rewriter()</td><td><a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>rewriter&#95;object()</td><td><a href="Collection-Library-API#class-ListRewriterObjectDataType">ListRewriterObject&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>rotate&#95;left( w:<a href="Core-Library-API#class-Int-primitive">Int</a>, h:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
-Treats this list as a 2D WxH set of data and rotates it 90º counter-clockwise. The data must then be accessed using HxW. </td></tr>
-<tr>
-<td>rotate&#95;right( w:<a href="Core-Library-API#class-Int-primitive">Int</a>, h:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
-Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data must then be accessed using HxW. </td></tr>
-<tr>
-<td>set( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, value:$DataType )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;first( new_value:$DataType )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;last( new_value:$DataType )</td><td></td><td></td></tr>
-<tr>
-<td>shift( delta:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>shuffle( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>shuffled( [generator=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>sort( compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td></td><td></td></tr>
-<tr>
-<td>sorted( compare_fn:Function($DataType,$DataType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>subset( i1:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>subset( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>swap( i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>writer()</td><td><a href="Collection-Library-API#class-ListWriterDataType">ListWriter&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>zero( [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
 <a name="class-ListIteratorOAOA$DataTypeCACA-OBcompoundCB"><h2>class ListIterator<<$DataType>> [compound]</h2></a>
 
+augments <a href="Collection-Library-API#class-ListIteratorDataType-compound">ListIterator&lt;&lt;$DataType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -342,9 +939,13 @@ Treats this list as a 2D WxH set of data and rotates it 90º clockwise. The data
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;$DataType[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -455,6 +1056,234 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 </table>
 
 
+<a name="class-LogicalOBCB"><h2>class Logical[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native96</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-MethodInfoOBCB"><h2>class MethodInfo[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native11</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ObjectOBCB"><h2>class Object[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native89</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Object">Object</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ParameterInfoOBCB"><h2>class ParameterInfo[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native12</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Introspection-Library-API#class-ParameterInfo-compound">ParameterInfo</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-PromiseHandlerOBCB"><h2>class PromiseHandler[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native101</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-PromiseHandler-compound">PromiseHandler</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-PromiseStateOBCB"><h2>class PromiseState[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native100</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#enum-PromiseState">PromiseState</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-PropertyInfoOBCB"><h2>class PropertyInfo[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
@@ -466,6 +1295,8 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native10</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -488,6 +1319,274 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>get( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-Real--OBCB"><h2>class Real32[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native72</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-RealOBCB"><h2>class Real[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native35</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ScanPatternOBCB"><h2>class ScanPattern[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native15</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="IO-Library-API#class-ScanPattern">ScanPattern</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-SignalConnectionOBCB"><h2>class SignalConnection[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native25</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-SignalConnection-compound">SignalConnection</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-SignalConnectionOBCBOBCB"><h2>class SignalConnection[][]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native27</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-SignalConnection">SignalConnection[]</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-SpanOBCB"><h2>class Span[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native51</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Span-compound">Span</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-StackTraceFrameOBCB"><h2>class StackTraceFrame[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native14</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-StackTraceFrame-compound">StackTraceFrame</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
@@ -502,6 +1601,8 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native4</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -528,6 +1629,816 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>join( [separator="\n":<a href="Core-Library-API#class-String">String</a>], [output=String():<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 A better version of join() for String lists </td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-StringEncodingOBCB"><h2>class StringEncoding[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native21</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#enum-StringEncoding">StringEncoding</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-StyledCharacterOBCB"><h2>class StyledCharacter[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native37</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOA$DataType-$DataTypeCACAOBCB"><h2>class TableEntry<<$DataType,$DataType>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native87</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOA$DataType-Rogue--IntCACAOBCB"><h2>class TableEntry<<$DataType,Rogue::Int>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native83</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$DataType,Int&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOA$KeyType-$ValueTypeCACAOBCB"><h2>class TableEntry<<$KeyType,$ValueType>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native80</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOA$KeyType-$ValueTypeOBCBCACAOBCB"><h2>class TableEntry<<$KeyType,$ValueType[]>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native84</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--Character-OBRogue--Character-Rogue--IntCBCACAOBCB"><h2>class TableEntry<<Rogue::Character,[Rogue::Character:Rogue::Int]>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native114</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Character,[Character:Int]&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--Character-Rogue--IntCACAOBCB"><h2>class TableEntry<<Rogue::Character,Rogue::Int>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native113</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Character,Int&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--GlobalID-Rogue--SignalConnectionOBCBCACAOBCB"><h2>class TableEntry<<Rogue::GlobalID,Rogue::SignalConnection[]>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native26</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;GlobalID,SignalConnection[]&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--Int---Rogue--HuffmanNodeCACAOBCB"><h2>class TableEntry<<Rogue::Int32,Rogue::HuffmanNode>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native67</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Int32,HuffmanNode&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--String-OPFunctionOPRogue--CommandLineParserCPCPCACAOBCB"><h2>class TableEntry<<Rogue::String,(Function(Rogue::CommandLineParser))>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native91</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;String,(Function(CommandLineParser))&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--String-Rogue--GitIgnoreSectionCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::GitIgnoreSection>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native109</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;String,GitIgnoreSection&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--String-Rogue--ObjectCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::Object>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native88</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;String,Object&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--String-Rogue--StringCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::String>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native49</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;String,String&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--Variant-Rogue--VariantCACAOBCB"><h2>class TableEntry<<Rogue::Variant,Rogue::Variant>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native8</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Variant,Variant&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TypeInfoOBCB"><h2>class TypeInfo[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native9</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-UnixConsoleMouseEventTypeOBCB"><h2>class UnixConsoleMouseEventType[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native52</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Console-Library-API#enum-UnixConsoleMouseEventType">UnixConsoleMouseEventType</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-VariantOBCB"><h2>class Variant[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native7</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-WAVChannelOBCB"><h2>class WAVChannel[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native73</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#class-WAVChannel">WAVChannel</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-WAVFormatOBCB"><h2>class WAVFormat[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native74</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#enum-WAVFormat">WAVFormat</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-WorkingCopyOAOA$ElementTypeCACA-OBcompoundCB"><h2>class WorkingCopy<<$ElementType>> [compound]</h2></a>
+
+augments <a href="Collection-Library-API#class-WorkingCopyElementType-compound">WorkingCopy&lt;&lt;$ElementType&gt;&gt;</a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( list:$ElementType[] )</td><td><a href="Collection-Library-API#class-WorkingCopyElementType-compound">WorkingCopy&lt;&lt;$ElementType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>list</td><td>$ElementType[]</td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>on&#95;use()</td><td>$ElementType[]</td><td></td></tr>
+<tr>
+<td>on&#95;end&#95;use( working_copy:$ElementType[] )</td><td></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Collection-Library-API#class-WorkingCopyElementType-compound">WorkingCopy&lt;&lt;$ElementType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;WorkingCopy&lt;&lt;$ElementType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -542,6 +2453,8 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native76</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -565,9 +2478,87 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;String&gt;&gt;( &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>write( builder:<a href="Core-Library-API#class-String">String</a>, &formatted )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+<a name="class-XMLNodeTypeOBCB"><h2>class XMLNodeType[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native75</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#enum-XMLNodeType">XMLNodeType</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ZipEntryOBCB"><h2>class ZipEntry[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native79</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
@@ -577,8 +2568,6 @@ Used by native code to determine sizeof($DataType) </td></tr>
 extends <a href="Collection-Library-API#class-TableKeyTypeValueType">[$KeyType:$ValueType[]]</a>
 
 
-### Description
-A table with $KeyType keys and lists of $ValueType as values. 
 ### Properties
 
 <table>
@@ -586,7 +2575,7 @@ A table with $KeyType keys and lists of $ValueType as values.
 <tr>
 <td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;[]</a></td><td></td></tr>
+<td>bins</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType[]&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -625,7 +2614,9 @@ Optional function which, if defined, is used to place each entry into the correc
 # ListRewriter.rogue
 <a name="class-ListRewriterOAOA$DataTypeCACA-OBcompoundCB"><h2>class ListRewriter<<$DataType>> [compound]</h2></a>
 
+augments <a href="Collection-Library-API#class-ListRewriterDataType-compound">ListRewriter&lt;&lt;$DataType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -672,6 +2663,10 @@ Optional function which, if defined, is used to place each entry into the correc
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ListRewriter&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
 <td>write( value:$DataType )</td><td></td><td></td></tr>
 </table>
@@ -721,7 +2716,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-
+incorporates <a href="Collection-Library-API#class-IteratorPreferred-OBaspectCB">IteratorPreferred</a>
 ### Properties
 
 <table>
@@ -777,6 +2772,8 @@ Discards (detaches) any node in this tree that match the query. fn(node) should 
 <tr>
 <td>insert&#95;next( new_sibling:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
+<td>insert&#95;previous( new_sibling:$ExtendedNodeType )</td><td></td><td></td></tr>
+<tr>
 <td>iterator()</td><td><a href="Collection-Library-API#class-NodeIteratorExtendedNodeType-compound">NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>last&#95;sibling()</td><td>$ExtendedNodeType</td><td></td></tr>
@@ -795,6 +2792,8 @@ Returns 0-based index of child in this node's children or else null. </td></tr>
 <td>remove( child:$ExtendedNodeType )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
 <td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
+<tr>
+<td>replace&#95;child( old_child:$ExtendedNodeType, new_child:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
 <td>set( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, node:$ExtendedNodeType )</td><td></td><td></td></tr>
 <tr>
@@ -817,7 +2816,9 @@ Returns (head,tail) </td></tr>
 
 <a name="class-NodeIteratorOAOA$ExtendedNodeTypeCACA-OBcompoundCB"><h2>class NodeIterator<<$ExtendedNodeType>> [compound]</h2></a>
 
+augments <a href="Collection-Library-API#class-NodeIteratorExtendedNodeType-compound">NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -853,13 +2854,17 @@ Returns (head,tail) </td></tr>
 <tr>
 <td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">$ExtendedNodeType?</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$ExtendedNodeType[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$ExtendedNodeType[]&gt;&gt;()</td><td>$ExtendedNodeType[]</td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;NodeIterator&lt;&lt;$ExtendedNodeType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&#95;list()</td><td><a href="Collection-Library-API#class-ListDataType">$ExtendedNodeType[]</a></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>to&#95;list()</td><td>$ExtendedNodeType[]</td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -916,7 +2921,7 @@ extends <a href="Collection-Library-API#class-TableKeyTypeValueType">[$DataType:
 <tr>
 <td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;[]</a></td><td></td></tr>
+<td>bins</td><td><a href="Collection-Library-API#class-TableEntryDataTypeDataType">TableEntry&lt;&lt;$DataType,$DataType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -964,8 +2969,6 @@ Optional function which, if defined, is used to place each entry into the correc
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-Peforms a Cocktail Shaker Sort AKA bidirectional Bubble Sort. Useful to avoid doing extra work when a list is nearly sorted and just needs a touch-up. 
 ### Global Methods
 
 <table>
@@ -1364,7 +3367,7 @@ incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableTy
 <tr>
 <td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>bins</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>bins</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1421,14 +3424,16 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>get( key:$KeyType, default_value:$ValueType )</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>get( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>get( query:Function($ValueType)-&gt;Logical )</td><td>$ValueType[]</td><td></td></tr>
 <tr>
 <td>is&#95;empty()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>keys()</td><td><a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 Returns an iterator compound. </td></tr>
 <tr>
-<td>locate( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>locate( query:Function($ValueType)-&gt;Logical )</td><td>$KeyType[]</td><td></td></tr>
+<tr>
+<td>map&lt;&lt;$NewTableType&gt;&gt;( [fn=null:Function($KeyType,$ValueType,$NewTableType)] )</td><td>$NewTableType</td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1440,7 +3445,7 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>remove( key:$KeyType )</td><td>$ValueType</td><td></td></tr>
 <tr>
-<td>remove( query:Function($ValueType)-&gt;Logical )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td>
+<td>remove( query:Function($ValueType)-&gt;Logical )</td><td>$ValueType[]</td><td>
 Returns the list of values that pass the query function while removing them from this table. </td></tr>
 <tr>
 <td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ValueType</td><td></td></tr>
@@ -1455,7 +3460,9 @@ Returns the list of values that pass the query function while removing them from
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&#95;list()</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>to&#95;list()</td><td>$ValueType[]</td><td></td></tr>
 <tr>
 <td>values()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 Returns an iterator compound. </td></tr>
@@ -1464,7 +3471,9 @@ Returns an iterator compound. </td></tr>
 
 <a name="class-TableEntriesIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB"><h2>class TableEntriesIterator<<$KeyType,$ValueType>> [compound]</h2></a>
 
+augments <a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -1508,9 +3517,13 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1554,7 +3567,9 @@ previous entry in order </td></tr>
 
 <a name="class-TableKeysIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB"><h2>class TableKeysIterator<<$KeyType,$ValueType>> [compound]</h2></a>
 
+augments <a href="Collection-Library-API#class-TableKeysIteratorKeyTypeValueType-compound">TableKeysIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -1598,9 +3613,13 @@ previous entry in order </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$KeyType[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">$KeyType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$KeyType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$KeyType[]&gt;&gt;( [result=null:$KeyType[]] )</td><td>$KeyType[]</td><td></td></tr>
+<tr>
+<td>to&#95;list( [result=null:$KeyType[]] )</td><td>$KeyType[]</td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1609,7 +3628,9 @@ previous entry in order </td></tr>
 
 <a name="class-TableValuesIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB"><h2>class TableValuesIterator<<$KeyType,$ValueType>> [compound]</h2></a>
 
+augments <a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -1653,9 +3674,13 @@ previous entry in order </td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;$ValueType[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">$ValueType[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">$ValueType[]</a></td><td></td></tr>
+<td>to&lt;&lt;$ValueType[]&gt;&gt;( [result=null:$ValueType[]] )</td><td>$ValueType[]</td><td></td></tr>
+<tr>
+<td>to&#95;list( [result=null:$ValueType[]] )</td><td>$ValueType[]</td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1672,7 +3697,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>gallop_threshold</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>runs</td><td><a href="Collection-Library-API#class-ListDataType">Span[]</a></td><td></td></tr>
+<td>runs</td><td><a href="Collection-Library-API#class-Span">Span[]</a></td><td></td></tr>
 </table>
 
 

@@ -1,13 +1,13 @@
-# ConditionalEntityCollector.rogue
-<a name="class-ConditionalEntityCollectorOAOA$EntityTypeCACA-OBcompoundCB"><h2>class ConditionalEntityCollector<<$EntityType>> [compound]</h2></a>
+# AspectLayout.rogue
+<a name="class-AlternateAspectLayout-OBcompoundCB"><h2>class AlternateAspectLayout [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( ancestor:<a href="UI-Library-API#class-Entity">Entity</a>, condition:Function($EntityType)-&gt;Logical, [all=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
+<td>create( component:<a href="UI-Library-API#class-Component">Component</a>, min_aspect_ratio:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="UI-Library-API#class-AlternateAspectLayout-compound">AlternateAspectLayout</a></td><td></td></tr>
 </table>
 
 
@@ -16,11 +16,9 @@
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>all</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>component</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
 <tr>
-<td>ancestor</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>condition</td><td>Function($EntityType)-&gt;Logical</td><td></td></tr>
+<td>min_aspect_ratio</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 </table>
 
 
@@ -31,82 +29,23 @@
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">$EntityType[]</a></td><td></td></tr>
-<tr>
-<td>on&#95;end&#95;use( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a> )</td><td></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>operator==( other:<a href="UI-Library-API#class-AlternateAspectLayout-compound">AlternateAspectLayout</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;AlternateAspectLayout&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
-# DirtyRegionTracker.rogue
-<a name="class-DirtyRegionTracker"><h2>class DirtyRegionTracker</h2></a>
+<a name="class-AspectLayout"><h2>class AspectLayout</h2></a>
 
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>add( drawable:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add( region:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>clear()</td><td></td><td></td></tr>
-<tr>
-<td>count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>on&#95;return&#95;to&#95;pool()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">IntBox[]</a></td><td></td></tr>
-<tr>
-<td>on&#95;end&#95;use( list:<a href="Collection-Library-API#class-ListDataType">IntBox[]</a> )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-SimpleDirtyRegionTracker"><h2>class SimpleDirtyRegionTracker</h2></a>
-
-extends <a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>dirty_bounds</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>add( drawable:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add( region:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>clear()</td><td></td><td></td></tr>
-<tr>
-<td>count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">IntBox[]</a></td><td></td></tr>
-</table>
-
-
-# Drawable2D.rogue
-<a name="class-Drawable-D"><h2>class Drawable2D</h2></a>
-
-extends <a href="UI-Library-API#class-Entity">Entity</a>
+extends <a href="UI-Library-API#class-Component">Component</a>
 
 
 ### Properties
@@ -116,32 +55,221 @@ extends <a href="UI-Library-API#class-Entity">Entity</a>
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>alternates</td><td><a href="Collection-Library-API#class-ListDataType">AlternateAspectLayout[]</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>add&#95;alternate( component:<a href="UI-Library-API#class-Component">Component</a>, [min_aspect_ratio=0:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-AspectLayout">AspectLayout</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>resolve&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+# Border.rogue
+<a name="class-Border"><h2>class Border</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>bottom</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>is_proportional</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>left</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>right</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>top</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Border">Border</a></td><td></td></tr>
+<tr>
+<td>content&#95;position()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>content&#95;size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>content&#95;size&#95;to&#95;layout&#95;size( content_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>fixed()</td><td></td><td></td></tr>
+<tr>
+<td>proportional()</td><td></td><td></td></tr>
+<tr>
+<td>resolve&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>set&#95;horizontal( horizontal_border_thickness:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;thickness( border_thickness:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;vertical( vertical_border_thickness:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+</table>
+
+
+# Component.rogue
+<a name="class-Component"><h2>class Component</h2></a>
+
+extends <a href="Entity-Library-API#class-Entity">Entity</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -152,390 +280,78 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>init( child:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( content:<a href="UI-Library-API#class-Entity">Entity</a> )</td><td></td><td></td></tr>
+<td>init( fixed_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;draw()</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;resize()</td><td></td><td></td></tr>
+<td>align( alignment:<a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
 <tr>
 <td>alignment()</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
 <tr>
-<td>bounds()</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<td>anchor()</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
 <tr>
-<td>clip()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>begin&#95;layout()</td><td></td><td></td></tr>
 <tr>
-<td>contains( drawable:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>bg&#95;color()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
 <tr>
-<td>contains( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>contains( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>display&#95;bounds()</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
-<tr>
-<td>display&#95;position()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>draw()</td><td></td><td></td></tr>
-<tr>
-<td>draw&#95;children()</td><td></td><td>
-Overridden in UIComponent. <br><br>Each UIComponent (including UI) manages drawing all of its descendants down to and including other UIComponent objects but not descending into them. In other words, each UIComponent draws its own descendants. </td></tr>
-<tr>
-<td>find( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-Drawable2D">Drawable2D</a></td><td>
-Find the last child that contains 'pos'. </td></tr>
-<tr>
-<td>font()</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
-<tr>
-<td>has&#95;weight()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>needs&#95;redraw()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>on&#95;draw()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;resize()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;update&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;resize( callback:Function(Drawable2D) )</td><td></td><td></td></tr>
-<tr>
-<td>parent&#95;drawable()</td><td><a href="UI-Library-API#class-Drawable2D">Drawable2D</a></td><td></td></tr>
-<tr>
-<td>request&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>request&#95;redraw()</td><td></td><td></td></tr>
-<tr>
-<td>save&#95;display&#95;state()</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;alignment( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;anchor( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;bounds( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;clip( clip_bounds:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;draw&#95;order( new_draw_order:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;fixed&#95;height( h:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;fixed&#95;size( new_fixed_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;fixed&#95;width( w:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;font( value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;height( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;rotation( value:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;rotation( value:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;size( value:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;structure&#95;modified( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;weight( value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;width( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>update&#95;display&#95;state()</td><td></td><td></td></tr>
-<tr>
-<td>update( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>weight()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-</table>
-
-
-# DynamicProperty.rogue
-<a name="class-AlignmentProperty"><h2>class AlignmentProperty</h2></a>
-
-extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>value</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-<tr>
-<td>alignment()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
-<tr>
-<td>set&#95;alignment( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-DynamicProperties-OBsingletonCB"><h2>class DynamicProperties [singleton]</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>alignment( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
-<tr>
-<td>font( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
-<tr>
-<td>has&#95;weight( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>on&#95;resize( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;alignment( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a>, value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;font( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a>, value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;on&#95;resize( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a>, fn:Function(Drawable2D) )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;weight( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a>, value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>weight( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-</table>
-
-
-<a name="class-DynamicProperty"><h2>class DynamicProperty</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>alignment()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
-<tr>
-<td>font()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">UIFont?</a></td><td></td></tr>
-<tr>
-<td>has&#95;weight()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>on&#95;resize( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;alignment( value:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;font( value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;on&#95;resize( fn:Function(Drawable2D) )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;weight( value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>weight()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-</table>
-
-
-<a name="class-FontProperty"><h2>class FontProperty</h2></a>
-
-extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>value</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>font()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">UIFont?</a></td><td></td></tr>
-<tr>
-<td>set&#95;font( value:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-ResizeCallbackProperty"><h2>class ResizeCallbackProperty</h2></a>
-
-extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>fn</td><td>Function(Drawable2D)</td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( fn:Function(Drawable2D) )</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;resize( entity:<a href="UI-Library-API#class-Drawable2D">Drawable2D</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;on&#95;resize( fn:Function(Drawable2D) )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-WeightProperty"><h2>class WeightProperty</h2></a>
-
-extends <a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>value</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>has&#95;weight()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>set&#95;weight( value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>weight()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-</table>
-
-
-# Entity.rogue
-<a name="class-Entity"><h2>class Entity</h2></a>
-
-extends <a href="Collection-Library-API#class-NodeExtendedNodeType">Node&lt;&lt;Entity&gt;&gt;</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init()</td><td></td><td></td></tr>
-<tr>
-<td>init( content:<a href="UI-Library-API#class-Entity">Entity</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;update()</td><td></td><td></td></tr>
-<tr>
-<td>after( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>capture&#95;keyboard&#95;focus()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>bounds()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>capture&#95;pointer&#95;focus()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>clip&#95;content()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
 <tr>
-<td>collect&lt;&lt;$EntityType&gt;&gt;( &all )</td><td><a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td>
-Returns an EntityCollector that can be 'use'd to obtain a list of descendent entities that are instanceOf $EntityType. <br><br>Parents will be placed in the list ahead of children. <br><br>Entities that are instanceOf UIComponent are collected but are not recursed into unless the &amp;all flag is used. <br><br>USAGE e.g. <br>&nbsp;&nbsp;use drawables = view.collect&lt;&lt;Drawable2D&gt;&gt;<br>&nbsp;&nbsp;&nbsp;&nbsp;forEach (drawable in drawables) ...<br>&nbsp;&nbsp;endUse<br></td></tr>
+<td>collect&#95;child&#95;display&#95;components( list:<a href="Collection-Library-API#class-ListDataType">Component[]</a> )</td><td></td><td>
+Collect child components that need to be laid out, skipping any meta-components. </td></tr>
 <tr>
-<td>collect&lt;&lt;$EntityType&gt;&gt;( condition:Function($EntityType)-&gt;Logical, &all )</td><td><a href="UI-Library-API#class-ConditionalEntityCollectorEntityType-compound">ConditionalEntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
+<td>collect&#95;display&#95;components( list:<a href="Collection-Library-API#class-ListDataType">Component[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>collect&#95;children&lt;&lt;$EntityType&gt;&gt;( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a>, &all )</td><td></td><td></td></tr>
+<td>color()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
 <tr>
-<td>collect&#95;children&lt;&lt;$EntityType&gt;&gt;( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a>, condition:Function($EntityType)-&gt;Logical, &all )</td><td></td><td></td></tr>
+<td>contains( at_position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>dead()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>contains( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>destroy()</td><td></td><td></td></tr>
+<td>content&#95;bounds()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
-<td>die()</td><td></td><td></td></tr>
+<td>content&#95;display&#95;bounds()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
-<td>dispatch( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last </td></tr>
+<td>content&#95;position()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>dispatch( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last </td></tr>
+<td>content&#95;size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>dispatch( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last </td></tr>
+<td>content&#95;size&#95;to&#95;layout&#95;size( content_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>dispatch( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td>
-Send input events to children in reverse order because the top layer comes last </td></tr>
+<td>dispatch( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>dispatch( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>dispatch( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>dispatch( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>first&#95;child&lt;&lt;$OfType&gt;&gt;()</td><td>$OfType</td><td></td></tr>
+<td>display&#95;bounds()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
-<td>get( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>display&#95;position()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>end&#95;layout()</td><td></td><td></td></tr>
+<tr>
+<td>expand&#95;to&#95;fill()</td><td></td><td></td></tr>
+<tr>
+<td>expand&#95;to&#95;fill&#95;height()</td><td></td><td></td></tr>
+<tr>
+<td>expand&#95;to&#95;fill&#95;width()</td><td></td><td></td></tr>
+<tr>
+<td>find( at_position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>find&#95;h&#95;split( max_width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Real?</a></td><td></td></tr>
+<tr>
+<td>first&#95;child&#95;component()</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>font()</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
 <td>handle( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
 <tr>
@@ -549,39 +365,25 @@ Send input events to children in reverse order because the top layer comes last 
 <tr>
 <td>has&#95;pointer&#95;focus()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;br()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>hide()</td><td></td><td></td></tr>
+<td>is&#95;display&#95;component()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+If false, this component is considered an informational meta-component. </td></tr>
 <tr>
-<td>initialized()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;space()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>input&#95;disabled()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>minimum&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>is&#95;fixed&#95;height()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>next&#95;component()</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
 <tr>
-<td>is&#95;fixed&#95;width()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>on&#95;end&#95;layout()</td><td></td><td></td></tr>
 <tr>
-<td>is&#95;shrink&#95;to&#95;fit&#95;height()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;shrink&#95;to&#95;fit&#95;width()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;ui&#95;component()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>needs&#95;layout()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>needs&#95;redraw()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>on&#95;destroy()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;init()</td><td></td><td></td></tr>
+<td>on&#95;layout()</td><td></td><td>
+Called at the beginning of layout </td></tr>
 <tr>
 <td>on&#95;release&#95;keyboard&#95;focus()</td><td></td><td></td></tr>
 <tr>
 <td>on&#95;release&#95;pointer&#95;focus()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;update()</td><td></td><td></td></tr>
 <tr>
 <td>on( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
 <tr>
@@ -591,52 +393,160 @@ Send input events to children in reverse order because the top layer comes last 
 <tr>
 <td>on( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
 <tr>
+<td>on&#95;layout( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td>
+Called when this component's size has been set but before child component sizes are set. </td></tr>
+<tr>
+<td>on&#95;unhandled( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>on&#95;unhandled( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>on&#95;unhandled( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>on&#95;unhandled( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>operator+( rhs:<a href="UI-Library-API#class-Component">Component</a> )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>operator/( rhs:<a href="UI-Library-API#class-Component">Component</a> )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>operator|( rhs:<a href="UI-Library-API#class-Component">Component</a> )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>perform&#95;layout( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
 <td>release&#95;keyboard&#95;focus()</td><td></td><td></td></tr>
 <tr>
 <td>release&#95;pointer&#95;focus()</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;clip&#95;content( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>request&#95;layout()</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;dead( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>request&#95;redraw()</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;hidden( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>resolve&#95;child&#95;layout&#95;sizes()</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;initialized( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>resolve&#95;child&#95;layout&#95;sizes( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;input&#95;disabled( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>resolve&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;fixed&#95;height( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;anchor( anchor:<a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;fixed&#95;width( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;aspect&#95;fill( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;shrink&#95;to&#95;fit&#95;height( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;aspect&#95;fill&#95;height( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;shrink&#95;to&#95;fit&#95;width( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;aspect&#95;fill&#95;width( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;needs&#95;layout( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;aspect&#95;fit( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;needs&#95;redraw( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;aspect&#95;fit&#95;height( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;visible( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;aspect&#95;fit&#95;width( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>show()</td><td></td><td></td></tr>
+<td>set&#95;content( content:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
 <tr>
-<td>update()</td><td></td><td></td></tr>
+<td>set&#95;fixed&#95;height( h:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
-<td>visible()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>set&#95;fixed&#95;size( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;fixed&#95;width( w:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;proportional&#95;height( h:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;proportional&#95;size( layout_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;proportional&#95;width( w:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;structure&#95;modified( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>shrink&#95;to&#95;fit()</td><td></td><td></td></tr>
+<tr>
+<td>shrink&#95;to&#95;fit&#95;height()</td><td></td><td></td></tr>
+<tr>
+<td>shrink&#95;to&#95;fit&#95;width()</td><td></td><td></td></tr>
+<tr>
+<td>split&#95;h( split_position:<a href="Core-Library-API#class-Real-primitive">Real</a>, components:<a href="Collection-Library-API#class-ListDataType">Component[]</a>, component_i:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 </table>
 
 
-# EntityCollector.rogue
-<a name="class-EntityCollectorOAOA$EntityTypeCACA-OBcompoundCB"><h2>class EntityCollector<<$EntityType>> [compound]</h2></a>
+<a name="class-UIGeneratedStack"><h2>class UIGeneratedStack</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
 
 
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-UIGeneratedStack">UIGeneratedStack</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>operator|( rhs:<a href="UI-Library-API#class-Component">Component</a> )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+</table>
+
+
+# ComponentSizeInfo.rogue
+<a name="class-ComponentSizeInfo-OBcompoundCB"><h2>class ComponentSizeInfo [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( ancestor:<a href="UI-Library-API#class-Entity">Entity</a>, [all=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a></td><td></td></tr>
+<td>create( component:<a href="UI-Library-API#class-Component">Component</a>, min_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, max_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="UI-Library-API#class-ComponentSizeInfo-compound">ComponentSizeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -645,9 +555,11 @@ Send input events to children in reverse order because the top layer comes last 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>all</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>component</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
 <tr>
-<td>ancestor</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>max_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>min_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -658,17 +570,17 @@ Send input events to children in reverse order because the top layer comes last 
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>on&#95;use()</td><td><a href="Collection-Library-API#class-ListDataType">$EntityType[]</a></td><td></td></tr>
-<tr>
-<td>on&#95;end&#95;use( list:<a href="Collection-Library-API#class-ListDataType">$EntityType[]</a> )</td><td></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="UI-Library-API#class-EntityCollectorEntityType-compound">EntityCollector&lt;&lt;$EntityType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>operator==( other:<a href="UI-Library-API#class-ComponentSizeInfo-compound">ComponentSizeInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;EntityCollector&lt;&lt;$EntityType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ComponentSizeInfo&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -726,16 +638,17 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <tr>
 <td>is_repeat</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>keycode</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
-if keycode == Keycode.UNICODE then 'syscode' contains unicode value </td></tr>
+<td>keycode</td><td><a href="UI-Library-API#enum-Keycode">Keycode</a></td><td></td></tr>
 <tr>
-<td>modifier_key_state</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>modifiers</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
 <tr>
 <td>refcount</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>syscode</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>scancode</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>timestamp</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>unicode</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 </table>
 
 
@@ -744,7 +657,13 @@ if keycode == Keycode.UNICODE then 'syscode' contains unicode value </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( keycode:<a href="Core-Library-API#class-Int-primitive">Int</a>, syscode:<a href="Core-Library-API#class-Int-primitive">Int</a>, [is_press=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_repeat=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [modifier_key_state=Keyboard.modifier_key_state:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>init( existing:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( keycode:<a href="UI-Library-API#enum-Keycode">Keycode</a>, scancode:<a href="Core-Library-API#class-Int-primitive">Int</a>, [is_press=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_repeat=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [modifiers=Keyboard.modifier_state:<a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>init( unicode:<a href="Core-Library-API#class-Character-primitive">Character</a>, [is_press=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_repeat=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [modifiers=Keyboard.modifier_state:<a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-KeyEvent">KeyEvent</a></td><td></td></tr>
 <tr>
@@ -754,21 +673,21 @@ if keycode == Keycode.UNICODE then 'syscode' contains unicode value </td></tr>
 <tr>
 <td>is&#95;os&#95;pressed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>is&#95;printable()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>is&#95;release()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;shift&#95;pressed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;press( _keycode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;press( keycode:<a href="UI-Library-API#enum-Keycode">Keycode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;release( _keycode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;release( keycode:<a href="UI-Library-API#enum-Keycode">Keycode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;repeat( _keycode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;repeat( keycode:<a href="UI-Library-API#enum-Keycode">Keycode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>release()</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>unicode()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 </table>
 
 
@@ -783,21 +702,21 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>cancelled</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-When a touch event in progress is interrupted then a RELEASE event is sent with .cancelled==true. </td></tr>
+When a touch event in progress is interrupted, a &lt;RELEASE&gt; event is sent with .cancelled==true. </td></tr>
 <tr>
-<td>delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>delta</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>is_consumed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>refcount</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>timestamp</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>type</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>type</td><td><a href="Core-Library-API#enum-GlobalID">GlobalID</a></td><td></td></tr>
 </table>
 
 
@@ -806,9 +725,13 @@ When a touch event in progress is interrupted then a RELEASE event is sent with 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
 <td>init( existing:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( type:<a href="Core-Library-API#class-Int-primitive">Int</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a>, [cancelled=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
+<td>init( type:<a href="Core-Library-API#enum-GlobalID">GlobalID</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( type:<a href="Core-Library-API#enum-GlobalID">GlobalID</a>, position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, delta:<a href="Geometry-Library-API#class-XY-compound">XY</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a>, [cancelled=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-PointerEvent">PointerEvent</a></td><td></td></tr>
 <tr>
@@ -817,6 +740,10 @@ When a touch event in progress is interrupted then a RELEASE event is sent with 
 <td>is&#95;drag&#95;start()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;drag&#95;stop()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;enter()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;leave()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;move()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -840,9 +767,9 @@ When a touch event in progress is interrupted then a RELEASE event is sent with 
 <tr>
 <td>is&#95;release( button_index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>operator+( offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-PointerEvent">PointerEvent</a></td><td></td></tr>
+<td>operator+( offset:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="UI-Library-API#class-PointerEvent">PointerEvent</a></td><td></td></tr>
 <tr>
-<td>operator-( offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-PointerEvent">PointerEvent</a></td><td></td></tr>
+<td>operator-( offset:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="UI-Library-API#class-PointerEvent">PointerEvent</a></td><td></td></tr>
 <tr>
 <td>release()</td><td></td><td></td></tr>
 <tr>
@@ -860,7 +787,7 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>delta</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>density</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -871,7 +798,7 @@ macOS: in_progress means that either the finger is still resting on the Magic Mo
 <tr>
 <td>is_momentum</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>precise</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+<td>is_precise</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum. If this is true then is_progress and is_momentum are valid (and vice versa). </td></tr>
 <tr>
 <td>refcount</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
@@ -885,7 +812,11 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum. If 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, [precise=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [in_progress=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_momentum=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [density=1:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>init( delta:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [is_precise=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [in_progress=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [is_momentum=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [density=1:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>init( existing:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a></td><td></td></tr>
 <tr>
@@ -900,8 +831,6 @@ True for Apple Magic Mouse and Trackpad, AKA supports gestures and momentum. If 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture scroll data and accelerates <br>&nbsp;&nbsp;the scroll deltas to allow behavior similar to built-in OS scrolling.<br><br>Other OS or input device: - Scales each scroll delta by 'base_scale' with no acceleration. 
 ### Properties
 
 <table>
@@ -911,9 +840,9 @@ macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture 
 <tr>
 <td>acceleration_y</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>base_scale</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>base_scale</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>delta</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>history_x</td><td><a href="Collection-Library-API#class-ListDataType">ScrollEvent[]</a></td><td></td></tr>
 <tr>
@@ -926,9 +855,9 @@ macOS with Magic Mouse or trackpad: - Tracks 0.25 seconds of continuous-gesture 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( [base_scale=5:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
+<td>init( [base_scale=5.0:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>add( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td>
+<td>add( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
 Returns the scaled or accelerated scroll-delta. </td></tr>
 </table>
 
@@ -960,7 +889,11 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init( character:<a href="Core-Library-API#class-Character-primitive">Character</a>, text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>init( character:<a href="Core-Library-API#class-Character-primitive">Character</a>, [text=null:<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>init( existing:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-TextEvent">TextEvent</a></td><td></td></tr>
 <tr>
@@ -978,6 +911,283 @@ extends <a href="UI-Library-API#class-Event">Event</a>
 </table>
 
 
+# Font.rogue
+<a name="class-Font"><h2>class Font</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( existing:<a href="UI-Library-API#class-Font">Font</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>draw( text:<a href="Core-Library-API#class-String">String</a>, bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>draw( text:<a href="Core-Library-API#class-String">String</a>, container:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
+<tr>
+<td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
+<tr>
+<td>draw( text:<a href="UI-Library-API#class-Text">Text</a> )</td><td></td><td></td></tr>
+<tr>
+<td>height()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>measure( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>measure( text:<a href="Core-Library-API#class-String">String</a>, [i1=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>], [count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+# HBox.rogue
+<a name="class-HBox"><h2>class HBox</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-HBox">HBox</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>minimum&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>perform&#95;layout( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>resolve&#95;child&#95;layout&#95;sizes( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-UIGeneratedHBox"><h2>class UIGeneratedHBox</h2></a>
+
+extends <a href="UI-Library-API#class-HBox">HBox</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-UIGeneratedHBox">UIGeneratedHBox</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>operator+( rhs:<a href="UI-Library-API#class-Component">Component</a> )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+</table>
+
+
+# HFlow.rogue
+<a name="class-HFlow"><h2>class HFlow</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_cursor</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>layout_finished</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>line_height</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>max_width</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-HFlow">HFlow</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>minimum&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>on&#95;layout()</td><td></td><td></td></tr>
+<tr>
+<td>perform&#95;layout( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>resolve&#95;child&#95;layout&#95;sizes( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+</table>
+
+
 # Keyboard.rogue
 <a name="class-Keyboard-OBsingletonCB"><h2>class Keyboard [singleton]</h2></a>
 
@@ -989,7 +1199,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>key_pressed</td><td><a href="Collection-Library-API#class-ListDataType">Logical[]</a></td><td></td></tr>
+<td>key_pressed</td><td><a href="Collection-Library-API#class-Logical">Logical[]</a></td><td></td></tr>
 </table>
 
 
@@ -1009,15 +1219,272 @@ Clears the key_pressed array - used when window focus is lost and regained </td>
 <tr>
 <td>is&#95;shift&#95;pressed()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;key&#95;pressed( keycode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>is&#95;key&#95;pressed( keycode:<a href="UI-Library-API#enum-Keycode">Keycode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>modifier&#95;key&#95;state()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>modifier&#95;state()</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
+<tr>
+<td>on( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
 </table>
 
 
-<a name="class-Keycode"><h2>class Keycode</h2></a>
+<a name="enum-Keycode"><h2>enum Keycode</h2></a>
 
-extends <a href="Core-Library-API#class-Object">Object</a>
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>UNDEFINED</td><td>0</td><td></td></tr>
+<tr>
+<td>LEFT_ARROW</td><td>1</td><td></td></tr>
+<tr>
+<td>UP_ARROW</td><td>2</td><td></td></tr>
+<tr>
+<td>RIGHT_ARROW</td><td>3</td><td></td></tr>
+<tr>
+<td>DOWN_ARROW</td><td>4</td><td></td></tr>
+<tr>
+<td>BACKSPACE</td><td>8</td><td></td></tr>
+<tr>
+<td>TAB</td><td>9</td><td></td></tr>
+<tr>
+<td>ENTER</td><td>10</td><td></td></tr>
+<tr>
+<td>CAPS_LOCK</td><td>11</td><td></td></tr>
+<tr>
+<td>LEFT_SHIFT</td><td>12</td><td></td></tr>
+<tr>
+<td>RIGHT_SHIFT</td><td>13</td><td></td></tr>
+<tr>
+<td>LEFT_CONTROL</td><td>14</td><td></td></tr>
+<tr>
+<td>RIGHT_CONTROL</td><td>15</td><td></td></tr>
+<tr>
+<td>LEFT_ALT</td><td>16</td><td></td></tr>
+<tr>
+<td>RIGHT_ALT</td><td>17</td><td></td></tr>
+<tr>
+<td>LEFT_OS</td><td>18</td><td></td></tr>
+<tr>
+<td>RIGHT_OS</td><td>19</td><td></td></tr>
+<tr>
+<td>FUNCTION</td><td>26</td><td></td></tr>
+<tr>
+<td>ESCAPE</td><td>27</td><td></td></tr>
+<tr>
+<td>SPACE</td><td>32</td><td></td></tr>
+<tr>
+<td>QUOTE</td><td>39</td><td>
+AKA APOSTROPHE </td></tr>
+<tr>
+<td>COMMA</td><td>44</td><td></td></tr>
+<tr>
+<td>MINUS</td><td>45</td><td></td></tr>
+<tr>
+<td>PERIOD</td><td>46</td><td></td></tr>
+<tr>
+<td>SLASH</td><td>47</td><td></td></tr>
+<tr>
+<td>NUMBER_0</td><td>48</td><td></td></tr>
+<tr>
+<td>NUMBER_1</td><td>49</td><td></td></tr>
+<tr>
+<td>NUMBER_2</td><td>50</td><td></td></tr>
+<tr>
+<td>NUMBER_3</td><td>51</td><td></td></tr>
+<tr>
+<td>NUMBER_4</td><td>52</td><td></td></tr>
+<tr>
+<td>NUMBER_5</td><td>53</td><td></td></tr>
+<tr>
+<td>NUMBER_6</td><td>54</td><td></td></tr>
+<tr>
+<td>NUMBER_7</td><td>55</td><td></td></tr>
+<tr>
+<td>NUMBER_8</td><td>56</td><td></td></tr>
+<tr>
+<td>NUMBER_9</td><td>57</td><td></td></tr>
+<tr>
+<td>SEMICOLON</td><td>59</td><td></td></tr>
+<tr>
+<td>EQUALS</td><td>61</td><td></td></tr>
+<tr>
+<td>AT</td><td>64</td><td></td></tr>
+<tr>
+<td>A</td><td>65</td><td></td></tr>
+<tr>
+<td>B</td><td>66</td><td></td></tr>
+<tr>
+<td>C</td><td>67</td><td></td></tr>
+<tr>
+<td>D</td><td>68</td><td></td></tr>
+<tr>
+<td>E</td><td>69</td><td></td></tr>
+<tr>
+<td>F</td><td>70</td><td></td></tr>
+<tr>
+<td>G</td><td>71</td><td></td></tr>
+<tr>
+<td>H</td><td>72</td><td></td></tr>
+<tr>
+<td>I</td><td>73</td><td></td></tr>
+<tr>
+<td>J</td><td>74</td><td></td></tr>
+<tr>
+<td>K</td><td>75</td><td></td></tr>
+<tr>
+<td>L</td><td>76</td><td></td></tr>
+<tr>
+<td>M</td><td>77</td><td></td></tr>
+<tr>
+<td>N</td><td>78</td><td></td></tr>
+<tr>
+<td>O</td><td>79</td><td></td></tr>
+<tr>
+<td>P</td><td>80</td><td></td></tr>
+<tr>
+<td>Q</td><td>81</td><td></td></tr>
+<tr>
+<td>R</td><td>82</td><td></td></tr>
+<tr>
+<td>S</td><td>83</td><td></td></tr>
+<tr>
+<td>T</td><td>84</td><td></td></tr>
+<tr>
+<td>U</td><td>85</td><td></td></tr>
+<tr>
+<td>V</td><td>86</td><td></td></tr>
+<tr>
+<td>W</td><td>87</td><td></td></tr>
+<tr>
+<td>X</td><td>88</td><td></td></tr>
+<tr>
+<td>Y</td><td>89</td><td></td></tr>
+<tr>
+<td>Z</td><td>90</td><td></td></tr>
+<tr>
+<td>OPEN_BRACKET</td><td>91</td><td></td></tr>
+<tr>
+<td>BACKSLASH</td><td>92</td><td></td></tr>
+<tr>
+<td>CLOSE_BRACKET</td><td>93</td><td></td></tr>
+<tr>
+<td>BACKQUOTE</td><td>96</td><td>
+AKA GRAVE </td></tr>
+<tr>
+<td>SYS_REQUEST</td><td>124</td><td></td></tr>
+<tr>
+<td>SCROLL_LOCK</td><td>125</td><td></td></tr>
+<tr>
+<td>BREAK</td><td>126</td><td></td></tr>
+<tr>
+<td>DELETE</td><td>127</td><td></td></tr>
+<tr>
+<td>INSERT</td><td>128</td><td></td></tr>
+<tr>
+<td>HOME</td><td>129</td><td></td></tr>
+<tr>
+<td>END</td><td>130</td><td></td></tr>
+<tr>
+<td>PAGE_UP</td><td>131</td><td></td></tr>
+<tr>
+<td>PAGE_DOWN</td><td>132</td><td></td></tr>
+<tr>
+<td>PRINT_SCREEN</td><td>133</td><td></td></tr>
+<tr>
+<td>PAUSE</td><td>134</td><td></td></tr>
+<tr>
+<td>NUMPAD_ENTER</td><td>140</td><td></td></tr>
+<tr>
+<td>NUMPAD_EQUALS</td><td>141</td><td></td></tr>
+<tr>
+<td>NUMPAD_PLUS</td><td>142</td><td></td></tr>
+<tr>
+<td>NUMPAD_MINUS</td><td>143</td><td></td></tr>
+<tr>
+<td>NUMPAD_TIMES</td><td>144</td><td></td></tr>
+<tr>
+<td>NUMPAD_DIVIDE</td><td>145</td><td></td></tr>
+<tr>
+<td>NUMPAD_COMMA</td><td>146</td><td></td></tr>
+<tr>
+<td>NUMPAD_PERIOD</td><td>147</td><td></td></tr>
+<tr>
+<td>NUMPAD_0</td><td>148</td><td></td></tr>
+<tr>
+<td>NUMPAD_1</td><td>149</td><td></td></tr>
+<tr>
+<td>NUMPAD_2</td><td>150</td><td></td></tr>
+<tr>
+<td>NUMPAD_3</td><td>151</td><td></td></tr>
+<tr>
+<td>NUMPAD_4</td><td>152</td><td></td></tr>
+<tr>
+<td>NUMPAD_5</td><td>153</td><td></td></tr>
+<tr>
+<td>NUMPAD_6</td><td>154</td><td></td></tr>
+<tr>
+<td>NUMPAD_7</td><td>155</td><td></td></tr>
+<tr>
+<td>NUMPAD_8</td><td>156</td><td></td></tr>
+<tr>
+<td>NUMPAD_9</td><td>157</td><td></td></tr>
+<tr>
+<td>NUMPAD_TAB</td><td>158</td><td></td></tr>
+<tr>
+<td>NUMPAD_BACKSPACE</td><td>159</td><td></td></tr>
+<tr>
+<td>NUMPAD_NUM_LOCK</td><td>160</td><td></td></tr>
+<tr>
+<td>F1</td><td>201</td><td></td></tr>
+<tr>
+<td>F2</td><td>202</td><td></td></tr>
+<tr>
+<td>F3</td><td>203</td><td></td></tr>
+<tr>
+<td>F4</td><td>204</td><td></td></tr>
+<tr>
+<td>F5</td><td>205</td><td></td></tr>
+<tr>
+<td>F6</td><td>206</td><td></td></tr>
+<tr>
+<td>F7</td><td>207</td><td></td></tr>
+<tr>
+<td>F8</td><td>208</td><td></td></tr>
+<tr>
+<td>F9</td><td>209</td><td></td></tr>
+<tr>
+<td>F10</td><td>210</td><td></td></tr>
+<tr>
+<td>F11</td><td>211</td><td></td></tr>
+<tr>
+<td>F12</td><td>212</td><td></td></tr>
+<tr>
+<td>F13</td><td>213</td><td></td></tr>
+<tr>
+<td>F14</td><td>214</td><td></td></tr>
+<tr>
+<td>F15</td><td>215</td><td></td></tr>
+<tr>
+<td>F16</td><td>216</td><td></td></tr>
+<tr>
+<td>F17</td><td>217</td><td></td></tr>
+<tr>
+<td>F18</td><td>218</td><td></td></tr>
+<tr>
+<td>F19</td><td>219</td><td></td></tr>
+<tr>
+<td>F20</td><td>220</td><td></td></tr>
+<tr>
+<td>F21</td><td>221</td><td></td></tr>
+<tr>
+<td>F22</td><td>222</td><td></td></tr>
+<tr>
+<td>F23</td><td>223</td><td></td></tr>
+<tr>
+<td>F24</td><td>224</td><td></td></tr>
+</table>
 
 
 ### Global Properties
@@ -1025,11 +1492,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">Keycode[]</a></td><td></td></tr>
+<tr>
 <td>shifted_keycode_to_unicode</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>unicode_to_keycode</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td></td></tr>
+<td>unicode_to_keycode</td><td><a href="Collection-Library-API#class-ListDataType">Keycode[]</a></td><td></td></tr>
 <tr>
-<td>unicode_to_shift_state</td><td><a href="Collection-Library-API#class-ListDataType">Logical[]</a></td><td></td></tr>
+<td>unicode_to_shift_state</td><td><a href="Collection-Library-API#class-Logical">Logical[]</a></td><td></td></tr>
 <tr>
 <td>unshifted_keycode_to_unicode</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1040,15 +1509,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>keycode&#95;to&#95;unicode( keycode:<a href="Core-Library-API#class-Int-primitive">Int</a>, [is_shift_pressed=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#enum-Keycode">Keycode</a></td><td></td></tr>
 <tr>
-<td>unicode&#95;to&#95;keycode( unicode:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td>(Int,Logical)</td><td>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#enum-Keycode">Keycode</a></td><td></td></tr>
+<tr>
+<td>keycode&#95;to&#95;unicode( keycode:<a href="UI-Library-API#enum-Keycode">Keycode</a>, [is_shift_pressed=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
+<tr>
+<td>operator&lt;&gt;( a:<a href="UI-Library-API#enum-Keycode">Keycode</a>, b:<a href="UI-Library-API#enum-Keycode">Keycode</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>unicode&#95;to&#95;keycode( unicode:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td>(Keycode,Logical)</td><td>
 keycode, is_shifted </td></tr>
 </table>
-
-
-# Placement2D.rogue
-<a name="class-Placement-D-OBcompoundCB"><h2>class Placement2D [compound]</h2></a>
 
 
 ### Properties
@@ -1056,15 +1527,7 @@ keycode, is_shifted </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>anchor</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
-<tr>
-<td>display_position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>rotation</td><td><a href="Geometry-Library-API#class-XYZ-compound">XYZ</a></td><td></td></tr>
-<tr>
-<td>size</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>z</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>value</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 </table>
 
 
@@ -1075,15 +1538,535 @@ keycode, is_shifted </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>display&#95;bounds()</td><td><a href="Geometry-Library-API#class-IntBox-compound">IntBox</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>operator==( other:<a href="UI-Library-API#class-Placement2D-compound">Placement2D</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator+( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>operator-( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="UI-Library-API#enum-Keycode">Keycode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator|( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Placement2D&gt;&gt;</a></td><td></td></tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+<a name="enum-KeyModifier-OBbitflagsCB"><h2>enum KeyModifier [bitflags]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>LEFT_SHIFT</td><td>1</td><td></td></tr>
+<tr>
+<td>RIGHT_SHIFT</td><td>2</td><td></td></tr>
+<tr>
+<td>LEFT_CONTROL</td><td>4</td><td></td></tr>
+<tr>
+<td>RIGHT_CONTROL</td><td>8</td><td></td></tr>
+<tr>
+<td>LEFT_ALT</td><td>16</td><td></td></tr>
+<tr>
+<td>RIGHT_ALT</td><td>32</td><td></td></tr>
+<tr>
+<td>LEFT_OS</td><td>64</td><td></td></tr>
+<tr>
+<td>RIGHT_OS</td><td>128</td><td></td></tr>
+<tr>
+<td>CAPS_LOCK</td><td>256</td><td></td></tr>
+<tr>
+<td>NUM_LOCK</td><td>512</td><td></td></tr>
+<tr>
+<td>SCROLL_LOCK</td><td>1024</td><td></td></tr>
+</table>
+
+
+### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">KeyModifier[]</a></td><td></td></tr>
+</table>
+
+
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>alt()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>caps&#95;lock()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>control()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>left&#95;alt()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>left&#95;control()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>left&#95;os()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>left&#95;shift()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>num&#95;lock()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator!()</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator&amp;( flag:<a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a> )</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator|( flag:<a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a> )</td><td><a href="UI-Library-API#enum-KeyModifier-bitflags">KeyModifier</a></td><td></td></tr>
+<tr>
+<td>os()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>right&#95;alt()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>right&#95;control()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>right&#95;os()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>right&#95;shift()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>scroll&#95;lock()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>set&#95;caps&#95;lock( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;left&#95;alt( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;left&#95;control( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;left&#95;os( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;left&#95;shift( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;num&#95;lock( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;right&#95;alt( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;right&#95;control( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;right&#95;os( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;right&#95;shift( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;scroll&#95;lock( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>shift()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+# Label.rogue
+<a name="class-Label"><h2>class Label</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( content:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
+<tr>
+<td>init( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Label">Label</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;text( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;text( text:<a href="UI-Library-API#class-Text">Text</a> )</td><td></td><td></td></tr>
+</table>
+
+
+# LayoutMode.rogue
+<a name="enum-LayoutMode"><h2>enum LayoutMode</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>EXPAND_TO_FILL</td><td>0</td><td></td></tr>
+<tr>
+<td>ASPECT_FIT</td><td>1</td><td></td></tr>
+<tr>
+<td>ASPECT_FILL</td><td>2</td><td></td></tr>
+<tr>
+<td>PROPORTIONAL</td><td>3</td><td></td></tr>
+<tr>
+<td>SHRINK_TO_FIT</td><td>4</td><td></td></tr>
+<tr>
+<td>FIXED_SIZE</td><td>5</td><td></td></tr>
+<tr>
+<td>PARAMETER</td><td>6</td><td></td></tr>
+</table>
+
+
+### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">LayoutMode[]</a></td><td></td></tr>
+</table>
+
+
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#enum-LayoutMode">LayoutMode</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#enum-LayoutMode">LayoutMode</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="UI-Library-API#enum-LayoutMode">LayoutMode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+<a name="class-LayoutModeXY-OBcompoundCB"><h2>class LayoutModeXY [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( x:<a href="UI-Library-API#enum-LayoutMode">LayoutMode</a>, y:<a href="UI-Library-API#enum-LayoutMode">LayoutMode</a> )</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>x</td><td><a href="UI-Library-API#enum-LayoutMode">LayoutMode</a></td><td></td></tr>
+<tr>
+<td>y</td><td><a href="UI-Library-API#enum-LayoutMode">LayoutMode</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;LayoutModeXY&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+# MetaComponent.rogue
+<a name="class-MetaComponent"><h2>class MetaComponent</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-MetaComponent">MetaComponent</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>is&#95;display&#95;component()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+# Overlay.rogue
+<a name="class-Overlay"><h2>class Overlay</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+proportional 0.0-1.0 </td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>scale</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Overlay">Overlay</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>perform&#95;layout( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>resolve&#95;child&#95;layout&#95;sizes( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1098,10 +2081,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntXY?</a></td><td>
+<td>position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">XY?</a></td><td>
 of most recently active press (may be still active) </td></tr>
 <tr>
-<td>positions</td><td><a href="Collection-Library-API#class-ListDataType">IntXY[]</a></td><td>
+<td>positions</td><td><a href="Collection-Library-API#class-ListDataType">XY[]</a></td><td>
 of active presses </td></tr>
 </table>
 
@@ -1111,7 +2094,7 @@ of active presses </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>closest&#95;pointer&#95;index( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
+<td>closest&#95;pointer&#95;index( pos:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
 <td>on( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1119,19 +2102,10 @@ of active presses </td></tr>
 </table>
 
 
-# UI.rogue
-<a name="class-UI"><h2>class UI</h2></a>
+# Text.rogue
+<a name="class-Text"><h2>class Text</h2></a>
 
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Global Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>active</td><td><a href="UI-Library-API#class-UI">UI</a></td><td></td></tr>
-</table>
+extends <a href="UI-Library-API#class-Component">Component</a>
 
 
 ### Properties
@@ -1141,44 +2115,55 @@ extends <a href="UI-Library-API#class-UILayout">UILayout</a>
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
-<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>default_font</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>dirty_region_tracker</td><td><a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a></td><td></td></tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>dt</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
 <tr>
-<td>keyboard_focus</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>pointer_focus</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>shrink_to_fit_text_x</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>shrink_to_fit_text_y</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>style</td><td><a href="UI-Library-API#class-TextStyle">TextStyle</a></td><td></td></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -1187,27 +2172,246 @@ for dirty rectangle tracking </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>activate()</td><td></td><td></td></tr>
+<td>init( [text=String():<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>clear()</td><td></td><td></td></tr>
+<td>bg&#95;color()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
 <tr>
-<td>clear&#95;focus()</td><td></td><td></td></tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Text">Text</a></td><td></td></tr>
 <tr>
-<td>clip()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>color()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
 <tr>
-<td>contains( pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>default&#95;font()</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
-<tr>
-<td>dirty&#95;region&#95;tracker()</td><td><a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>display&#95;position()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>find&#95;h&#95;split( max_width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Real?</a></td><td></td></tr>
+<tr>
+<td>font()</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>is&#95;br()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;display&#95;component()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;space()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>minimum&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>on&#95;draw()</td><td></td><td></td></tr>
+<tr>
+<td>on&#95;layout()</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;bg&#95;color( color:<a href="Core-Library-API#class-OptionalDataType-compound">Color?</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;color( color:<a href="Core-Library-API#class-OptionalDataType-compound">Color?</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;font( font:<a href="Core-Library-API#class-OptionalDataType-compound">Font?</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;value( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>shrink&#95;to&#95;fit&#95;text()</td><td></td><td></td></tr>
+<tr>
+<td>shrink&#95;to&#95;fit&#95;text&#95;height()</td><td></td><td></td></tr>
+<tr>
+<td>shrink&#95;to&#95;fit&#95;text&#95;width()</td><td></td><td></td></tr>
+<tr>
+<td>split&#95;h( split_position:<a href="Core-Library-API#class-Real-primitive">Real</a>, components:<a href="Collection-Library-API#class-ListDataType">Component[]</a>, component_i:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+# TextBox.rogue
+<a name="class-TextBox"><h2>class TextBox</h2></a>
+
+extends <a href="UI-Library-API#class-HFlow">HFlow</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_cursor</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>layout_finished</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>line_height</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>max_width</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-TextBox">TextBox</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+</table>
+
+
+# TextStyle.rogue
+<a name="class-TextStyle"><h2>class TextStyle</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bg_color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
+<tr>
+<td>color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Font?</a></td><td></td></tr>
+</table>
+
+
+# UI.rogue
+<a name="class-UI-OBsingletonCB"><h2>class UI [singleton]</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>default_font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>keyboard_focus</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>needs_layout</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>needs_redraw</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parameters</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>pointer_focus</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>snap_to_pixel_coordinates</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-UI-singleton">UI</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>draw()</td><td></td><td></td></tr>
+<tr>
+<td>filler()</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>font()</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
 <td>handle( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1219,33 +2423,20 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
-<td>needs&#95;redraw()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>set&#95;clip( clip:<a href="Core-Library-API#class-OptionalDataType-compound">Box?</a> )</td><td></td><td></td></tr>
 <tr>
-<td>release&#95;keyboard&#95;focus()</td><td></td><td></td></tr>
+<td>spacer( [w=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [h=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
 <tr>
-<td>release&#95;pointer&#95;focus()</td><td></td><td></td></tr>
+<td>update( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td></td><td></td></tr>
 <tr>
-<td>request&#95;redraw()</td><td></td><td></td></tr>
-<tr>
-<td>request&#95;redraw( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;bounds( value:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;clip( clip:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update()</td><td></td><td>
-Must update before layout so that new components created in update() can be measured in update_layout() </td></tr>
-<tr>
-<td>update&#95;display&#95;state()</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;layout()</td><td></td><td></td></tr>
+<td>update&#95;layout( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td></td><td></td></tr>
 </table>
 
 
-# UIBorder.rogue
-<a name="class-UIBorder"><h2>class UIBorder</h2></a>
+# VBox.rogue
+<a name="class-UIGeneratedVBox"><h2>class UIGeneratedVBox</h2></a>
 
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
+extends <a href="UI-Library-API#class-VBox">VBox</a>
 
 
 ### Properties
@@ -1255,879 +2446,47 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
-<td>bottom</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>left</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>right</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>top</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( content:<a href="UI-Library-API#class-Entity">Entity</a>, left:<a href="Core-Library-API#class-Int-primitive">Int</a>, top:<a href="Core-Library-API#class-Int-primitive">Int</a>, right:<a href="Core-Library-API#class-Int-primitive">Int</a>, bottom:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( content:<a href="UI-Library-API#class-Entity">Entity</a>, size:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>update&#95;layout&#95;height( container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;layout&#95;placement( container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;layout&#95;width( container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UIComponent.rogue
-<a name="class-UIComponent"><h2>class UIComponent</h2></a>
-
-extends <a href="UI-Library-API#class-Drawable2D">Drawable2D</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>after&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;update&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>can&#95;split&#95;h( max_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>draw&#95;children()</td><td></td><td>
-Each UIComponent (including UI) manages drawing all of its descendants down to and including other UIComponent objects but not descending into them. In other words, each UIComponent draws its own descendants. </td></tr>
-<tr>
-<td>expand&#95;to&#95;fill()</td><td></td><td></td></tr>
-<tr>
-<td>expand&#95;to&#95;fill&#95;height()</td><td></td><td></td></tr>
-<tr>
-<td>expand&#95;to&#95;fill&#95;width()</td><td></td><td></td></tr>
-<tr>
-<td>init&#95;object()</td><td></td><td></td></tr>
-<tr>
-<td>is&#95;br()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;expand&#95;to&#95;fill&#95;height()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;expand&#95;to&#95;fill&#95;width()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;ui&#95;component()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>operator+( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>operator/( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>operator|( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>shrink&#95;to&#95;fit()</td><td></td><td></td></tr>
-<tr>
-<td>shrink&#95;to&#95;fit&#95;height()</td><td></td><td></td></tr>
-<tr>
-<td>shrink&#95;to&#95;fit&#95;width()</td><td></td><td></td></tr>
-<tr>
-<td>split&#95;after( i:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>split&#95;h( [max_width=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>text&#95;content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>update&#95;layout()</td><td></td><td>
-Normally called on the top-level UI but can also be called on a nested component such as a UIScrollView. </td></tr>
-<tr>
-<td>update&#95;layout&#95;height( container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;layout&#95;placement( container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;layout&#95;width( container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UIContent.rogue
-<a name="class-UIContent"><h2>class UIContent</h2></a>
-
-extends <a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a>
-
-incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>content_height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>cur_group</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>line_spacing</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
-Extra pixels between lines </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>text_buffer</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init()</td><td></td><td></td></tr>
-<tr>
-<td>init( component:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add( component:<a href="UI-Library-API#class-Entity">Entity</a> )</td><td></td><td></td></tr>
-<tr>
-<td>begin&#95;new&#95;group()</td><td></td><td></td></tr>
-<tr>
-<td>close()</td><td></td><td></td></tr>
-<tr>
-<td>create&#95;text( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>flush()</td><td></td><td></td></tr>
-<tr>
-<td>flush( buffer:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>indent()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>print( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println()</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Byte-primitive">Byte</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-Real64-primitive">Real64</a>, decimal_places:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
-<tr>
-<td>println( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;font( new_font:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UIFiller.rogue
-<a name="class-UIFiller"><h2>class UIFiller</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>h()</td><td><a href="UI-Library-API#class-UIFiller">UIFiller</a></td><td></td></tr>
-<tr>
-<td>v()</td><td><a href="UI-Library-API#class-UIFiller">UIFiller</a></td><td></td></tr>
-</table>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-</table>
-
-
-# UIFlowLayout.rogue
-<a name="class-UIFlowLayout"><h2>class UIFlowLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>content_height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>line_spacing</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
-Extra pixels between lines </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>init&#95;object()</td><td></td><td></td></tr>
-<tr>
-<td>justify( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, i1:<a href="Core-Library-API#class-Int-primitive">Int</a>, i2:<a href="Core-Library-API#class-Int-primitive">Int</a>, max_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UIFont.rogue
-<a name="class-UIFont"><h2>class UIFont</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( existing:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>cloned()</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
-<tr>
-<td>draw( text:<a href="Core-Library-API#class-String">String</a>, bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>draw( text:<a href="Core-Library-API#class-String">String</a>, container:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td></td><td></td></tr>
-<tr>
-<td>height()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>measure( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-<tr>
-<td>measure( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [count=-1:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-</table>
-
-
-# UIHorizontalLayout.rogue
-<a name="class-UIGeneratedHorizontalLayout"><h2>class UIGeneratedHorizontalLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a>
-
-
-### Description
-Special subclass for operator overrides 
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>operator+( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-</table>
-
-
-<a name="class-UIHorizontalLayout"><h2>class UIHorizontalLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UILabel.rogue
-<a name="class-UILabel"><h2>class UILabel</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( text:<a href="Core-Library-API#class-String">String</a>, [alignment=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>init( text:<a href="Core-Library-API#class-String">String</a>, font:<a href="UI-Library-API#class-UIFont">UIFont</a>, [alignment=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>on&#95;draw()</td><td></td><td></td></tr>
-</table>
-
-
-# UILayout.rogue
-<a name="class-UILayout"><h2>class UILayout</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>flow()</td><td><a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a></td><td></td></tr>
-<tr>
-<td>flow( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a></td><td></td></tr>
-<tr>
-<td>flow( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-UIFlowLayout">UIFlowLayout</a></td><td></td></tr>
-<tr>
-<td>h()</td><td><a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a></td><td></td></tr>
-<tr>
-<td>h( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a></td><td></td></tr>
-<tr>
-<td>h( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-UIHorizontalLayout">UIHorizontalLayout</a></td><td></td></tr>
-<tr>
-<td>list()</td><td><a href="UI-Library-API#class-UIList">UIList</a></td><td></td></tr>
-<tr>
-<td>list( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIList">UIList</a></td><td></td></tr>
-<tr>
-<td>list( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-UIList">UIList</a></td><td></td></tr>
-<tr>
-<td>stack()</td><td><a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a></td><td></td></tr>
-<tr>
-<td>stack( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a></td><td></td></tr>
-<tr>
-<td>stack( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a></td><td></td></tr>
-<tr>
-<td>table()</td><td><a href="UI-Library-API#class-UITableLayout">UITableLayout</a></td><td></td></tr>
-<tr>
-<td>table( columns:<a href="Core-Library-API#class-Int-primitive">Int</a>, rows:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UITableLayout">UITableLayout</a></td><td></td></tr>
-<tr>
-<td>table( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-UITableLayout">UITableLayout</a></td><td></td></tr>
-<tr>
-<td>v()</td><td><a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a></td><td></td></tr>
-<tr>
-<td>v( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a></td><td></td></tr>
-<tr>
-<td>v( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a></td><td></td></tr>
-</table>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-</table>
-
-
-# UIList.rogue
-<a name="class-UIList"><h2>class UIList</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>init&#95;object()</td><td></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UIScrollView.rogue
-<a name="class-UIScrollView"><h2>class UIScrollView</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
 <tr>
 <td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>controller</td><td><a href="UI-Library-API#class-UIScrollViewController">UIScrollViewController</a></td><td></td></tr>
-<tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>last_content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -2136,210 +2495,346 @@ for dirty rectangle tracking </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init()</td><td></td><td></td></tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-UIGeneratedVBox">UIGeneratedVBox</a></td><td></td></tr>
 <tr>
-<td>init( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( content:<a href="UI-Library-API#class-UIComponent">UIComponent</a>, controller:<a href="UI-Library-API#class-UIScrollViewController">UIScrollViewController</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;update()</td><td></td><td></td></tr>
-<tr>
-<td>bottom&#95;offset()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
-Result will be negative or zero. </td></tr>
-<tr>
-<td>content&#95;height()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>create&#95;controller()</td><td><a href="UI-Library-API#class-UIScrollViewController">UIScrollViewController</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>handle( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
+<td>operator/( rhs:<a href="UI-Library-API#class-Component">Component</a> )</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+</table>
+
+
+<a name="class-VBox"><h2>class VBox</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>needs&#95;redraw()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>on&#95;prepare&#95;layout()</td><td></td><td></td></tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-VBox">VBox</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>minimum&#95;layout&#95;size( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &limited )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>perform&#95;layout( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>resolve&#95;child&#95;layout&#95;sizes( available_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+</table>
+
+
+# VList.rogue
+<a name="class-VList"><h2>class VList</h2></a>
+
+extends <a href="UI-Library-API#class-VBox">VBox</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-VList">VList</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>init&#95;object()</td><td></td><td></td></tr>
+</table>
+
+
+# VScrollView.rogue
+<a name="class-DragDelta-OBcompoundCB"><h2>class DragDelta [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( value:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [time=System.execution_time:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td><a href="UI-Library-API#class-DragDelta-compound">DragDelta</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>time</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>value</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="UI-Library-API#class-DragDelta-compound">DragDelta</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;DragDelta&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+<a name="class-VScrollView"><h2>class VScrollView</h2></a>
+
+extends <a href="UI-Library-API#class-Component">Component</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
+<tr>
+<td>active_scroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>allow_momentum_scroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>allow_overscroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>clamp_to_bounds</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>decay</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>drag_deltas</td><td><a href="Collection-Library-API#class-ListDataType">DragDelta[]</a></td><td></td></tr>
+<tr>
+<td>drag_pos</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>drag_start</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>drag_time</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
+<tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
+<tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>is_dragging</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_pressed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
+<tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>scroll_rate</td><td><a href="UI-Library-API#class-ScrollRate">ScrollRate</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>tracks_bottom</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>velocity</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>bottom&#95;offset()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
+Result will be negative or zero. </td></tr>
+<tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-VScrollView">VScrollView</a></td><td></td></tr>
+<tr>
+<td>default&#95;scroll&#95;rate()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>init&#95;object()</td><td></td><td></td></tr>
+<tr>
+<td>left&#95;offset()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>on&#95;end&#95;layout()</td><td></td><td></td></tr>
+<tr>
+<td>on&#95;layout()</td><td></td><td></td></tr>
 <tr>
 <td>on&#95;update()</td><td></td><td></td></tr>
 <tr>
-<td>on&#95;update&#95;layout()</td><td></td><td></td></tr>
+<td>on( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>on( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
 <tr>
 <td>on&#95;select( e_press:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a>, e_release:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td>
 UIScrollView consumes any original press event in preparation for dragging. If a release comes without turning into a drag, this pair of press/release events should be dispatched to the appropriate subcomponent. </td></tr>
 <tr>
-<td>on&#95;select&#95;background( position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>on&#95;select&#95;background( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>save&#95;display&#95;state()</td><td></td><td></td></tr>
+<td>right&#95;offset()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
+Result will be negative or zero. </td></tr>
 <tr>
-<td>scroll&#95;to&#95;bottom()</td><td></td><td></td></tr>
+<td>scroll&#95;position()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>scroll&#95;to&#95;top()</td><td></td><td></td></tr>
+<td>scroll( delta:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &clamp )</td><td></td><td></td></tr>
 <tr>
-<td>scroll&#95;to( content_offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>scroll&#95;to( offset:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [duration=0.5:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>scroll&#95;to( vertical_offset:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<td>set&#95;scroll&#95;position( offset:<a href="Geometry-Library-API#class-XY-compound">XY</a>, &clamp )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;content&#95;offset( content_offset:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;content&#95;offset( offset:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
-<tr>
-<td>top&#95;offset()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>top&#95;offset()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 </table>
 
 
-# UIScrollViewController.rogue
-<a name="class-StandardUIScrollViewController"><h2>class StandardUIScrollViewController</h2></a>
+# Widget.rogue
+<a name="class-Widget"><h2>class Widget</h2></a>
 
-extends <a href="UI-Library-API#class-UIScrollViewController">UIScrollViewController</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>active_scroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>allow_momentum_scroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>allow_overscroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>clamp_to_bounds</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>decay</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-<tr>
-<td>drag_delta</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>drag_deltas</td><td><a href="Collection-Library-API#class-ListDataType">IntXY[]</a></td><td></td></tr>
-<tr>
-<td>drag_pos</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>drag_start</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>drag_time</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
-<tr>
-<td>is_dragging</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is_pressed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is_scrolling_to_bottom</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is_scrolling_to_top</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>scroll_rate</td><td><a href="UI-Library-API#class-ScrollRate">ScrollRate</a></td><td></td></tr>
-<tr>
-<td>scrolling_to</td><td><a href="Core-Library-API#class-OptionalDataType-compound">XY?</a></td><td></td></tr>
-<tr>
-<td>tracks_bottom</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>velocity</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-<tr>
-<td>view</td><td><a href="UI-Library-API#class-UIScrollView">UIScrollView</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>after&#95;update&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>default&#95;scroll&#95;rate()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>on&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;update()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;update&#95;tick()</td><td></td><td></td></tr>
-<tr>
-<td>on( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>on( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>scroll&#95;to&#95;bottom()</td><td></td><td></td></tr>
-<tr>
-<td>scroll&#95;to&#95;top()</td><td></td><td></td></tr>
-<tr>
-<td>scroll( delta:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, &clamp )</td><td></td><td></td></tr>
-<tr>
-<td>scroll&#95;to( content_offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;content&#95;offset( new_offset:<a href="Geometry-Library-API#class-XY-compound">XY</a>, clamp:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-UIScrollViewController"><h2>class UIScrollViewController</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>view</td><td><a href="UI-Library-API#class-UIScrollView">UIScrollView</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( view:<a href="UI-Library-API#class-UIScrollView">UIScrollView</a> )</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;update()</td><td></td><td></td></tr>
-<tr>
-<td>after&#95;update&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>content&#95;offset()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-<tr>
-<td>on&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;update()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;update&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>on( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>on( e:<a href="UI-Library-API#class-ScrollEvent">ScrollEvent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>scroll&#95;to&#95;bottom()</td><td></td><td></td></tr>
-<tr>
-<td>scroll&#95;to&#95;top()</td><td></td><td></td></tr>
-<tr>
-<td>scroll&#95;to( new_offset:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;content&#95;offset( new_offset:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UISpacer.rogue
-<a name="class-UISpacer"><h2>class UISpacer</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>h( width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UISpacer">UISpacer</a></td><td></td></tr>
-<tr>
-<td>v( height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UISpacer">UISpacer</a></td><td></td></tr>
-</table>
+extends <a href="UI-Library-API#class-Component">Component</a>
 
 
 ### Properties
@@ -2349,590 +2844,51 @@ extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-</table>
-
-
-# UIStackLayout.rogue
-<a name="class-UIGeneratedStackLayout"><h2>class UIGeneratedStackLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UIStackLayout">UIStackLayout</a>
-
-
-### Description
-Special subclass for operator overrides 
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>operator|( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-</table>
-
-
-<a name="class-UIStackLayout"><h2>class UIStackLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Description
-Base class UIComponent implements stack layout, so this class just formalizes that inherited functionality as a UILayout. 
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-</table>
-
-
-# UITableLayout.rogue
-<a name="class-UITableColumnInfo"><h2>class UITableColumnInfo</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>fixed_width</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>weight</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
-<tr>
-<td>width</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
-computed </td></tr>
-</table>
-
-
-<a name="class-UITableEmptyCell"><h2>class UITableEmptyCell</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-UITableLayout"><h2>class UITableLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>cell_span</td><td><a href="Collection-Library-API#class-ListDataType">IntXY[]</a></td><td></td></tr>
-<tr>
-<td>columns</td><td><a href="Collection-Library-API#class-ListDataType">UITableColumnInfo[]</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>is_adding</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>next_empty</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>rows</td><td><a href="Collection-Library-API#class-ListDataType">UITableRowInfo[]</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init()</td><td></td><td></td></tr>
-<tr>
-<td>init( column_count:<a href="Core-Library-API#class-Int-primitive">Int</a>, row_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add&#95;row()</td><td></td><td></td></tr>
-<tr>
-<td>add( component:<a href="UI-Library-API#class-Entity">Entity</a> )</td><td></td><td></td></tr>
-<tr>
-<td>add( component:<a href="UI-Library-API#class-Entity">Entity</a>, span:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>column( i:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UITableColumnInfo">UITableColumnInfo</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>draw&#95;children()</td><td></td><td></td></tr>
-<tr>
-<td>get( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>index&#95;of( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;height( container_height:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;width( container_width:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>resize( new_columns:<a href="Core-Library-API#class-Int-primitive">Int</a>, new_rows:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>row( j:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UITableRowInfo">UITableRowInfo</a></td><td></td></tr>
-<tr>
-<td>set( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a>, component:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a>, component:<a href="UI-Library-API#class-UIComponent">UIComponent</a>, span:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;span( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a>, new_span:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>span( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;widths( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-</table>
-
-
-<a name="class-UITableRowInfo"><h2>class UITableRowInfo</h2></a>
-
-extends <a href="Core-Library-API#class-Object">Object</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>fixed_height</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>weight</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
-</table>
-
-
-# UIText.rogue
-<a name="class-UIText"><h2>class UIText</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>text</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>init( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( text:<a href="Core-Library-API#class-String">String</a>, font:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
-<tr>
-<td>can&#95;split&#95;h( max_width:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>create&#95;text( text:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>is&#95;br()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>on&#95;draw()</td><td></td><td></td></tr>
-<tr>
-<td>on&#95;prepare&#95;layout()</td><td></td><td></td></tr>
-<tr>
-<td>split&#95;after( i:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>split&#95;h( [max_width=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-<tr>
-<td>text&#95;content()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-</table>
-
-
-# UIVerticalLayout.rogue
-<a name="class-UIGeneratedVerticalLayout"><h2>class UIGeneratedVerticalLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UIVerticalLayout">UIVerticalLayout</a>
-
-
-### Description
-Special subclass for operator overrides 
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>operator/( rhs:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td><a href="UI-Library-API#class-UIComponent">UIComponent</a></td><td></td></tr>
-</table>
-
-
-<a name="class-UIVerticalLayout"><h2>class UIVerticalLayout</h2></a>
-
-extends <a href="UI-Library-API#class-UILayout">UILayout</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
-<tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
-<tr>
-<td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;height( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>measure&#95;content&#95;width( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;heights( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update&#95;subcomponent&#95;placement( subcomponents:<a href="Collection-Library-API#class-ListDataType">UIComponent[]</a>, container:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-</table>
-
-
-# UIWidget.rogue
-<a name="class-UIWidget"><h2>class UIWidget</h2></a>
-
-extends <a href="UI-Library-API#class-UIComponent">UIComponent</a>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
-<tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
-<tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>on_select_callback</td><td>Function()</td><td></td></tr>
 <tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>widget_state</td><td><a href="UI-Library-API#enum-UIWidgetState">UIWidgetState</a></td><td></td></tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>widget_state</td><td><a href="UI-Library-API#enum-WidgetState">WidgetState</a></td><td></td></tr>
 </table>
 
 
@@ -2943,15 +2899,17 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( component:<a href="UI-Library-API#class-UIComponent">UIComponent</a> )</td><td></td><td></td></tr>
+<td>init( component:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( label:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( label:<a href="Core-Library-API#class-String">String</a>, font:<a href="UI-Library-API#class-UIFont">UIFont</a> )</td><td></td><td></td></tr>
+<td>init( label:<a href="UI-Library-API#class-Text">Text</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>init( size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>cloned()</td><td><a href="UI-Library-API#class-Widget">Widget</a></td><td></td></tr>
+<tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
@@ -2969,21 +2927,23 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>on( e:<a href="UI-Library-API#class-PointerEvent">PointerEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>on&#95;select( on_select_callback:Function() )</td><td></td><td></td></tr>
-<tr>
 <td>release&#95;pointer&#95;focus()</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;disabled( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;is&#95;visible( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
+<td>set&#95;label( component:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;label( text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
 <td>set&#95;on&#95;select( on_select_callback:Function() )</td><td></td><td></td></tr>
 </table>
 
 
-<a name="enum-UIWidgetState"><h2>enum UIWidgetState</h2></a>
+<a name="enum-WidgetState"><h2>enum WidgetState</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Categories
 
 <table>
@@ -3004,7 +2964,7 @@ for dirty rectangle tracking </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">UIWidgetState[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">WidgetState[]</a></td><td></td></tr>
 </table>
 
 
@@ -3013,9 +2973,9 @@ for dirty rectangle tracking </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#enum-UIWidgetState">UIWidgetState</a></td><td></td></tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="UI-Library-API#enum-WidgetState">WidgetState</a></td><td></td></tr>
 <tr>
-<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#enum-UIWidgetState">UIWidgetState</a></td><td></td></tr>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="UI-Library-API#enum-WidgetState">WidgetState</a></td><td></td></tr>
 </table>
 
 
@@ -3035,11 +2995,13 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>operator==( other:<a href="UI-Library-API#enum-UIWidgetState">UIWidgetState</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>operator==( other:<a href="UI-Library-API#enum-WidgetState">WidgetState</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
@@ -3048,6 +3010,10 @@ for dirty rectangle tracking </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 

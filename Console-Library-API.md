@@ -26,7 +26,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>display()</td><td></td><td></td></tr>
 <tr>
-<td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;TextCanvas&gt;&gt;( [bg=CharacterStyle.BG_DEFAULT:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td></td></tr>
 </table>
@@ -35,11 +35,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 # ANSIColor.rogue
 <a name="class-ANSIColor-OBcompoundCB"><h2>class ANSIColor [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( color:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [mode=ANSIColorMode.COLOR_240:<a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a>] )</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
 <td>create( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 </table>
@@ -70,6 +72,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ANSIColor&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -83,9 +89,11 @@ extends <a href="Collection-Library-API#class-Byte">Byte[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
+<td>@native1</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>color_mode</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>color_mode</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -107,22 +115,254 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
-<td>init( color_mode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
-color_mode <br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;4<br>&nbsp;&nbsp;Windows is limited to COLOR&#95;16 and GRAY&#95;4<br></td></tr>
+<td>init( color_mode:<a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a> )</td><td></td><td>
+color_mode <br>&nbsp;&nbsp;COLOR&#95;240, COLOR&#95;16, GRAY&#95;24, or GRAY&#95;4<br></td></tr>
 <tr>
-<td>configure( color_mode:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<td>configure( color_mode:<a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a> )</td><td></td><td></td></tr>
 </table>
 
 
-<a name="class-ANSIColors-OBsingletonCB"><h2>class ANSIColors [singleton]</h2></a>
+<a name="class-ANSIColorLookupColor---OBsingletonCB"><h2>class ANSIColorLookupColor16 [singleton]</h2></a>
 
-extends <a href="Collection-Library-API#class-ListDataType">ANSIColor[]</a>
+extends <a href="Console-Library-API#class-ANSIColorLookup-singleton">ANSIColorLookup</a>
 
 
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native1</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>color_mode</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-ANSIColorLookupColor----OBsingletonCB"><h2>class ANSIColorLookupColor240 [singleton]</h2></a>
+
+extends <a href="Console-Library-API#class-ANSIColorLookup-singleton">ANSIColorLookup</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native1</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>color_mode</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-ANSIColorLookupGray---OBsingletonCB"><h2>class ANSIColorLookupGray24 [singleton]</h2></a>
+
+extends <a href="Console-Library-API#class-ANSIColorLookup-singleton">ANSIColorLookup</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native1</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>color_mode</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-ANSIColorLookupGray--OBsingletonCB"><h2>class ANSIColorLookupGray4 [singleton]</h2></a>
+
+extends <a href="Console-Library-API#class-ANSIColorLookup-singleton">ANSIColorLookup</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native1</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>color_mode</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+</table>
+
+
+<a name="enum-ANSIColorMode"><h2>enum ANSIColorMode</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Categories
+
+<table>
+<tr><th>Category</th><th>Value</th><th>Description</th></tr>
+<tr>
+<td>UNDEFINED</td><td>-1</td><td></td></tr>
+<tr>
+<td>COLOR_240</td><td>0</td><td></td></tr>
+<tr>
+<td>COLOR_16</td><td>1</td><td></td></tr>
+<tr>
+<td>GRAY_24</td><td>2</td><td></td></tr>
+<tr>
+<td>GRAY_4</td><td>3</td><td></td></tr>
+</table>
+
+
+### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ANSIColorMode">ANSIColorMode[]</a></td><td></td></tr>
+</table>
+
+
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+<a name="class-ANSIColors-OBsingletonCB"><h2>class ANSIColors [singleton]</h2></a>
+
+extends <a href="Collection-Library-API#class-ANSIColor">ANSIColor[]</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native90</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>BLACK</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
@@ -183,7 +423,7 @@ Used by native code to determine sizeof($DataType) </td></tr>
 # ANSIRGB.rogue
 <a name="class-ANSIRGB-OBcompoundCB"><h2>class ANSIRGB [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -225,11 +465,17 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;ANSIColor&gt;&gt;()</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
-<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ANSIRGB&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;ANSIColor&gt;&gt;( &c240, &c16, &g24, &g4 )</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;ANSIColor&gt;&gt;( [mode=ANSIColorMode.COLOR_240:<a href="Console-Library-API#enum-ANSIColorMode">ANSIColorMode</a>] )</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -386,6 +632,8 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
+<td>@native32</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
 <td>cursor</td><td><a href="Console-Library-API#class-ConsoleCursor-compound">ConsoleCursor</a></td><td></td></tr>
 <tr>
 <td>decode_utf8</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -502,7 +750,7 @@ Returns null on End-Of-Input </td></tr>
 <tr>
 <td>read&#95;line()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Character[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-Character">Character[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
@@ -520,11 +768,11 @@ setting==true: turn off echo and line buffer, turn on mouse events. <br>&nbsp;&n
 <tr>
 <td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>to&lt;&lt;Character[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Character">Character[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -537,9 +785,9 @@ setting==true: turn off echo and line buffer, turn on mouse events. <br>&nbsp;&n
 # ConsoleCursor.rogue
 <a name="class-ConsoleCursor-OBcompoundCB"><h2>class ConsoleCursor [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
-API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # Defined in Console.set&#95;cursor(), (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor-&gt;IntXY   # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor.position-&gt;IntXY  # Same as above<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
+API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # Defined in Console.set&#95;cursor(), (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor-&gt;XY   # (0,0) is top-left<br>&nbsp;&nbsp;Console.cursor.position-&gt;XY  # Same as above<br>&nbsp;&nbsp;Console.cursor += (delta&#95;x,delta&#95;y)<br>&nbsp;&nbsp;Console.cursor.save&#95;position<br>&nbsp;&nbsp;Console.cursor.restore&#95;position<br>&nbsp;&nbsp;Console.cursor.hide<br>&nbsp;&nbsp;Console.cursor.show<br>
 ### Global Properties
 
 <table>
@@ -562,7 +810,7 @@ API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # Defined in Console.set&#95;cursor(
 <tr>
 <td>operator==( other:<a href="Console-Library-API#class-ConsoleCursor-compound">ConsoleCursor</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>position()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>position()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
@@ -572,11 +820,15 @@ API <br>&nbsp;&nbsp;Console.cursor = (x,y)  # Defined in Console.set&#95;cursor(
 <tr>
 <td>show( [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;IntXY&gt;&gt;()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
-<tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ConsoleCursor&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;XY&gt;&gt;()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
 <td>x()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -659,7 +911,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 # ConsoleEvent.rogue
 <a name="class-ConsoleEvent-OBcompoundCB"><h2>class ConsoleEvent [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -711,13 +963,17 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
 <td>unicode()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
 </table>
 
 
 <a name="enum-ConsoleEventType"><h2>enum ConsoleEventType</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Categories
 
 <table>
@@ -744,7 +1000,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">ConsoleEventType[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-ConsoleEventType">ConsoleEventType[]</a></td><td></td></tr>
 </table>
 
 
@@ -775,6 +1031,8 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -788,12 +1046,16 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 <a name="enum-UnixConsoleMouseEventType"><h2>enum UnixConsoleMouseEventType</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Categories
 
 <table>
@@ -822,7 +1084,7 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">UnixConsoleMouseEventType[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-UnixConsoleMouseEventType">UnixConsoleMouseEventType[]</a></td><td></td></tr>
 </table>
 
 
@@ -853,6 +1115,8 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -866,6 +1130,10 @@ incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -917,7 +1185,7 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 <tr>
 <td>decode_utf8</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>events</td><td><a href="Collection-Library-API#class-ListDataType">ConsoleEvent[]</a></td><td>
+<td>events</td><td><a href="Collection-Library-API#class-ConsoleEvent">ConsoleEvent[]</a></td><td>
 All keyboard and mouse events get turned into ConsoleEvents and queued here </td></tr>
 <tr>
 <td>windows_button_state</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
@@ -986,6 +1254,23 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 
 <a name="class-WindowsInputRecord-OBcompoundCB"><h2>class WindowsInputRecord [compound]</h2></a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native54</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native55</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native56</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native57</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native58</td><td>RogueCNativeProperty</td><td></td></tr>
+</table>
+
 
 ### Methods
 
@@ -1001,6 +1286,10 @@ extends <a href="Console-Library-API#class-ConsoleMode">ConsoleMode</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;WindowsInputRecord&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1148,22 +1437,11 @@ Returns the full escape sequence activating the given code. Example: println Con
 # ConsoleUI.rogue
 <a name="class-ConsoleUI"><h2>class ConsoleUI</h2></a>
 
-extends <a href="UI-Library-API#class-UI">UI</a>
+extends <a href="UI-Library-API#class-UI-singleton">UI</a>
 
 
-### Global Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>bold_font</td><td><a href="Console-Library-API#class-ConsoleUIFont-singleton">ConsoleUIFont</a></td><td></td></tr>
-<tr>
-<td>inverse_font</td><td><a href="Console-Library-API#class-ConsoleUIFont-singleton">ConsoleUIFont</a></td><td></td></tr>
-<tr>
-<td>underline_font</td><td><a href="Console-Library-API#class-ConsoleUIFont-singleton">ConsoleUIFont</a></td><td></td></tr>
-</table>
-
-
+### Description
+bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : ConsoleUIFont 
 ### Properties
 
 <table>
@@ -1171,60 +1449,77 @@ extends <a href="UI-Library-API#class-UI">UI</a>
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
-<td>button_pressed</td><td><a href="Collection-Library-API#class-ListDataType">Logical[]</a></td><td></td></tr>
+<td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
 <tr>
-<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
+<tr>
+<td>button_pressed</td><td><a href="Collection-Library-API#class-Logical">Logical[]</a></td><td></td></tr>
+<tr>
+<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
+<tr>
+<td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>default_font</td><td><a href="UI-Library-API#class-UIFont">UIFont</a></td><td></td></tr>
+<td>default_font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>dirty_region_tracker</td><td><a href="UI-Library-API#class-DirtyRegionTracker">DirtyRegionTracker</a></td><td></td></tr>
+<td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>draw_order</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>dt</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
-<tr>
-<td>first_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>is_running</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>keep_active_timer</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
 <tr>
-<td>keyboard_focus</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>keyboard_focus</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
 <tr>
-<td>last_child</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>last_placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td>
-for dirty rectangle tracking </td></tr>
+<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
 <tr>
-<td>last_update_ms</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>max_event_window_ms</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>max_events_processed</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>mouse_position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntXY?</a></td><td></td></tr>
+<td>mouse_position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">XY?</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>next</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>needs_layout</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>parent</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>needs_redraw</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>placement</td><td><a href="UI-Library-API#class-Placement2D-compound">Placement2D</a></td><td></td></tr>
+<td>next</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>pointer_focus</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
-<td>position</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>parameters</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>properties</td><td><a href="UI-Library-API#class-DynamicProperty">DynamicProperty</a></td><td></td></tr>
+<td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>pointer_focus</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
+<tr>
+<td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>snap_to_pixel_coordinates</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>update_timer</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
+<td>update_timeout</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
+<tr>
+<td>weight</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -1233,21 +1528,17 @@ for dirty rectangle tracking </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init()</td><td></td><td></td></tr>
+<td>cloned()</td><td><a href="Console-Library-API#class-ConsoleUI">ConsoleUI</a></td><td></td></tr>
 <tr>
-<td>init( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
-<tr>
-<td>init( size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
-<tr>
-<td>default&#95;font()</td><td><a href="Console-Library-API#class-ConsoleUIFont-singleton">ConsoleUIFont</a></td><td></td></tr>
-<tr>
-<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="UI-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
 <tr>
-<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>draw()</td><td></td><td></td></tr>
+<tr>
+<td>font()</td><td><a href="Console-Library-API#class-ConsoleUIFont-singleton">ConsoleUIFont</a></td><td></td></tr>
 <tr>
 <td>handle( e:<a href="UI-Library-API#class-KeyEvent">KeyEvent</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1257,10 +1548,11 @@ for dirty rectangle tracking </td></tr>
 <tr>
 <td>handle( e:<a href="UI-Library-API#class-TextEvent">TextEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>handle( type:<a href="Core-Library-API#class-Int-primitive">Int</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a>, e:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td>
+<td>handle( type:<a href="Core-Library-API#enum-GlobalID">GlobalID</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a>, e:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td>
 Only called when e is a pointer or scroll event </td></tr>
 <tr>
-<td>init&#95;object()</td><td></td><td></td></tr>
+<td>init&#95;object()</td><td></td><td>
+if (not bold_font) <br>&nbsp;&nbsp;bold&#95;font = default&#95;font.cloned.[ bold=true ]<br>&nbsp;&nbsp;inverse&#95;font = default&#95;font.cloned.[ inverse=true ]<br>&nbsp;&nbsp;underline&#95;font = default&#95;font.cloned.[ underline=true ]<br>endIf </td></tr>
 <tr>
 <td>keep&#95;active( seconds:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1274,9 +1566,7 @@ Only called when e is a pointer or scroll event </td></tr>
 <tr>
 <td>send&#95;release&#95;event( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, event:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;clip( clip:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
-<tr>
-<td>update()</td><td></td><td></td></tr>
+<td>set&#95;clip( clip:<a href="Core-Library-API#class-OptionalDataType-compound">Box?</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -1286,6 +1576,8 @@ Only called when e is a pointer or scroll event </td></tr>
 extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 
 
+### Description
+All console UI drawing commands should draw characters to this singleon. 
 ### Properties
 
 <table>
@@ -1293,15 +1585,15 @@ extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 <tr>
 <td>autoscroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>buffer</td><td><a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a></td><td></td></tr>
+<td>buffer</td><td><a href="Collection-Library-API#class-StyledCharacter">StyledCharacter[]</a></td><td></td></tr>
 <tr>
 <td>builder</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
 <tr>
-<td>cursor</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>cursor</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>displayed</td><td><a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a></td><td></td></tr>
+<td>displayed</td><td><a href="Collection-Library-API#class-StyledCharacter">StyledCharacter[]</a></td><td></td></tr>
 <tr>
 <td>height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1314,23 +1606,13 @@ extends <a href="Console-Library-API#class-TextCanvas">TextCanvas</a>
 # ConsoleUIFont.rogue
 <a name="class-ConsoleUIFont-OBsingletonCB"><h2>class ConsoleUIFont [singleton]</h2></a>
 
-extends <a href="UI-Library-API#class-UIFont">UIFont</a>
+extends <a href="UI-Library-API#class-Font">Font</a>
 
 
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>bg_color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>color</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
-<td>is_bold</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is_inverse</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is_underline</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1345,32 +1627,28 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <tr>
 <td>cloned()</td><td><a href="Console-Library-API#class-ConsoleUIFont-singleton">ConsoleUIFont</a></td><td></td></tr>
 <tr>
-<td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>draw( text:<a href="Core-Library-API#class-String">String</a>, position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>height()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>draw( text:<a href="UI-Library-API#class-Text">Text</a> )</td><td></td><td></td></tr>
+<tr>
+<td>height()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>measure( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-<tr>
-<td>set&#95;bold( is_bold:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;inverse( is_inverse:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
-<tr>
-<td>set&#95;underline( is_underline:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 </table>
 
 
 # TextCanvas.rogue
 <a name="class-CharacterStyle-OBcompoundCB"><h2>class CharacterStyle [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>bg_colors</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td></td></tr>
+<td>bg_colors</td><td><a href="Collection-Library-API#class-Int">Int[]</a></td><td></td></tr>
 <tr>
-<td>fg_colors</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td></td></tr>
+<td>fg_colors</td><td><a href="Collection-Library-API#class-Int">Int[]</a></td><td></td></tr>
 <tr>
 <td>is_truecolor_supported</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
@@ -1430,6 +1708,10 @@ extends <a href="UI-Library-API#class-UIFont">UIFont</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;CharacterStyle&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1486,6 +1768,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bg&#95;yellow()</td><td></td><td></td></tr>
 <tr>
+<td>bg( color:<a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a> )</td><td></td><td></td></tr>
+<tr>
 <td>bg( color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
 <td>bg( color:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
@@ -1540,6 +1824,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>fg&#95;yellow()</td><td></td><td></td></tr>
 <tr>
+<td>fg( color:<a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a> )</td><td></td><td></td></tr>
+<tr>
 <td>fg( color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
 <td>fg( color:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
@@ -1562,13 +1848,15 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <a name="class-StyledCharacter-OBcompoundCB"><h2>class StyledCharacter [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>create( [value=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>], [style=CharacterStyle.NONE:<a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a>] )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
+<tr>
+<td>create( value:<a href="Core-Library-API#class-Character-primitive">Character</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [fg=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [bg=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
 <tr>
 <td>create( value:<a href="Core-Library-API#class-Character-primitive">Character</a>, fg:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bg:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
 </table>
@@ -1599,6 +1887,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;StyledCharacter&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1607,8 +1899,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-PrintWriter-OBaspectCB">PrintWriter</a>, <a href="IO-Library-API#class-BufferedPrintWriterOAOA$bufferCACA-OBaspectCB">BufferedPrintWriter<<$buffer>></a>
-### Description
-A 2D canvas of styled console text. 
 ### Properties
 
 <table>
@@ -1616,15 +1906,15 @@ A 2D canvas of styled console text.
 <tr>
 <td>autoscroll</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>buffer</td><td><a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a></td><td></td></tr>
+<td>buffer</td><td><a href="Collection-Library-API#class-StyledCharacter">StyledCharacter[]</a></td><td></td></tr>
 <tr>
 <td>builder</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a></td><td></td></tr>
+<td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
 <tr>
-<td>cursor</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>cursor</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>displayed</td><td><a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a></td><td></td></tr>
+<td>displayed</td><td><a href="Collection-Library-API#class-StyledCharacter">StyledCharacter[]</a></td><td></td></tr>
 <tr>
 <td>height</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1645,7 +1935,7 @@ A 2D canvas of styled console text.
 <tr>
 <td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, [fill=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, buffer:<a href="Collection-Library-API#class-ListDataType">StyledCharacter[]</a> )</td><td></td><td></td></tr>
+<td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, buffer:<a href="Collection-Library-API#class-StyledCharacter">StyledCharacter[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>init( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, content:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1669,32 +1959,37 @@ Prints to the standard output or a specified PrintWriter. </td></tr>
 <td>display( x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 (0,0) is the top-left corner of the console </td></tr>
 <tr>
-<td>display( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>display( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
+<td>draw( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
+<td>draw( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
+<td>draw( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
 Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;D F<br>&nbsp;&nbsp;GHI<br>Example: <br>&nbsp;&nbsp;ABBBBC<br>&nbsp;&nbsp;D    F<br>&nbsp;&nbsp;D    F<br>&nbsp;&nbsp;GHHHHI<br></td></tr>
+<tr>
+<td>draw( characters:<a href="Collection-Library-API#class-StyledCharacter">StyledCharacter[]</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a>, [position=XY.zero:<a href="Geometry-Library-API#class-XY-compound">XY</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>draw( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>draw( src:<a href="Console-Library-API#class-TextCanvas">TextCanvas</a>, x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( src:<a href="Console-Library-API#class-TextCanvas">TextCanvas</a>, xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>draw( src:<a href="Console-Library-API#class-TextCanvas">TextCanvas</a>, xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
-<td>draw( text_image:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a>, [position=IntXY.zero:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>] )</td><td></td><td></td></tr>
+<td>draw( text_image:<a href="Core-Library-API#class-String">String</a>, width:<a href="Core-Library-API#class-Int-primitive">Int</a>, [position=XY.zero:<a href="Geometry-Library-API#class-XY-compound">XY</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>draw&#95;frame( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, &thick )</td><td></td><td>
+Draws a box-character frame, e.g.: ┌───────┐ ┏━━━━━━┓ │Default│ ┃&amp;thick┃ │(thin) │ ┗━━━━━━┛ └───────┘ </td></tr>
 <tr>
 <td>expand( left:<a href="Core-Library-API#class-Int-primitive">Int</a>, top:<a href="Core-Library-API#class-Int-primitive">Int</a>, right:<a href="Core-Library-API#class-Int-primitive">Int</a>, bottom:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>expand( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>fill( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
+<td>fill( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
-<td>fill( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
+<td>fill( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>fill( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
+<td>fill( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
 Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbsp;GHI<br>Example: <br>&nbsp;&nbsp;ABBBBC<br>&nbsp;&nbsp;DEEEEF<br>&nbsp;&nbsp;DEEEEF<br>&nbsp;&nbsp;GHHHHI<br></td></tr>
 <tr>
 <td>fill( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
@@ -1711,13 +2006,13 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>get( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
 <tr>
-<td>get( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
+<td>get( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a></td><td></td></tr>
 <tr>
 <td>indent()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>invalidate()</td><td></td><td></td></tr>
 <tr>
-<td>invalidate( bounds:<a href="Geometry-Library-API#class-IntBox-compound">IntBox</a> )</td><td></td><td></td></tr>
+<td>invalidate( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td></td><td></td></tr>
 <tr>
 <td>pixellated( [style=CharacterStyle.NONE:<a href="Console-Library-API#class-CharacterStyle-compound">CharacterStyle</a>] )</td><td><a href="Console-Library-API#class-TextCanvas">TextCanvas</a></td><td>
 "Pixellates" non-space characters in this TextCanvas into quarter block characters. The height of the resulting TextCanvas is half what it originally was. See also: Console/ANSIBitmap.rogue <br><br>Example: <br>&nbsp;&nbsp;uses Console/TextCanvas<br>&nbsp;&nbsp;local st = @|######<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #   ####    ####   #    #  ######<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #  #    #  #    #  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|######   #    #  #       #    #  #####<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#   #    #    #  #  ###  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#    #   #    #  #    #  #    #  #<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|#     #   ####    ####    ####   ######<br><br>&nbsp;&nbsp;println TextCanvas( st.split('\n') ).pixellated<br><br>Output: <br><br>&nbsp;&nbsp;█▀▀▀▀▀▄   ▄▄▄▄    ▄▄▄▄   ▄    ▄  ▄▄▄▄▄▄<br>&nbsp;&nbsp;█▄▄▄▄▄▀  █    █  █    ▀  █    █  █▄▄▄▄<br>&nbsp;&nbsp;█   ▀▄   █    █  █  ▀▀█  █    █  █<br>&nbsp;&nbsp;▀     ▀   ▀▀▀▀    ▀▀▀▀    ▀▀▀▀   ▀▀▀▀▀▀<br></td></tr>
@@ -1760,7 +2055,7 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>println( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>resize( new_size:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>resize( new_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
 <td>resize( new_width:<a href="Core-Library-API#class-Int-primitive">Int</a>, new_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1772,19 +2067,19 @@ Pattern: "ABCDEFGHI" where: <br>&nbsp;&nbsp;ABC<br>&nbsp;&nbsp;DEF<br>&nbsp;&nbs
 <tr>
 <td>set( i:<a href="Core-Library-API#class-Int-primitive">Int</a>, j:<a href="Core-Library-API#class-Int-primitive">Int</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
+<td>set( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a>, ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set( xy:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
+<td>set( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a>, ch:<a href="Console-Library-API#class-StyledCharacter-compound">StyledCharacter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;clip( new_clip:<a href="Core-Library-API#class-OptionalDataType-compound">IntBox?</a> )</td><td></td><td></td></tr>
+<td>set&#95;clip( new_clip:<a href="Core-Library-API#class-OptionalDataType-compound">Box?</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;cursor( new_pos:<a href="Geometry-Library-API#class-IntXY-compound">IntXY</a> )</td><td></td><td></td></tr>
+<td>set&#95;cursor( new_pos:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;indent( new_indent:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>shift( dx:<a href="Core-Library-API#class-Int-primitive">Int</a>, dy:<a href="Core-Library-API#class-Int-primitive">Int</a>, [fill_ch=' ':<a href="Core-Library-API#class-Character-primitive">Character</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>style()</td><td><a href="Console-Library-API#class-CurrentCharacterStyle">CurrentCharacterStyle</a></td><td></td></tr>
 <tr>

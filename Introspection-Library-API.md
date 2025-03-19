@@ -9,7 +9,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>method_table</td><td><a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
+<td>method_table</td><td><a href="Collection-Library-API#class-MethodInfo">MethodInfo[]</a></td><td></td></tr>
 </table>
 
 
@@ -45,7 +45,7 @@ context <br>&nbsp;&nbsp;The context object to call the method on.<br><br>args <b
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>parameters</td><td><a href="Collection-Library-API#class-ListDataType">ParameterInfo[]</a></td><td></td></tr>
+<td>parameters</td><td><a href="Collection-Library-API#class-ParameterInfo">ParameterInfo[]</a></td><td></td></tr>
 <tr>
 <td>return_type_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -78,7 +78,7 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 
 <a name="class-ParameterInfo-OBcompoundCB"><h2>class ParameterInfo [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -108,7 +108,7 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>operator==( other:<a href="Introspection-Library-API#class-ParameterInfo-compound">ParameterInfo</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>parameter&#95;module&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>parameter&#95;library&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>parameter&#95;type&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -118,14 +118,18 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 # PropertyInfo.rogue
 <a name="class-PropertyInfo-OBcompoundCB"><h2>class PropertyInfo [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -140,7 +144,8 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <td>set&#95;global&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td>
 &lt;Compiler will insert generated code here&gt; </td></tr>
 <tr>
-<td>set&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Variant-compound">Variant</a>, new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
+<td>set&#95;property( id:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, context:<a href="Core-Library-API#class-Variant-compound">Variant</a>, new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td>
+&lt;Compiler will insert generated code here&gt; </td></tr>
 </table>
 
 
@@ -184,7 +189,11 @@ Call this object method. <br><br>context <br>&nbsp;&nbsp;The context object to c
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>type()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -214,25 +223,25 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>attributes</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>attributes</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>class_data_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>global_methods</td><td><a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
+<td>global_methods</td><td><a href="Collection-Library-API#class-MethodInfo">MethodInfo[]</a></td><td></td></tr>
 <tr>
 <td>global_properties</td><td><a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a></td><td></td></tr>
 <tr>
-<td>id</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>library_context</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>methods</td><td><a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a></td><td></td></tr>
-<tr>
-<td>module_name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>methods</td><td><a href="Collection-Library-API#class-MethodInfo">MethodInfo[]</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>properties</td><td><a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a></td><td></td></tr>
+<tr>
+<td>scoped_name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -243,6 +252,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init()</td><td></td><td></td></tr>
 <tr>
+<td>base&#95;class()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
+<td>base&#95;type&#95;count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>base&#95;type( i:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
 <td>create&#95;object()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>create&#95;object&lt;&lt;$AsType&gt;&gt;()</td><td>$AsType</td><td></td></tr>
@@ -251,7 +266,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>find&#95;global&#95;property( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">PropertyInfo?</a></td><td></td></tr>
 <tr>
-<td>find&#95;method( method_list:<a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, [arg_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
+<td>find&#95;method( method_list:<a href="Collection-Library-API#class-MethodInfo">MethodInfo[]</a>, name_or_sig:<a href="Core-Library-API#class-String">String</a>, [arg_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
 <td>find&#95;method( name_or_sig:<a href="Core-Library-API#class-String">String</a>, [arg_count=null:<a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a>] )</td><td><a href="Introspection-Library-API#class-MethodInfo">MethodInfo</a></td><td></td></tr>
 <tr>
@@ -271,9 +286,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is&#95;primitive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>read&#95;methods( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="Collection-Library-API#class-ListDataType">MethodInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>is&#95;singleton()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>read&#95;properties( data_index:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, list:<a href="Collection-Library-API#class-PropertyInfo">PropertyInfo[]</a>, &is_global )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>scoped&#95;name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>set&#95;singleton( new_value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
+<tr>
+<td>singleton()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -281,7 +300,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <a name="class-TypeInfoIterator-OBcompoundCB"><h2>class TypeInfoIterator [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -325,9 +344,13 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;TypeInfo[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a>] )</td><td><a href="Collection-Library-API#class-ListDataType">TypeInfo[]</a></td><td></td></tr>
+<td>to&lt;&lt;TypeInfo[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-TypeInfo">TypeInfo[]</a>] )</td><td><a href="Collection-Library-API#class-TypeInfo">TypeInfo[]</a></td><td></td></tr>
+<tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-TypeInfo">TypeInfo[]</a>] )</td><td><a href="Collection-Library-API#class-TypeInfo">TypeInfo[]</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 

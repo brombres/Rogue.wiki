@@ -1,7 +1,7 @@
 # File.rogue
 <a name="class-File-OBcompoundCB"><h2>class File [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -77,6 +77,8 @@ Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <tr>
 <td>has&#95;parent()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>is&#95;absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;folder()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -84,6 +86,9 @@ Example: alpha/beta/image*.png -&gt; alpha/beta </td></tr>
 <td>is&#95;hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>is&#95;valid&#95;utf8()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is&#95;different&#95;than( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns false if 'this' and 'other' both exist, are the same size, and contain the same bytes. </td></tr>
 <tr>
 <td>is&#95;newer&#95;than( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -99,14 +104,17 @@ discard_bom <br>&nbsp;&nbsp;Discard the Byte Order Marker, if it exists.<br></td
 <tr>
 <td>load&#95;as&#95;string( [encoding=StringEncoding.AUTODETECT:<a href="Core-Library-API#enum-StringEncoding">StringEncoding</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>matches( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a>, &ignore_case )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>operator/( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>operator/( other_filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
 <td>operator/( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
-<td>operator==( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
-Returns true if 'this' and 'other' both exist, are the same size, and have the same CRC32. </td></tr>
+<td>operator&lt;&gt;( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>parent( [level=1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
 <tr>
@@ -143,6 +151,12 @@ Returns the last modified time. </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;File&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>touch()</td><td></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
 <td>with&#95;destination( destination:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td>
 Uses console-style filename and folder rules to modify a source filepath given a destination filepath. <br><br>File( "folder1/filename1" ).with_destination( File("folder2/filename2") ) -&gt; "folder2/filename2" File( "folder1/filename1" ).with_destination( File("folder2") )           -&gt; "folder2/filename1" File( "folder1/filename1" ).with_destination( File("filename2") )         -&gt; "filename2" File( "filename1" ).with_destination( File("folder2/filename2") )         -&gt; "folder2/filename2" File( "filename1" ).with_destination( File("folder2") )                   -&gt; "folder2/filename1" File( "filename1" ).with_destination( File("filename2") )                 -&gt; "filename2" File( "folder1" ).with_destination( File("folder2/filename2") )           -&gt; "folder2/filename2" File( "folder1" ).with_destination( File("folder2") )                     -&gt; "folder2/folder1" File( "folder1" ).with_destination( File("filename2") )                   -&gt; "filename2" (folder1 renamed to filename2) <br><br>Definitions - path:     .exists and .is_folder - filename: not .exists or (.exists and not .is_folder) </td></tr>
@@ -346,7 +360,7 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 
 <a name="enum-FileListingOption-OBbitflagsCB"><h2>enum FileListingOption [bitflags]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Categories
 
 <table>
@@ -373,7 +387,7 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">FileListingOption[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-FileListingOption">FileListingOption[]</a></td><td></td></tr>
 </table>
 
 
@@ -402,23 +416,21 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
+<td>absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
-<td>is&#95;absolute()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>files()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;files()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>folders()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>is&#95;folders()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>is&#95;ignore&#95;hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;omit&#95;path()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;recursive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>is&#95;unsorted()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>ignore&#95;hidden()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>omit&#95;path()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>operator!()</td><td><a href="FileIO-Library-API#enum-FileListingOption-bitflags">FileListingOption</a></td><td></td></tr>
 <tr>
@@ -432,32 +444,40 @@ Without this fix, "**Alpha*" would not match "Source/Alpha.rogue" </td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;absolute( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>recursive()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;files( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;absolute( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;folders( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;files( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;ignore&#95;hidden( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;folders( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;omit&#95;path( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;ignore&#95;hidden( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;recursive( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;omit&#95;path( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;is&#95;unsorted( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<td>set&#95;recursive( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;unsorted( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
+<td>unsorted()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 </table>
 
 
 # FilePattern.rogue
 <a name="class-FilePattern-OBcompoundCB"><h2>class FilePattern [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -493,6 +513,10 @@ Determines whether or not the given filepath matches the given semi-Unix/Dos-sty
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;FilePattern&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -506,6 +530,8 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native5</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -574,8 +600,6 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-Manages a set of filepath strings. 
 ### Properties
 
 <table>
@@ -620,7 +644,7 @@ Manages a set of filepath strings.
 <tr>
 <td>filepaths()</td><td><a href="Collection-Library-API#class-TableValuesIteratorKeyTypeValueType-compound">TableValuesIterator&lt;&lt;String,String&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>files()</td><td><a href="Collection-Library-API#class-ListDataType">File[]</a></td><td></td></tr>
+<td>files()</td><td><a href="Collection-Library-API#class-File">File[]</a></td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -630,7 +654,7 @@ Manages a set of filepath strings.
 <tr>
 <td>relative&#95;filepaths()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
 <tr>
-<td>relative&#95;files()</td><td><a href="Collection-Library-API#class-ListDataType">File[]</a></td><td></td></tr>
+<td>relative&#95;files()</td><td><a href="Collection-Library-API#class-File">File[]</a></td><td></td></tr>
 <tr>
 <td>relative&#95;filepath( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -649,7 +673,7 @@ Removes files from this listing but not from the filesystem - use delete() for t
 <td>sync&#95;to( dest_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose, &keep_unused, &dry_run, &missing_only, &if_newer )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 If 'if_newer' is not specified then files are copied if they are different. </td></tr>
 <tr>
-<td>to&lt;&lt;File[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">File[]</a></td><td></td></tr>
+<td>to&lt;&lt;File[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-File">File[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -667,6 +691,8 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native6</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -727,8 +753,6 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-Useful when a re-entrant program needs a mutex - for example a CGI program that is invoked multiple times concurrently. <br><br>USAGE <br>&nbsp;&nbsp;uses FileIO/MutexFile<br><br>&nbsp;&nbsp;use MutexFile("Mutex")<br>&nbsp;&nbsp;&nbsp;&nbsp;... # do other stuff<br>&nbsp;&nbsp;endUse<br>
 ### Properties
 
 <table>

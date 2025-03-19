@@ -1,7 +1,9 @@
 # Averager.rogue
 <a name="class-AveragerOAOA$DataTypeCACA-OBcompoundCB"><h2>class Averager<<$DataType>> [compound]</h2></a>
 
+augments <a href="Math-Library-API#class-AveragerDataType-compound">Averager&lt;&lt;$DataType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
 Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Math/Averager<br><br>&nbsp;&nbsp;local avg = Averager&lt;&lt;Int32&gt;&gt;()<br>&nbsp;&nbsp;avg.add( 48 )<br>&nbsp;&nbsp;avg.add( 49 )<br>&nbsp;&nbsp;avg.add( 51 )<br>&nbsp;&nbsp;avg.add( 52 )<br>&nbsp;&nbsp;@trace avg.sum      # 200<br>&nbsp;&nbsp;@trace avg.count    # 4<br>&nbsp;&nbsp;@trace avg.average  # 50.0<br>
 ### Properties
@@ -33,13 +35,17 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Averager&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 # AxisAngle.rogue
 <a name="class-AxisAngle-OBcompoundCB"><h2>class AxisAngle [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -76,13 +82,19 @@ Convenience class for calculating a numerical average. <br><br>EXAMPLE <br>&nbsp
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;AxisAngle&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 # Best.rogue
 <a name="class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB"><h2>class Best<<$DataType,$ScoreType>> [compound]</h2></a>
 
+augments <a href="Math-Library-API#class-BestDataTypeScoreType-compound">Best&lt;&lt;$DataType,$ScoreType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
 Tracks the best (value,score) pair among all considered pairs. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the index of the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Int32,Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br>&nbsp;&nbsp;# The comparison function (a,b) should return true when score 'a' is better than score 'b'.<br><br>&nbsp;&nbsp;forEach (value at i in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( i, value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: numbers[$] = $" (best.value,best.score)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
 ### Global Methods
@@ -130,12 +142,18 @@ Returns 'true' if a new best value is stored. </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType,$ScoreType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 <a name="class-BestOAOA$DataTypeCACA-OBcompoundCB"><h2>class Best<<$DataType>> [compound]</h2></a>
 
+augments <a href="Math-Library-API#class-BestDataType-compound">Best&lt;&lt;$DataType&gt;&gt;</a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
 Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br><br>&nbsp;&nbsp;forEach (value in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: $" (best.value)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
 ### Global Methods
@@ -181,6 +199,10 @@ Returns 'true' if a new best value is stored. </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Best&lt;&lt;$DataType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -190,8 +212,6 @@ Returns 'true' if a new best value is stored. </td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-Allows integers of any size to be represented and manipulated. BigInt operations are significantly slower than operations on primitive Int32/Int64 types so BigInt objects should only be used when you require integers with more than 64 bits. <br><br>BigInt objects are immutable; operations produce new BigInt objects as side effects instead of altering operands. <br><br>BigInt numbers are modeled using sign-magnitude; they are not 2's complement and the sign cannot be directly changed through a bitwise operation (only incidentally, as when a negative number is AND'd with zero to produce a zero result). <br><br>BigInt values are stored as a series of unsigned 16-bit Int32 values.  Their total bit size (in multiples of 16) is only what's necessary to represent a number's magnitude. <br><br>Similar to Java's BigInt class. <br><br>Examples: <br>&nbsp;&nbsp;println( BigInt(123456) ^ BigInt("1000101",2) )<br>&nbsp;&nbsp;println( "2^100 = $" (BigInt(2) ^ 100) )<br>
 ### Global Properties
 
 <table>
@@ -213,7 +233,7 @@ Allows integers of any size to be represented and manipulated. BigInt operations
 <tr>
 <td>ten_e72</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>values</td><td><a href="Collection-Library-API#class-ListDataType">BigInt[]</a></td><td></td></tr>
+<td>values</td><td><a href="Collection-Library-API#class-BigInt">BigInt[]</a></td><td></td></tr>
 <tr>
 <td>zero</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 </table>
@@ -238,7 +258,7 @@ Creates a BigInt object out of an Int64 value.  If 'n' is 0..15 then a pre-defin
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>data</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>data</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>sign_flag</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 1 or -1 </td></tr>
@@ -348,7 +368,7 @@ Returns -1, 0, or 1. </td></tr>
 
 <a name="class-BigIntDivideAndModResult-OBcompoundCB"><h2>class BigIntDivideAndModResult [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -383,6 +403,10 @@ Returns -1, 0, or 1. </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BigIntDivideAndModResult&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -394,7 +418,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 # Degrees.rogue
 <a name="class-Degrees-OBcompoundCB"><h2>class Degrees [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -432,6 +456,8 @@ Returns the smallest number of degrees necessary to get from this angle to the s
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>floor()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>operator-()</td><td><a href="Math-Library-API#class-Degrees-compound">Degrees</a></td><td></td></tr>
 <tr>
@@ -480,6 +506,10 @@ Returns the smallest number of degrees necessary to get from this angle to the s
 <td>to&lt;&lt;Real&gt;&gt;()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -491,6 +521,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 # Matrix.rogue
 <a name="class-Matrix-OBcompoundCB"><h2>class Matrix [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>homogeneous_depth</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>left_handed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
 
 
 ### Global Methods
@@ -504,15 +545,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>decimal&#95;digit&#95;count( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
+<td>frustum( left:<a href="Core-Library-API#class-Real-primitive">Real</a>, right:<a href="Core-Library-API#class-Real-primitive">Real</a>, bottom:<a href="Core-Library-API#class-Real-primitive">Real</a>, top:<a href="Core-Library-API#class-Real-primitive">Real</a>, z_near:<a href="Core-Library-API#class-Real-primitive">Real</a>, z_far:<a href="Core-Library-API#class-Real-primitive">Real</a>, [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
 <td>identity()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>look&#95;at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, up:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>look&#95;at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, [up=XYZ(0,-1,0):<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>perspective( fov_y:<a href="Math-Library-API#class-Radians-compound">Radians</a>, aspect_ratio:<a href="Core-Library-API#class-Real-primitive">Real</a>, z_near:<a href="Core-Library-API#class-Real-primitive">Real</a>, z_far:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Returns a right-handed projection matrix (OpenGL is also right-hand). </td></tr>
+<td>mode&#95;2dx( width:<a href="Core-Library-API#class-Real-primitive">Real</a>, height:<a href="Core-Library-API#class-Real-primitive">Real</a>, [depth_scale=1.0:<a href="Core-Library-API#class-Real-primitive">Real</a>], [perspective_center=XY(0.5,0.5):<a href="Geometry-Library-API#class-XY-compound">XY</a>], [invert_y=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>perspective( left:<a href="Core-Library-API#class-Real-primitive">Real</a>, top:<a href="Core-Library-API#class-Real-primitive">Real</a>, right:<a href="Core-Library-API#class-Real-primitive">Real</a>, bottom:<a href="Core-Library-API#class-Real-primitive">Real</a>, near:<a href="Core-Library-API#class-Real-primitive">Real</a>, far:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Based on https://www.opengl.org/sdk/docs/man2/xhtml/glFrustum.xml </td></tr>
+<td>orthographic( left:<a href="Core-Library-API#class-Real-primitive">Real</a>, right:<a href="Core-Library-API#class-Real-primitive">Real</a>, bottom:<a href="Core-Library-API#class-Real-primitive">Real</a>, top:<a href="Core-Library-API#class-Real-primitive">Real</a>, near:<a href="Core-Library-API#class-Real-primitive">Real</a>, far:<a href="Core-Library-API#class-Real-primitive">Real</a>, [offset=0.0:<a href="Core-Library-API#class-Real-primitive">Real</a>], [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
+<td>perspective( fov_y:<a href="Math-Library-API#class-Radians-compound">Radians</a>, aspect_ratio:<a href="Core-Library-API#class-Real-primitive">Real</a>, z_near:<a href="Core-Library-API#class-Real-primitive">Real</a>, z_far:<a href="Core-Library-API#class-Real-primitive">Real</a>, [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>rotate( degrees:<a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -522,9 +565,15 @@ Based on https://www.opengl.org/sdk/docs/man2/xhtml/glFrustum.xml </td></tr>
 <tr>
 <td>rotate&#95;x( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
+<td>rotate&#95;xy( radians:<a href="Geometry-Library-API#class-RadiansXY-compound">RadiansXY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
+<td>rotate&#95;xyz( radians:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td></td><td></td></tr>
+<tr>
 <td>rotate&#95;y( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>rotate&#95;z( theta:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
+<td>rotate&#95;zyx( radians:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td></td><td></td></tr>
 <tr>
 <td>scale( k:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -543,8 +592,14 @@ x_yz: amount that x is sheared proportional to changes in y and z y_xz: amount t
 <tr>
 <td>shear( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
+<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
 <td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Returns a transformation matrix that will position a [0,0 1x1] coordinate box in 2DX space - everything is in 2D except for the Z coordinate that is applied at the end to move the image closer to (z &gt; 0) or farther away from (z &lt; 0) the camera. </td></tr>
+Returns a transformation matrix that will position a [0,0 1x1] coordinate box in 2D+ space </td></tr>
+<tr>
+<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
+<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, h_flip:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, v_flip:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>transform( size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
 Performs a partial 2D transform for size and anchor. The typical full tranform set for a [0,0 1x1] box in the order they'd be pushed on a transform stack: <br><br>&nbsp;&nbsp;translate( position )<br>&nbsp;&nbsp;rotate&#95;z( rotation )<br>&nbsp;&nbsp;scale( size )                   # peformed by this method<br>&nbsp;&nbsp;translate( -anchor.position )   # peformed by this method<br><br>Use transform(position,size,anchor,rotation) to perform all transforms at once in 2DX space. Use this method combined with other transforms if other transformations are needed, such as rotation around the x or y axis. </td></tr>
@@ -552,6 +607,9 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <td>translate( delta:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>translate( delta:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
+<td>viewport( left:<a href="Core-Library-API#class-Real-primitive">Real</a>, top:<a href="Core-Library-API#class-Real-primitive">Real</a>, width:<a href="Core-Library-API#class-Real-primitive">Real</a>, height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
+Returns a matrix that converts coordinates from (left..&lt;left+width)x(top..&lt;top+height) -&gt; (-1..1,-1..1) </td></tr>
 <tr>
 <td>whole&#95;digit&#95;count( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 </table>
@@ -607,9 +665,11 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
+<td>inverted()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
 <td>operator&#42;( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>operator&#42;( v:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<td>operator&#42;( v:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
 <tr>
 <td>operator&#42;( v:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Geometry-Library-API#class-XYZW-compound">XYZW</a></td><td></td></tr>
 <tr>
@@ -626,12 +686,16 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Matrix&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 <a name="class-Matrix---OBcompoundCB"><h2>class Matrix32 [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -696,13 +760,17 @@ Performs a partial 2D transform for size and anchor. The typical full tranform s
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Matrix32&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 # Quaternion.rogue
 <a name="class-Quaternion-OBcompoundCB"><h2>class Quaternion [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
 Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt 
 ### Global Methods
@@ -784,16 +852,20 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Matrix&gt;&gt;( handle:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, translate:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>tween( target:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, t:<a href="Core-Library-API#class-Real-primitive">Real</a>, [threshold=0.05:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 # Radians.rogue
 <a name="class-Radians-OBcompoundCB"><h2>class Radians [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -829,6 +901,8 @@ Adapted from the Iirlicht Quaternion by Nikolaus Gebhardt
 Returns the smallest number of radians necessary to get from this angle to the specified other angle.  For example, Radians(pi*3/2).delta_to(Radians(0)) yields Radians(pi/2), since turning pi/2 radians will get you to 0 radians "faster" than turning -pi*3/2 radians. </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>operator-()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
 <tr>
@@ -879,6 +953,10 @@ Returns the smallest number of radians necessary to get from this angle to the s
 <td>to&lt;&lt;Real&gt;&gt;()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -936,6 +1014,8 @@ Returns a color with randomized (r,g,b) values and an alpha of 1.0. </td></tr>
 <td>gaussian()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
 Returns a random number from a normal distribution of avg=0, stddev=1 68.2% chance of being between -1..1 95.45% chance of being between -2..2 99.73% chance of being -3..3 99.994% chance of being -4..4 Real number precision limits the results to [-8.5,8.5] From: https://stackoverflow.com/a/218600/135791 </td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>int()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>int32()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
@@ -945,13 +1025,13 @@ Returns a normalized, evenly distributed random integer in the range [0,2^31-1] 
 Returns a normalized, evenly distributed random integer in the range [0,2^63-1] inclusive. </td></tr>
 <tr>
 <td>int( limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
-Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>int(limit) is preferred over int % limit because it avoids the low number bias of a simple mod. <br><br>Example: <br>&nbsp;&nbsp;println( Random.int(100) )  # Prints a number 0..99<br></td></tr>
+Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>int(limit) is preferred over int % limit because it avoids the low number bias of a simple lib. <br><br>Example: <br>&nbsp;&nbsp;println( Random.int(100) )  # Prints a number 0..99<br></td></tr>
 <tr>
 <td>int( low:<a href="Core-Library-API#class-Int-primitive">Int</a>, high:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 Returns a random integer between low and high, inclusive. </td></tr>
 <tr>
 <td>int32( limit:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
-Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>int32(limit) is preferred over int32 % limit because it avoids the low number bias of a simple mod. <br><br>Example: <br>&nbsp;&nbsp;println( Random.int32(100) )  # Prints a number 0..99<br></td></tr>
+Returns an evenly distributed random integer in the range [0,limit) - includes 0 but does not include limit. <br><br>int32(limit) is preferred over int32 % limit because it avoids the low number bias of a simple lib. <br><br>Example: <br>&nbsp;&nbsp;println( Random.int32(100) )  # Prints a number 0..99<br></td></tr>
 <tr>
 <td>int32( low:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, high:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns a random integer between low and high, inclusive. </td></tr>
@@ -997,6 +1077,8 @@ Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>reset( seed:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, [stream=0x14057b7ef767814f:<a href="Core-Library-API#class-Int64-primitive">Int64</a>] )</td><td></td><td>
 Resets the Random generator ot use the specified seed and optional stream parameter. 'stream' defaults to 0x14057b7e_f767814f. If you pass an explicit value, note that the canonical PCG algorithm performs 'stream = (stream :&lt;&lt;: 1) | 1' but this implementation only performs 'stream | 1'. This ensures that 'stream' isn't modified each time it is passed from one Random generator to another. </td></tr>
+<tr>
+<td>xy()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>xy( limit:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>

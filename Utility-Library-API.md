@@ -283,7 +283,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>token_reader</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Variant&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>tokens</td><td><a href="Collection-Library-API#class-ListDataType">Variant[]</a></td><td></td></tr>
+<td>tokens</td><td><a href="Collection-Library-API#class-Variant">Variant[]</a></td><td></td></tr>
 </table>
 
 
@@ -534,7 +534,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>hunks</td><td><a href="Collection-Library-API#class-ListDataType">FileDiffHunk[]</a></td><td></td></tr>
+<td>hunks</td><td><a href="Collection-Library-API#class-FileDiffHunk">FileDiffHunk[]</a></td><td></td></tr>
 </table>
 
 
@@ -619,7 +619,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>last_line_index</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>lines</td><td><a href="Collection-Library-API#class-ListDataType">FileDiffLine[]</a></td><td></td></tr>
+<td>lines</td><td><a href="Collection-Library-API#class-FileDiffLine">FileDiffLine[]</a></td><td></td></tr>
 </table>
 
 
@@ -774,8 +774,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-EXAMPLE <br>&nbsp;&nbsp;local patcher = GitIgnorePatcher( File(".gitignore") )<br>&nbsp;&nbsp;println patcher  # Original contents<br><br>&nbsp;&nbsp;patcher.add( "# macOS", ".DS&#95;Store" )<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;.swp" )     # Can omit '#' from section name<br>&nbsp;&nbsp;patcher.add( "Vim",     "&#42;~" )<br><br>&nbsp;&nbsp;patcher.remove( "remove/this/from/gitignore" )<br><br>&nbsp;&nbsp;patcher.save( &amp;verbose )<br>
 ### Properties
 
 <table>
@@ -823,7 +821,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>is_new</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>lines</td><td><a href="Collection-Library-API#class-ListDataType">GitIgnoreLine[]</a></td><td></td></tr>
+<td>lines</td><td><a href="Collection-Library-API#class-GitIgnoreLine">GitIgnoreLine[]</a></td><td></td></tr>
 <tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -856,7 +854,7 @@ Returns false if pattern is already present. </td></tr>
 # GitRepo.rogue
 <a name="class-GitRepo-OBcompoundCB"><h2>class GitRepo [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
 A simple wrapper for command-line Git. Git must be installed separately. <br><br>EXAMPLE <br><br>&nbsp;&nbsp;uses Utility/GitRepo<br><br>&nbsp;&nbsp;local repo = GitRepo( "https://github.com/brombres/LSPath.git", File("LSPath") )<br>&nbsp;&nbsp;if (repo.exists)<br>&nbsp;&nbsp;&nbsp;&nbsp;if (not repo.has&#95;local&#95;changes and repo.has&#95;remote&#95;changes)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;repo.pull( &amp;verbose )<br>&nbsp;&nbsp;&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;else<br>&nbsp;&nbsp;&nbsp;&nbsp;repo.clone( &amp;verbose )<br>&nbsp;&nbsp;endIf<br><br>&nbsp;&nbsp;@trace repo.branches<br><br>&nbsp;&nbsp;if (not repo.local&#95;branch&#95;exists("test&#95;branch&#95;1"))<br>&nbsp;&nbsp;&nbsp;&nbsp;repo.create&#95;branch( "test&#95;branch&#95;1", &amp;verbose )<br>&nbsp;&nbsp;endIf<br>&nbsp;&nbsp;repo.checkout( "test&#95;branch&#95;1", &amp;verbose )<br><br>&nbsp;&nbsp;repo.checkout( "test&#95;branch&#95;2", &amp;create&#95;branch, &amp;verbose )<br>&nbsp;&nbsp;File("LSPath/TestFile.txt").save( "Test file content" )<br>&nbsp;&nbsp;repo.add( "TestF&#42;.txt" )<br>&nbsp;&nbsp;repo.commit( "[TestFile]", &amp;verbose )<br><br>&nbsp;&nbsp;repo.checkout( "test&#95;branch&#95;1" )<br>&nbsp;&nbsp;repo.pull<br>&nbsp;&nbsp;repo.merge&#95;from( "test&#95;branch&#95;2", &amp;verbose )<br>&nbsp;&nbsp;repo.push( &amp;verbose )<br><br>&nbsp;&nbsp;repo.delete&#95;local&#95;branch( "test&#95;branch&#95;2", &amp;verbose )<br>&nbsp;&nbsp;repo.checkout( "main", &amp;verbose )<br>&nbsp;&nbsp;repo.delete&#95;branch( "test&#95;branch&#95;1", &amp;verbose )<br>
 ### Global Methods
@@ -941,6 +939,10 @@ Pushes this branch to the origin, setting up remote tracking if necessary. </td>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;GitRepo&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -950,8 +952,6 @@ Pushes this branch to the origin, setting up remote tracking if necessary. </td>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-Word-wraps text while preserving indentation levels. 
 ### Properties
 
 <table>
@@ -993,8 +993,6 @@ Used for word wrap line length calculations. Leading tabs are preserved but inte
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-EXAMPLES <br><br>uses Utility/Timer <br><br>&nbsp;&nbsp;# Stopwatch mode<br>&nbsp;&nbsp;block<br>&nbsp;&nbsp;&nbsp;&nbsp;local timer = Timer()<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer          # 0.00 seconds<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1.5)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer          # 1.50 seconds<br>&nbsp;&nbsp;&nbsp;&nbsp;println<br>&nbsp;&nbsp;endBlock<br><br>&nbsp;&nbsp;# Countdown mode<br>&nbsp;&nbsp;block<br>&nbsp;&nbsp;&nbsp;&nbsp;local timer = Timer(2.5)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # false<br>&nbsp;&nbsp;&nbsp;&nbsp;System.sleep(1)<br>&nbsp;&nbsp;&nbsp;&nbsp;println timer.is&#95;expired  # true<br>&nbsp;&nbsp;&nbsp;&nbsp;println<br>&nbsp;&nbsp;endBlock<br>
 ### Properties
 
 <table>
@@ -1034,6 +1032,12 @@ Increase the elapsed interval of this stopwatch. </td></tr>
 <tr>
 <td>operator-( delta_time:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td>
 Decrease the elapsed interval of this stopwatch. </td></tr>
+<tr>
+<td>progress()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
+Count-down: returns elapsed / duration Count-up:   returns 0 </td></tr>
+<tr>
+<td>remaining()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td>
+If a count-up timer, returns 0. If count-down, return 0 &lt;= seconds remaining &lt;= duration. </td></tr>
 <tr>
 <td>restart()</td><td></td><td></td></tr>
 <tr>
@@ -1088,7 +1092,7 @@ USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.c
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>available</td><td><a href="Collection-Library-API#class-ListDataType">Variant[]</a></td><td></td></tr>
+<td>available</td><td><a href="Collection-Library-API#class-Variant">Variant[]</a></td><td></td></tr>
 </table>
 
 
@@ -1106,7 +1110,7 @@ USAGE <br>&nbsp;&nbsp;# High GC impact if called frequently<br>&nbsp;&nbsp;obj.c
 # VersionNumber.rogue
 <a name="class-VersionNumber-OBcompoundCB"><h2>class VersionNumber [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -1153,6 +1157,10 @@ Compares two multipart versions and returns: <br>&nbsp;&nbsp;-1 if this &lt; oth
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;VersionNumber&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 

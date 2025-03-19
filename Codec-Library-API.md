@@ -6,7 +6,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <a name="class-BMPBitField-OBcompoundCB"><h2>class BMPBitField [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Methods
 
 <table>
@@ -49,6 +49,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;BMPBitField&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -132,7 +136,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 
 <a name="enum-BMPVersion"><h2>enum BMPVersion</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Categories
 
 <table>
@@ -161,7 +165,7 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">BMPVersion[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-BMPVersion">BMPVersion[]</a></td><td></td></tr>
 </table>
 
 
@@ -192,6 +196,8 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -207,6 +213,10 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -216,14 +226,12 @@ extends <a href="IO-Library-API#class-BitReader">BitReader</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = Byte[](File("filename"))<br>&nbsp;&nbsp;local compressor = CPRCompressor()<br>&nbsp;&nbsp;local compressed&#95;bytes = compressor.compress( original&#95;bytes )<br>&nbsp;&nbsp;local percent&#95;of&#95;original = ((compressed&#95;bytes.count&#42;100.0)/original&#95;bytes.count).format(".2")<br>&nbsp;&nbsp;println "$% ($/$)" (percent&#95;of&#95;original,compressed&#95;bytes.count,original&#95;bytes.count)<br>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>backlinks</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>backlinks</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>counts</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -235,9 +243,9 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = B
 <tr>
 <td>max_length</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>most_recent</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>most_recent</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
-<td>next_32_bits</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>next_32_bits</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>offsets</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -285,8 +293,6 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local original&#95;bytes = B
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDecompressor()<br>&nbsp;&nbsp;local decompressed&#95;bytes = decompressor.decompress( compressed&#95;bytes )<br>&nbsp;&nbsp;@trace decompressed&#95;bytes == original&#95;bytes<br>
 ### Methods
 
 <table>
@@ -311,7 +317,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CPR<br>&nbsp;&nbsp;local decompressor = CPRDeco
 # CRC32.rogue
 <a name="class-CRC---OBcompoundCB"><h2>class CRC32 [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Description
 USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(bytes)      # faster<br><br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br><br>&nbsp;&nbsp;local crc32 = CRC32()<br>&nbsp;&nbsp;crc32.add( bytes )              # faster<br>&nbsp;&nbsp;&nbsp;&nbsp;OR<br>&nbsp;&nbsp;crc32.add( forEach in bytes )   # slower<br><br>&nbsp;&nbsp;println crc32-&gt;Int32<br>&nbsp;&nbsp;println crc32-&gt;String<br>
 ### Global Properties
@@ -319,7 +325,7 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(by
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>crc32_table</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>crc32_table</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 </table>
 
 
@@ -363,6 +369,10 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(by
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;CRC32&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -377,9 +387,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>byte_node_lookup</td><td><a href="Collection-Library-API#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
+<td>byte_node_lookup</td><td><a href="Collection-Library-API#class-HuffmanNode">HuffmanNode[]</a></td><td></td></tr>
 <tr>
-<td>data</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>data</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>large_node_lookup</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[Int32:HuffmanNode]</a></td><td></td></tr>
 <tr>
@@ -389,7 +399,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>min_value</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>nodes</td><td><a href="Collection-Library-API#class-ListDataType">HuffmanNode[]</a></td><td></td></tr>
+<td>nodes</td><td><a href="Collection-Library-API#class-HuffmanNode">HuffmanNode[]</a></td><td></td></tr>
 <tr>
 <td>root</td><td><a href="Codec-Library-API#class-HuffmanNode">HuffmanNode</a></td><td></td></tr>
 </table>
@@ -406,9 +416,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>add( value:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
-<td>add( values:<a href="Collection-Library-API#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
+<td>add( values:<a href="Collection-Library-API#class-Int32">Int32[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>add( values:<a href="Collection-Library-API#class-ListDataType">Int32[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
+<td>add( values:<a href="Collection-Library-API#class-Int32">Int32[]</a>, i1:<a href="Core-Library-API#class-Int32-primitive">Int32</a>, count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td></td></tr>
 <tr>
 <td>compression()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
@@ -466,7 +476,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bit&#95;size( literal_bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>collect&#95;leaves( nodes:<a href="Collection-Library-API#class-ListDataType">HuffmanNode[]</a> )</td><td></td><td></td></tr>
+<td>collect&#95;leaves( nodes:<a href="Collection-Library-API#class-HuffmanNode">HuffmanNode[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>read( reader:<a href="IO-Library-API#class-BitReader">BitReader</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -483,8 +493,6 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
-### Description
-General-purpose Huffman decoder. Reads a byte stream and decompresses values on the fly. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local compressed = Byte[][...] # compressed data from HuffmanReader example<br><br>&nbsp;&nbsp;local reader = HuffmanReader( compressed )<br>&nbsp;&nbsp;local n = reader.read<br>&nbsp;&nbsp;local a = reader.read&#95;string( n )<br>&nbsp;&nbsp;local b = reader.read&#95;string( reader.read )<br>&nbsp;&nbsp;@trace a<br>&nbsp;&nbsp;# "This is the first test string."<br>&nbsp;&nbsp;@trace b<br>&nbsp;&nbsp;# "This is the second test string."<br>
 ### Properties
 
 <table>
@@ -537,7 +545,7 @@ General-purpose Huffman decoder. Reads a byte stream and decompresses values on 
 <tr>
 <td>read&#95;definition()</td><td></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-Int32">Int32[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>read( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [max=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -554,7 +562,7 @@ Read values and store them into the given file </td></tr>
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -565,14 +573,12 @@ Read values and store them into the given file </td></tr>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>
-### Description
-General-purpose Huffman encoder to compress Int32 values of any range, encoding on the fly. <br><br>EXAMPLE <br>&nbsp;&nbsp;uses Codec/Huffman<br><br>&nbsp;&nbsp;local writer = HuffmanWriter()<br>&nbsp;&nbsp;local st1 = "This is the first test string."<br>&nbsp;&nbsp;local st2 = "This is the second test string."<br>&nbsp;&nbsp;writer.write( st1.count )<br>&nbsp;&nbsp;writer.write( st1 )<br>&nbsp;&nbsp;writer.write( st2.count )<br>&nbsp;&nbsp;writer.write( st2.to&#95;utf8 )<br>&nbsp;&nbsp;writer.flush<br><br>&nbsp;&nbsp;local compressed = writer.output&#95;bytes<br>&nbsp;&nbsp;println "$ compressed bytes vs $ original string characters" ...<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(compressed.count,st1.count+st2.count)<br>&nbsp;&nbsp;# 50 compressed bytes vs 61 original string characters<br>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>buffer</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>buffer</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>builder</td><td><a href="Codec-Library-API#class-HuffmanBuilder">HuffmanBuilder</a></td><td></td></tr>
 <tr>
@@ -637,7 +643,7 @@ Optional </td></tr>
 <tr>
 <td>write( value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
-<td>write( values:<a href="Collection-Library-API#class-ListDataType">Int32[]</a> )</td><td></td><td></td></tr>
+<td>write( values:<a href="Collection-Library-API#class-Int32">Int32[]</a> )</td><td></td><td></td></tr>
 </table>
 
 
@@ -651,6 +657,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native39</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>encoded_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -669,7 +677,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, [dest_bitmap=null:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>], &make_power_of_two )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>image&#95;size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>image&#95;size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -682,6 +690,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native68</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>error_handler</td><td><a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a></td><td></td></tr>
 </table>
@@ -698,6 +708,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <a name="class-JPEGErrorHandler-OBcompoundCB"><h2>class JPEGErrorHandler [compound]</h2></a>
 
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native43</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native44</td><td>RogueCNativeProperty</td><td></td></tr>
+</table>
+
 
 ### Methods
 
@@ -713,13 +734,17 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;JPEGErrorHandler&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
 # JSON.rogue
 <a name="class-JSON"><h2>class JSON</h2></a>
 
-extends <a href="Core-Library-API#class-Object">Object</a>
+extends <a href="Core-Library-API#class-String">String</a>
 
 
 ### Global Methods
@@ -734,6 +759,44 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>parse( json:<a href="Core-Library-API#class-String">String</a>, [error_log=null:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>save( value:<a href="Core-Library-API#class-Variant-compound">Variant</a>, file:<a href="FileIO-Library-API#class-File-compound">File</a>, [formatted=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [omit_commas=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>at_newline</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+in whole characters </td></tr>
+<tr>
+<td>cursor_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+in characters </td></tr>
+<tr>
+<td>cursor_offset</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
+in bytes </td></tr>
+<tr>
+<td>data</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>hashcode</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>indent</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>is_ascii</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+makes indexing easier if true </td></tr>
+<tr>
+<td>is_immutable</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>parse( [error_log=null:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 </table>
 
 
@@ -832,6 +895,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
+<td>@native40</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native41</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native42</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
 <td>image_height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>image_width</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
@@ -847,7 +916,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>decode( encoded_bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a>, &make_power_of_two )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>image&#95;size()</td><td><a href="Geometry-Library-API#class-IntXY-compound">IntXY</a></td><td></td></tr>
+<td>image&#95;size()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 
@@ -860,6 +929,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native69</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native70</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native71</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>encoded_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
@@ -887,7 +962,7 @@ EXAMPLE USAGE <br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha2
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>k</td><td><a href="Collection-Library-API#class-ListDataType">Int[]</a></td><td>
+<td>k</td><td><a href="Collection-Library-API#class-Int">Int[]</a></td><td>
 Round constants (first 32 bits of the fractional parts of the cube roots of the first 64 primes 2..311) </td></tr>
 </table>
 
@@ -962,7 +1037,7 @@ Pre-processing (Padding) begin with the original message of length L bits append
 <tr>
 <td>read&#95;byte()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>read( buffer:<a href="Collection-Library-API#class-ListDataType">Int32[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>read( buffer:<a href="Collection-Library-API#class-Int32">Int32[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
@@ -970,7 +1045,7 @@ Pre-processing (Padding) begin with the original message of length L bits append
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
-<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">Int32[]</a></td><td></td></tr>
+<td>to&lt;&lt;Int32[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1074,7 +1149,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bit_depth</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
-<td>channels</td><td><a href="Collection-Library-API#class-ListDataType">WAVChannel[]</a></td><td></td></tr>
+<td>channels</td><td><a href="Collection-Library-API#class-WAVChannel">WAVChannel[]</a></td><td></td></tr>
 <tr>
 <td>error</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1115,7 +1190,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>samples</td><td><a href="Collection-Library-API#class-ListDataType">Real32[]</a></td><td></td></tr>
+<td>samples</td><td><a href="Collection-Library-API#class-Real32">Real32[]</a></td><td></td></tr>
 <tr>
 <td>wav</td><td><a href="Codec-Library-API#class-WAV">WAV</a></td><td></td></tr>
 </table>
@@ -1189,7 +1264,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <a name="enum-WAVFormat"><h2>enum WAVFormat</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Categories
 
 <table>
@@ -1215,7 +1290,7 @@ Determined by SubFormat </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">WAVFormat[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-WAVFormat">WAVFormat[]</a></td><td></td></tr>
 </table>
 
 
@@ -1248,6 +1323,8 @@ Determined by SubFormat </td></tr>
 <tr>
 <td>exists()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -1261,6 +1338,10 @@ Determined by SubFormat </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1371,7 +1452,9 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 <a name="enum-XMLNodeType"><h2>enum XMLNodeType</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Description
+has a name and possibly attributes and child nodes 
 ### Categories
 
 <table>
@@ -1399,7 +1482,7 @@ intermediate type </td></tr>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>categories</td><td><a href="Collection-Library-API#class-ListDataType">XMLNodeType[]</a></td><td></td></tr>
+<td>categories</td><td><a href="Collection-Library-API#class-XMLNodeType">XMLNodeType[]</a></td><td></td></tr>
 </table>
 
 
@@ -1430,6 +1513,8 @@ intermediate type </td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>name()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>operator?()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -1443,6 +1528,10 @@ intermediate type </td></tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
@@ -1546,7 +1635,7 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>data</td><td><a href="Collection-Library-API#class-ListDataType">Character[]</a></td><td></td></tr>
+<td>data</td><td><a href="Collection-Library-API#class-Character">Character[]</a></td><td></td></tr>
 <tr>
 <td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -1583,12 +1672,12 @@ extends <a href="IO-Library-API#class-Scanner">Scanner</a>
 extends <a href="Core-Library-API#class-Object">Object</a>
 
 
-### Description
-NOTES <br>&nbsp;&nbsp;Uses kuba-- zip 0.2.4<br>&nbsp;&nbsp;https://github.com/kuba--/zip<br>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native77</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>compression</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 0 (uncompressed) to 9 (maximum compression) </td></tr>
@@ -1623,9 +1712,9 @@ CLOSED, READ, WRITE, APPEND, DELETE (can change frequently internally) </td></tr
 <tr>
 <td>extract( folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose )</td><td></td><td></td></tr>
 <tr>
-<td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-ListDataType">ZipEntry[]</a></td><td></td></tr>
+<td>find( name:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-ZipEntry">ZipEntry[]</a></td><td></td></tr>
 <tr>
-<td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Collection-Library-API#class-ListDataType">ZipEntry[]</a></td><td>
+<td>find( pattern:<a href="FileIO-Library-API#class-FilePattern-compound">FilePattern</a> )</td><td><a href="Collection-Library-API#class-ZipEntry">ZipEntry[]</a></td><td>
 Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<br>&nbsp;&nbsp;zip.find( "&#42;.txt" ) -&gt; result count 0+<br></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Codec-Library-API#class-ZipEntry-compound">ZipEntry</a></td><td></td></tr>
@@ -1634,7 +1723,7 @@ Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<
 <tr>
 <td>open( zipfile:<a href="FileIO-Library-API#class-File-compound">File</a>, [compression=Zip.COMPRESSION_DEFAULT:<a href="Core-Library-API#class-Int32-primitive">Int32</a>], [new_mode=Zip.CLOSED:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>remove( list:<a href="Collection-Library-API#class-ListDataType">ZipEntry[]</a> )</td><td></td><td></td></tr>
+<td>remove( list:<a href="Collection-Library-API#class-ZipEntry">ZipEntry[]</a> )</td><td></td><td></td></tr>
 <tr>
 <td>remove( name:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1650,7 +1739,7 @@ Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<
 
 <a name="class-ZipEntry-OBcompoundCB"><h2>class ZipEntry [compound]</h2></a>
 
-
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
 ### Global Properties
 
 <table>
@@ -1708,6 +1797,10 @@ Examples: <br>&nbsp;&nbsp;zip.find( "ExactName.txt" ) -&gt; result count 0 or 1<
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ZipEntry&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
