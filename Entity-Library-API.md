@@ -255,9 +255,11 @@ extends <a href="Entity-Library-API#class-Entity">Entity</a>
 <tr>
 <td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>rotation</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<td>rotation</td><td><a href="Math-Library-API#class-Quaternion-compound">Quaternion</a></td><td></td></tr>
 <tr>
 <td>scale</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>scale_z</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
 <tr>
@@ -280,6 +282,24 @@ extends <a href="Entity-Library-API#class-Entity">Entity</a>
 <tr>
 <td>init( script:<a href="Entity-Library-API#class-EntityScript">EntityScript</a> )</td><td></td><td></td></tr>
 <tr>
+<td>anchor&#95;bottom()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;bottom&#95;left()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;bottom&#95;right()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;center()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;left()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;right()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;top()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;top&#95;left()</td><td></td><td></td></tr>
+<tr>
+<td>anchor&#95;top&#95;right()</td><td></td><td></td></tr>
+<tr>
 <td>cloned()</td><td><a href="Entity-Library-API#class-Entity2D">Entity2D</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
@@ -288,19 +308,33 @@ extends <a href="Entity-Library-API#class-Entity">Entity</a>
 <tr>
 <td>reset&#95;size( nominal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [scale=XY(1.0):<a href="Geometry-Library-API#class-XY-compound">XY</a>] )</td><td></td><td></td></tr>
 <tr>
+<td>rotation&#95;x()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
+<td>rotation&#95;y()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
+<td>rotation&#95;z()</td><td><a href="Math-Library-API#class-Radians-compound">Radians</a></td><td></td></tr>
+<tr>
 <td>scale&#95;to&#95;fill( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td></td><td></td></tr>
 <tr>
 <td>scale&#95;to&#95;fit( bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;rotation( degrees:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td></td><td></td></tr>
+<td>set&#95;rotation( degrees:<a href="Geometry-Library-API#class-DegreesXYZ-compound">DegreesXYZ</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;rotation( degrees:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
+<td>set&#95;rotation( radians:<a href="Geometry-Library-API#class-RadiansXYZ-compound">RadiansXYZ</a> )</td><td></td><td></td></tr>
 <tr>
-<td>set&#95;rotation( rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td></td><td></td></tr>
+<td>set&#95;rotation( rotation:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;rotation&#95;x( radians:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;rotation&#95;y( radians:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;rotation&#95;z( radians:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;scale( scale:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;scale( scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;scale( scale:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;size( nominal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, scale:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
 <tr>

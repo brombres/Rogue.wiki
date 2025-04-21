@@ -551,7 +551,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr>
 <td>look&#95;at( origin:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, target:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, [up=XYZ(0,-1,0):<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>mode&#95;2dx( width:<a href="Core-Library-API#class-Real-primitive">Real</a>, height:<a href="Core-Library-API#class-Real-primitive">Real</a>, [depth_scale=1.0:<a href="Core-Library-API#class-Real-primitive">Real</a>], [perspective_center=XY(0.5,0.5):<a href="Geometry-Library-API#class-XY-compound">XY</a>], [invert_y=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>mode&#95;2dx( width:<a href="Core-Library-API#class-Real-primitive">Real</a>, height:<a href="Core-Library-API#class-Real-primitive">Real</a>, [depth_scale=1.0:<a href="Core-Library-API#class-Real-primitive">Real</a>], [nominal_z=null:<a href="Core-Library-API#class-OptionalDataType-compound">Real?</a>], [perspective_center=XY(0.5,0.5):<a href="Geometry-Library-API#class-XY-compound">XY</a>], [invert_y=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>orthographic( left:<a href="Core-Library-API#class-Real-primitive">Real</a>, right:<a href="Core-Library-API#class-Real-primitive">Real</a>, bottom:<a href="Core-Library-API#class-Real-primitive">Real</a>, top:<a href="Core-Library-API#class-Real-primitive">Real</a>, near:<a href="Core-Library-API#class-Real-primitive">Real</a>, far:<a href="Core-Library-API#class-Real-primitive">Real</a>, [offset=0.0:<a href="Core-Library-API#class-Real-primitive">Real</a>], [homogeneous_depth=Matrix.homogeneous_depth:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [left_handed=Matrix.left_handed:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -592,17 +592,14 @@ x_yz: amount that x is sheared proportional to changes in y and z y_xz: amount t
 <tr>
 <td>shear( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
-<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, scale_z:<a href="Core-Library-API#class-Real-primitive">Real</a>, [h_flip=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [v_flip=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
+Returns a matrix encoding the following transformations in order of effect: <br>&nbsp;&nbsp;translate( (XY(0.5,0.5)-anchor.position) &#42; internal&#95;size )  # Put the anchor at (0,0)<br>&nbsp;&nbsp;scale( size / internal&#95;size )<br>&nbsp;&nbsp;if (h&#95;flip) scale&#95;x( -1 )<br>&nbsp;&nbsp;if (v&#95;flip) scale&#95;y( -1 )<br>&nbsp;&nbsp;translate( position )<br></td></tr>
 <tr>
-<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Returns a transformation matrix that will position a [0,0 1x1] coordinate box in 2D+ space </td></tr>
+<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, scale_z:<a href="Core-Library-API#class-Real-primitive">Real</a>, rotation:<a href="Math-Library-API#class-Quaternion-compound">Quaternion</a>, [h_flip=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [v_flip=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
+Returns a matrix encoding the following transformations in order of effect: <br>&nbsp;&nbsp;translate( -anchor.position &#42; internal&#95;size )  # Put anchor at origin<br>&nbsp;&nbsp;scale( size / internal&#95;size )<br>&nbsp;&nbsp;if (h&#95;flip) scale&#95;x( -1 )<br>&nbsp;&nbsp;if (v&#95;flip) scale&#95;y( -1 )<br>&nbsp;&nbsp;rotate( rotation )   # 3D rotation<br>&nbsp;&nbsp;translate( position )<br></td></tr>
 <tr>
-<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
-<tr>
-<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, h_flip:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, v_flip:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
-<tr>
-<td>transform( size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
-Performs a partial 2D transform for size and anchor. The typical full tranform set for a [0,0 1x1] box in the order they'd be pushed on a transform stack: <br><br>&nbsp;&nbsp;translate( position )<br>&nbsp;&nbsp;rotate&#95;z( rotation )<br>&nbsp;&nbsp;scale( size )                   # peformed by this method<br>&nbsp;&nbsp;translate( -anchor.position )   # peformed by this method<br><br>Use transform(position,size,anchor,rotation) to perform all transforms at once in 2DX space. Use this method combined with other transforms if other transformations are needed, such as rotation around the x or y axis. </td></tr>
+<td>transform( position:<a href="Geometry-Library-API#class-XYZ-compound">XYZ</a>, anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, internal_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, scale_z:<a href="Core-Library-API#class-Real-primitive">Real</a>, rotation:<a href="Math-Library-API#class-Radians-compound">Radians</a>, [h_flip=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>], [v_flip=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td>
+Returns a matrix encoding the following transformations in order of effect: <br>&nbsp;&nbsp;translate( (XY(0.5,0.5)-anchor.position) &#42; internal&#95;size )  # Put the anchor at (0,0)<br>&nbsp;&nbsp;scale( size / internal&#95;size )<br>&nbsp;&nbsp;if (h&#95;flip) scale&#95;x( -1 )<br>&nbsp;&nbsp;if (v&#95;flip) scale&#95;y( -1 )<br>&nbsp;&nbsp;rotate&#95;z( rotation )   # 2D rotation<br>&nbsp;&nbsp;translate( position )<br></td></tr>
 <tr>
 <td>translate( delta:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
@@ -665,6 +662,8 @@ Returns a matrix that converts coordinates from (left..&lt;left+width)x(top..&lt
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
+<td>inverse&#95;transpose()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
+<tr>
 <td>inverted()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>operator&#42;( other:<a href="Math-Library-API#class-Matrix-compound">Matrix</a> )</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
@@ -688,6 +687,8 @@ Returns a matrix that converts coordinates from (left..&lt;left+width)x(top..&lt
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>transposed()</td><td><a href="Math-Library-API#class-Matrix-compound">Matrix</a></td><td></td></tr>
 <tr>
 <td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
@@ -764,6 +765,46 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+# PerlinNoise.rogue
+<a name="class-PerlinNoise-OBsingletonCB"><h2>class PerlinNoise [singleton]</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Global Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>default_permutation_values</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>permutation_table</td><td><a href="Collection-Library-API#class-Int">Int[]</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init()</td><td></td><td></td></tr>
+<tr>
+<td>generate( width:<a href="Core-Library-API#class-Int-primitive">Int</a>, height:<a href="Core-Library-API#class-Int-primitive">Int</a>, [frequency=8.0:<a href="Core-Library-API#class-Real-primitive">Real</a>], [output=Real[]:<a href="Collection-Library-API#class-Real">Real[]</a>] )</td><td><a href="Collection-Library-API#class-Real">Real[]</a></td><td>
+Generates a width×height list of 2D Perlin noise values, each -1..1. <br><br>frequency <br>&nbsp;&nbsp;How “zoomed” the noise is; increase for larger features.<br></td></tr>
+<tr>
+<td>randomize( [random=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>use&#95;default&#95;settings()</td><td></td><td></td></tr>
 </table>
 
 
@@ -1076,7 +1117,7 @@ Returns a random number 0 &lt; n &lt; limit </td></tr>
 Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>reset( seed:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, [stream=0x14057b7ef767814f:<a href="Core-Library-API#class-Int64-primitive">Int64</a>] )</td><td></td><td>
-Resets the Random generator ot use the specified seed and optional stream parameter. 'stream' defaults to 0x14057b7e_f767814f. If you pass an explicit value, note that the canonical PCG algorithm performs 'stream = (stream :&lt;&lt;: 1) | 1' but this implementation only performs 'stream | 1'. This ensures that 'stream' isn't modified each time it is passed from one Random generator to another. </td></tr>
+Resets the Random generator to use the specified seed and optional stream parameter. 'stream' defaults to 0x14057b7e_f767814f. If you pass an explicit value, note that the canonical PCG algorithm performs 'stream = (stream :&lt;&lt;: 1) | 1' but this implementation only performs 'stream | 1'. This ensures that 'stream' isn't modified each time it is passed from one Random generator to another. </td></tr>
 <tr>
 <td>xy()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>

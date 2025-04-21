@@ -595,7 +595,8 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethods-OBaspectCB">
 <tr>
 <td>digit&#95;count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][,]<br><br>&nbsp;&nbsp;C-esque "[attributes][N]" - most attributes must come<br>&nbsp;&nbsp;before optional "N" but can otherwise be in any order.<br>&nbsp;&nbsp;[,|x|b] can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'b' - Format in base 2 (binary).<br>&nbsp;&nbsp;'x' - Format in base 16 (hexadecimal).<br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces.<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -766,7 +767,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethods-OBaspectCB">
 <td>digit&#95;count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optional "N"<br>&nbsp;&nbsp;but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum digits<br><br>&nbsp;&nbsp;'$' - Use base 16.<br>&nbsp;&nbsp;'%' - Use base 2.<br>&nbsp;&nbsp;'+' - Always add leading +/- sign in base 10.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number in base 10.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas in base 10.<br></td></tr>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][,]<br><br>&nbsp;&nbsp;C-esque "[attributes][N]" - most attributes must come<br>&nbsp;&nbsp;before optional "N" but can otherwise be in any order.<br>&nbsp;&nbsp;[,|x|b] can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'b' - Format in base 2 (binary).<br>&nbsp;&nbsp;'x' - Format in base 16 (hexadecimal).<br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces.<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -834,7 +835,8 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethods-OBaspectCB">
 <tr>
 <td>digit&#95;count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][,]<br><br>&nbsp;&nbsp;C-esque "[attributes][N]" - most attributes must come<br>&nbsp;&nbsp;before optional "N" but can otherwise be in any order.<br>&nbsp;&nbsp;[,|x|b] can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'b' - Format in base 2 (binary).<br>&nbsp;&nbsp;'x' - Format in base 16 (hexadecimal).<br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces.<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -905,7 +907,7 @@ incorporates <a href="Core-Library-API#class-CommonPrimitiveMethods-OBaspectCB">
 <td>digit&#95;count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a>, [bits=64:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt <br>&nbsp;&nbsp;C-esque "[attributes][N]" - attributes must come before optional "N"<br>&nbsp;&nbsp;but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum digits<br><br>&nbsp;&nbsp;'$' - Use base 16.<br>&nbsp;&nbsp;'%' - Use base 2.<br>&nbsp;&nbsp;'+' - Always add leading +/- sign in base 10.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number in base 10.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas in base 10.<br></td></tr>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][,]<br><br>&nbsp;&nbsp;C-esque "[attributes][N]" - most attributes must come<br>&nbsp;&nbsp;before optional "N" but can otherwise be in any order.<br>&nbsp;&nbsp;[,|x|b] can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'b' - Format in base 2 (binary).<br>&nbsp;&nbsp;'x' - Format in base 16 (hexadecimal).<br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces.<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -985,7 +987,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr>
 <td>create( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-PrimitiveFormat-compound">PrimitiveFormat</a></td><td></td></tr>
 <tr>
-<td>create( n:<a href="Core-Library-API#class-Int-primitive">Int</a>, d:<a href="Core-Library-API#class-Int-primitive">Int</a>, sign:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, spaces:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, zeros:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, commas:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, binary:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, hex:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-PrimitiveFormat-compound">PrimitiveFormat</a></td><td></td></tr>
+<td>create( n:<a href="Core-Library-API#class-Int-primitive">Int</a>, d:<a href="Core-Library-API#class-Int-primitive">Int</a>, sign:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, spaces:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, zeros:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, commas:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, binary:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, hex:<a href="Core-Library-API#class-Logical-primitive">Logical</a>, percent:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td><a href="Core-Library-API#class-PrimitiveFormat-compound">PrimitiveFormat</a></td><td></td></tr>
 </table>
 
 
@@ -1003,6 +1005,8 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <td>hex</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>n</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>percent</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>sign</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1075,7 +1079,7 @@ Equivalent to atan2(this,x) </td></tr>
 <td>floor()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][.D][%|,]<br>&nbsp;&nbsp;C-esque "[attributes][N][.D]" - most attributes must come<br>&nbsp;&nbsp;before optional "N.D" but can otherwise be in any order.<br>&nbsp;&nbsp;'%' and ',' can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br>&nbsp;&nbsp;'%' - Format as percent with implied value = value &#42; 100.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1176,7 +1180,7 @@ Equivalent to atan2(this,x) </td></tr>
 <td>floor()</td><td><a href="Core-Library-API#class-Real32-primitive">Real32</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][.D][%|,]<br>&nbsp;&nbsp;C-esque "[attributes][N][.D]" - most attributes must come<br>&nbsp;&nbsp;before optional "N.D" but can otherwise be in any order.<br>&nbsp;&nbsp;'%' and ',' can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br>&nbsp;&nbsp;'%' - Format as percent with implied value = value &#42; 100.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1271,7 +1275,7 @@ Equivalent to atan2(this,x) </td></tr>
 <td>floor()</td><td><a href="Core-Library-API#class-Real64-primitive">Real64</a></td><td></td></tr>
 <tr>
 <td>format( fmt:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
-fmt <br>&nbsp;&nbsp;C-esque "[attributes][N][.][D]" - attributes must come before<br>&nbsp;&nbsp;optional "N.D" but can otherwise be in any order.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br></td></tr>
+fmt <br>&nbsp;&nbsp;SYNTAX: [+|-|0|,|%][N][.D][%|,]<br>&nbsp;&nbsp;C-esque "[attributes][N][.D]" - most attributes must come<br>&nbsp;&nbsp;before optional "N.D" but can otherwise be in any order.<br>&nbsp;&nbsp;'%' and ',' can come at beginning or at end.<br><br>&nbsp;&nbsp;'N' - Minimum whole digits before decimal point<br>&nbsp;&nbsp;'.' - Include decimal (fractional) value in output.<br>&nbsp;&nbsp;'D' - Number of digits after decimal point.<br><br>&nbsp;&nbsp;'+' - Always add leading +/- sign.<br>&nbsp;&nbsp;' ' - Insert any padding between sign and number.<br>&nbsp;&nbsp;'0' - Pad whole portion with 0's instead of spaces<br>&nbsp;&nbsp;',' - Add commas.<br>&nbsp;&nbsp;'%' - Format as percent with implied value = value &#42; 100.<br></td></tr>
 <tr>
 <td>hashcode()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>

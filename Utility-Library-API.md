@@ -797,6 +797,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>add( section_name:<a href="Core-Library-API#class-String">String</a>, pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
 Returns false if all lines in 'pattern' are already in the .gitignore </td></tr>
 <tr>
+<td>add( section_name:<a href="Core-Library-API#class-String">String</a>, patterns:<a href="Collection-Library-API#class-String">String[]</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>print&#95;new&#95;entries( [prefix="":<a href="Core-Library-API#class-String">String</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>remove( pattern:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>

@@ -173,9 +173,11 @@ See encode_data() </td></tr>
 <tr>
 <td>extract( subset_bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>fill( box:<a href="Geometry-Library-API#class-Box-compound">Box</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
+<td>fill( box:<a href="Geometry-Library-API#class-Box-compound">Box</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a>, [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
-<td>fill( box:<a href="Geometry-Library-API#class-Box-compound">Box</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a>, channel_mask:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<td>fill( box:<a href="Geometry-Library-API#class-Box-compound">Box</a>, color_gradient:<a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a>, [fn=ColorGradientBitmapFillFn:<a href="Graphics-Library-API#class-ColorGradientBitmapFillFn-singleton">ColorGradientBitmapFillFn</a>], [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>fill( box:<a href="Geometry-Library-API#class-Box-compound">Box</a>, fn:<a href="Graphics-Library-API#class-BitmapFillFn">BitmapFillFn</a>, [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>fill( quad:<a href="Geometry-Library-API#class-Quad-compound">Quad</a>, color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td></td><td></td></tr>
 <tr>
@@ -191,7 +193,7 @@ See encode_data() </td></tr>
 <tr>
 <td>is&#95;power&#95;of&#95;2()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>non&#95;transparent&#95;bounds()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
+<td>non&#95;transparent&#95;bounds( &top, &left, &bottom, &right )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
 <tr>
 <td>operator+( rhs:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
 Join two bitmaps side by side - this on the left and rhs on the right. If necessary the shorter bitmap will be aspect-resized to match the height of the taller bitmap before joining. </td></tr>
@@ -259,7 +261,7 @@ Returns a bitmap that has been resized to the specified width. The aspect ratio 
 <tr>
 <td>to&#95;jpeg&#95;bytes( [quality=75:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>trim()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<td>trim( &top, &left, &bottom, &right )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>unmultiply&#95;alpha()</td><td></td><td>
 Performs the reverse of premultiply_alpha(). Due to integer division, component values may not be exactly the same as before. </td></tr>
@@ -371,6 +373,66 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 </table>
 
 
+<a name="class-BitmapFillFn"><h2>class BitmapFillFn</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-ColorGradientBitmapFillFn-OBsingletonCB"><h2>class ColorGradientBitmapFillFn [singleton]</h2></a>
+
+extends <a href="Graphics-Library-API#class-BitmapFillFn">BitmapFillFn</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>gradient</td><td><a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-ColorGradientMultiplyBitmapFillFn-OBsingletonCB"><h2>class ColorGradientMultiplyBitmapFillFn [singleton]</h2></a>
+
+extends <a href="Graphics-Library-API#class-ColorGradientBitmapFillFn-singleton">ColorGradientBitmapFillFn</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>gradient</td><td><a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
+</table>
+
+
 <a name="class-RequireAllTransparentPixels-OBsingletonCB"><h2>class RequireAllTransparentPixels [singleton]</h2></a>
 
 extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
@@ -393,6 +455,29 @@ extends <a href="Graphics-Library-API#class-BitmapBlitFn">BitmapBlitFn</a>
 <td>call( src:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, src_x1:<a href="Core-Library-API#class-Int-primitive">Int</a>, src_y1:<a href="Core-Library-API#class-Int-primitive">Int</a>, dest:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, dest_x1:<a href="Core-Library-API#class-Int-primitive">Int</a>, dest_y1:<a href="Core-Library-API#class-Int-primitive">Int</a>, blit_width:<a href="Core-Library-API#class-Int-primitive">Int</a>, blit_height:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>check( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+<a name="class-SolidColorBitmapFillFn-OBsingletonCB"><h2>class SolidColorBitmapFillFn [singleton]</h2></a>
+
+extends <a href="Graphics-Library-API#class-BitmapFillFn">BitmapFillFn</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>color</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>call( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a>, bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, [channel_mask=0xFFFFFFFF:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td></td></tr>
 </table>
 
 
@@ -596,6 +681,168 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <td>with&#95;alpha&#95;byte( a:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
 <td>with&#95;opacity( a:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+</table>
+
+
+# ColorGradient.rogue
+<a name="class-ColorGradient-OBcompoundCB"><h2>class ColorGradient [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( solid_color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a></td><td></td></tr>
+<tr>
+<td>create( top_color:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bottom_color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a></td><td></td></tr>
+<tr>
+<td>create( top_left:<a href="Graphics-Library-API#class-Color-compound">Color</a>, top_right:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bottom_left:<a href="Graphics-Library-API#class-Color-compound">Color</a>, bottom_right:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bottom_left</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<tr>
+<td>bottom_right</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<tr>
+<td>top_left</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<tr>
+<td>top_right</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>clip( old_bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a>, new_bounds:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Graphics-Library-API#class-ColorGradient-compound">ColorGradient</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ColorGradient&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+# ColorLerp.rogue
+<a name="class-ColorLerp-OBcompoundCB"><h2>class ColorLerp [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:<a href="Graphics-Library-API#class-Color-compound">Color</a>, b:<a href="Graphics-Library-API#class-Color-compound">Color</a>, steps:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Graphics-Library-API#class-ColorLerp-compound">ColorLerp</a></td><td></td></tr>
+<tr>
+<td>create( a:<a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a>, r:<a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a>, g:<a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a>, b:<a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a> )</td><td><a href="Graphics-Library-API#class-ColorLerp-compound">ColorLerp</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td><a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a></td><td></td></tr>
+<tr>
+<td>b</td><td><a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a></td><td></td></tr>
+<tr>
+<td>g</td><td><a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a></td><td></td></tr>
+<tr>
+<td>r</td><td><a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Graphics-Library-API#class-ColorLerp-compound">ColorLerp</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Color?</a></td><td></td></tr>
+<tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ColorLerp&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+<a name="class-IntLerp-OBcompoundCB"><h2>class IntLerp [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( a:<a href="Core-Library-API#class-Int-primitive">Int</a>, b:<a href="Core-Library-API#class-Int-primitive">Int</a>, steps:<a href="Core-Library-API#class-Int-primitive">Int</a>, [index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td><a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>a</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>b</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>steps</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Graphics-Library-API#class-IntLerp-compound">IntLerp</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
+<tr>
+<td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;IntLerp&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 
