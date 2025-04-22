@@ -2664,6 +2664,8 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
+<td>to&lt;&lt;String[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>

@@ -101,6 +101,8 @@ Copy constructor. Boxes are immutable so this just returns the same box, but pro
 <tr>
 <td>at( proportional_position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
+<td>at( proportional_subset:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
 <td>at( u:<a href="Core-Library-API#class-Real-primitive">Real</a>, v:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>at&#95;random( [gen=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
@@ -195,6 +197,10 @@ Returns box of this.size that is positioned relative to its original position as
 <td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
 <tr>
 <td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;fill( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;fit( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>subset( subset_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -1748,6 +1754,12 @@ Returns the smaller X and the smaller Y between this value and the other value. 
 <td>rotated( angle:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;fill( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Linearly scales this XY size so that the smallest dimension matches the smallest dimension of the specified other size. </td></tr>
+<tr>
+<td>scaled&#95;to&#95;fit( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Linearly scales this XY size so that the largest dimension matches the largest dimension of the specified other size. </td></tr>
 <tr>
 <td>side( line:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns 0 if on the line, 1 if on the same side as line.normal points out of, and -1 if on the opposite side </td></tr>
