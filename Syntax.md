@@ -23,7 +23,7 @@ Link | Description
 `..` `..<` `..>` `downTo`                 | [Range Operators](Operators#Range-Operators)
 `is` `is not`                             | [Reference Comparison Operators](Operators#Reference-Comparison-Operators)
 `++` `--`                                 | [Stepper Operators](Operators#Stepper-Operators)
-`instanceOf` `isType` `$isCompound` `$isPrimitive` `$isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
+`instanceOf` `isType` `$hasMethod`, `$isCompound` `$isPrimitive` `$isReference` | [Type Evaluation Operators](Operators#Type-Evaluation-Operators)
 [`=>`](functions) | `obj => m` creates a callback function that calls `obj.m(...)` when invoked.
 [`?=>`](functions) | `obj ?=> m` creates a callback function using a weak reference to the context object.
 `@[...]` | Creates a Variant list using the same internal syntax as a JSON array.
