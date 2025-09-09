@@ -49,6 +49,7 @@ assert            | In `--debug mode`, `assert <expression>` throws an `Assertio
 [[Compounds]]  | Compounds are pass-by-value objects.
 [[contingent]] | `contingent` control structure (`contingent` / `necessary` / `sufficient` / `escapeContingent` / `satisfied` / `unsatisfied` / `endContingent`).
 [[Conversion Methods]] | Methods that define how conversions between various types are performed.
+[\[critical\]](Classes#Attributes) | A method overriding a `[critical]` method must make a `prior` call to the critical method or else include the `[handlesCritical]` attribute. In addition, a critical method override automatically becomes a `[critical]` method itself.
 [$defaultValue\<\<OfType\>\>]($defaultValue) | A templated command that evaluates to the default value of a given type (0/false/null/etc.).
 [$define](Defines-and-Macros#Defines) | Define an identifier as an arbitrary expression.
 [ensure\<\<variable\>\>(args)](ensure) | A templated command that creates and assigns a new object if the given reference variable is null or zero.
@@ -57,6 +58,7 @@ assert            | In `--debug mode`, `assert <expression>` throws an `Assertio
 [\[essential\]](Classes#Attributes) | An `[essential]` class is included in the transpiled C output even if it is unused. If a class is an `[essential singleton]` then the singleton is created on launch instead of on first use. Unused methods will be culled from an `[essential]` class unless the methods are marked `[essential]` as well. Giving a class the `[api]` attribute makes the class and all of its methods `[essential]`.
 [$exists&lt;&lt;...&gt;&gt;]($exists) | Templated meta-command the evaluates to `true` or `false` depending on whether the enclosed *access commmand* is valid. Valid access commands are `TypeName`, `Constructor(...)`, and `object.access(...)`.
 [\[export\]](Libraries#uses) | A `uses` attribute which specifies that a library used by this library is also automatically used by any other libraries that use this library.
+[\[fallback\]](Classes#Attributes) | If a `[fallback]` method (named e.g. `x()` or `set_x(...)`) is a getter or setter for a property of the same name (`x`), the property will be accessed directly when possible without going through the access method. This can be useful for method-only aspect classes which are incorporated into regular classes that define a property with the same name.
 [\[faux\]](PROPERTIES#Attributes) | A property attribute used to create a Rogue-side reflection of a native property.
 [$fileBytes(...)]($fileBytes-and-$fileString) | Meta-command that loads a file as a Byte[] list at compile time.
 [$fileString(...)]($fileBytes-and-$fileString) | Meta-command that loads a file as a literal String at compile time.
