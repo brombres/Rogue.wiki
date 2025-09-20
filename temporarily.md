@@ -1,6 +1,10 @@
 # Syntax
+
     temporarily x=3, obj.property=4, ...
-      ...
+    ...  # By default, 'temporarily' is implicitly scoped to end of current block
+
+    temporarily x=3, obj.property=4, ...
+      ... # optional 'endTemporarily' explicitly ends scope of 'temporarily'.
     endTemporarily
 
     # Equivalent to

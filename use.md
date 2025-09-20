@@ -1,7 +1,10 @@
 # Syntax
 
     use v1=resource_provider_1 [, v2=resource_provider_2, ...]
-      ...
+    ...  # By default, 'use' is implicitly scoped to end of current block
+
+    use v1=resource_provider_1 [, v2=resource_provider_2, ...]
+      ... # optional 'endUse' explicitly ends scope of 'use'.
     endUse
 
 # Description
@@ -24,9 +27,8 @@ Returns the acquired resource to the provider.
 # Example
 
     use builder = String.pool
-      builder.print "Hello World!"
-      println builder
-    endUse
+    builder.print "Hello World!"
+    println builder
 
     # Equivalent to
     local provider = String.pool
