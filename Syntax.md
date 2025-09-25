@@ -122,6 +122,7 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [return](Routines)  | Terminates execution of the current method or routine, optionally returning a value.
 [$rogueVersion](Directives-and-Meta-Commands#$rogueVersion) | Evaluates to a string containing the version of Rogue supported by the compiler.
 [roguec](RogueC)    | The Rogue compiler.
+[$rot13(...)]($string) | Meta-command that concatenates and converts one or more tokens into a literal string token with rot13 lightweight obfuscation applied. Use String.rot13() to deobfuscate.
 [routine](Routines) | A global-scope/library-scope procedure (AKA function).
 [satisfied](contingent) | A `contingent` clause executed when a contingent has a `sufficient` condition or if all contingent statements execute with all `necessary` conditions evaluating to `true`.
 [singleton](Classes#Singletons) | Allows the type name to be used as a reference to a singleton object of that type.
