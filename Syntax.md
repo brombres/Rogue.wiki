@@ -105,9 +105,11 @@ localize | `localize x` is shorthand for `local x = x`. It's a more elegant way 
 [necessary](contingent) | Conditional control change for the enclosing `contingent`.
 [new\<\<expression\>\>(args)](new) | Templated operator that uses the type of the template expression to create a new object.
 [[nextIteration]] | Proceeds to the next iteration of the current loop, skipping any remaining statements in the current iteration. Analogous to `continue` in C-family languages.
+[\[novel\]](Methods#Attributes) | An opt-in safety attribute that ensures the current method is not overriding a prior (base class) method with the same signature. See also `[override]`.
 [null](Objects-and-References#Literal-Null) | A null object reference.
 [[Operator Methods]] | Methods that allow math operators (`+`, `-`, etc.) to be used with objects and compounds.
 [[Optional Types]] | Any type name ending with `?` is an optional type.
+[\[override\]](Methods#Attributes) | An opt-in safety attribute that ensures the current method overrides a prior (base class) method with the same signature. See also `[novel]`.
 [\[preferred\]](Methods#Attributes) | A `[preferred]` method will be chosen among otherwise ambiguous methods when resolving a call.
 [[Primitives]] | Built-in pass-by-value variable types: Logical, Byte, Character, Int32, Int64, Real32, Real64.
 [[print]]      | Print one or more expressions to the standard output.
