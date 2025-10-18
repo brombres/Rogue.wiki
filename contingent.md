@@ -12,6 +12,10 @@
       # statements
     endContingent
 
+# Default Expressions
+- `necessary` is shorthand for `necessary (false)`.
+- `sufficient` is shorthand for `sufficient (true)`.
+
 # Example
 
     # Print prime numbers between 1 and 100
