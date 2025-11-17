@@ -29,6 +29,12 @@ Rogue *functions* are function objects (AKA *functors*) that can be passed and s
     # Single-line generic function (must be used as an arg)
     (param1,param2) => single; line; commands
 
+    # No-params generic function
+    () => single; line; commands
+
+    # Shorthand for no-params generic function (can omit leading '()')
+    => single; line; commands
+
     # Specialized function with explicit value capture.
     function(...)->ReturnType with (a,b=x,c=3,THIS=this) ...
 
