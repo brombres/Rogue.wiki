@@ -13,6 +13,7 @@ Syntax                           | Description
 `$includeFolder Path`            | Alternate syntax for `$include Path [folder]`.
 `$include Filepath [optional]`   | No error generated if filepath does not exist.
 `$include Filepath [api]`        | All elements of included file are designated `[api]`, preventing unused classes and methods from being culled during compilation and making them available to introspection.
+`$include Filepath [target("ObjC")]`   | Only includes the file if the named `--target` was specified during compilation.
 
 # Description
 - Immediately parses the specified source file.
