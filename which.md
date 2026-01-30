@@ -21,7 +21,7 @@ Single line and multi-line `case` syntax can be intermixed.
     which (expression)
       case N:    <code for case N>
       case M:    <code for case M>
-      case O, P: <code for case O and P> 
+      case O, P: <code for case O and P>
       others:    <code for any other cases>
     endWhich
 
@@ -51,11 +51,15 @@ Single line and multi-line `case` syntax can be intermixed.
 
     which{ condition:result || condition:result || result }
 
+    ?:{ condition:result || condition:result || result }
+
 ## Description
 
 The *inline which* is an expression that evaluates to one of two or more results based on various conditions. It is analogous to C's *decision operator* (AKA *ternary operator*), although the inline `which` can have any number of alternatives.
 
 If the value is omitted from a `condition:value` pair, and only `condition` is given, the condition will be used as the value as well. So `which{ a || b }` is shorthand for `which{ a?:a || b }`. This rule does not apply to the final case in a `which{}`, which is always a value without a condition.
+
+The operator `?:` is synonymous with `which` when used with *inline which* syntax. It is derived from the ternary decision operator in C-family languages (`condition ? result_if_true : result_if_false`).
 
 ## Example
 

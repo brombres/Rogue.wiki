@@ -154,7 +154,7 @@ undefined  | A literal of type `Variant`, equivalent to `Variant()`.
 [uses](Libraries#uses) | Includes the specified library file and adds its namespace to the current library.
 [JSON](https://github.com/brombres/Rogue/wiki/Codec-Library-API#class-JSON) | A class that parses a JSON string or file and returns it as a Variant.
 [Variant](https://github.com/brombres/Rogue/wiki/Core-Library-API#class-Variant-OBcompoundCB) | A datatype which can be assigned many different types of values and can be encoded as a JSON string.
-[which{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
+[which{a:x\|\|y} ?:{a:x\|\|y}](which#Inline-Which) | The *inline which* is analogous to C's *decision operator* (AKA ternary operator).
 [which/case/others/endWhich](which) | Selection control structure analogous to `switch`.
 [whichIs/case/others/endWhichIs](which#whichIs) | Similar to `which` but uses `is` instead of `==` to test.
 [while/endWhile](while) | Standard conditional loop.
