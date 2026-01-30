@@ -16,7 +16,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native64</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native77</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -60,7 +60,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native13</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native12</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -104,7 +104,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native63</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native76</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -148,7 +148,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native62</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native75</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -192,7 +192,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native61</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native74</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -236,7 +236,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native60</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native73</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -280,7 +280,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native59</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native72</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -324,7 +324,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native65</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native78</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -368,7 +368,7 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native18</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native24</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 

@@ -201,6 +201,8 @@ Join two bitmaps side by side - this on the left and rhs on the right. If necess
 <td>operator/( bottom:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td>
 Stack two bitmaps vertically - this bitmap on the top. If necessary the narrower bitmap will be aspect-resized to match the width of the wider bitmap before stacking. </td></tr>
 <tr>
+<td>operator==( other:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>premultiply&#95;alpha()</td><td></td><td>
 Multiplies the R,G,B components of each color by their current alpha value - so Color(255,192,0,127) becomes Color(127,95,0,127). </td></tr>
 <tr>
@@ -265,6 +267,9 @@ Returns a bitmap that has been resized to the specified width. The aspect ratio 
 <tr>
 <td>unmultiply&#95;alpha()</td><td></td><td>
 Performs the reverse of premultiply_alpha(). Due to integer division, component values may not be exactly the same as before. </td></tr>
+<tr>
+<td>validate&#95;premultiplied&#95;alpha()</td><td></td><td>
+Checks for pixels that </td></tr>
 </table>
 
 
@@ -652,6 +657,8 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr>
 <td>operator&#42;( other:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
+<td>operator&#42;( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<tr>
 <td>operator&lt;&gt;( other:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -676,11 +683,14 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr>
 <td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 <tr>
-<td>with&#95;alpha( a:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>with&#95;alpha( a:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td>
+Sets the alpha channel value 0.0-1.0. </td></tr>
 <tr>
-<td>with&#95;alpha&#95;byte( a:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>with&#95;alpha&#95;byte( a:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td>
+Sets the alpha channel byte value 0-255. </td></tr>
 <tr>
-<td>with&#95;opacity( a:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<td>with&#95;opacity( a:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td>
+Multiplies the alpha channel by the given opacity. </td></tr>
 </table>
 
 
@@ -905,7 +915,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native111</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native122</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>characters</td><td><a href="Collection-Library-API#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>
@@ -998,6 +1008,75 @@ Creates a HSV compound from the given Color compound. </td></tr>
 <td>to&lt;&lt;Color&gt;&gt;()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;HSV&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+# RealColor.rogue
+<a name="class-RealColor-OBcompoundCB"><h2>class RealColor [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( color:<a href="Graphics-Library-API#class-Color-compound">Color</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>create( red:<a href="Core-Library-API#class-Real-primitive">Real</a>, green:<a href="Core-Library-API#class-Real-primitive">Real</a>, blue:<a href="Core-Library-API#class-Real-primitive">Real</a>, [alpha=1.0:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>alpha</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>blue</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>green</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
+<td>red</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator&#42;( other:<a href="Graphics-Library-API#class-RealColor-compound">RealColor</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator&#42;( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator+( other:<a href="Graphics-Library-API#class-RealColor-compound">RealColor</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator+( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator-( other:<a href="Graphics-Library-API#class-RealColor-compound">RealColor</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator-( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator/( other:<a href="Graphics-Library-API#class-RealColor-compound">RealColor</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator/( value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Graphics-Library-API#class-RealColor-compound">RealColor</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Graphics-Library-API#class-RealColor-compound">RealColor</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Color&gt;&gt;()</td><td><a href="Graphics-Library-API#class-Color-compound">Color</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;RealColor&gt;&gt;</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>

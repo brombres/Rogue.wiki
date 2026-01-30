@@ -9,6 +9,8 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr>
 <td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
 <tr>
+<td>create( px:<a href="Core-Library-API#class-Real-primitive">Real</a>, py:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
+<tr>
 <td>operator&#42;( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>, size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
 anchor * size -&gt; delta (or the anchor position within the area (0,0,size)) Anchor.TOP_LEFT     * Display.size -&gt; XY(0,0) Anchor.BOTTOM_RIGHT * Display.size -&gt; Display.size </td></tr>
 <tr>
@@ -51,6 +53,63 @@ size * anchor -&gt; delta (or the anchor position within the area (0,0,size)) Di
 </table>
 
 
+# BezierCurve.rogue
+<a name="class-BezierCurve"><h2>class BezierCurve</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>control_points</td><td><a href="Collection-Library-API#class-ListDataType">XY[]</a></td><td></td></tr>
+<tr>
+<td>curve_points</td><td><a href="Collection-Library-API#class-ListDataType">XY[]</a></td><td></td></tr>
+<tr>
+<td>is_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>precision</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Real?</a></td><td>
+use 1.0 for pixel coordinates or e.g. 0.001 for normalized coordinates </td></tr>
+<tr>
+<td>work_points</td><td><a href="Collection-Library-API#class-ListDataType">XY[]</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>add( point:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>at( t:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>clear()</td><td></td><td></td></tr>
+<tr>
+<td>cloned()</td><td><a href="Geometry-Library-API#class-BezierCurve">BezierCurve</a></td><td></td></tr>
+<tr>
+<td>count()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>first()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>last()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>set( index:<a href="Core-Library-API#class-Int-primitive">Int</a>, new_value:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;precision( precision:<a href="Core-Library-API#class-OptionalDataType-compound">Real?</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;XY[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-ListDataType">XY[]</a></td><td></td></tr>
+<tr>
+<td>update&#95;curve()</td><td><a href="Collection-Library-API#class-ListDataType">XY[]</a></td><td></td></tr>
+</table>
+
+
 # Box.rogue
 <a name="class-Box-OBcompoundCB"><h2>class Box [compound]</h2></a>
 
@@ -70,6 +129,8 @@ Copy constructor. Boxes are immutable so this just returns the same box, but pro
 <td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, width:<a href="Core-Library-API#class-Real-primitive">Real</a>, height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>create( size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>create( v:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>create( width:<a href="Core-Library-API#class-Real-primitive">Real</a>, height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -107,7 +168,7 @@ Copy constructor. Boxes are immutable so this just returns the same box, but pro
 <tr>
 <td>at&#95;random( [gen=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
-<td>bottom()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>bottom()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>bottom&#95;left()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
@@ -132,6 +193,8 @@ Clamps this box to the enclosing box </td></tr>
 <td>cropped( delta:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>cropped( left:<a href="Core-Library-API#class-Real-primitive">Real</a>, top:<a href="Core-Library-API#class-Real-primitive">Real</a>, right:<a href="Core-Library-API#class-Real-primitive">Real</a>, bottom:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>cropped( size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -158,7 +221,7 @@ Returns the intersection of this box with another box. </td></tr>
 <tr>
 <td>intersects( triangle:<a href="Geometry-Library-API#class-Triangle-compound">Triangle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>left()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>left()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>leftmost( width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -190,7 +253,15 @@ Returns the union of this box with another box. </td></tr>
 <td>relative&#95;to( anchor:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
 Returns box of this.size that is positioned relative to its original position as an origin. <br><br>For example, if XY(640,480) is the center of the screen, then: - Box(640,480,100,100) places the top-left corner of the box on (640,480) - Box(640,480,100,100).relative_to(Anchor.CENTER) places the center of the box on (640,480) - Box(640,480,100,100).relative_to(Anchor.BOTTOM_RIGHT) places the bottom-right corner of the box on (640,480) </td></tr>
 <tr>
-<td>right()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>removing&#95;bottommost( height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>removing&#95;leftmost( width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>removing&#95;rightmost( width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>removing&#95;topmost( height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>right()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>rightmost( width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -198,9 +269,19 @@ Returns box of this.size that is positioned relative to its original position as
 <tr>
 <td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-Quad-compound">Quad</a></td><td></td></tr>
 <tr>
+<td>round()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
 <td>scaled&#95;to&#95;fill( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
+<td>scaled&#95;to&#95;fill( other_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
 <td>scaled&#95;to&#95;fit( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;fit( other_size:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;height( height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;width( width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
 <td>subset( subset_size:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [anchor=Anchor.CENTER:<a href="Geometry-Library-API#class-Anchor-compound">Anchor</a>] )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
 <tr>
@@ -218,7 +299,7 @@ Returns box of this.size that is positioned relative to its original position as
 <tr>
 <td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>top()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>top()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>top&#95;left()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
@@ -262,6 +343,8 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>create( position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, radius:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
+<tr>
+<td>create( radius:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-Circle-compound">Circle</a></td><td></td></tr>
 </table>
 
 
@@ -287,7 +370,12 @@ Returns the point along the edge of the circle at the given angle. <br><br>Examp
 <td>at( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
 Returns the point along the edge of the circle at the given angle. <br><br>Example: <br>&nbsp;&nbsp;one&#95;oclock = circle.at( 2&#42;Radians(pi/12) )<br></td></tr>
 <tr>
+<td>at&#95;random( [random=Random:<a href="Math-Library-API#class-Random-singleton">Random</a>] )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
+Returns a random point inside the circle. Results of repeated calls will be evenly distributed across the area of the circle. </td></tr>
+<tr>
 <td>bounding&#95;box()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td></td></tr>
+<tr>
+<td>contains( box:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>contains( point:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -318,6 +406,9 @@ Returns the point along the edge of the circle at the given angle. <br><br>Examp
 <td>operator==( other:<a href="Geometry-Library-API#class-Circle-compound">Circle</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Box&gt;&gt;()</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Returns a Box that encloses this Circle. </td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Circle&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -1710,6 +1801,14 @@ Returns the point along the given ray that is closest to this point. <br><br>Not
 <tr>
 <td>is&#95;zero()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>log10()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>log2()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>log( n:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>log( xy:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
 <td>magnitude()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>magnitude&#95;squared()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
@@ -1755,11 +1854,17 @@ Returns the smaller X and the smaller Y between this value and the other value. 
 <tr>
 <td>rotated( angle:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
+<td>round()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
 <td>scaled&#95;to&#95;fill( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
 Linearly scales this XY size so that the smallest dimension matches the smallest dimension of the specified other size. </td></tr>
 <tr>
 <td>scaled&#95;to&#95;fit( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
 Linearly scales this XY size so that the largest dimension matches the largest dimension of the specified other size. </td></tr>
+<tr>
+<td>scaled&#95;to&#95;height( height:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>scaled&#95;to&#95;width( width:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>side( line:<a href="Geometry-Library-API#class-Line-compound">Line</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 Returns 0 if on the line, 1 if on the same side as line.normal points out of, and -1 if on the opposite side </td></tr>
@@ -1775,6 +1880,16 @@ Returns 0 if on the line, 1 if on the same side as line.normal points out of, an
 <td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+<tr>
+<td>with&#95;degrees( degrees:<a href="Math-Library-API#class-Degrees-compound">Degrees</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>with&#95;magnitude( r:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>with&#95;radians( radians:<a href="Math-Library-API#class-Radians-compound">Radians</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>with&#95;x( x:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>with&#95;y( y:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>xv()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>

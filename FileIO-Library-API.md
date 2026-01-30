@@ -521,17 +521,17 @@ Determines whether or not the given filepath matches the given semi-Unix/Dos-sty
 
 
 # FileReader.rogue
-<a name="class-FileReader"><h2>class FileReader</h2></a>
+<a name="class-CFileReader"><h2>class CFileReader</h2></a>
 
-extends <a href="Core-Library-API#class-Object">Object</a>
+extends <a href="FileIO-Library-API#class-FileReader">FileReader</a>
 
-incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native5</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native13</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -552,13 +552,63 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>init()</td><td></td><td></td></tr>
-<tr>
-<td>init( _filepath:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<td>init( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
 <td>fp()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>open( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>peek()</td><td><a href="Core-Library-API#class-Byte-primitive">Byte</a></td><td></td></tr>
+<tr>
+<td>read( result:<a href="Collection-Library-API#class-Byte">Byte[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>reset()</td><td></td><td></td></tr>
+<tr>
+<td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+</table>
+
+
+<a name="class-FileReader"><h2>class FileReader</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">Reader<<$DataType>></a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( filepath:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="FileIO-Library-API#class-FileReader">FileReader</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>buffer_position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>error</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>filepath</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>close()</td><td></td><td></td></tr>
 <tr>
 <td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -692,7 +742,7 @@ incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">W
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native6</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native5</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>buffer</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>

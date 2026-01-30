@@ -337,6 +337,8 @@ USAGE <br>&nbsp;&nbsp;uses Codec/CRC32<br><br>&nbsp;&nbsp;local crc32 = CRC32(by
 <td>create( [hash=0:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td><a href="Codec-Library-API#class-CRC32-compound">CRC32</a></td><td></td></tr>
 <tr>
 <td>create( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Codec-Library-API#class-CRC32-compound">CRC32</a></td><td></td></tr>
+<tr>
+<td>create( data:<a href="Collection-Library-API#class-Int32">Int32[]</a> )</td><td><a href="Codec-Library-API#class-CRC32-compound">CRC32</a></td><td></td></tr>
 </table>
 
 
@@ -658,7 +660,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native39</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native63</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>encoded_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
@@ -691,7 +693,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native68</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native81</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>error_handler</td><td><a href="Codec-Library-API#class-JPEGErrorHandler-compound">JPEGErrorHandler</a></td><td></td></tr>
 </table>
@@ -714,9 +716,9 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native43</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native67</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
-<td>@native44</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native68</td><td>RogueCNativeProperty</td><td></td></tr>
 </table>
 
 
@@ -862,6 +864,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>next&#95;is&#95;identifier()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>next&#95;is&#95;number()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>next&#95;is( ch:<a href="Core-Library-API#class-Character-primitive">Character</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>parse&#95;hex&#95;quad()</td><td><a href="Core-Library-API#class-Character-primitive">Character</a></td><td></td></tr>
@@ -895,11 +899,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native40</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native64</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
-<td>@native41</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native65</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
-<td>@native42</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native66</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>image_height</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -930,11 +934,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native69</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native82</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
-<td>@native70</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native83</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
-<td>@native71</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native84</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>encoded_bytes</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
@@ -962,7 +966,7 @@ EXAMPLE USAGE <br>&nbsp;&nbsp;uses Codec/SHA<br><br>&nbsp;&nbsp;println SHA.sha2
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>k</td><td><a href="Collection-Library-API#class-Int">Int[]</a></td><td>
+<td>k</td><td><a href="Collection-Library-API#class-Int32">Int32[]</a></td><td>
 Round constants (first 32 bits of the fractional parts of the cube roots of the first 64 primes 2..311) </td></tr>
 </table>
 
@@ -972,14 +976,14 @@ Round constants (first 32 bits of the fractional parts of the cube roots of the 
 <table>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
-<td>sha256( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>sha256( bytes:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>sha256( data_reader:<a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, byte_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+<td>sha256( data_reader:<a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, byte_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td>
 Note 1: All variables are 32 bit unsigned integers and addition is calculated modulo 232 Note 2: For each round, there is one round constant k[i] and one entry in the message <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;schedule array w[i], 0 ≤ i ≤ 63<br>Note 3: The compression function uses 8 working variables, a through h Note 4: Big-endian convention is used when expressing the constants in this pseudocode, <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and when parsing message block data from bytes to words, for example,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the first word of the input message "abc" after padding is 0x61626380<br></td></tr>
 <tr>
-<td>sha256( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>sha256( file:<a href="FileIO-Library-API#class-File-compound">File</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
-<td>sha256( st:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>sha256( st:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 </table>
 
 
@@ -993,13 +997,13 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>byte_position</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>byte_position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>bytes_remaining</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>bytes_remaining</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>data</td><td><a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a></td><td></td></tr>
 <tr>
-<td>data_count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>data_count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>next_result</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int32?</a></td><td></td></tr>
 <tr>
@@ -1016,7 +1020,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>init( data:<a href="Collection-Library-API#class-Byte">Byte[]</a> )</td><td></td><td></td></tr>
 <tr>
-<td>init( data:<a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, data_count:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td></td><td>
+<td>init( data:<a href="IO-Library-API#class-ReaderDataType-aspect">Reader&lt;&lt;Byte&gt;&gt;</a>, data_count:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td>
 Pre-processing (Padding) begin with the original message of length L bits append a single '1' bit append K '0' bits, where K is the minimum number &gt;= 0 such that L + 1 + K + 64 is a multiple of 512 append L as a 64-bit big-endian integer, making the total post-processed length a multiple of 512 bits such that the bits in the message are [L data bits, 1, K zero bits, L in 64 bits] = k*512 total bits </td></tr>
 <tr>
 <td>close()</td><td></td><td></td></tr>
@@ -1056,7 +1060,7 @@ Pre-processing (Padding) begin with the original message of length L bits append
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>
 ### Properties
 
 <table>
@@ -1079,7 +1083,7 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
 <tr>
 <td>init( wchar_data:<a href="StandardMacros-Library-API#class-RogueWordPointer-compound">RogueWordPointer</a> )</td><td></td><td></td></tr>
 <tr>
-<td>on&#95;return&#95;to&#95;pool()</td><td></td><td></td></tr>
+<td>on&#95;recycle()</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
@@ -1677,7 +1681,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native77</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native90</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>compression</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td>
 0 (uncompressed) to 9 (maximum compression) </td></tr>

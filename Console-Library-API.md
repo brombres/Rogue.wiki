@@ -362,7 +362,7 @@ extends <a href="Collection-Library-API#class-ANSIColor">ANSIColor[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native90</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native99</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>BLACK</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
@@ -632,7 +632,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native32</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native34</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>cursor</td><td><a href="Console-Library-API#class-ConsoleCursor-compound">ConsoleCursor</a></td><td></td></tr>
 <tr>
@@ -1449,9 +1449,9 @@ bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : C
 <tr>
 <td>actions</td><td><a href="Control-Library-API#class-Action">Action</a></td><td></td></tr>
 <tr>
-<td>alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
-<tr>
 <td>anchor</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
+<td>aspect_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>attributes</td><td><a href="Entity-Library-API#enum-Attributes-bitflags">Attributes</a></td><td></td></tr>
 <tr>
@@ -1459,27 +1459,33 @@ bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : C
 <tr>
 <td>clip</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Box?</a></td><td></td></tr>
 <tr>
+<td>content_alignment</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Anchor?</a></td><td></td></tr>
+<tr>
 <td>content_offset</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>content_opacity</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>default_font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
+<td>entity_id</td><td><a href="Core-Library-API#enum-GlobalID">GlobalID</a></td><td></td></tr>
+<tr>
+<td>find_handler</td><td>Function(GlobalID,Variant)-&gt;Variant</td><td></td></tr>
+<tr>
 <td>first_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
+<tr>
+<td>focus</td><td><a href="UI-Library-API#class-Focus">Focus</a></td><td></td></tr>
 <tr>
 <td>font</td><td><a href="UI-Library-API#class-Font">Font</a></td><td></td></tr>
 <tr>
-<td>id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<td>internal_id</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>is_running</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>keep_active_timer</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
 <tr>
-<td>keyboard_focus</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
-<tr>
 <td>last_child</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
-<tr>
-<td>layout_mode</td><td><a href="UI-Library-API#class-LayoutModeXY-compound">LayoutModeXY</a></td><td></td></tr>
 <tr>
 <td>layout_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
@@ -1489,7 +1495,7 @@ bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : C
 <tr>
 <td>mouse_position</td><td><a href="Core-Library-API#class-OptionalDataType-compound">XY?</a></td><td></td></tr>
 <tr>
-<td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<td>natural_size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
 <td>needs_layout</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -1503,19 +1509,23 @@ bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : C
 <tr>
 <td>parent</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
-<td>pointer_focus</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
-<tr>
 <td>position</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
-<tr>
-<td>properties</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
 <td>script</td><td><a href="Entity-Library-API#class-EntityScript">EntityScript</a></td><td></td></tr>
 <tr>
+<td>scroll_rate</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
 <td>size</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
+<tr>
+<td>size_reference</td><td><a href="UI-Library-API#class-Component">Component</a></td><td></td></tr>
+<tr>
+<td>sizing_mode</td><td><a href="UI-Library-API#class-SizingModeXY-compound">SizingModeXY</a></td><td></td></tr>
 <tr>
 <td>snap_to_pixel_coordinates</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>structure_modified</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>text_style</td><td><a href="UI-Library-API#class-TextStyle">TextStyle</a></td><td></td></tr>
 <tr>
 <td>update_timeout</td><td><a href="Utility-Library-API#class-Timer">Timer</a></td><td></td></tr>
 <tr>
@@ -1530,11 +1540,11 @@ bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : C
 <tr>
 <td>cloned()</td><td><a href="Console-Library-API#class-ConsoleUI">ConsoleUI</a></td><td></td></tr>
 <tr>
+<td>default&#95;scroll&#95;rate()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
 <td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
-<tr>
-<td>drag&#95;threshold()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>draw()</td><td></td><td></td></tr>
 <tr>
@@ -1551,8 +1561,7 @@ bold_font      : ConsoleUIFont inverse_font   : ConsoleUIFont underline_font : C
 <td>handle( type:<a href="Core-Library-API#enum-GlobalID">GlobalID</a>, index:<a href="Core-Library-API#class-Int-primitive">Int</a>, e:<a href="Console-Library-API#class-ConsoleEvent-compound">ConsoleEvent</a> )</td><td></td><td>
 Only called when e is a pointer or scroll event </td></tr>
 <tr>
-<td>init&#95;object()</td><td></td><td>
-if (not bold_font) <br>&nbsp;&nbsp;bold&#95;font = default&#95;font.cloned.[ bold=true ]<br>&nbsp;&nbsp;inverse&#95;font = default&#95;font.cloned.[ inverse=true ]<br>&nbsp;&nbsp;underline&#95;font = default&#95;font.cloned.[ underline=true ]<br>endIf </td></tr>
+<td>init&#95;object()</td><td></td><td></td></tr>
 <tr>
 <td>keep&#95;active( seconds:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
@@ -1614,7 +1623,13 @@ extends <a href="UI-Library-API#class-Font">Font</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
+<td>anchor</td><td><a href="Geometry-Library-API#class-Anchor-compound">Anchor</a></td><td></td></tr>
+<tr>
+<td>line_spacing</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<tr>
 <td>name</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>scale</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 </table>
 
 

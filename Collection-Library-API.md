@@ -10,6 +10,8 @@ incorporates <a href="Collection-Library-API#class-IteratorPreferred-OBaspectCB"
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
 <td>data</td><td><a href="Collection-Library-API#class-TableKeyTypeValueType">[$DataType:Int]</a></td><td></td></tr>
+<tr>
+<td>lookup</td><td><a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
 </table>
 
 
@@ -24,8 +26,6 @@ incorporates <a href="Collection-Library-API#class-IteratorPreferred-OBaspectCB"
 <tr>
 <td>add( value:$DataType )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
-<tr>
 <td>clear()</td><td></td><td></td></tr>
 <tr>
 <td>cloned()</td><td><a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a></td><td></td></tr>
@@ -34,7 +34,9 @@ incorporates <a href="Collection-Library-API#class-IteratorPreferred-OBaspectCB"
 <tr>
 <td>difference( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
-<td>get( key:$DataType )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
+<td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$DataType</td><td></td></tr>
+<tr>
+<td>get( key:$DataType, &locate )</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int?</a></td><td></td></tr>
 <tr>
 <td>intersection( other:<a href="Collection-Library-API#class-IndexedSetDataType">IndexedSet&lt;&lt;$DataType&gt;&gt;</a> )</td><td></td><td></td></tr>
 <tr>
@@ -71,13 +73,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native115</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native126</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -109,13 +111,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native90</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native99</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -147,13 +149,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native45</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native69</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -185,13 +187,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native30</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native32</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -223,13 +225,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native38</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native62</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -261,13 +263,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native47</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native71</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -299,7 +301,7 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Global Methods
 
 <table>
@@ -348,10 +350,10 @@ Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
 <tr>
-<td>to&#95;base64()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
 <td>to&lt;&lt;String&gt;&gt;( &base64, &hex, &uppercase, &lowercase )</td><td><a href="Core-Library-API#class-String">String</a></td><td>
 Returns a these bytes encoded as a string. If &amp;hex is specified, returns a string of hexadecimal digit pairs encoding each byte. Uppercase by default unless &amp;lowercase is specified. <br><br>If &amp;base64 is specified, returns a base64-encoded string. <br><br>Example: <br><br>&nbsp;&nbsp;println Byte[][0,127,160,255]-&gt;String(&amp;hex) # "007FA0FF"<br></td></tr>
+<tr>
+<td>to&#95;base64( &omit_padding )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -361,7 +363,7 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -399,7 +401,7 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -437,13 +439,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native33</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native35</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -475,13 +477,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native78</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native91</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -513,13 +515,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native107</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native117</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -551,13 +553,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native106</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native116</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -589,13 +591,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native28</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native30</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -627,13 +629,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native108</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native118</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -665,13 +667,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native110</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native120</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -703,13 +705,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native20</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native16</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -741,13 +743,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native66</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native79</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -779,13 +781,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native31</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native33</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -817,13 +819,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native16</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native22</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -855,13 +857,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native48</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native37</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1009,6 +1011,54 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <a name="class-ListType-OBaspectCB"><h2>class ListType [aspect]</h2></a>
 
 
+<a name="class-ListWorkingCopyOAOA$ElementTypeCACA-OBcompoundCB"><h2>class ListWorkingCopy<<$ElementType>> [compound]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListWorkingCopyElementType-compound">ListWorkingCopy&lt;&lt;$ElementType&gt;&gt;</a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( list:$ElementType[] )</td><td><a href="Collection-Library-API#class-ListWorkingCopyElementType-compound">ListWorkingCopy&lt;&lt;$ElementType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>list</td><td>$ElementType[]</td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>on&#95;use()</td><td>$ElementType[]</td><td></td></tr>
+<tr>
+<td>on&#95;end&#95;use( working_copy:$ElementType[] )</td><td></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Collection-Library-API#class-ListWorkingCopyElementType-compound">ListWorkingCopy&lt;&lt;$ElementType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;ListWorkingCopy&lt;&lt;$ElementType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
 <a name="class-ListWriterOAOA$DataTypeCACA"><h2>class ListWriter<<$DataType>></h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
@@ -1062,13 +1112,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native96</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native107</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1100,13 +1150,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native11</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native10</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1138,13 +1188,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native89</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native98</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1176,13 +1226,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native12</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native11</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1214,13 +1264,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native101</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native111</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1252,13 +1302,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native100</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native110</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1290,13 +1340,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native10</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native9</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1330,13 +1380,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native72</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native85</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1368,13 +1418,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native35</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native59</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1406,13 +1456,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native15</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native21</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1444,13 +1494,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native25</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native39</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1482,13 +1532,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native27</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native41</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1514,13 +1564,51 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
+<a name="class-SignalIDOBCB"><h2>class SignalID[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native15</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-SignalID-compound">SignalID</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-SpanOBCB"><h2>class Span[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -1558,13 +1646,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native14</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native19</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1596,7 +1684,7 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -1640,13 +1728,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native21</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native27</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1678,13 +1766,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native37</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native61</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1716,13 +1804,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native87</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native96</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1754,13 +1842,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native83</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native46</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1792,13 +1880,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native80</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native43</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1830,13 +1918,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native84</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native93</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1868,13 +1956,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native114</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native125</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1906,13 +1994,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native113</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native124</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1938,19 +2026,19 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
-<a name="class-TableEntryOAOARogue--GlobalID-Rogue--SignalConnectionOBCBCACAOBCB"><h2>class TableEntry<<Rogue::GlobalID,Rogue::SignalConnection[]>>[]</h2></a>
+<a name="class-TableEntryOAOARogue--GlobalID-$DataTypeCACAOBCB"><h2>class TableEntry<<Rogue::GlobalID,$DataType>>[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native26</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native38</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1958,7 +2046,45 @@ incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, 
 <tr>
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
-<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;GlobalID,SignalConnection[]&gt;&gt;</a></td><td>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;GlobalID,$DataType&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--GlobalID-Rogue--SignalIDCACAOBCB"><h2>class TableEntry<<Rogue::GlobalID,Rogue::SignalID>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native14</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;GlobalID,SignalID&gt;&gt;</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -1982,13 +2108,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native67</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native80</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2014,19 +2140,95 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
+<a name="class-TableEntryOAOARogue--SignalID-Rogue--SignalConnectionOBCBCACAOBCB"><h2>class TableEntry<<Rogue::SignalID,Rogue::SignalConnection[]>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native40</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;SignalID,SignalConnection[]&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableEntryOAOARogue--SignalID-Rogue--StringCACAOBCB"><h2>class TableEntry<<Rogue::SignalID,Rogue::String>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native18</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;SignalID,String&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-TableEntryOAOARogue--String-OPFunctionOPRogue--CommandLineParserCPCPCACAOBCB"><h2>class TableEntry<<Rogue::String,(Function(Rogue::CommandLineParser))>>[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native91</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native100</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2058,13 +2260,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native109</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native119</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2090,19 +2292,57 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
+<a name="class-TableEntryOAOARogue--String-Rogue--GlobalIDCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::GlobalID>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native26</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;String,GlobalID&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-TableEntryOAOARogue--String-Rogue--ObjectCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::Object>>[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native88</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native97</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2128,19 +2368,57 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
+<a name="class-TableEntryOAOARogue--String-Rogue--SignalIDCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::SignalID>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native17</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;String,SignalID&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-TableEntryOAOARogue--String-Rogue--StringCACAOBCB"><h2>class TableEntry<<Rogue::String,Rogue::String>>[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native49</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native42</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2172,13 +2450,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native8</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native7</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2204,19 +2482,57 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
+<a name="class-TableEntryOAOARogue--VariantEntry-Rogue--IntCACAOBCB"><h2>class TableEntry<<Rogue::VariantEntry,Rogue::Int>>[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native47</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;VariantEntry,Int&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-TypeInfoOBCB"><h2>class TypeInfo[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native9</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native8</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2248,7 +2564,7 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
@@ -2286,13 +2602,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native7</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native6</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2318,19 +2634,57 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
+<a name="class-VariantEntryOBCB"><h2>class VariantEntry[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native48</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="Core-Library-API#class-VariantEntry-compound">VariantEntry</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-WAVChannelOBCB"><h2>class WAVChannel[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native73</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native86</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2362,13 +2716,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native74</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native87</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2394,67 +2748,19 @@ Used by native code to determine sizeof($DataType) </td></tr>
 </table>
 
 
-<a name="class-WorkingCopyOAOA$ElementTypeCACA-OBcompoundCB"><h2>class WorkingCopy<<$ElementType>> [compound]</h2></a>
-
-augments <a href="Collection-Library-API#class-WorkingCopyElementType-compound">WorkingCopy&lt;&lt;$ElementType&gt;&gt;</a>
-
-incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
-### Global Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>create( list:$ElementType[] )</td><td><a href="Collection-Library-API#class-WorkingCopyElementType-compound">WorkingCopy&lt;&lt;$ElementType&gt;&gt;</a></td><td></td></tr>
-</table>
-
-
-### Properties
-
-<table>
-<tr><th>Name</th><th>Type</th><th>Description</th></tr>
-<tr>
-<td>list</td><td>$ElementType[]</td><td></td></tr>
-</table>
-
-
-### Methods
-
-<table>
-<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
-<tr>
-<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>on&#95;use()</td><td>$ElementType[]</td><td></td></tr>
-<tr>
-<td>on&#95;end&#95;use( working_copy:$ElementType[] )</td><td></td><td></td></tr>
-<tr>
-<td>operator==( other:<a href="Collection-Library-API#class-WorkingCopyElementType-compound">WorkingCopy&lt;&lt;$ElementType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
-<tr>
-<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;WorkingCopy&lt;&lt;$ElementType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
-<tr>
-<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
-<tr>
-<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
-</table>
-
-
 <a name="class-XMLOBCB"><h2>class XML[]</h2></a>
 
 augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native76</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native89</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2492,13 +2798,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native75</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native88</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2530,13 +2836,13 @@ augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataTy
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
 ### Properties
 
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native79</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native92</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2767,6 +3073,8 @@ Discards (detaches) any node in this tree that match the query. fn(node) should 
 <td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&#95;visit&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td></td><td></td></tr>
+<tr>
+<td>find( query_fn:Function($ExtendedNodeType)-&gt;Logical )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
@@ -3357,6 +3665,54 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 # Table.rogue
+<a name="class-OBRogue--Variant-Rogue--VariantCB"><h2>class [Rogue::Variant:Rogue::Variant]</h2></a>
+
+augments <a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Collection-Library-API#class-TableType-OBaspectCB">TableType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>bin_mask</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>bins</td><td><a href="Collection-Library-API#class-TableEntryRogueVariantRogueVariant">TableEntry&lt;&lt;Variant,Variant&gt;&gt;[]</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>cur_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>cur_entry_index</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>first_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>force_string_keys</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>last_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>sort_function</td><td>Function(TableEntry&lt;&lt;Variant,Variant&gt;&gt;,TableEntry&lt;&lt;Variant,Variant&gt;&gt;)-&gt;Logical</td><td>
+Optional function which, if defined, is used to place each entry into the correct position as entries are added or redefined. </td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( other:<a href="Collection-Library-API#class-RogueVariantRogueVariant">[Variant:Variant]</a> )</td><td></td><td></td></tr>
+<tr>
+<td>find( key:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;Variant,Variant&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>set( key:<a href="Core-Library-API#class-Variant-compound">Variant</a>, value:<a href="Core-Library-API#class-Variant-compound">Variant</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
 <a name="class-TableOAOA$KeyType-$ValueTypeCACA"><h2>class Table<<$KeyType,$ValueType>></h2></a>
 
 extends <a href="Core-Library-API#class-Object">Object</a>
@@ -3411,6 +3767,8 @@ Optional function which, if defined, is used to place each entry into the correc
 <tr>
 <td>discard( query:Function(TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;)-&gt;Logical )</td><td></td><td></td></tr>
 <tr>
+<td>disconnect&#95;on&#95;change( key:$KeyType )</td><td></td><td></td></tr>
+<tr>
 <td>entries()</td><td><a href="Collection-Library-API#class-TableEntriesIteratorKeyTypeValueType-compound">TableEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 Returns an iterator compound. </td></tr>
 <tr>
@@ -3437,6 +3795,8 @@ Returns an iterator compound. </td></tr>
 <tr>
 <td>map&lt;&lt;$NewTableType&gt;&gt;( [fn=null:Function($KeyType,$ValueType,$NewTableType)] )</td><td>$NewTableType</td><td></td></tr>
 <tr>
+<td>on&#95;change( key:$KeyType, signal_id:<a href="Core-Library-API#class-SignalID-compound">SignalID</a> )</td><td></td><td></td></tr>
+<tr>
 <td>operator==( other:<a href="Collection-Library-API#class-TableKeyTypeValueType">Table&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
@@ -3451,6 +3811,9 @@ Returns an iterator compound. </td></tr>
 Returns the list of values that pass the query function while removing them from this table. </td></tr>
 <tr>
 <td>remove&#95;at( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ValueType</td><td></td></tr>
+<tr>
+<td>reverse&#95;entries()</td><td><a href="Collection-Library-API#class-TableReverseEntriesIteratorKeyTypeValueType-compound">TableReverseEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
+Returns an iterator compound. </td></tr>
 <tr>
 <td>set( key:$KeyType, value:$ValueType )</td><td></td><td></td></tr>
 <tr>
@@ -3549,6 +3912,8 @@ next entry in bin - same hash code after masking </td></tr>
 <td>next_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 next entry in order - could be totally different hash </td></tr>
 <tr>
+<td>on_change</td><td><a href="Core-Library-API#class-SignalID-compound">SignalID</a></td><td></td></tr>
+<tr>
 <td>previous_entry</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td>
 previous entry in order </td></tr>
 <tr>
@@ -3620,6 +3985,64 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 <td>to&lt;&lt;$KeyType[]&gt;&gt;( [result=null:$KeyType[]] )</td><td>$KeyType[]</td><td></td></tr>
 <tr>
 <td>to&#95;list( [result=null:$KeyType[]] )</td><td>$KeyType[]</td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TableReverseEntriesIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB"><h2>class TableReverseEntriesIterator<<$KeyType,$ValueType>> [compound]</h2></a>
+
+augments <a href="Collection-Library-API#class-TableReverseEntriesIteratorKeyTypeValueType-compound">TableReverseEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( cur:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Collection-Library-API#class-TableReverseEntriesIteratorKeyTypeValueType-compound">TableReverseEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>cur</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Collection-Library-API#class-TableReverseEntriesIteratorKeyTypeValueType-compound">TableReverseEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>peek()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>peek( lookahead:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>read()</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>read&#95;another()</td><td><a href="Core-Library-API#class-OptionalDataType-compound">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;?</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;TableReverseEntriesIterator&lt;&lt;$KeyType,$ValueType&gt;&gt;&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]&gt;&gt;( [result=null:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
+<tr>
+<td>to&#95;list( [result=null:<a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a>] )</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;$KeyType,$ValueType&gt;&gt;[]</a></td><td></td></tr>
 <tr>
 <td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>

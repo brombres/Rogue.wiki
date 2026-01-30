@@ -70,6 +70,40 @@ Adapted from https://stackoverflow.com/a/66401824/135791 </td></tr>
 </table>
 
 
+# CURL.rogue
+<a name="class-CURL"><h2>class CURL</h2></a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>follow_redirects</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>result</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
+<tr>
+<td>url</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>init( url:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>fetch()</td><td><a href="Core-Library-API#class-ProcessResult">ProcessResult</a></td><td></td></tr>
+<tr>
+<td>fetch&#95;bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
+<tr>
+<td>fetch&#95;string()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+</table>
+
+
 # Epilog.rogue
 <a name="class-Epilog-OBsingletonCB"><h2>class Epilog [singleton]</h2></a>
 
@@ -1017,7 +1051,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>init( &stopped )</td><td></td><td></td></tr>
 <tr>
-<td>init( duration:<a href="Core-Library-API#class-Real-primitive">Real</a>, &stopped )</td><td></td><td></td></tr>
+<td>init( duration:<a href="Core-Library-API#class-Real-primitive">Real</a>, &stopped, &expired )</td><td></td><td></td></tr>
 <tr>
 <td>elapsed()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
@@ -1042,6 +1076,8 @@ Count-down: returns elapsed / duration Count-up:   returns 0 </td></tr>
 If a count-up timer, returns 0. If count-down, return 0 &lt;= seconds remaining &lt;= duration. </td></tr>
 <tr>
 <td>restart()</td><td></td><td></td></tr>
+<tr>
+<td>restart( duration:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td></td></tr>
 <tr>
 <td>start()</td><td></td><td>
 Starts if currently stopped; otherwise no effect. </td></tr>
@@ -1084,7 +1120,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 # VariantListPool.rogue
 <a name="class-VariantListPool-OBsingletonCB"><h2>class VariantListPool [singleton]</h2></a>
 
-extends <a href="Core-Library-API#class-ObjectPoolDataType-singleton">ObjectPool&lt;&lt;Variant&gt;&gt;</a>
+extends <a href="Core-Library-API#class-RecyclePoolDataType-singleton">RecyclePool&lt;&lt;Variant&gt;&gt;</a>
 
 
 ### Description

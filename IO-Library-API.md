@@ -177,7 +177,7 @@ Reads a variable-length encoded value that is stored in 1..10 bytes (or more if 
 
 extends <a href="Core-Library-API#class-Object">Object</a>
 
-incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>, <a href="Core-Library-API#class-Poolable-OBaspectCB">Poolable</a>
+incorporates <a href="IO-Library-API#class-WriterOAOA$DataTypeCACA-OBaspectCB">Writer<<$DataType>></a>, <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>
 ### Global Methods
 
 <table>
@@ -221,7 +221,7 @@ Only non-null when used with certain constructors </td></tr>
 <tr>
 <td>flush()</td><td></td><td></td></tr>
 <tr>
-<td>on&#95;return&#95;to&#95;pool()</td><td></td><td></td></tr>
+<td>on&#95;recycle()</td><td></td><td></td></tr>
 <tr>
 <td>on&#95;use()</td><td><a href="IO-Library-API#class-DataWriter">DataWriter</a></td><td></td></tr>
 <tr>
@@ -359,6 +359,8 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
+<td>internal_buffer</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
 <td>next</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>position</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
@@ -384,6 +386,8 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>close()</td><td></td><td></td></tr>
 <tr>
+<td>disable&#95;recycled&#95;buffer()</td><td></td><td></td></tr>
+<tr>
 <td>has&#95;another()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>on&#95;end&#95;use()</td><td></td><td></td></tr>
@@ -400,15 +404,21 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <tr>
 <td>read( buffer:<a href="Collection-Library-API#class-String">String[]</a>, limit:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
+<td>recycle()</td><td></td><td></td></tr>
+<tr>
 <td>reset()</td><td></td><td></td></tr>
 <tr>
 <td>seek( pos:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;use&#95;recycled&#95;buffer( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>skip( n:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+<tr>
+<td>use&#95;recycled&#95;buffer()</td><td></td><td></td></tr>
 </table>
 
 

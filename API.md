@@ -77,6 +77,7 @@
         - <a href="Collection-Library-API#class-ListIteratorOAOA$DataTypeCACA-OBcompoundCB">class ListIterator<<$DataType>> [compound]</a>
         - <a href="Collection-Library-API#class-ListReaderOAOA$DataTypeCACA">class ListReader<<$DataType>></a>
         - <a href="Collection-Library-API#class-ListType-OBaspectCB">class ListType [aspect]</a>
+        - <a href="Collection-Library-API#class-ListWorkingCopyOAOA$ElementTypeCACA-OBcompoundCB">class ListWorkingCopy<<$ElementType>> [compound]</a>
         - <a href="Collection-Library-API#class-ListWriterOAOA$DataTypeCACA">class ListWriter<<$DataType>></a>
         - <a href="Collection-Library-API#class-LogicalOBCB">class Logical[]</a>
         - <a href="Collection-Library-API#class-MethodInfoOBCB">class MethodInfo[]</a>
@@ -90,6 +91,7 @@
         - <a href="Collection-Library-API#class-ScanPatternOBCB">class ScanPattern[]</a>
         - <a href="Collection-Library-API#class-SignalConnectionOBCB">class SignalConnection[]</a>
         - <a href="Collection-Library-API#class-SignalConnectionOBCBOBCB">class SignalConnection[][]</a>
+        - <a href="Collection-Library-API#class-SignalIDOBCB">class SignalID[]</a>
         - <a href="Collection-Library-API#class-SpanOBCB">class Span[]</a>
         - <a href="Collection-Library-API#class-StackTraceFrameOBCB">class StackTraceFrame[]</a>
         - <a href="Collection-Library-API#class-StringOBCB">class String[]</a>
@@ -101,19 +103,25 @@
         - <a href="Collection-Library-API#class-TableEntryOAOA$KeyType-$ValueTypeOBCBCACAOBCB">class TableEntry<<$KeyType,$ValueType[]>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--Character-OBRogue--Character-Rogue--IntCBCACAOBCB">class TableEntry<<Rogue::Character,[Rogue::Character:Rogue::Int]>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--Character-Rogue--IntCACAOBCB">class TableEntry<<Rogue::Character,Rogue::Int>>[]</a>
-        - <a href="Collection-Library-API#class-TableEntryOAOARogue--GlobalID-Rogue--SignalConnectionOBCBCACAOBCB">class TableEntry<<Rogue::GlobalID,Rogue::SignalConnection[]>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--GlobalID-$DataTypeCACAOBCB">class TableEntry<<Rogue::GlobalID,$DataType>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--GlobalID-Rogue--SignalIDCACAOBCB">class TableEntry<<Rogue::GlobalID,Rogue::SignalID>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--Int---Rogue--HuffmanNodeCACAOBCB">class TableEntry<<Rogue::Int32,Rogue::HuffmanNode>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--SignalID-Rogue--SignalConnectionOBCBCACAOBCB">class TableEntry<<Rogue::SignalID,Rogue::SignalConnection[]>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--SignalID-Rogue--StringCACAOBCB">class TableEntry<<Rogue::SignalID,Rogue::String>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-OPFunctionOPRogue--CommandLineParserCPCPCACAOBCB">class TableEntry<<Rogue::String,(Function(Rogue::CommandLineParser))>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-Rogue--GitIgnoreSectionCACAOBCB">class TableEntry<<Rogue::String,Rogue::GitIgnoreSection>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-Rogue--GlobalIDCACAOBCB">class TableEntry<<Rogue::String,Rogue::GlobalID>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-Rogue--ObjectCACAOBCB">class TableEntry<<Rogue::String,Rogue::Object>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-Rogue--SignalIDCACAOBCB">class TableEntry<<Rogue::String,Rogue::SignalID>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-Rogue--StringCACAOBCB">class TableEntry<<Rogue::String,Rogue::String>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--Variant-Rogue--VariantCACAOBCB">class TableEntry<<Rogue::Variant,Rogue::Variant>>[]</a>
+        - <a href="Collection-Library-API#class-TableEntryOAOARogue--VariantEntry-Rogue--IntCACAOBCB">class TableEntry<<Rogue::VariantEntry,Rogue::Int>>[]</a>
         - <a href="Collection-Library-API#class-TypeInfoOBCB">class TypeInfo[]</a>
         - <a href="Collection-Library-API#class-UnixConsoleMouseEventTypeOBCB">class UnixConsoleMouseEventType[]</a>
         - <a href="Collection-Library-API#class-VariantOBCB">class Variant[]</a>
+        - <a href="Collection-Library-API#class-VariantEntryOBCB">class VariantEntry[]</a>
         - <a href="Collection-Library-API#class-WAVChannelOBCB">class WAVChannel[]</a>
         - <a href="Collection-Library-API#class-WAVFormatOBCB">class WAVFormat[]</a>
-        - <a href="Collection-Library-API#class-WorkingCopyOAOA$ElementTypeCACA-OBcompoundCB">class WorkingCopy<<$ElementType>> [compound]</a>
         - <a href="Collection-Library-API#class-XMLOBCB">class XML[]</a>
         - <a href="Collection-Library-API#class-XMLNodeTypeOBCB">class XMLNodeType[]</a>
         - <a href="Collection-Library-API#class-ZipEntryOBCB">class ZipEntry[]</a>
@@ -140,10 +148,12 @@
         - <a href="Collection-Library-API#class-Row">class Row</a>
         - <a href="Collection-Library-API#class-Spreadsheet">class Spreadsheet</a>
     - Table.rogue
+        - <a href="Collection-Library-API#class-OBRogue--Variant-Rogue--VariantCB">class [Rogue::Variant:Rogue::Variant]</a>
         - <a href="Collection-Library-API#class-TableOAOA$KeyType-$ValueTypeCACA">class Table<<$KeyType,$ValueType>></a>
         - <a href="Collection-Library-API#class-TableEntriesIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB">class TableEntriesIterator<<$KeyType,$ValueType>> [compound]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOA$KeyType-$ValueTypeCACA">class TableEntry<<$KeyType,$ValueType>></a>
         - <a href="Collection-Library-API#class-TableKeysIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB">class TableKeysIterator<<$KeyType,$ValueType>> [compound]</a>
+        - <a href="Collection-Library-API#class-TableReverseEntriesIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB">class TableReverseEntriesIterator<<$KeyType,$ValueType>> [compound]</a>
         - <a href="Collection-Library-API#class-TableType-OBaspectCB">class TableType [aspect]</a>
         - <a href="Collection-Library-API#class-TableValuesIteratorOAOA$KeyType-$ValueTypeCACA-OBcompoundCB">class TableValuesIterator<<$KeyType,$ValueType>> [compound]</a>
     - <a href="Collection-Library-API#class-TimsortOAOA$DataTypeCACA">class Timsort<<$DataType>></a>
@@ -190,14 +200,15 @@
         - <a href="Console-Library-API#class-TextCanvas">class TextCanvas</a>
 - <a href="Control-Library-API#">Control</a>
     - <a href="Control-Library-API#class-Action">class Action</a>
+    - <a href="Control-Library-API#class-ActiveStateOAOA$ExtendedTypeCACA">class ActiveState<<$ExtendedType>></a>
     - EasedValue.rogue
+        - <a href="Control-Library-API#class-EasedValue">class EasedValue</a>
         - <a href="Control-Library-API#class-EasedValueOAOA$DataTypeCACA">class EasedValue<<$DataType>></a>
         - <a href="Control-Library-API#class-TargetValueOAOA$DataTypeCACA">class TargetValue<<$DataType>></a>
     - <a href="Control-Library-API#class-ProgressFn">class ProgressFn</a>
-    - State.rogue
-        - <a href="Control-Library-API#class-StateOAOA$ExtendedType-$change-state-$exit-stateCACA">class State<<$ExtendedType,$change_state,$exit_state>></a>
-        - <a href="Control-Library-API#class-StateOAOA$ExtendedTypeCACA">class State<<$ExtendedType>></a>
-        - <a href="Control-Library-API#class-StateYieldOAOA$ExtendedTypeCACA">class StateYield<<$ExtendedType>></a>
+    - ProgressState.rogue
+        - <a href="Control-Library-API#class-ProgressStateOAOA$ExtendedTypeCACA">class ProgressState<<$ExtendedType>></a>
+        - <a href="Control-Library-API#class-ProgressStateYieldOAOA$ExtendedTypeCACA">class ProgressStateYield<<$ExtendedType>></a>
     - <a href="Control-Library-API#class-UpdateTimer-OBcompoundCB">class UpdateTimer [compound]</a>
 - <a href="Core-Library-API#">Core</a>
     - Boxed.rogue
@@ -212,14 +223,13 @@
         - <a href="Core-Library-API#class-OutOfBoundsError">class OutOfBoundsError</a>
         - <a href="Core-Library-API#class-UnsupportedOperationError">class UnsupportedOperationError</a>
     - <a href="Core-Library-API#class-Global-OBsingletonCB">class Global [singleton]</a>
-    - <a href="Core-Library-API#enum-GlobalID">enum GlobalID</a>
-    - <a href="Core-Library-API#class-MacOS-OBsingletonCB">class MacOS [singleton]</a>
+    - GlobalID.rogue
+        - <a href="Core-Library-API#enum-GlobalID">enum GlobalID</a>
+        - <a href="Core-Library-API#class-GlobalIDSegmentParser-OBcompoundCB">class GlobalIDSegmentParser [compound]</a>
     - <a href="Core-Library-API#class-Object">class Object</a>
-    - <a href="Core-Library-API#class-ObjectPoolOAOA$DataTypeCACA-OBsingletonCB">class ObjectPool<<$DataType>> [singleton]</a>
     - Optional.rogue
         - <a href="Core-Library-API#class-OptionalOAOA$DataTypeCACA-OBcompoundCB">class Optional<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-OptionalType-OBaspectCB">class OptionalType [aspect]</a>
-    - <a href="Core-Library-API#class-Poolable-OBaspectCB">class Poolable [aspect]</a>
     - Primitives.rogue
         - <a href="Core-Library-API#class-Byte-OBprimitiveCB">class Byte [primitive]</a>
         - <a href="Core-Library-API#class-Character-OBprimitiveCB">class Character [primitive]</a>
@@ -248,6 +258,7 @@
         - <a href="Core-Library-API#class-PromiseHandler-OBcompoundCB">class PromiseHandler [compound]</a>
         - <a href="Core-Library-API#enum-PromiseState">enum PromiseState</a>
     - Range.rogue
+        - <a href="Core-Library-API#class-RangeOAOA$DataTypeCACA-OBcompoundCB">class Range<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-RangeDownToOAOA$DataTypeCACA-OBcompoundCB">class RangeDownTo<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-RangeDownToGreaterThanOAOA$DataTypeCACA-OBcompoundCB">class RangeDownToGreaterThan<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-RangeDownToGreaterThanIteratorOAOA$DataTypeCACA-OBcompoundCB">class RangeDownToGreaterThanIterator<<$DataType>> [compound]</a>
@@ -256,10 +267,15 @@
         - <a href="Core-Library-API#class-RangeUpToIteratorOAOA$DataTypeCACA-OBcompoundCB">class RangeUpToIterator<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-RangeUpToLessThanOAOA$DataTypeCACA-OBcompoundCB">class RangeUpToLessThan<<$DataType>> [compound]</a>
         - <a href="Core-Library-API#class-RangeUpToLessThanIteratorOAOA$DataTypeCACA-OBcompoundCB">class RangeUpToLessThanIterator<<$DataType>> [compound]</a>
+    - <a href="Core-Library-API#class-Recyclable-OBaspectCB">class Recyclable [aspect]</a>
+    - <a href="Core-Library-API#class-RecyclePoolOAOA$DataTypeCACA-OBsingletonCB">class RecyclePool<<$DataType>> [singleton]</a>
+    - <a href="Core-Library-API#class-SharedOAOA$DataTypeCACA-OBsingletonCB">class Shared<<$DataType>> [singleton]</a>
     - Signals.rogue
         - <a href="Core-Library-API#class-SignalConnection-OBcompoundCB">class SignalConnection [compound]</a>
-        - <a href="Core-Library-API#class-SignalGroup">class SignalGroup</a>
+        - <a href="Core-Library-API#class-SignalID-OBcompoundCB">class SignalID [compound]</a>
+        - <a href="Core-Library-API#class-SignalIDLookup-OBsingletonCB">class SignalIDLookup [singleton]</a>
         - <a href="Core-Library-API#class-Signals-OBsingletonCB">class Signals [singleton]</a>
+        - <a href="Core-Library-API#class-SignalsOAOA$EnumTypeCACA-OBaspectCB">class Signals<<$EnumType>> [aspect]</a>
     - <a href="Core-Library-API#class-Span-OBcompoundCB">class Span [compound]</a>
     - StackTrace.rogue
         - <a href="Core-Library-API#class-StackTrace">class StackTrace</a>
@@ -270,18 +286,21 @@
         - <a href="Core-Library-API#class-StringReader">class StringReader</a>
     - <a href="Core-Library-API#enum-StringEncoding">enum StringEncoding</a>
     - <a href="Core-Library-API#class-StringPool-OBsingletonCB">class StringPool [singleton]</a>
-    - System.rogue
-        - <a href="Core-Library-API#class-System">class System</a>
-        - <a href="Core-Library-API#class-SystemEnvironment-OBsingletonCB">class SystemEnvironment [singleton]</a>
     - <a href="Core-Library-API#class-TypeID-OBcompoundCB">class TypeID [compound]</a>
-    - <a href="Core-Library-API#class-Variant-OBcompoundCB">class Variant [compound]</a>
+    - Variant.rogue
+        - <a href="Core-Library-API#class-UsableValidatedVariantTableKey-OBcompoundCB">class UsableValidatedVariantTableKey [compound]</a>
+        - <a href="Core-Library-API#class-Variant-OBcompoundCB">class Variant [compound]</a>
+    - VariantEntry.rogue
+        - <a href="Core-Library-API#class-VariantEntry-OBcompoundCB">class VariantEntry [compound]</a>
+        - <a href="Core-Library-API#class-VariantEntryID-OBcompoundCB">class VariantEntryID [compound]</a>
+        - <a href="Core-Library-API#class-VariantEntryIDManager-OBsingletonCB">class VariantEntryIDManager [singleton]</a>
     - WeakReference.rogue
         - <a href="Core-Library-API#class-WeakReference">class WeakReference</a>
         - <a href="Core-Library-API#class-WeakReferenceOAOA$DataTypeCACA">class WeakReference<<$DataType>></a>
-    - <a href="Core-Library-API#class-Windows-OBsingletonCB">class Windows [singleton]</a>
     - WorkList.rogue
         - <a href="Core-Library-API#class-WorkListOAOA$DataType-$CategoryCACA-OBsingletonCB">class WorkList<<$DataType,$Category>> [singleton]</a>
         - <a href="Core-Library-API#class-WorkListOAOA$DataTypeCACA-OBsingletonCB">class WorkList<<$DataType>> [singleton]</a>
+    - <a href="Core-Library-API#class-XorInt-OBcompoundCB">class XorInt [compound]</a>
 - <a href="DateTime-Library-API#">DateTime</a>
     - Date.rogue
         - <a href="DateTime-Library-API#class-Date-OBcompoundCB">class Date [compound]</a>
@@ -307,12 +326,15 @@
         - <a href="FileIO-Library-API#class-FileListing">class FileListing</a>
         - <a href="FileIO-Library-API#enum-FileListingOption-OBbitflagsCB">enum FileListingOption [bitflags]</a>
     - <a href="FileIO-Library-API#class-FilePattern-OBcompoundCB">class FilePattern [compound]</a>
-    - <a href="FileIO-Library-API#class-FileReader">class FileReader</a>
+    - FileReader.rogue
+        - <a href="FileIO-Library-API#class-CFileReader">class CFileReader</a>
+        - <a href="FileIO-Library-API#class-FileReader">class FileReader</a>
     - <a href="FileIO-Library-API#class-Files">class Files</a>
     - <a href="FileIO-Library-API#class-FileWriter">class FileWriter</a>
     - <a href="FileIO-Library-API#class-MutexFile">class MutexFile</a>
 - <a href="Geometry-Library-API#">Geometry</a>
     - <a href="Geometry-Library-API#class-Anchor-OBcompoundCB">class Anchor [compound]</a>
+    - <a href="Geometry-Library-API#class-BezierCurve">class BezierCurve</a>
     - <a href="Geometry-Library-API#class-Box-OBcompoundCB">class Box [compound]</a>
     - <a href="Geometry-Library-API#class-Circle-OBcompoundCB">class Circle [compound]</a>
     - <a href="Geometry-Library-API#class-Corners-OBcompoundCB">class Corners [compound]</a>
@@ -367,6 +389,7 @@
         - <a href="Graphics-Library-API#class-FreeTypeCharacter">class FreeTypeCharacter</a>
         - <a href="Graphics-Library-API#class-FreeTypeFace">class FreeTypeFace</a>
     - <a href="Graphics-Library-API#class-HSV-OBcompoundCB">class HSV [compound]</a>
+    - <a href="Graphics-Library-API#class-RealColor-OBcompoundCB">class RealColor [compound]</a>
 - <a href="Introspection-Library-API#">Introspection</a>
     - MethodInfo.rogue
         - <a href="Introspection-Library-API#class-MethodInfo">class MethodInfo</a>
@@ -413,6 +436,7 @@
     - <a href="Math-Library-API#class-AveragerOAOA$DataTypeCACA-OBcompoundCB">class Averager<<$DataType>> [compound]</a>
     - <a href="Math-Library-API#class-AxisAngle-OBcompoundCB">class AxisAngle [compound]</a>
     - Best.rogue
+        - <a href="Math-Library-API#class-Best-OBcompoundCB">class Best [compound]</a>
         - <a href="Math-Library-API#class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB">class Best<<$DataType,$ScoreType>> [compound]</a>
         - <a href="Math-Library-API#class-BestOAOA$DataTypeCACA-OBcompoundCB">class Best<<$DataType>> [compound]</a>
     - BigInt.rogue
@@ -436,6 +460,17 @@
         - <a href="Network-Library-API#class-BasicSocketWriter">class BasicSocketWriter</a>
         - <a href="Network-Library-API#class-ServerSocket">class ServerSocket</a>
         - <a href="Network-Library-API#class-Socket">class Socket</a>
+- <a href="OS-Library-API#">OS</a>
+    - <a href="OS-Library-API#class-Android-OBsingletonCB">class Android [singleton]</a>
+    - Apple.rogue
+        - <a href="OS-Library-API#class-Apple-OBsingletonCB">class Apple [singleton]</a>
+        - <a href="OS-Library-API#class-RogueNSSearchPathDirectory-OBcompoundCB">class RogueNSSearchPathDirectory [compound]</a>
+    - <a href="OS-Library-API#class-iOS-OBsingletonCB">class iOS [singleton]</a>
+    - <a href="OS-Library-API#class-MacOS-OBsingletonCB">class MacOS [singleton]</a>
+    - System.rogue
+        - <a href="OS-Library-API#class-System">class System</a>
+        - <a href="OS-Library-API#class-SystemEnvironment-OBsingletonCB">class SystemEnvironment [singleton]</a>
+    - <a href="OS-Library-API#class-Windows-OBsingletonCB">class Windows [singleton]</a>
 - <a href="Standard-Library-API#">Standard</a>
     - Standard.rogue
         - <a href="Standard-Library-API#routine-describeOP-value-Object-CP">routine describe( value:Object )</a>
@@ -452,40 +487,65 @@
         - <a href="StandardMacros-Library-API#class-RogueVoidPointer-OBcompoundCB">class RogueVoidPointer [compound]</a>
         - <a href="StandardMacros-Library-API#class-RogueWordPointer-OBcompoundCB">class RogueWordPointer [compound]</a>
 - <a href="UI-Library-API#">UI</a>
-    - AspectLayout.rogue
+    - <a href="UI-Library-API#class-AbsoluteLayout">class AbsoluteLayout</a>
+    - AspectRatioLayoutSwitcher.rogue
         - <a href="UI-Library-API#class-AlternateAspectLayout-OBcompoundCB">class AlternateAspectLayout [compound]</a>
-        - <a href="UI-Library-API#class-AspectLayout">class AspectLayout</a>
-    - <a href="UI-Library-API#class-Border">class Border</a>
+        - <a href="UI-Library-API#class-AspectRatioLayoutSwitcher">class AspectRatioLayoutSwitcher</a>
+    - Border.rogue
+        - <a href="UI-Library-API#class-Border">class Border</a>
+        - <a href="UI-Library-API#class-Padding-OBcompoundCB">class Padding [compound]</a>
     - Component.rogue
         - <a href="UI-Library-API#class-Component">class Component</a>
         - <a href="UI-Library-API#class-UIGeneratedStack">class UIGeneratedStack</a>
+    - <a href="UI-Library-API#class-ComponentGroupProperties-OBaspectCB">class ComponentGroupProperties [aspect]</a>
     - <a href="UI-Library-API#class-ComponentSizeInfo-OBcompoundCB">class ComponentSizeInfo [compound]</a>
+    - <a href="UI-Library-API#class-DisplayComponents-OBcompoundCB">class DisplayComponents [compound]</a>
     - Event.rogue
         - <a href="UI-Library-API#class-Event">class Event</a>
         - <a href="UI-Library-API#class-KeyEvent">class KeyEvent</a>
+        - <a href="UI-Library-API#class-MultitouchEvent">class MultitouchEvent</a>
         - <a href="UI-Library-API#class-PointerEvent">class PointerEvent</a>
         - <a href="UI-Library-API#class-ScrollEvent">class ScrollEvent</a>
         - <a href="UI-Library-API#class-ScrollRate">class ScrollRate</a>
         - <a href="UI-Library-API#class-TextEvent">class TextEvent</a>
+    - <a href="UI-Library-API#class-Filler">class Filler</a>
+    - <a href="UI-Library-API#class-Focus">class Focus</a>
     - <a href="UI-Library-API#class-Font">class Font</a>
     - HBox.rogue
         - <a href="UI-Library-API#class-HBox">class HBox</a>
         - <a href="UI-Library-API#class-UIGeneratedHBox">class UIGeneratedHBox</a>
-    - <a href="UI-Library-API#class-HFlow">class HFlow</a>
+    - HFlow.rogue
+        - <a href="UI-Library-API#class-HFlow">class HFlow</a>
+        - <a href="UI-Library-API#class-LayoutCluster">class LayoutCluster</a>
     - Keyboard.rogue
         - <a href="UI-Library-API#class-Keyboard-OBsingletonCB">class Keyboard [singleton]</a>
         - <a href="UI-Library-API#enum-Keycode">enum Keycode</a>
         - <a href="UI-Library-API#enum-KeyModifier-OBbitflagsCB">enum KeyModifier [bitflags]</a>
     - <a href="UI-Library-API#class-Label">class Label</a>
-    - LayoutMode.rogue
-        - <a href="UI-Library-API#enum-LayoutMode">enum LayoutMode</a>
-        - <a href="UI-Library-API#class-LayoutModeXY-OBcompoundCB">class LayoutModeXY [compound]</a>
+    - <a href="UI-Library-API#class-LimitedSize">class LimitedSize</a>
     - <a href="UI-Library-API#class-MetaComponent">class MetaComponent</a>
     - <a href="UI-Library-API#class-Overlay">class Overlay</a>
     - <a href="UI-Library-API#class-Pointer-OBsingletonCB">class Pointer [singleton]</a>
+    - ScalingMode.rogue
+        - <a href="UI-Library-API#enum-ScalingMode">enum ScalingMode</a>
+        - <a href="UI-Library-API#class-ScalingModeXY-OBcompoundCB">class ScalingModeXY [compound]</a>
+    - SizingMode.rogue
+        - <a href="UI-Library-API#enum-SizingMode">enum SizingMode</a>
+        - <a href="UI-Library-API#class-SizingModeXY-OBcompoundCB">class SizingModeXY [compound]</a>
+    - Table.rogue
+        - <a href="UI-Library-API#class-Table">class Table</a>
+        - <a href="UI-Library-API#class-TableCell">class TableCell</a>
+        - <a href="UI-Library-API#class-TableColumn">class TableColumn</a>
+        - <a href="UI-Library-API#class-TableColumns">class TableColumns</a>
+        - <a href="UI-Library-API#class-TableRow">class TableRow</a>
+        - <a href="UI-Library-API#class-TableRows">class TableRows</a>
+        - <a href="UI-Library-API#class-TableSubsetProperties-OBcompoundCB">class TableSubsetProperties [compound]</a>
+        - <a href="UI-Library-API#class-TableSubsetPropertiesIterator-OBcompoundCB">class TableSubsetPropertiesIterator [compound]</a>
     - <a href="UI-Library-API#class-Text">class Text</a>
     - <a href="UI-Library-API#class-TextBox">class TextBox</a>
+    - <a href="UI-Library-API#class-TextField">class TextField</a>
     - <a href="UI-Library-API#class-TextStyle">class TextStyle</a>
+    - <a href="UI-Library-API#class-TypedText">class TypedText</a>
     - <a href="UI-Library-API#class-UI-OBsingletonCB">class UI [singleton]</a>
     - VBox.rogue
         - <a href="UI-Library-API#class-UIGeneratedVBox">class UIGeneratedVBox</a>
@@ -496,6 +556,7 @@
         - <a href="UI-Library-API#class-VScrollView">class VScrollView</a>
     - Widget.rogue
         - <a href="UI-Library-API#class-Widget">class Widget</a>
+        - <a href="UI-Library-API#enum-WidgetPointerFocusBehavior">enum WidgetPointerFocusBehavior</a>
         - <a href="UI-Library-API#enum-WidgetState">enum WidgetState</a>
 - <a href="Utility-Library-API#">Utility</a>
     - Clipboard.rogue
@@ -503,6 +564,7 @@
         - <a href="Utility-Library-API#class-LinuxClipboard-OBsingletonCB">class LinuxClipboard [singleton]</a>
         - <a href="Utility-Library-API#class-MacOSClipboard-OBsingletonCB">class MacOSClipboard [singleton]</a>
         - <a href="Utility-Library-API#class-WindowsClipboard-OBsingletonCB">class WindowsClipboard [singleton]</a>
+    - <a href="Utility-Library-API#class-CURL">class CURL</a>
     - <a href="Utility-Library-API#class-Epilog-OBsingletonCB">class Epilog [singleton]</a>
     - Expression.rogue
         - <a href="Utility-Library-API#class-AddExpression">class AddExpression</a>

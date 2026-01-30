@@ -90,6 +90,61 @@ incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">C
 
 
 # Best.rogue
+<a name="class-Best-OBcompoundCB"><h2>class Best [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Description
+Tracks the best value among all considered values. <br><br>EXAMPLE <br>&nbsp;&nbsp;# Find the smallest real number in a list.<br>&nbsp;&nbsp;uses Math/Best<br><br>&nbsp;&nbsp;local numbers = [3.1, 0.2, 5.8, -1.0, 4.0]<br><br>&nbsp;&nbsp;local best = Best&lt;&lt;Real&gt;&gt;( (a,b) =&gt; a &lt; b )<br><br>&nbsp;&nbsp;forEach (value in numbers)<br>&nbsp;&nbsp;&nbsp;&nbsp;best.consider( value )<br>&nbsp;&nbsp;endForEach<br><br>&nbsp;&nbsp;println "Lowest: $" (best.value)<br>&nbsp;&nbsp;# Lowest: numbers[3] = -1.0<br>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( better_fn:Function(Real,Real)-&gt;Logical )</td><td><a href="Math-Library-API#class-Best-compound">Best</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>better_fn</td><td>Function(Real,Real)-&gt;Logical</td><td></td></tr>
+<tr>
+<td>exists</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>value</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>clear()</td><td></td><td></td></tr>
+<tr>
+<td>consider( candidate_value:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td>
+Returns 'true' if a new best value is stored. </td></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="Math-Library-API#class-Best-compound">Best</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Logical&gt;&gt;()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;Best&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
+</table>
+
+
 <a name="class-BestOAOA$DataType-$ScoreTypeCACA-OBcompoundCB"><h2>class Best<<$DataType,$ScoreType>> [compound]</h2></a>
 
 augments <a href="Math-Library-API#class-BestDataTypeScoreType-compound">Best&lt;&lt;$DataType,$ScoreType&gt;&gt;</a>
@@ -1008,7 +1063,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 
 
 ### Description
-This random number generator produces evenly distributed pseudo-random values. <br><br>You may create a Random object with a 'seed' value; generators created with the same seed always return the same sequence of random numbers. If a seed is not specified then the current System.time_ms is used. <br><br>Under the hood Random uses the PCG32 algorithm adapted from: https://github.com/imneme/pcg-c-basic 
+This random number generator produces evenly distributed pseudo-random values. <br><br>You may create a Random object with a 'seed' value; generators created with the same seed always return the same sequence of random numbers. If a seed is not specified then the current System.time_ms is used. <br><br>Under the hood Random uses the PCG32 algorithm adapted from: <br>&nbsp;&nbsp;https://github.com/imneme/pcg-c-basic<br><br>JS equivalent: - https://www.npmjs.com/package/pcg-random - new PcgRandom(seed,0).integer() &amp; 0x7FFFFFFF &lt;&gt; Random(seed).int32 
 ### Properties
 
 <table>
@@ -1118,6 +1173,8 @@ Returns a random number low &lt; n &lt; high </td></tr>
 <tr>
 <td>reset( seed:<a href="Core-Library-API#class-Int64-primitive">Int64</a>, [stream=0x14057b7ef767814f:<a href="Core-Library-API#class-Int64-primitive">Int64</a>] )</td><td></td><td>
 Resets the Random generator to use the specified seed and optional stream parameter. 'stream' defaults to 0x14057b7e_f767814f. If you pass an explicit value, note that the canonical PCG algorithm performs 'stream = (stream :&lt;&lt;: 1) | 1' but this implementation only performs 'stream | 1'. This ensures that 'stream' isn't modified each time it is passed from one Random generator to another. </td></tr>
+<tr>
+<td>string( n:<a href="Core-Library-API#class-Int-primitive">Int</a>, [characters=null:<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>xy()</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td></td></tr>
 <tr>
