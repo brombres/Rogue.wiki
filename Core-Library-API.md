@@ -549,6 +549,8 @@ deprecated in favor of .hashcode() </td></tr>
 <tr>
 <td>object&#95;id()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
+<td>object&#95;refcount()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
 <td>operator==( other:<a href="Core-Library-API#class-Object">Object</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>poison&#95;object()</td><td></td><td></td></tr>
@@ -617,6 +619,8 @@ incorporates <a href="Core-Library-API#class-OptionalType-OBaspectCB">OptionalTy
 <td>operator==( other:<a href="Core-Library-API#class-OptionalDataType-compound">Optional&lt;&lt;$DataType&gt;&gt;</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>require&#95;value()</td><td>$DataType</td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;$DataType?&gt;&gt;</a></td><td></td></tr>
 <tr>
@@ -4463,6 +4467,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init( _object:<a href="Core-Library-API#class-Object">Object</a> )</td><td></td><td></td></tr>
+<tr>
+<td>exists()</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
 <td>object()</td><td><a href="Core-Library-API#class-Object">Object</a></td><td></td></tr>
 <tr>

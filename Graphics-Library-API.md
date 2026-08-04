@@ -269,7 +269,7 @@ Returns a bitmap that has been resized to the specified width. The aspect ratio 
 Performs the reverse of premultiply_alpha(). Due to integer division, component values may not be exactly the same as before. </td></tr>
 <tr>
 <td>validate&#95;premultiplied&#95;alpha()</td><td></td><td>
-Checks for pixels that </td></tr>
+Ensures that pixel data flagged as premultiplied alpha is actually in standard (black-matte) premultiplied form (c*a), correcting or reclassifying the data if not. The whole image is classified as one of three cases and any correction applies the same formula to every pixel: <br><br>1. Every component &lt;= alpha: standard premultiplied alpha. No change. 2. Some component &gt; alpha, but every component &gt;= 255-alpha: the image <br>&nbsp;&nbsp;&nbsp;is premultiplied and matted against white (c&#42;a + (255-a)) - the<br>&nbsp;&nbsp;&nbsp;format some versions of Photoshop place on the clipboard. The white<br>&nbsp;&nbsp;&nbsp;matte is subtracted, leaving standard premultiplied alpha.<br>3. Otherwise the data is not premultiplied at all; the pixel data is <br>&nbsp;&nbsp;&nbsp;left unchanged and is&#95;premultiplied&#95;alpha is set to false.<br><br>A small per-component tolerance absorbs rounding drift introduced by decoding and color matching. </td></tr>
 </table>
 
 

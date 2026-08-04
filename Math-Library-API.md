@@ -332,7 +332,7 @@ Creates a BigInt object out of an Int64 value.  If 'n' is 0..15 then a pre-defin
 <td>init( value:<a href="Core-Library-API#class-String">String</a>, [base=10:<a href="Core-Library-API#class-Int32-primitive">Int32</a>] )</td><td></td><td>
 Initializes this BigInt to a value specified as a string of digits in a given base.  'base' can be 2, 10, or 16. </td></tr>
 <tr>
-<td>bits()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>bits()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>divide&#95;and&#95;mod( n:<a href="Math-Library-API#class-BigInt">BigInt</a> )</td><td><a href="Math-Library-API#class-BigIntDivideAndModResult-compound">BigIntDivideAndModResult</a></td><td></td></tr>
 <tr>
@@ -378,11 +378,11 @@ Removes excess zero values on the most signficant end and changes a negative zer
 <tr>
 <td>operator/( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator:&lt;&lt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator:&lt;&lt;:( bits:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator:&gt;&gt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator:&gt;&gt;:( bits:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
-<td>operator:&gt;&gt;&gt;:( bits:<a href="Core-Library-API#class-Int32-primitive">Int32</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
+<td>operator:&gt;&gt;&gt;:( bits:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td><a href="Math-Library-API#class-BigInt">BigInt</a></td><td></td></tr>
 <tr>
 <td>operator&lt;&gt;( n:<a href="Core-Library-API#class-Int64-primitive">Int64</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -412,6 +412,8 @@ Returns -1, 0, or 1. </td></tr>
 <td>to&lt;&lt;Int32&gt;&gt;()</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;Int64&gt;&gt;()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Int&gt;&gt;()</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>

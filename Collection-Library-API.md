@@ -3078,6 +3078,8 @@ Discards (detaches) any node in this tree that match the query. fn(node) should 
 <tr>
 <td>get( index:<a href="Core-Library-API#class-Int-primitive">Int</a> )</td><td>$ExtendedNodeType</td><td></td></tr>
 <tr>
+<td>has&#95;ancestor( ancestor:$ExtendedNodeType )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
 <td>insert( new_child:$ExtendedNodeType, [before_index=0:<a href="Core-Library-API#class-Int-primitive">Int</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>insert&#95;next( new_sibling:$ExtendedNodeType )</td><td></td><td></td></tr>

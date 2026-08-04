@@ -243,6 +243,9 @@ Returns the intersection of this box with another box. </td></tr>
 <tr>
 <td>operator==( other:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
+<td>operator|( point:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Returns the Box that encloses both this box and the specified point. </td></tr>
+<tr>
 <td>operator|( rhs:<a href="Geometry-Library-API#class-Box-compound">Box</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
 Returns the union of this box with another box. </td></tr>
 <tr>
@@ -1835,6 +1838,9 @@ Returns the normal of this vector. </td></tr>
 <td>operator&lt;&gt;( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>operator==( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>operator|( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-Box-compound">Box</a></td><td>
+Returns the Box that encloses both this point and the other point. </td></tr>
 <tr>
 <td>or&#95;larger( other:<a href="Geometry-Library-API#class-XY-compound">XY</a> )</td><td><a href="Geometry-Library-API#class-XY-compound">XY</a></td><td>
 Returns the largest X and the largest Y between this value and the other value. </td></tr>

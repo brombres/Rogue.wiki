@@ -88,6 +88,8 @@ extends <a href="OS-Library-API#class-Apple-singleton">Apple</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>induce&#95;memory&#95;warning()</td><td></td><td></td></tr>
+<tr>
+<td>request&#95;review()</td><td></td><td></td></tr>
 </table>
 
 

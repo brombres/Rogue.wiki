@@ -2589,7 +2589,7 @@ extends <a href="UI-Library-API#class-Text">Text</a>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-Label">Label</a></td><td></td></tr>
 <tr>
-<td>create&#95;fragment( [text=String():<a href="Core-Library-API#class-String">String</a>], &fragment )</td><td><a href="UI-Library-API#class-Label">Label</a></td><td></td></tr>
+<td>create&#95;fragment( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [n=undefined:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="UI-Library-API#class-Label">Label</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
@@ -3916,7 +3916,7 @@ If true, Text can be internally split for word-wrapping purposes. </td></tr>
 <tr>
 <td>cloned()</td><td><a href="UI-Library-API#class-Text">Text</a></td><td></td></tr>
 <tr>
-<td>create&#95;fragment( [text=String():<a href="Core-Library-API#class-String">String</a>], &fragment )</td><td><a href="UI-Library-API#class-Text">Text</a></td><td></td></tr>
+<td>create&#95;fragment( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [n=undefined:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="UI-Library-API#class-Text">Text</a></td><td></td></tr>
 <tr>
 <td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
@@ -4331,7 +4331,7 @@ extends <a href="UI-Library-API#class-Text">Text</a>
 <tr>
 <td>copy&#95;settings&#95;from( other:<a href="UI-Library-API#class-Component">Component</a> )</td><td></td><td></td></tr>
 <tr>
-<td>create&#95;fragment( [text=String():<a href="Core-Library-API#class-String">String</a>], &fragment )</td><td><a href="UI-Library-API#class-TypedText">TypedText</a></td><td></td></tr>
+<td>create&#95;fragment( text:<a href="Core-Library-API#class-String">String</a>, [i1=0:<a href="Core-Library-API#class-Int-primitive">Int</a>], [n=undefined:<a href="Core-Library-API#class-OptionalDataType-compound">Int?</a>] )</td><td><a href="UI-Library-API#class-TypedText">TypedText</a></td><td></td></tr>
 <tr>
 <td>dispatch&#95;on&lt;&lt;$VisitorType&gt;&gt;( visitor:$VisitorType )</td><td><a href="Entity-Library-API#class-Entity">Entity</a></td><td></td></tr>
 <tr>
@@ -4348,6 +4348,8 @@ extends <a href="UI-Library-API#class-Text">Text</a>
 <td>restart()</td><td></td><td></td></tr>
 <tr>
 <td>reveal( [progress=1.0:<a href="Core-Library-API#class-Real-primitive">Real</a>] )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;reveal&#95;next( reveal_next:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;value( new_value:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
 <tr>

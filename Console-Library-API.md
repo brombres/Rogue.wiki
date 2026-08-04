@@ -761,6 +761,8 @@ Allows stdin to be read again after a CTRL+D </td></tr>
 <tr>
 <td>set&#95;cursor( position:(x:Int,y:Int), [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
+<td>set&#95;cursor( position:<a href="Geometry-Library-API#class-XY-compound">XY</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
+<tr>
 <td>set&#95;cursor( x:<a href="Core-Library-API#class-Int-primitive">Int</a>, y:<a href="Core-Library-API#class-Int-primitive">Int</a>, [output=Global:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a>] )</td><td></td><td></td></tr>
 <tr>
 <td>set&#95;immediate&#95;mode( setting:<a href="Core-Library-API#class-Logical-primitive">Logical</a> )</td><td></td><td>

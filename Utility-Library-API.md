@@ -12,6 +12,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>bitmap()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
 <td>set&#95;bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td></td></tr>
+<tr>
+<td>set&#95;text( new_text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td>
+Replaces the system clipboard contents with the given text. </td></tr>
+<tr>
+<td>text()</td><td><a href="Core-Library-API#class-String">String</a></td><td>
+Returns the system clipboard contents as a String, or null if the clipboard does not contain data that can be readily converted to plain text. </td></tr>
 </table>
 
 
@@ -31,7 +37,11 @@ Implemented with assistance from: - https://stackoverflow.com/a/27995840/135791 
 <tr>
 <td>set&#95;bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td></td></tr>
 <tr>
+<td>set&#95;text( new_text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
 <td>temp&#95;file( [extension="png":<a href="Core-Library-API#class-String">String</a>] )</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<tr>
+<td>text()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -47,7 +57,12 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>bitmap()</td><td><a href="Graphics-Library-API#class-Bitmap">Bitmap</a></td><td></td></tr>
 <tr>
-<td>set&#95;bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td></td></tr>
+<td>set&#95;bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
+Writes both PNG and PDF flavors to the pasteboard. <br><br>The PDF flavor exists for Photoshop's benefit. Photoshop's raster clipboard importer (PNG/TIFF/etc.) composites semi-transparent pixels against white while retaining their alpha - brightening translucent areas - regardless of how the data is encoded. Its PDF importer preserves alpha exactly, and Photoshop prefers PDF over PNG when both flavors are present. Other apps generally prefer the PNG. </td></tr>
+<tr>
+<td>set&#95;text( new_text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>text()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -67,6 +82,10 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>set&#95;bitmap( bitmap:<a href="Graphics-Library-API#class-Bitmap">Bitmap</a> )</td><td></td><td>
 Adapted from https://stackoverflow.com/a/66401824/135791 </td></tr>
+<tr>
+<td>set&#95;text( new_text:<a href="Core-Library-API#class-String">String</a> )</td><td></td><td></td></tr>
+<tr>
+<td>text()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
 
 
@@ -1036,11 +1055,11 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr>
 <td>counting_down</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
-<td>duration</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>duration_ms</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>start_time</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
+<td>start_time_ms</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td></td></tr>
 <tr>
-<td>stop_time</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Real?</a></td><td></td></tr>
+<td>stop_time_ms</td><td><a href="Core-Library-API#class-OptionalDataType-compound">Int64?</a></td><td></td></tr>
 </table>
 
 
@@ -1052,6 +1071,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <td>init( &stopped )</td><td></td><td></td></tr>
 <tr>
 <td>init( duration:<a href="Core-Library-API#class-Real-primitive">Real</a>, &stopped, &expired )</td><td></td><td></td></tr>
+<tr>
+<td>duration()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
 <td>elapsed()</td><td><a href="Core-Library-API#class-Real-primitive">Real</a></td><td></td></tr>
 <tr>
@@ -1112,6 +1133,8 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
 <tr>
 <td>init()</td><td></td><td></td></tr>
+<tr>
+<td>bytes()</td><td><a href="Collection-Library-API#class-Byte">Byte[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 </table>
