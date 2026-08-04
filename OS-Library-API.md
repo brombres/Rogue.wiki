@@ -204,7 +204,7 @@ Returns the the fully qualified language code ("en-US") of the first language th
 <tr>
 <td>request&#95;gc()</td><td></td><td></td></tr>
 <tr>
-<td>run( command:<a href="Core-Library-API#class-String">String</a> )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
+<td>run( command:<a href="Core-Library-API#class-String">String</a>, [with_aliases=false:<a href="Core-Library-API#class-Logical-primitive">Logical</a>] )</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
 <td>sleep( seconds:<a href="Core-Library-API#class-Real-primitive">Real</a> )</td><td></td><td>
 Suspends execution of this program for the specified number of seconds. </td></tr>
