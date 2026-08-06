@@ -915,7 +915,7 @@ extends <a href="Core-Library-API#class-Object">Object</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native122</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native123</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>characters</td><td><a href="Collection-Library-API#class-ListDataType">FreeTypeCharacter[]</a></td><td></td></tr>
 <tr>

@@ -1942,7 +1942,7 @@ extends <a href="Collection-Library-API#class-ListDataType">Component[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native105</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native106</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -3508,7 +3508,7 @@ extends <a href="Collection-Library-API#class-ListDataType">TableColumn[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native135</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native136</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -3599,7 +3599,7 @@ extends <a href="Collection-Library-API#class-ListDataType">TableRow[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native136</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native137</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>

@@ -9,9 +9,9 @@ extends <a href="Network-Library-API#class-ServerSocket">ServerSocket</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native114</td><td>RogueCNativeProperty</td><td></td></tr>
-<tr>
 <td>@native115</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>@native116</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>is_listening</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
 <tr>
@@ -53,7 +53,7 @@ extends <a href="Network-Library-API#class-Socket">Socket</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native112</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native113</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>port</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>
@@ -118,7 +118,7 @@ incorporates <a href="IO-Library-API#class-ReaderOAOA$DataTypeCACA-OBaspectCB">R
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native113</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native114</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>buffer_count</td><td><a href="Core-Library-API#class-Int32-primitive">Int32</a></td><td></td></tr>
 <tr>

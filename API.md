@@ -116,6 +116,7 @@
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--String-Rogue--StringCACAOBCB">class TableEntry<<Rogue::String,Rogue::String>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--Variant-Rogue--VariantCACAOBCB">class TableEntry<<Rogue::Variant,Rogue::Variant>>[]</a>
         - <a href="Collection-Library-API#class-TableEntryOAOARogue--VariantEntry-Rogue--IntCACAOBCB">class TableEntry<<Rogue::VariantEntry,Rogue::Int>>[]</a>
+        - <a href="Collection-Library-API#class-TimestampedFileOBCB">class TimestampedFile[]</a>
         - <a href="Collection-Library-API#class-TypeInfoOBCB">class TypeInfo[]</a>
         - <a href="Collection-Library-API#class-UnixConsoleMouseEventTypeOBCB">class UnixConsoleMouseEventType[]</a>
         - <a href="Collection-Library-API#class-VariantOBCB">class Variant[]</a>
@@ -329,7 +330,9 @@
     - FileReader.rogue
         - <a href="FileIO-Library-API#class-CFileReader">class CFileReader</a>
         - <a href="FileIO-Library-API#class-FileReader">class FileReader</a>
-    - <a href="FileIO-Library-API#class-Files">class Files</a>
+    - Files.rogue
+        - <a href="FileIO-Library-API#class-Files">class Files</a>
+        - <a href="FileIO-Library-API#class-TimestampedFile-OBcompoundCB">class TimestampedFile [compound]</a>
     - <a href="FileIO-Library-API#class-FileWriter">class FileWriter</a>
     - <a href="FileIO-Library-API#class-MutexFile">class MutexFile</a>
 - <a href="Geometry-Library-API#">Geometry</a>

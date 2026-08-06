@@ -79,7 +79,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native126</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native127</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -117,7 +117,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native99</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native100</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -521,7 +521,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native117</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native118</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -559,7 +559,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native116</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native117</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -635,7 +635,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native118</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native119</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -673,7 +673,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native120</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native121</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1118,7 +1118,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native107</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native108</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1194,7 +1194,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native98</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native99</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1270,7 +1270,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native111</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native112</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1308,7 +1308,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native110</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native111</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1810,7 +1810,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native96</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native97</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1924,7 +1924,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native93</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native94</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -1962,7 +1962,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native125</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native126</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2000,7 +2000,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native124</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native125</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2228,7 +2228,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native100</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native101</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2266,7 +2266,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native119</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native120</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2342,7 +2342,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native97</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native98</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
@@ -2503,6 +2503,44 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>
 <td>element_type</td><td><a href="Collection-Library-API#class-TableEntryKeyTypeValueType">TableEntry&lt;&lt;VariantEntry,Int&gt;&gt;</a></td><td>
+Used by native code to determine sizeof($DataType) </td></tr>
+<tr>
+<td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>is_ref_array</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TimestampedFileOBCB"><h2>class TimestampedFile[]</h2></a>
+
+augments <a href="Collection-Library-API#class-ListDataType">List&lt;&lt;$DataType&gt;&gt;</a>
+
+extends <a href="Core-Library-API#class-Object">Object</a>
+
+incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</a>, <a href="Collection-Library-API#class-ListType-OBaspectCB">ListType</a>
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>@native92</td><td>RogueCNativeProperty</td><td></td></tr>
+<tr>
+<td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>count</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_size</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
+<tr>
+<td>element_type</td><td><a href="FileIO-Library-API#class-TimestampedFile-compound">TimestampedFile</a></td><td>
 Used by native code to determine sizeof($DataType) </td></tr>
 <tr>
 <td>is_borrowed</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
@@ -2842,7 +2880,7 @@ incorporates <a href="Core-Library-API#class-Recyclable-OBaspectCB">Recyclable</
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native92</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native93</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>capacity</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td></td></tr>
 <tr>

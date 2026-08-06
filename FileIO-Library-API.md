@@ -145,6 +145,9 @@ Symlinks this File to the target file. Unix-style example: File("/usr/local/bin/
 <tr>
 <td>timestamp()</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
 <tr>
+<td>timestamp&#95;added()</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td>
+macOS:  Returns the timestamp of when the file was added to its folder. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note: Relatively slow; use Files.timestamped(&amp;date&#95;added) for batches.<br>Others: Returns the timestamp of last modification. </td></tr>
+<tr>
 <td>timestamp&#95;ms()</td><td><a href="Core-Library-API#class-Int64-primitive">Int64</a></td><td>
 Returns the last modified time. </td></tr>
 <tr>
@@ -723,11 +726,57 @@ Removes files from this listing but not from the filesystem - use delete() for t
 <td>sync&#95;to( dest_folder:<a href="FileIO-Library-API#class-File-compound">File</a>, &verbose, &keep_unused, &dry_run, &missing_only, &if_newer )</td><td><a href="Core-Library-API#class-Int-primitive">Int</a></td><td>
 If 'if_newer' is not specified then files are copied if they are different. </td></tr>
 <tr>
+<td>timestamped( &date_added )</td><td><a href="Collection-Library-API#class-TimestampedFile">TimestampedFile[]</a></td><td></td></tr>
+<tr>
 <td>to&lt;&lt;File[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-File">File[]</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
 <tr>
 <td>to&lt;&lt;String[]&gt;&gt;()</td><td><a href="Collection-Library-API#class-String">String[]</a></td><td></td></tr>
+</table>
+
+
+<a name="class-TimestampedFile-OBcompoundCB"><h2>class TimestampedFile [compound]</h2></a>
+
+incorporates <a href="Core-Library-API#class-CommonCompoundMethods-OBaspectCB">CommonCompoundMethods</a>
+### Global Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>create( file:<a href="FileIO-Library-API#class-File-compound">File</a>, timestamp:<a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a> )</td><td><a href="FileIO-Library-API#class-TimestampedFile-compound">TimestampedFile</a></td><td></td></tr>
+</table>
+
+
+### Properties
+
+<table>
+<tr><th>Name</th><th>Type</th><th>Description</th></tr>
+<tr>
+<td>file</td><td><a href="FileIO-Library-API#class-File-compound">File</a></td><td></td></tr>
+<tr>
+<td>timestamp</td><td><a href="DateTime-Library-API#class-Timestamp-compound">Timestamp</a></td><td></td></tr>
+</table>
+
+
+### Methods
+
+<table>
+<tr><th>Signature</th><th>Return Type</th><th>Description</th></tr>
+<tr>
+<td>description()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>operator==( other:<a href="FileIO-Library-API#class-TimestampedFile-compound">TimestampedFile</a> )</td><td><a href="Core-Library-API#class-Logical-primitive">Logical</a></td><td></td></tr>
+<tr>
+<td>print&#95;to( buffer:<a href="IO-Library-API#class-PrintWriter-aspect">PrintWriter</a> )</td><td></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Object&gt;&gt;()</td><td><a href="Core-Library-API#class-BoxedDataType">Boxed&lt;&lt;TimestampedFile&gt;&gt;</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;String&gt;&gt;()</td><td><a href="Core-Library-API#class-String">String</a></td><td></td></tr>
+<tr>
+<td>to&lt;&lt;Variant&gt;&gt;()</td><td><a href="Core-Library-API#class-Variant-compound">Variant</a></td><td></td></tr>
+<tr>
+<td>type&#95;info()</td><td><a href="Introspection-Library-API#class-TypeInfo">TypeInfo</a></td><td></td></tr>
 </table>
 
 

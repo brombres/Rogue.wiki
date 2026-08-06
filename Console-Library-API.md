@@ -362,7 +362,7 @@ extends <a href="Collection-Library-API#class-ANSIColor">ANSIColor[]</a>
 <table>
 <tr><th>Name</th><th>Type</th><th>Description</th></tr>
 <tr>
-<td>@native99</td><td>RogueCNativeProperty</td><td></td></tr>
+<td>@native100</td><td>RogueCNativeProperty</td><td></td></tr>
 <tr>
 <td>BLACK</td><td><a href="Console-Library-API#class-ANSIColor-compound">ANSIColor</a></td><td></td></tr>
 <tr>
